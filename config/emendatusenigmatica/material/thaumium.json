@@ -1,0 +1,18 @@
+{
+  "id": "thaumium",
+  "source": "modded",
+  "localizedName": "Thaumium",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "432773"
+  }
+}

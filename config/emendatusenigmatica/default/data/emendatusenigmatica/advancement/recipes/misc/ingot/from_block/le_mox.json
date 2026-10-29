@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_block/le_mox"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "le_mox_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/le_mox"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "le_mox_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_block/le_mox"
+    ]
+  }
+}

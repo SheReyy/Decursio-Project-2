@@ -1,0 +1,16 @@
+{
+  "id": "amber",
+  "source": "modded",
+  "localizedName": "Amber",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "e79d29"
+  }
+}

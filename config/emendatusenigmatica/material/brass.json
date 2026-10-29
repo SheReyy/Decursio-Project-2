@@ -1,0 +1,20 @@
+{
+  "id": "brass",
+  "source": "modded",
+  "localizedName": "Brass",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "D4A54A"
+  }
+}

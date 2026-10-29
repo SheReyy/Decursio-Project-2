@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_nugget/le_uranium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "le_uranium_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/le_uranium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "le_uranium_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_nugget/le_uranium"
+    ]
+  }
+}

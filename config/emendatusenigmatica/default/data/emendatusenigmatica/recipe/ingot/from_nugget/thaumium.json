@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/thaumium"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:thaumium_ingot"
+  }
+}

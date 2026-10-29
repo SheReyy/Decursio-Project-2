@@ -1,0 +1,20 @@
+{
+  "id": "chromium",
+  "source": "modded",
+  "localizedName": "Chromium",
+  "processedTypes": [
+    "storage_block",
+    "ingot",
+    "nugget",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "FAD7E9"
+  }
+}

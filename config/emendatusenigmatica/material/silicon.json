@@ -1,0 +1,19 @@
+{
+  "id": "silicon",
+  "source": "modded",
+  "localizedName": "Silicon",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "1E1E36"
+  }
+}

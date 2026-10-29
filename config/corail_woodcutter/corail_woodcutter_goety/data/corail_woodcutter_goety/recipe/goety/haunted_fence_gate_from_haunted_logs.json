@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "goety:haunted_fence_gate"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "tag": "goety:haunted_logs"
+  },
+  "result": {
+    "id": "goety:haunted_fence_gate",
+    "count": 1
+  }
+}

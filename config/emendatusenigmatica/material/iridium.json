@@ -1,0 +1,22 @@
+{
+  "id": "iridium",
+  "source": "modded",
+  "localizedName": "Iridium",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "D7D9E0"
+  }
+}

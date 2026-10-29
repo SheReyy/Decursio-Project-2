@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "emendatusenigmatica",
+  "key": {
+    "#": {
+      "tag": "c:ingots/battery_alloy"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:battery_alloy_block"
+  }
+}

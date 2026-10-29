@@ -1,0 +1,23 @@
+{
+  "id": "lapis",
+  "source": "vanilla",
+  "localizedName": "Lapis Lazuli",
+  "processedTypes": [
+    "ore",
+    "dust",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "1246B5"
+  },
+  "disableDefaultOre": true,
+  "oreDrop": {
+    "drop": "minecraft:lapis_lazuli",
+    "min": 4,
+    "max": 9
+  }
+}

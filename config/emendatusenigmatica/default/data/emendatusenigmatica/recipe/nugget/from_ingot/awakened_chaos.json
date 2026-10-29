@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:ingots/awakened_chaos"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:awakened_chaos_nugget"
+  }
+}

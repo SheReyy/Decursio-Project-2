@@ -1,0 +1,26 @@
+{
+  "id": "desh",
+  "source": "modded",
+  "localizedName": "Desh",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "slurry",
+    "crystal",
+    "shard",
+    "clump",
+    "dirty_dust"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "C16F46"
+  }
+}

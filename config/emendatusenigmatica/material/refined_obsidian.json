@@ -1,0 +1,18 @@
+{
+  "id": "refined_obsidian",
+  "source": "modded",
+  "localizedName": "Refined Obsidian",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "655187"
+  }
+}

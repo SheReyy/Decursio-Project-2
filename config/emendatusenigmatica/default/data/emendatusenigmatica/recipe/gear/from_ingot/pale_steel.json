@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "key": {
+    "I": {
+      "tag": "c:ingots/pale_steel"
+    },
+    "N": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    " I ",
+    "INI",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:pale_steel_gear"
+  }
+}

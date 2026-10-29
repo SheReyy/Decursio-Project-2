@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:ingots/he_mox"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:he_mox_nugget"
+  }
+}

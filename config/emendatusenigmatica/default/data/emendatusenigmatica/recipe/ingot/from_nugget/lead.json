@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "key": {
+    "#": {
+      "tag": "c:nuggets/lead"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:lead_ingot"
+  }
+}

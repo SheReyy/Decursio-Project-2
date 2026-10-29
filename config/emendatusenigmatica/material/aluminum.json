@@ -1,0 +1,22 @@
+{
+  "id": "aluminum",
+  "source": "modded",
+  "localizedName": "Aluminum",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "gear",
+    "rod",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "55D7FA"
+  }
+}

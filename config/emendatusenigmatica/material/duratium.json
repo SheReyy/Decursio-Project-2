@@ -1,0 +1,19 @@
+{
+  "id": "duratium",
+  "source": "modded",
+  "localizedName": "Duratium",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "0E0633"
+  }
+}

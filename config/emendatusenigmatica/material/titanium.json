@@ -1,0 +1,23 @@
+{
+  "id": "titanium",
+  "source": "modded",
+  "localizedName": "Titanium",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "rod",
+    "gear"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "BF00D9"
+  }
+}

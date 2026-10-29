@@ -1,0 +1,18 @@
+{
+  "id": "hop_graphite",
+  "source": "modded",
+  "localizedName": "HOP Graphite",
+  "processedTypes": [
+    "ingot",
+    "dust",
+    "storage_block",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "373b42"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "redstone",
+  "source": "vanilla",
+  "localizedName": "Redstone",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "c21b21"
+  },
+  "disableDefaultOre": true,
+  "oreDrop": {
+    "drop": "minecraft:redstone",
+    "min": 4,
+    "max": 5
+  }
+}

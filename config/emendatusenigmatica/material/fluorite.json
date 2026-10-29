@@ -1,0 +1,19 @@
+{
+  "id": "fluorite",
+  "source": "modded",
+  "localizedName": "Fluorite",
+  "processedTypes": [
+    "ore",
+    "gem",
+    "storage_block",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2,
+    "gemTexture": 8
+  },
+  "colors": {
+    "materialColor": "E3FCFF"
+  }
+}

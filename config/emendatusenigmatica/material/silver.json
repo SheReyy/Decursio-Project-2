@@ -1,0 +1,22 @@
+{
+  "id": "silver",
+  "source": "modded",
+  "localizedName": "Silver",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "B3CBF5"
+  }
+}

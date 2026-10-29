@@ -1,0 +1,26 @@
+{
+  "id": "calorite",
+  "source": "modded",
+  "localizedName": "Calorite",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "slurry",
+    "crystal",
+    "shard",
+    "clump",
+    "dirty_dust"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "E0144D"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "constantan",
+  "source": "modded",
+  "localizedName": "Constantan",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "D1734B"
+  }
+}

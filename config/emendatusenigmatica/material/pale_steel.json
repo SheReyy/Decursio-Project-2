@@ -1,0 +1,17 @@
+{
+  "id": "pale_steel",
+  "source": "modded",
+  "localizedName": "Pale Steel",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "A3C5CF"
+  }
+}

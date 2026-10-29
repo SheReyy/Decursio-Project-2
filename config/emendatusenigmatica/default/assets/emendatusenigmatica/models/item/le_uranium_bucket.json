@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "apply_tint": true,
+  "fluid": "emendatusenigmatica:le_uranium",
+  "loader": "neoforge:fluid_container"
+}

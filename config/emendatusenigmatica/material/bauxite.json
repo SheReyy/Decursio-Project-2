@@ -1,0 +1,17 @@
+{
+  "id": "bauxite",
+  "source": "modded",
+  "localizedName": "Bauxite",
+  "processedTypes": [
+    "ore",
+    "dust",
+    "raw"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "9C4A0B"
+  }
+}

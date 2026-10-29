@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.5,
+  "ingredient": {
+    "tag": "c:dusts/uranium_235"
+  },
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:uranium_235_ingot"
+  }
+}

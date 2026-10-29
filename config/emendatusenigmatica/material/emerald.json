@@ -1,0 +1,22 @@
+{
+  "id": "emerald",
+  "source": "vanilla",
+  "localizedName": "Emerald",
+  "processedTypes": [
+    "ore",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "3ff385"
+  },
+  "disableDefaultOre": true,
+  "oreDrop": {
+    "drop": "minecraft:emerald",
+    "min": 1,
+    "max": 1
+  }
+}

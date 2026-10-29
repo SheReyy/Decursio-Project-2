@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "emendatusenigmatica",
+  "key": {
+    "#": {
+      "tag": "c:ingots/annealed_copper"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "emendatusenigmatica:annealed_copper_block"
+  }
+}

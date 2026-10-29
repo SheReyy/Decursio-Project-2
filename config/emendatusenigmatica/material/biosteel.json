@@ -1,0 +1,22 @@
+{
+  "id": "biosteel",
+  "source": "modded",
+  "localizedName": "Biosteel",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "rod",
+    "gear",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "739E8E"
+  }
+}

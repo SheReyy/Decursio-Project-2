@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:nugget/from_ingot/refined_obsidian"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "refined_obsidian_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/refined_obsidian"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "refined_obsidian_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:nugget/from_ingot/refined_obsidian"
+    ]
+  }
+}

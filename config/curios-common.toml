@@ -1,0 +1,4 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+slots = ["id=head;size=1;add_cosmetic=true;order=1", "id=necklace;size=2;add_cosmetic=true;order=2", "id=heart_amulet;size=1;add_cosmetic=false;order=3", "id=back;size=1;add_cosmetic=true;order=4", "id=body;size=1;add_cosmetic=true;order=5", "id=rings;size=2;add_cosmetic=true;order=6", "id=ring;size=6;add_cosmetic=true;order=7", "id=bracelet;size=2;add_cosmetic=true;order=8", "id=hands;size=2;add_cosmetic=true;order=9", "id=waist;size=1;add_cosmetic=true;order=10", "id=belt;size=2;add_cosmetic=true;order=11", "id=charm;size=2;add_cosmetic=true;order=12", "id=feet;size=1;add_cosmetic=true;order=13", "id=crafting_on_a_stick;size=7;add_cosmetic=false;order=15", "id=curio;size=2;operation=REMOVE"]

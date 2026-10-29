@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:ingots/thaumium"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:thaumium_nugget"
+  }
+}

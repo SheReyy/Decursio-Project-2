@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "blastproof_alloy_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/blastproof_alloy"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:plate/from_ingot/blastproof_alloy"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "blastproof_alloy_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:plate/from_ingot/blastproof_alloy"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "onyx",
+  "source": "modded",
+  "localizedName": "Onyx",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "1A1818"
+  }
+}

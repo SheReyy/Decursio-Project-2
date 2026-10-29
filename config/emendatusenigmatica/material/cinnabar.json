@@ -1,0 +1,15 @@
+{
+  "id": "cinnabar",
+  "source": "modded",
+  "localizedName": "Cinnabar",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "c63232"
+  }
+}

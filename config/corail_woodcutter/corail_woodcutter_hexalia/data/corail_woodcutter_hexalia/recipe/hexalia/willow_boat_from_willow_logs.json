@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexalia"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexalia:willow_boat"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "tag": "hexalia:willow_logs"
+  },
+  "result": {
+    "id": "hexalia:willow_boat",
+    "count": 1
+  }
+}

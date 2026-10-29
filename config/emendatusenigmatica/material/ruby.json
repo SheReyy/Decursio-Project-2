@@ -1,0 +1,16 @@
+{
+  "id": "ruby",
+  "source": "modded",
+  "localizedName": "Ruby",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "BD084C"
+  }
+}

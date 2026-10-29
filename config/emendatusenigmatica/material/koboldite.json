@@ -1,0 +1,17 @@
+{
+  "id": "koboldite",
+  "source": "modded",
+  "localizedName": "Koboldite",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "B7E3ED"
+  }
+}

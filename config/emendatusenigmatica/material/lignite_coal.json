@@ -1,0 +1,21 @@
+{
+  "id": "lignite_coal",
+  "source": "modded",
+  "localizedName": "Lignite Coal",
+  "processedTypes": [
+    "ore",
+    "gem",
+    "storage_block",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0,
+    "isBurnable": true,
+    "burnTime": 1600,
+    "gemTexture": 9
+  },
+  "colors": {
+    "materialColor": "382D21"
+  }
+}

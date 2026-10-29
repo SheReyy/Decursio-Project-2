@@ -1,0 +1,27 @@
+{
+  "id": "lead",
+  "source": "modded",
+  "localizedName": "Lead",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "fluid",
+    "dirty_dust",
+    "clump",
+    "shard",
+    "crystal",
+    "slurry"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "575569"
+  }
+}

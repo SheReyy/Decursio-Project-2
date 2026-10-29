@@ -1,0 +1,16 @@
+{
+  "id": "blastproof_alloy",
+  "source": "modded",
+  "localizedName": "Blastproof Alloy",
+  "processedTypes": [
+    "ingot",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "3C3F42"
+  }
+}

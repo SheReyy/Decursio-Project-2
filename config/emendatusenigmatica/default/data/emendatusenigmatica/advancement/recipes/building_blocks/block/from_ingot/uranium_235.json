@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:block/from_ingot/uranium_235"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "uranium_235_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/uranium_235"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "uranium_235_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:block/from_ingot/uranium_235"
+    ]
+  }
+}

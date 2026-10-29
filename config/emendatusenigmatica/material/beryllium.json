@@ -1,0 +1,19 @@
+{
+  "id": "beryllium",
+  "source": "modded",
+  "localizedName": "Beryllium",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "529C66"
+  }
+}

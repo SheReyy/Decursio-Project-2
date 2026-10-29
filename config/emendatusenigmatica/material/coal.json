@@ -1,0 +1,22 @@
+{
+  "id": "coal",
+  "source": "vanilla",
+  "localizedName": "Coal",
+  "processedTypes": [
+    "ore",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "282828"
+  },
+  "disableDefaultOre": true,
+  "oreDrop": {
+    "drop": "minecraft:coal",
+    "min": 1,
+    "max": 1
+  }
+}

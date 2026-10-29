@@ -1,0 +1,17 @@
+{
+  "id": "monazite",
+  "source": "modded",
+  "localizedName": "Monazite",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "6F137D"
+  }
+}

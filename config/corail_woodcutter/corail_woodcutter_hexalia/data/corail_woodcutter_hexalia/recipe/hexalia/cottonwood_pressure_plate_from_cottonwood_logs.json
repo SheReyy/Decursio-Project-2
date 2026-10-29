@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexalia"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexalia:cottonwood_pressure_plate"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "tag": "hexalia:cottonwood_logs"
+  },
+  "result": {
+    "id": "hexalia:cottonwood_pressure_plate",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "peridot",
+  "source": "modded",
+  "localizedName": "Peridot",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "8BCC2F"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "awakened_draconium",
+  "source": "modded",
+  "localizedName": "Awakened Draconium",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "FFAC00"
+  }
+}

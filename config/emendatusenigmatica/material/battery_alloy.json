@@ -1,0 +1,19 @@
+{
+  "id": "battery_alloy",
+  "source": "modded",
+  "localizedName": "Battery Alloy",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "846D8F"
+  }
+}

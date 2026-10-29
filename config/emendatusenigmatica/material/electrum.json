@@ -1,0 +1,20 @@
+{
+  "id": "electrum",
+  "source": "modded",
+  "localizedName": "Electrum",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "f4c86a"
+  }
+}

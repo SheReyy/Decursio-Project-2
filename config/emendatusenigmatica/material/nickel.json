@@ -1,0 +1,22 @@
+{
+  "id": "nickel",
+  "source": "modded",
+  "localizedName": "Nickel",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "b2ab83"
+  }
+}

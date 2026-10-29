@@ -1,0 +1,24 @@
+{
+  "id": "force",
+  "source": "modded",
+  "localizedName": "Force",
+  "processedTypes": [
+    "ore",
+    "ingot",
+    "storage_block",
+    "gear",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "47b9ed"
+  },
+  "oreDrop": {
+    "drop": "forcecraft:force_gem",
+    "min": 2,
+    "max": 4
+  }
+}

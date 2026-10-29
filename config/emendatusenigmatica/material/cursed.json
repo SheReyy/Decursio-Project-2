@@ -1,0 +1,16 @@
+{
+  "id": "cursed",
+  "source": "modded",
+  "localizedName": "Cursed Metal",
+  "processedTypes": [
+    "ingot",
+    "nugget"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "264345"
+  }
+}

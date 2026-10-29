@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_dust/smelting/plutonium"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "plutonium_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/plutonium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "plutonium_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_dust/smelting/plutonium"
+    ]
+  }
+}

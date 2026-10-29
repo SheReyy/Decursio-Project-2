@@ -1,0 +1,19 @@
+{
+  "id": "energite",
+  "source": "modded",
+  "localizedName": "Energite",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "D118D9"
+  }
+}

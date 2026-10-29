@@ -1,0 +1,33 @@
+{
+  "id": "copper",
+  "source": "vanilla",
+  "localizedName": "Copper",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "nugget",
+    "dust",
+    "plate",
+    "gear",
+    "rod",
+    "fluid",
+    "slurry",
+    "crystal",
+    "shard",
+    "clump",
+    "dirty_dust"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "e77c56"
+  },
+  "disableDefaultOre": true,
+  "oreDrop": {
+    "drop": "minecraft:raw_copper",
+    "min": 2,
+    "max": 5
+  }
+}

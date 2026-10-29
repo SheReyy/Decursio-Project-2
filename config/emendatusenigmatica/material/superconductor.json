@@ -1,0 +1,19 @@
+{
+  "id": "superconductor",
+  "source": "modded",
+  "localizedName": "Superconductor",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "60C5E0"
+  }
+}

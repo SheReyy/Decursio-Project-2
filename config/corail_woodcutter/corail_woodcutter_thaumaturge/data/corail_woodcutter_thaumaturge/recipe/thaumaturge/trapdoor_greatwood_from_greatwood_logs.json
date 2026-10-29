@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:trapdoor_greatwood"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "tag": "thaumaturge:greatwood_logs"
+  },
+  "result": {
+    "id": "thaumaturge:trapdoor_greatwood",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "topaz",
+  "source": "modded",
+  "localizedName": "Topaz",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "e2a340"
+  }
+}

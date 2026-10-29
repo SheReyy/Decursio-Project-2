@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "apply_tint": true,
+  "fluid": "emendatusenigmatica:awakened_draconium",
+  "loader": "neoforge:fluid_container"
+}

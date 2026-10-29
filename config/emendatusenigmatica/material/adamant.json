@@ -1,0 +1,22 @@
+{
+  "id": "adamant",
+  "source": "modded",
+  "localizedName": "Adamant",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "rod",
+    "gear",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "69A9C7"
+  }
+}

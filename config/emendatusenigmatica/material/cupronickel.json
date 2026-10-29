@@ -1,0 +1,19 @@
+{
+  "id": "cupronickel",
+  "source": "modded",
+  "localizedName": "Cupronickel",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "C26A4F"
+  }
+}

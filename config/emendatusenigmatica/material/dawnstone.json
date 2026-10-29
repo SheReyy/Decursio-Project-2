@@ -1,0 +1,20 @@
+{
+  "id": "dawnstone",
+  "source": "modded",
+  "localizedName": "Dawnstone",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block",
+    "dust",
+    "plate",
+    "fluid"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "E08D00"
+  }
+}

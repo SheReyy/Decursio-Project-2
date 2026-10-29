@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_dust/blasting/hop_graphite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "hop_graphite_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/hop_graphite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "hop_graphite_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_dust/blasting/hop_graphite"
+    ]
+  }
+}

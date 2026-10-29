@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hexalia"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "hexalia:cottonwood_trapdoor"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "item": "hexalia:cottonwood_planks"
+  },
+  "result": {
+    "id": "hexalia:cottonwood_trapdoor",
+    "count": 1
+  }
+}

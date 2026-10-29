@@ -1,0 +1,16 @@
+{
+  "id": "salt",
+  "source": "modded",
+  "localizedName": "Salt",
+  "processedTypes": [
+    "ore",
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "FFFFFF"
+  }
+}

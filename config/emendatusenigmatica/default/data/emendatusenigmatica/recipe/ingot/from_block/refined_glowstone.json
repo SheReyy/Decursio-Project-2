@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/refined_glowstone"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:refined_glowstone_ingot"
+  }
+}

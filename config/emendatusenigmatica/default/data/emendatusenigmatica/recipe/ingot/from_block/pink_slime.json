@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/pink_slime"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:pink_slime_ingot"
+  }
+}

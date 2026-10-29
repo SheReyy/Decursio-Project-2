@@ -1,0 +1,27 @@
+{
+  "id": "uranium",
+  "source": "modded",
+  "localizedName": "Uranium",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "rod",
+    "fluid",
+    "dirty_dust",
+    "clump",
+    "shard",
+    "crystal",
+    "slurry"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "45AD1A"
+  }
+}

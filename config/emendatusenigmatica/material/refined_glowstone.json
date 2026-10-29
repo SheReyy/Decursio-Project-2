@@ -1,0 +1,17 @@
+{
+  "id": "refined_glowstone",
+  "source": "modded",
+  "localizedName": "Refined Glowstone",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "FFE88F"
+  }
+}

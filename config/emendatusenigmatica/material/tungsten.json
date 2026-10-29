@@ -1,0 +1,21 @@
+{
+  "id": "tungsten",
+  "source": "modded",
+  "localizedName": "Tungsten",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "322952"
+  }
+}

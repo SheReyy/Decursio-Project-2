@@ -1,0 +1,29 @@
+{
+  "id": "tin",
+  "source": "modded",
+  "localizedName": "Tin",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "rod",
+    "gear",
+    "fluid",
+    "dirty_dust",
+    "clump",
+    "shard",
+    "crystal",
+    "slurry"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "CDCCFF"
+  }
+}

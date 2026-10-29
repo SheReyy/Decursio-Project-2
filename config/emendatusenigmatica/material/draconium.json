@@ -1,0 +1,17 @@
+{
+  "id": "draconium",
+  "source": "modded",
+  "localizedName": "Draconium",
+  "processedTypes": [
+    "ingot",
+    "nugget",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "6f44a6"
+  }
+}

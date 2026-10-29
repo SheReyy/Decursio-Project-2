@@ -1,0 +1,45 @@
+#Replace the memory based zoom-out limit of FTB Chunks with the fixed minZoom below.
+#Turn this off to get stock FTB Chunks behaviour back without uninstalling the mod.
+overrideZoomLimit = true
+#Furthest zoom-out allowed on the large map.
+#This is the internal zoom factor of FTB Chunks: a 512 block region is drawn
+#minZoom * 2 pixels wide, so 1 means 2 pixels per region and is as far out as
+#FTB Chunks can go at all. Values are rounded down to a power of two.
+#Lower values keep more regions resident, which maxResidentRegions caps.
+# Default: 1
+# Range: 1 ~ 64
+minZoom = 1
+#Upper bound on how many map regions the large map keeps loaded at once.
+#Each one costs roughly 4 MiB of heap, 1 MiB of native memory and 1 MiB of VRAM.
+#0 = derive the limit from the maximum heap size (about 25 percent of -Xmx).
+#Regions past the limit stay blank instead of being loaded.
+# Default: 0
+# Range: 0 ~ 8192
+maxResidentRegions = 0
+#How many new regions the large map may start loading per client tick.
+#FTB Chunks touches every visible tile in a single frame, which is what made
+#zooming all the way out stutter. Lower = smoother but slower to fill in.
+# Default: 4
+# Range: 1 ~ 64
+regionLoadsPerTick = 4
+#Spread the region cleanup that runs when the large map is closed over several
+#ticks instead of doing all of it in one. This removes the freeze right after ESC.
+smoothRegionRelease = true
+#How many regions to free per client tick while cleaning up after a map close.
+# Default: 8
+# Range: 1 ~ 128
+regionReleasesPerTick = 8
+#Drain the client task queue of FTB Chunks every tick while the large map is open.
+#Stock FTB Chunks only runs it every task_queue_ticks ticks (4 by default), so the
+#map fills in noticeably faster with this on. The drain is time budgeted, see below.
+fastTaskQueue = true
+#Microseconds per tick the extra task queue drain may spend.
+#Keep this well below one frame (16666us at 60 fps) or it becomes stutter itself.
+# Default: 2000
+# Range: 250 ~ 10000
+taskQueueBudgetMicros = 2000
+#Show the zoom level and the resident region count in the corner of the large map.
+showOverlay = true
+#Show every waypoint on the large map regardless of distance.
+#Only affects the large map; the minimap and in-world beacons keep their own rules.
+alwaysShowWaypointsOnLargeMap = true

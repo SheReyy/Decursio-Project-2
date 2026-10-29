@@ -1,0 +1,18 @@
+{
+  "id": "cadmium",
+  "source": "modded",
+  "localizedName": "Cadmium",
+  "processedTypes": [
+    "ingot",
+    "dust",
+    "plate",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "6A6439"
+  }
+}

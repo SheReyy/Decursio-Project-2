@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "thaumaturge:pressure_plate_silverwood"
+    }
+  ],
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "tag": "thaumaturge:silverwood_logs"
+  },
+  "result": {
+    "id": "thaumaturge:pressure_plate_silverwood",
+    "count": 4
+  }
+}
