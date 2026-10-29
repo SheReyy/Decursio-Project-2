@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:gem/from_block/jade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "jade_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/jade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "jade_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:gem/from_block/jade"
+    ]
+  }
+}

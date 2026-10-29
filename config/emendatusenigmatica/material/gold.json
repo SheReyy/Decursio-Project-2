@@ -22,7 +22,7 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "ffe650"
+    "fluidColor": "ffe650"
   },
   "disableDefaultOre": true,
   "oreDrop": {

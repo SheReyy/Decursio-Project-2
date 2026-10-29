@@ -3,11 +3,6 @@
   "source": "modded",
   "localizedName": "Calorite",
   "processedTypes": [
-    "ore",
-    "storage_block",
-    "ingot",
-    "nugget",
-    "raw",
     "dust",
     "plate",
     "slurry",
@@ -16,11 +11,15 @@
     "clump",
     "dirty_dust"
   ],
+    "compat": {
+    "mekanism": true
+  },
   "properties": {
     "materialType": "metal",
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "E0144D"
+    "materialColor": "A31036",
+    "fluidColor": "A31036"
   }
 }

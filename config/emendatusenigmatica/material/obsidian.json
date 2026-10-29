@@ -1,0 +1,15 @@
+{
+    "id": "obsidian",
+    "source": "vanilla",
+    "localizedName": "Obsidian",
+    "processedTypes": [
+        "dust"
+    ],
+    "properties": {
+        "materialType": "metal",
+        "harvestLevel": 0
+    },
+    "colors": {
+        "materialColor": "190745"
+    }
+}

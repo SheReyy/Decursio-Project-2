@@ -1,0 +1,16 @@
+{
+    "id": "netherite",
+    "source": "vanilla",
+    "localizedName": "Netherite",
+    "processedTypes": [
+        "storage_block",
+        "dust",
+        "nugget",
+        "rod"
+    ],
+    "disableDefaultOre": false,
+    "properties": {
+        "materialType": "metal",
+        "harvestLevel": 4
+    }
+}

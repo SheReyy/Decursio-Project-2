@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:block/from_gem/monazite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "monazite_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/monazite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "monazite_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:block/from_gem/monazite"
+    ]
+  }
+}

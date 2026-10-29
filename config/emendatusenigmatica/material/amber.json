@@ -4,11 +4,14 @@
   "localizedName": "Amber",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 1
+    "blockRecipeType": 4,
+    "harvestLevel": 1,
+    "gemTexture": 1
   },
   "colors": {
     "materialColor": "e79d29"

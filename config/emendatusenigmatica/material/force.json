@@ -14,7 +14,8 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "47b9ed"
+    "materialColor": "FFC603",
+    "fluidColor": "FFC603"
   },
   "oreDrop": {
     "drop": "forcecraft:force_gem",

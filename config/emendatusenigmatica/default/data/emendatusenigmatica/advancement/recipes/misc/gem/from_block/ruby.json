@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:gem/from_block/ruby"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "ruby_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/ruby"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "ruby_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:gem/from_block/ruby"
+    ]
+  }
+}

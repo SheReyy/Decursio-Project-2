@@ -1,31 +1,19 @@
 {
   "values": [
-    "emendatusenigmatica:duratium_gear",
-    "emendatusenigmatica:ostrum_gear",
     "emendatusenigmatica:adamant_gear",
-    "emendatusenigmatica:awakened_draconium_gear",
     "emendatusenigmatica:tin_gear",
     "emendatusenigmatica:invar_gear",
-    "emendatusenigmatica:calorite_gear",
     "emendatusenigmatica:stainless_steel_gear",
-    "emendatusenigmatica:brass_gear",
     "emendatusenigmatica:bronze_gear",
-    "emendatusenigmatica:draconium_gear",
-    "emendatusenigmatica:desh_gear",
     "emendatusenigmatica:force_gear",
     "emendatusenigmatica:steel_gear",
     "emendatusenigmatica:titanium_gear",
     "emendatusenigmatica:aluminum_gear",
     "emendatusenigmatica:gold_gear",
     "emendatusenigmatica:biosteel_gear",
-    "emendatusenigmatica:prometheum_gear",
     "emendatusenigmatica:copper_gear",
-    "emendatusenigmatica:enderitium_gear",
-    "emendatusenigmatica:thaumium_gear",
     "emendatusenigmatica:osmium_gear",
-    "emendatusenigmatica:iron_gear",
-    "emendatusenigmatica:nichrome_gear",
-    "emendatusenigmatica:energite_gear",
-    "emendatusenigmatica:pale_steel_gear"
+    "emendatusenigmatica:diamond_gear",
+    "emendatusenigmatica:iron_gear"
   ]
 }

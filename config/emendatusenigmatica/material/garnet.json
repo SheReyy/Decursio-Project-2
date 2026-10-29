@@ -4,11 +4,14 @@
   "localizedName": "Garnet",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 3
   },
   "colors": {
     "materialColor": "7a1f43"

@@ -17,6 +17,7 @@
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "D7D9E0"
+    "materialColor": "D7D9E0",
+    "fluidColor": "D7D9E0"
   }
 }

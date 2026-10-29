@@ -11,5 +11,10 @@
   },
   "colors": {
     "materialColor": "c63232"
+  },
+  "oreDrop": {
+    "drop": "thaumaturge:raw_cinnabar",
+    "min": 1,
+    "max": 1
   }
 }

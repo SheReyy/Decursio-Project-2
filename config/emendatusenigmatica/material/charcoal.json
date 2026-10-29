@@ -1,0 +1,14 @@
+{
+    "id": "charcoal",
+    "source": "vanilla",
+    "localizedName": "Charcoal",
+    "processedTypes": [
+        "storage_block",
+        "gem",
+        "dust"
+    ],
+    "properties": {
+        "materialType": "gem",
+        "harvestLevel": 0
+    }
+}

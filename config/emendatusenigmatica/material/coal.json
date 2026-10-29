@@ -4,6 +4,7 @@
   "localizedName": "Coal",
   "processedTypes": [
     "ore",
+    "storage_block",
     "dust"
   ],
   "properties": {

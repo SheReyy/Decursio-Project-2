@@ -4,11 +4,14 @@
   "localizedName": "Moonstone",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 5
   },
   "colors": {
     "materialColor": "D6D5F0"

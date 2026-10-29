@@ -4,11 +4,14 @@
   "localizedName": "Jade",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 4
   },
   "colors": {
     "materialColor": "517A52"

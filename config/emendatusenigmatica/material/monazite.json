@@ -4,12 +4,15 @@
   "localizedName": "Monazite",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 8
   },
   "colors": {
     "materialColor": "6F137D"

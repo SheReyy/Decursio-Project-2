@@ -10,10 +10,8 @@
   ],
   "properties": {
     "materialType": "gem",
+    "blockRecipeType": 9,
     "harvestLevel": 2,
     "gemTexture": 8
-  },
-  "colors": {
-    "materialColor": "E3FCFF"
   }
 }

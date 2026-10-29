@@ -3,6 +3,7 @@
   "source": "vanilla",
   "localizedName": "Diamond",
   "processedTypes": [
+    "ore",
     "storage_block",
     "dust",
     "plate",
@@ -11,9 +12,6 @@
   "properties": {
     "materialType": "gem",
     "harvestLevel": 2
-  },
-  "colors": {
-    "materialColor": "48eeda"
   },
   "disableDefaultOre": true,
   "oreDrop": {

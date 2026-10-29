@@ -10,6 +10,7 @@
   ],
   "properties": {
     "materialType": "gem",
+    "blockRecipeType": 9,
     "harvestLevel": 0,
     "isBurnable": true,
     "burnTime": 1600,

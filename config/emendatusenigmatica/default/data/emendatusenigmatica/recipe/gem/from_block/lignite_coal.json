@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/lignite_coal"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:lignite_coal_gem"
+  }
+}

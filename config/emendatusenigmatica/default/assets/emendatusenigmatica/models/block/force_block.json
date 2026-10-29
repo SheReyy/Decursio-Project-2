@@ -224,11 +224,11 @@
   ],
   "render_type": "minecraft:cutout",
   "textures": {
-    "base": "emendatusenigmatica:block/templates/block/metal/02",
-    "highlight1": "emendatusenigmatica:block/templates/block/metal/01",
-    "highlight2": "emendatusenigmatica:block/templates/block/metal/00",
-    "particle": "emendatusenigmatica:block/templates/block/metal/02",
-    "shadow1": "emendatusenigmatica:block/templates/block/metal/03",
-    "shadow2": "emendatusenigmatica:block/templates/block/metal/04"
+    "base": "emendatusenigmatica:block/templates/block/gem/02",
+    "highlight1": "emendatusenigmatica:block/templates/block/gem/01",
+    "highlight2": "emendatusenigmatica:block/templates/block/gem/00",
+    "particle": "emendatusenigmatica:block/templates/block/gem/02",
+    "shadow1": "emendatusenigmatica:block/templates/block/gem/03",
+    "shadow2": "emendatusenigmatica:block/templates/block/gem/04"
   }
 }

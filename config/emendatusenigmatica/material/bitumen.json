@@ -1,0 +1,15 @@
+{
+  "id": "bitumen",
+  "source": "modded",
+  "localizedName": "Bitumen",
+  "processedTypes": [
+    "gem",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "blockRecipeType": 9,
+    "harvestLevel": 0,
+    "gemTexture": 9
+  }
+}

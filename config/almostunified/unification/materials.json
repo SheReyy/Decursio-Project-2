@@ -2,14 +2,34 @@
   "mod_priorities": [
     "minecraft",
     "irons_jewelry",
-    "classicgems",
+    "emendatusenigmatica",
+    "kaleidoscope_cookery",
+    "farmersdelight",
+    "ae2",
     "thaumaturge",
     "mekanism",
     "oritech",
     "modern_industrialization",
-    "modernfoundry",
-    "railcraft",
-    "embers"
+    "embers",
+    "goety",
+    "draconicevolution",
+    "retrodraconic",
+    "industrialforegoing",
+    "pneumaticcraft",
+    "immersiveengineering",
+    "immersivepetroleum",
+    "immersive_mechanical",
+    "ad_astra",
+    "undergarden",
+    "twilightforest",
+    "charcoal_pit",
+    "ytech",
+    "productivemetalworks",
+    "natures_spirit",
+    "born_in_chaos",
+    "naturalist",
+    "legendary_monsters",
+    "betterend"
   ],
   "priority_overrides": {},
   "stone_variants": [
@@ -44,7 +64,7 @@
     "cucumber:shaped_tag"
   ],
   "ignored_recipe_ids": [
-    "goety:magic_emerald_craft"
+    "goety:magic_emerald_craft", "charcoal_pit:alloy_steel", "farmersdelight:pot/add/cooked_mutton_chops"
   ],
   "recipe_viewer_hiding": true,
   "loot_unification": true,

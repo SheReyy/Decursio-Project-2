@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:block/from_gem/petcoke"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "petcoke_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:gems/petcoke"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "petcoke_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:block/from_gem/petcoke"
+    ]
+  }
+}

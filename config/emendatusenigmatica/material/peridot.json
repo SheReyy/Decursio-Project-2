@@ -4,11 +4,14 @@
   "localizedName": "Peridot",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 2
   },
   "colors": {
     "materialColor": "8BCC2F"

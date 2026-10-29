@@ -1,5 +1,9 @@
 {
   "values": [
-    "emendatusenigmatica:pink_slime_block"
+    "emendatusenigmatica:lapis_block",
+    "emendatusenigmatica:copper_block",
+    "emendatusenigmatica:raw_bauxite_block",
+    "emendatusenigmatica:amber_block",
+    "emendatusenigmatica:iron_block"
   ]
 }

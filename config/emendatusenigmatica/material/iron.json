@@ -22,7 +22,7 @@
     "harvestLevel": 1
   },
   "colors": {
-    "materialColor": "CCCCCC"
+    "fluidColor": "A32727"
   },
   "disableDefaultOre": true,
   "oreDrop": {

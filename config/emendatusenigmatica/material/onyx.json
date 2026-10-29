@@ -4,11 +4,14 @@
   "localizedName": "Onyx",
   "processedTypes": [
     "ore",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 6
   },
   "colors": {
     "materialColor": "1A1818"

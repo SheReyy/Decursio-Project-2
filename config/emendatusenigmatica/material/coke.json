@@ -4,10 +4,12 @@
   "localizedName": "Coal Coke",
   "processedTypes": [
     "gem",
+    "storage_block",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
+    "blockRecipeType": 9,
     "harvestLevel": 0,
     "isBurnable": true,
     "burnTime": 3200,

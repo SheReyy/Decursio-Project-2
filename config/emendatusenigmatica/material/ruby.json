@@ -4,11 +4,15 @@
   "localizedName": "Ruby",
   "processedTypes": [
     "ore",
+    "dust",
+    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 2
+    "blockRecipeType": 9,
+    "harvestLevel": 2,
+    "gemTexture": 1
   },
   "colors": {
     "materialColor": "BD084C"

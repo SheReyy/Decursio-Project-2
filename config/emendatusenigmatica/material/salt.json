@@ -4,11 +4,15 @@
   "localizedName": "Salt",
   "processedTypes": [
     "ore",
+    "gem",
+    "storage_block",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 0
+    "blockRecipeType": 9,
+    "harvestLevel": 0,
+    "gemTexture": 0
   },
   "colors": {
     "materialColor": "FFFFFF"

@@ -3,11 +3,6 @@
   "source": "modded",
   "localizedName": "Desh",
   "processedTypes": [
-    "ore",
-    "storage_block",
-    "ingot",
-    "nugget",
-    "raw",
     "dust",
     "plate",
     "slurry",
@@ -16,11 +11,15 @@
     "clump",
     "dirty_dust"
   ],
+  "compat": {
+    "mekanism": true
+  },
   "properties": {
     "materialType": "metal",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "C16F46"
+    "materialColor": "B36740",
+    "fluidColor": "B36740"
   }
 }

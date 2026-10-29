@@ -4,14 +4,12 @@
   "localizedName": "Emerald",
   "processedTypes": [
     "ore",
-    "dust"
+    "dust",
+    "storage_block"
   ],
   "properties": {
     "materialType": "gem",
     "harvestLevel": 2
-  },
-  "colors": {
-    "materialColor": "3ff385"
   },
   "disableDefaultOre": true,
   "oreDrop": {

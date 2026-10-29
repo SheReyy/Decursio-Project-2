@@ -1,0 +1,15 @@
+{
+    "id": "sulfur",
+    "source": "modded",
+    "localizedName": "Sulfur",
+    "processedTypes": [
+        "gem",
+        "storage_block",
+        "dust"
+    ],
+    "properties": {
+        "materialType": "gem",
+        "blockRecipeType": 9,
+        "gemTexture": 8
+    }
+}
