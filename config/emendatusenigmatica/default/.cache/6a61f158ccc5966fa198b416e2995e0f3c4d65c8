@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-29T21:30:25.4371355	Emendatus Enigmatica: Item Tags
+// 1.21.1	2026-10-31T00:54:34.7482485	Emendatus Enigmatica: Item Tags
 5b4572c7d69218fed0f9fa9f3d50fe00492addd8 data/c/tags/item/buckets.json
 bac2b7846e5be5482b3c6c0c61cafe507e6e7db7 data/c/tags/item/buckets/adamant.json
 505f9940c6bfdebee150bde24d4cd45519414287 data/c/tags/item/buckets/aluminum.json
@@ -24,7 +24,7 @@ c4fce369a340e90c52369fa0a8b8e684aac9c83a data/c/tags/item/buckets/osmium.json
 4f314245257805883550b4589c169779fac82165 data/c/tags/item/buckets/silver.json
 2a9281555b69de3fee14ca6521ce310bec2e3c52 data/c/tags/item/buckets/steel.json
 b8bd025203b3d80e3d1909116751cd87f678fd9d data/c/tags/item/buckets/tin.json
-b7b931e9ab23e6e01bd1245045739031a7499919 data/c/tags/item/dusts.json
+68939c77971ad2acada6132ac33da72ff7dc7fb5 data/c/tags/item/dusts.json
 8daa1c5266b901d764593a7519b3d0763d78bef1 data/c/tags/item/dusts/adamant.json
 c0d8627ab34423905e9a8ab98c45e0de2b285400 data/c/tags/item/dusts/aluminum.json
 f8cffe723844e13ec7c822ec0b903888812a36ab data/c/tags/item/dusts/annealed_copper.json
@@ -37,6 +37,7 @@ e795693228f12c7a0a0e12df648d77d9b91c5306 data/c/tags/item/dusts/biosteel.json
 ad69d5e5404e3ee6a377a2557a24ac11fff0a1f2 data/c/tags/item/dusts/bronze.json
 3e62cff36e3fcae3ed6e98eea5f8ba68edfd067a data/c/tags/item/dusts/cadmium.json
 fe3f96335942d551ba8deffa6c87b25db28557db data/c/tags/item/dusts/calorite.json
+4c1ee0aa0f468bb4bf8cd70e05e240e59dd9eb49 data/c/tags/item/dusts/chrome.json
 3d184871d982c6cc312c48adf31a1a455d080ab5 data/c/tags/item/dusts/chromium.json
 66d52ac28e51f77546efd737afde6b2356f229d4 data/c/tags/item/dusts/coal.json
 dd90ff0a718d98173f4da7a33cbee75849c0751f data/c/tags/item/dusts/coke.json
@@ -71,6 +72,7 @@ cf07d148a5c1883b18be773578e03ccb606cec1f data/c/tags/item/dusts/ostrum.json
 e87fd8cdc8c97182abb383750dc145181c69fae5 data/c/tags/item/dusts/platinum.json
 f765270405065d2ee42f41673dc6aa664c53bfa2 data/c/tags/item/dusts/quartz.json
 2e27eec356f0d6db93737d9b47fb9100af1607ce data/c/tags/item/dusts/refined_obsidian.json
+f1c2a100a10c14282088e923c2da4bfa6c105a61 data/c/tags/item/dusts/ruby.json
 dfbbb638c94ad78954596d01e1459ea8cf0840d0 data/c/tags/item/dusts/salt.json
 8c968c3bafeeacdf2580c6379ae447dc28729a0d data/c/tags/item/dusts/silicon.json
 92c1bb39179c82850bace476bac9badd55c48544 data/c/tags/item/dusts/silver.json
@@ -117,7 +119,7 @@ c7d67caeb632daf783cbd58097577063bbbc5ebb data/c/tags/item/gems/salt.json
 5cdf73d8f966ec4df7392c099fa05158b791d79d data/c/tags/item/gems/sapphire.json
 b4a89d5370e296b6fbb7ad924ab600355f63ba6b data/c/tags/item/gems/sulfur.json
 4bddfa759305e68f92db5cfe959933f64f42acbf data/c/tags/item/gems/topaz.json
-e2f12327f4889759eef094873091b3400321f930 data/c/tags/item/ingots.json
+aa982eafdd7f98c6a51d859b6af1a523ffcbb8c2 data/c/tags/item/ingots.json
 69b1f9428b07d2ff1ffb3842bcf29467cd7a1d19 data/c/tags/item/ingots/adamant.json
 a3f70b5cf98210398dfcd5dd70bf5bc8377f11e8 data/c/tags/item/ingots/aluminum.json
 142ca3d35fec515a76fd00d0e533ca0291df6256 data/c/tags/item/ingots/annealed_copper.json
@@ -131,6 +133,7 @@ bb7987eed44d2562c27ce020fa16f7da78f103c0 data/c/tags/item/ingots/blastproof_allo
 9d93ac8859e589eb3f80bf9f98e31324e4f78880 data/c/tags/item/ingots/brass.json
 2c2e01eb13234220da7a3f69d86803f4f74f8453 data/c/tags/item/ingots/bronze.json
 76bc5b0f8900cdf6ca1aa2e4d77358e9144e77dd data/c/tags/item/ingots/cadmium.json
+b7e27a039209c9c83c38acc2782657118c6040a7 data/c/tags/item/ingots/chrome.json
 6072fc72db6cf8516a21c7b8a0cc539f7a89a39a data/c/tags/item/ingots/chromium.json
 2766f579465178ff33ed89cb2ecafee9abfc2134 data/c/tags/item/ingots/constantan.json
 3511eed1baecc2b2bdab63594269a0e67c6f38c8 data/c/tags/item/ingots/cupronickel.json
@@ -162,7 +165,7 @@ e70ddadd91234af8a2c40d47d3e36d85f4cc345c data/c/tags/item/ingots/thaumium.json
 7e0773064b20bbc629d9472423c9a0fcbacaf3b9 data/c/tags/item/ingots/tungsten.json
 3bb634c4c5ce05bf16c9c49b7041a32a84ba70a4 data/c/tags/item/ingots/uranium.json
 f1bc4f5509ee13bda7e81d9c03c51b489a71ea8f data/c/tags/item/ingots/void.json
-8f47551935e7e4d649f6b767821496ca0ac909d7 data/c/tags/item/nuggets.json
+39d63e186cb1471a2c079094a2df7b94c34442ed data/c/tags/item/nuggets.json
 3a7b2aaff6f208845d1b735ae64c427442491831 data/c/tags/item/nuggets/adamant.json
 1aff70f5b14ebd0fe74914f728eff4ffbe28cc36 data/c/tags/item/nuggets/aluminum.json
 091c33a7d80f5550c1f498c9c12fa5f73f015f6b data/c/tags/item/nuggets/annealed_copper.json
@@ -174,6 +177,7 @@ ca7699afb9395ff01601f4f8b9cc5ee2e63c11d1 data/c/tags/item/nuggets/beryllium.json
 09a84de4b4e2b53a46d8537afdb75522df8d61fb data/c/tags/item/nuggets/biosteel.json
 78e10e0683f35275739a1e48fb03f4d413d2f18a data/c/tags/item/nuggets/brass.json
 ea22810bcad6c1f83d946ab4f1ce3713c5cb1004 data/c/tags/item/nuggets/bronze.json
+efdd960d649320fa49ca33becbf609480618d24b data/c/tags/item/nuggets/chrome.json
 6890031a45f708af3aecbefb0c72fccd03a46246 data/c/tags/item/nuggets/chromium.json
 8356f0122c13d6ea06d377c06039b2d03a9bd35e data/c/tags/item/nuggets/constantan.json
 dd4a223d5fbbbb8385ac174c5f3d9c33c67e125e data/c/tags/item/nuggets/copper.json
@@ -206,7 +210,7 @@ ad097facf530e603c93f1618891bae58c5064c3e data/c/tags/item/nuggets/tin.json
 44d2f193ad2746f982b6ae3046e6c75b9523bfa4 data/c/tags/item/nuggets/titanium.json
 249ca8066446c152f1727dcb47918ce336c84a35 data/c/tags/item/nuggets/tungsten.json
 8e0965792c465fbbc4d30782f3c02b3ca9ae021c data/c/tags/item/nuggets/uranium.json
-d756e81628c9dd0274cfc2307c4bfb20989d83b2 data/c/tags/item/plates.json
+0b1cefbda43368b9c2d16e03461fd0773b48866a data/c/tags/item/plates.json
 19c6bc266b6aae4dea11400f4ec20153a2eff4be data/c/tags/item/plates/adamant.json
 e8a2c5b8f09ce5aa47aedbdcb7b29b3404e1daa9 data/c/tags/item/plates/aluminum.json
 170fe141b218825550842fb6a7e2102c1a6b6945 data/c/tags/item/plates/annealed_copper.json
@@ -218,6 +222,7 @@ b3a10eb8c8815319d5ede77de34e7d1f46eced5a data/c/tags/item/plates/beryllium.json
 d027bad2569dcbba3531ea2c38f8cab1174df514 data/c/tags/item/plates/bronze.json
 dbc52ba08958396bffd587cd676ddf2862292590 data/c/tags/item/plates/cadmium.json
 12b1974a7a8a59de501d3c8c1b06f82a76410bce data/c/tags/item/plates/calorite.json
+a394a49101e4be77bbab64d51502908b4be89809 data/c/tags/item/plates/chrome.json
 0f40a7057601ee627b3b9e8a8e8a577c62a9b92c data/c/tags/item/plates/chromium.json
 880933068e84efab65d44b385a4e0862f642f1b1 data/c/tags/item/plates/constantan.json
 a54ab17a1a8080a2ebce756339874b2ddd23fd52 data/c/tags/item/plates/copper.json
@@ -248,9 +253,10 @@ fb5d5e47bd86c41e44c9d6a513a2e9605e6712fc data/c/tags/item/plates/stainless_steel
 97088d33f7586c5f13bcb015e3639ce9e6e8b9cb data/c/tags/item/plates/titanium.json
 82a8194de09583f827478c968bff398b636083d6 data/c/tags/item/plates/tungsten.json
 471d9f34dcf1f1ffee4b1f679dfaebc2bd294183 data/c/tags/item/plates/void.json
-969167de8f04bb8d3755d066dfb1761246da3063 data/c/tags/item/raw_materials.json
+d539173a5d9e05cd58f433910751a6fc0ad6a73a data/c/tags/item/raw_materials.json
 c065e6e1dfe28d516d59b4b7679c33b2a9c4b61f data/c/tags/item/raw_materials/antimony.json
 6b2fd21564af8c85e816a0650c8aee4c9c0b08d2 data/c/tags/item/raw_materials/bauxite.json
+200df942bae4bd2275715d0811b1bf4d0ef470d0 data/c/tags/item/raw_materials/chrome.json
 6f814f255f82c2777c1a83f73e92bce79592e5c7 data/c/tags/item/raw_materials/iridium.json
 5f32b0850e1ca68a7685a6866a1c6f72b9993a2a data/c/tags/item/raw_materials/lead.json
 cff14a7d05a3741df90de0a7601df1e244438d48 data/c/tags/item/raw_materials/nickel.json
@@ -261,12 +267,13 @@ cff14a7d05a3741df90de0a7601df1e244438d48 data/c/tags/item/raw_materials/nickel.j
 af6d90b6a558efc91e525b073fe6ed3b2e462f50 data/c/tags/item/raw_materials/titanium.json
 edc742f12c08738c6fa75e47ba189716d1d33176 data/c/tags/item/raw_materials/tungsten.json
 b6adc03fefa3b55fef76c7e617f3ff789342dca8 data/c/tags/item/raw_materials/uranium.json
-1cb148d80e6ac4a01290fd12e9f0a252f6ca15d3 data/c/tags/item/rods.json
+7ec32071a4e1939876875bc2c4ffc3e943ef3f6a data/c/tags/item/rods.json
 62be117af90a6b924f63954eb8d94429b8aef53c data/c/tags/item/rods/adamant.json
 b73e5e3ccf31aa87ab2bd4242a365c8a8fcc6388 data/c/tags/item/rods/aluminum.json
 6010d337d4ff7ba66f16c77bd01ae189e1f5dba9 data/c/tags/item/rods/biosteel.json
 e0810f706ec64bbfe5a7100a369e52cd35d088aa data/c/tags/item/rods/bronze.json
 4ad4faef5d011f1119ac6282b064182550778a65 data/c/tags/item/rods/cadmium.json
+0cdaff404eafa17095e0b0fbdfbc10aebd9f2139 data/c/tags/item/rods/chrome.json
 9581a4bf4a533b035059804917ad9245ed8a035d data/c/tags/item/rods/copper.json
 78bf4663bde4cc1544e95abb95cf89a44fd6836d data/c/tags/item/rods/gold.json
 4282af3c5653b7d10f1217667fa52052282386c5 data/c/tags/item/rods/invar.json
@@ -279,7 +286,7 @@ a7daa4b39aa05cd5c32e6c23a8a5d8d9ad7187db data/c/tags/item/rods/stainless_steel.j
 251b3cec07cbcdac37914dbadfa464ce6f05b6af data/c/tags/item/rods/tin.json
 b40f94323c7fe81419c7000df16856948283b3fd data/c/tags/item/rods/titanium.json
 8fabd4e29822ebf434146455c7e2741d9dea14bd data/c/tags/item/rods/uranium.json
-52443801863427c8bbced17689801a927fcaa073 data/c/tags/item/storage_blocks.json
+a83e5f6f0f1ee150a25394ed74402320ff5a11a4 data/c/tags/item/storage_blocks.json
 c8ff1b6f5309e17b4107f9b1fb887bf034ca0dc7 data/c/tags/item/storage_blocks/adamant.json
 b68c74fe9eb756915affccb895d94e2736b13e40 data/c/tags/item/storage_blocks/aluminum.json
 b4fc45f29e98fb8e8d07c6a9f732bbb7cb545033 data/c/tags/item/storage_blocks/amber.json
@@ -293,6 +300,7 @@ f230259aab85bcb323dbbcfc48e3550e4fbe8ece data/c/tags/item/storage_blocks/biostee
 b6354bebda038a70ec6aedba6d265f87740948d9 data/c/tags/item/storage_blocks/bitumen.json
 86afe004137e11fb7fe5c116391d4e2a712aa01e data/c/tags/item/storage_blocks/brass.json
 34dcd407287ee99fe00f2ec13a7ea89aca479d92 data/c/tags/item/storage_blocks/bronze.json
+708c32845391fce1a28686791c4dd2359d8a97dd data/c/tags/item/storage_blocks/chrome.json
 17fba82b0c5d0515b2de6688e841645685092476 data/c/tags/item/storage_blocks/chromium.json
 46f1922223c4214e98def9032784477400d9d4c8 data/c/tags/item/storage_blocks/coal.json
 75d84663ba422dd98c068ee96983b5cec9be96cf data/c/tags/item/storage_blocks/coke.json
@@ -331,6 +339,7 @@ fcaf79b3c3157a9727a916f3cd74cde5127a2d50 data/c/tags/item/storage_blocks/onyx.js
 2b4d704f76fff521b216fd283a11991b316cee07 data/c/tags/item/storage_blocks/platinum.json
 639974817a268ffac29c359f4c76ead543cbb852 data/c/tags/item/storage_blocks/raw_antimony.json
 25b8b12ee8dad53089499e83e42a6f778e8614cd data/c/tags/item/storage_blocks/raw_bauxite.json
+c7ed4a82727a83e545dbfb17002c1d7cd32b5b7f data/c/tags/item/storage_blocks/raw_chrome.json
 f713e5721b486c0da7425ca730948424815ad276 data/c/tags/item/storage_blocks/raw_iridium.json
 ac6a2a39900f03e2acc2264c1aae0812e02b4b9c data/c/tags/item/storage_blocks/raw_lead.json
 5da706022dff653039c9a9db08e4a52cc22871c6 data/c/tags/item/storage_blocks/raw_nickel.json

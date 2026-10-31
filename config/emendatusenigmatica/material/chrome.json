@@ -1,0 +1,22 @@
+{
+  "id": "chrome",
+  "source": "modded",
+  "localizedName": "Chrome",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate",
+    "rod"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "737991"
+  }
+}

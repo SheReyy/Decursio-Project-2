@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-29T21:30:25.4104464	Emendatus Enigmatica: Recipes
+// 1.21.1	2026-10-31T00:54:34.7216256	Emendatus Enigmatica: Recipes
 67ad3d3d022498688fc54c224a9777fbe658182a data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/amber.json
 41daee38e2afbdc6c1852a11057285267405af44 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/bitumen.json
 1a95e18e2fc19cb7b3e614d46002518f408347c2 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/coke.json
@@ -27,6 +27,7 @@ df348905aa8ef42655249334f3dcc22be7898f73 data/emendatusenigmatica/advancement/re
 74dbed40fc9295b599c042c1b958fcf5601dc2d8 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/biosteel.json
 ebc81869a44f0ce9d362b6eaa7079e98f9dc9794 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/brass.json
 79c903cbd7649cc421cf217f3d54b76e6b052822 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/bronze.json
+8ca40c04663bf6719dea79bf5e30a86477848cc1 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/chrome.json
 006ea65b5494f8a2a9dc9597368c9557391afdb7 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/chromium.json
 bace3abf683b847f6fe3579bfa8ce54d397db9be data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/constantan.json
 2585bff10fbbabbb742df075c36ad5f2340d814a data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_ingot/cupronickel.json
@@ -67,6 +68,7 @@ ae907d2c76fb23a8b595460cce933fdeb60a9ca6 data/emendatusenigmatica/advancement/re
 085a2983c1b63dee2297bf292a811103700ea583 data/emendatusenigmatica/advancement/recipes/misc/dust/from_ore/lignite_coal.json
 ebf3a3f6b5b4518e90788d7d15f1f392c102450e data/emendatusenigmatica/advancement/recipes/misc/dust/from_ore/monazite.json
 65888e268cf04b693a1405c5926168cb37b4b367 data/emendatusenigmatica/advancement/recipes/misc/dust/from_ore/quartz.json
+05eb114545209cea7165867cba986dd51c900093 data/emendatusenigmatica/advancement/recipes/misc/dust/from_ore/ruby.json
 846e18d20e860e1d42c141d010ae5a1c35cd53cf data/emendatusenigmatica/advancement/recipes/misc/dust/from_ore/salt.json
 5884656b328c33c30a6a7d18578696cd23b2591d data/emendatusenigmatica/advancement/recipes/misc/dust/from_raw/copper.json
 9ba1a547b65b9bad745f1f4494750ba3ee002e3d data/emendatusenigmatica/advancement/recipes/misc/dust/from_raw/gold.json
@@ -124,6 +126,7 @@ a822b7d6c8f3cdd8b80c062ef047c505226f1481 data/emendatusenigmatica/advancement/re
 2b78f8cf5c432dfa3f729ac5842e07fa3a555159 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/biosteel.json
 e3ec858bd4954c830597a7f37b7e0e94bb00a78a data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/brass.json
 2f568f05cd762af9d531bf9bbb3839a07d1d78a9 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/bronze.json
+5c6eceb74548166177acdfb81f9024fe48caf429 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/chrome.json
 56ba7dacd12c87c8c46698cb31ee03d07d277641 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/chromium.json
 c9c8bcc991492b083a9cde4c3f8ddc4efcb1aacd data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/constantan.json
 80201293af5a57f64f3cd3b98bb8846153cc21f4 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_block/cupronickel.json
@@ -164,6 +167,7 @@ ea5ab1bc203ef6d6bbe61a945c57021696c08a87 data/emendatusenigmatica/advancement/re
 76b6894269311346880e37d03938ac0a4ca16c99 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/brass.json
 a039781ebed8d5fa538318176cf011413a5a38c5 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/bronze.json
 06b2f1add5ae597217d09ab192aab6a963475306 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/cadmium.json
+3ea352c072c62ade2a488bd0da8567a33705fc8c data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/chrome.json
 d2d6a20a7f052f4d8b9a5638d678698db7c5efa8 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/chromium.json
 d03c4838d56b16f6db8a13a36d1f41474750e8c1 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/constantan.json
 181742b761d4e0adb2240ba9d46cd4cb07023567 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/blasting/copper.json
@@ -203,6 +207,7 @@ bd95ff4006d402f92dd3df9955ca43448b0ef89b data/emendatusenigmatica/advancement/re
 9ef18ab95da646322db253e6af85401dca49e5e1 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/brass.json
 3e661e47aa04e94bd3a287f1d3cda90eb947564b data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/bronze.json
 b4f125e6559546bf73091fff42c138e3ffec6e17 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/cadmium.json
+5070871125b713a7ea86749f2ad2bc980ca1b72a data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/chrome.json
 894fe185c3ecf42d03bd34e916886181a4557405 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/chromium.json
 e780bc465c554c60648fd51db985c67e1e67d9c3 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/constantan.json
 6580b21266d129ff4914953fa6e9b2f84f1f4c97 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_dust/smelting/copper.json
@@ -243,6 +248,7 @@ b0eb59bdee95ee0a9bc454adcc745dafde64e5cf data/emendatusenigmatica/advancement/re
 de02f945230c9ee4cf8ff8f34d8760a0e0423f52 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/biosteel.json
 2fc6155b1de55789d99f5db8b837d5dbdaf8970e data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/brass.json
 65834402b6c326a7c4d025331376a0658a58cfdd data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/bronze.json
+607d1515990cc1273d23ad744ca99c0dfc5541ea data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/chrome.json
 809f18d88c7035d069724868151df91ca1cd68b9 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/chromium.json
 e0585e96fbcb0c58171c959fd7fa35f03c4751a7 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/constantan.json
 3a5ca975120838eeca925cb484c2c1bdab21503f data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/cupronickel.json
@@ -272,6 +278,7 @@ ac523fcc903184b505f0ffc264f67b63cb2555df data/emendatusenigmatica/advancement/re
 e1a099fc98f5964980498ca4c94b5e6bcd23a938 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/tungsten.json
 05bbf96d883b3f66a67ebf889c1b73c9157c963b data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/uranium.json
 bea53f1b958530ad070dcd555ca5e56a0018b2fa data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/antimony.json
+f0aff9125998feb56011ba766679cb4fa1c77832 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/chrome.json
 15a66808b3c003792615f039848cfb733a702d19 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/copper.json
 f2aa66fb8e54f9df813e26b1a15202e3f65e4425 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/force.json
 726a69810169eadf3d55ac683eb6be81e54eac10 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/gold.json
@@ -287,6 +294,7 @@ eb977d85405fc5178ee4494c19cb91aed6b38865 data/emendatusenigmatica/advancement/re
 69e138ded6cf0c926987d23874f57b03cf9fa1ca data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/tungsten.json
 1a7abfee642020cad75440db63d3cea657d6c226 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/blasting/uranium.json
 3b7bd60e5fa4edcc248115a5eaf7a61b28d43319 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/antimony.json
+0094ccd62876f3a9ecf621d0c7dfd9cc30279edf data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/chrome.json
 ce6fea7309b94bbf413078e6caf63cf5d9c77fec data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/copper.json
 dc5781191ddbbec40bb29aaa58b0e42fc1151ec3 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/force.json
 9ef60efbe869ab94da35d8f8fb5087076a304bb6 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/gold.json
@@ -302,6 +310,7 @@ cfb20cf6c799ebae6b55ce36d3410ee5253ac428 data/emendatusenigmatica/advancement/re
 440c40750de59cbdb40b91c4f73c930b8ab0e301 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/tungsten.json
 a8e6af3e774ee7761317afb11f2945c5328e97a9 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_ore/smelting/uranium.json
 f9f8e619c555b9f74ceb65ff382ca8d4c28ab8b0 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/antimony.json
+554dd0ceb18f11a47617cc8bcaac5d157fd35e7e data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/chrome.json
 c30fb6451dfac15e754510eb35d82023c79135f3 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/iridium.json
 02a1b9a51ced93a41bcd236f6c7d3bdd081c1ddb data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/lead.json
 a8387788509d5ced8bc5fda56203e94b4e39e655 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/nickel.json
@@ -313,6 +322,7 @@ e50f2e1b0c26620a5c5d04068127ee7323a3b455 data/emendatusenigmatica/advancement/re
 6ec14c7e5c7d4af32180785502ac903d04221a8a data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/tungsten.json
 b4061c99e46862532f432b884e9a5357ba50d744 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/blasting/uranium.json
 3587b8417f4f8c933a040756f720f0fe65a62ac3 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/smelting/antimony.json
+8761d8c0ffb34f065c9b2f6cf5fd566a1c2f538d data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/smelting/chrome.json
 529d5629e6a21c7eb9a0468505b04a1ebea636da data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/smelting/iridium.json
 42a67dd58d839a6d6e755cb1faa22490aea05936 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/smelting/lead.json
 06d21cd01db9448a56d5711b927aa508e256064e data/emendatusenigmatica/advancement/recipes/misc/ingot/from_raw/smelting/nickel.json
@@ -334,6 +344,7 @@ cc4bf9d17271b39b7d877c75d8ab87856b60cb4c data/emendatusenigmatica/advancement/re
 ae7c825cc9c5627c552eb62a97f6b50777591eed data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/biosteel.json
 72b65e92a3ccd3bf55cacb62aea066a37ab3f304 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/brass.json
 ca52eaf242bc8ea6fc0b58ee827d28aad54e6955 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/bronze.json
+acb32f5e5bedbc4943eff8d2e439900575005301 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/chrome.json
 38c549f2a97ad82d1f9bde73078c4c1facee91fe data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/chromium.json
 277b8adf968dc9f3228622e5cd8c327e2943806c data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/constantan.json
 fc0f085b438aa146595e46191b41a6c900ffe227 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/cupronickel.json
@@ -373,6 +384,7 @@ b138d4a8ab731dd839f4e1cbb753ab8b368ba11a data/emendatusenigmatica/advancement/re
 747f86ea9b45819c730396744c78fa5481812d3c data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/brass.json
 22fa6a7ae6532069e218cb4250f5ff4b1401a6bc data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/bronze.json
 ab54d5148f6a106bed12b0c5bc575a7e2e50261c data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/cadmium.json
+5e3190dbe458f63f94ef412c2d3aced07319c8ae data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/chrome.json
 dcd26b20e99eac07db6360d3c161595701e06957 data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/chromium.json
 8af38843a55f7a5d8ede81b7e5bf5914736a400d data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/constantan.json
 bd2cd5e6625f2b3fd5c4db6501992716623e545d data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/copper.json
@@ -405,6 +417,7 @@ d258e96d3efcba5c7a706a8189ecd898fe0a550e data/emendatusenigmatica/advancement/re
 4be893c72a30d5c63cc6d02f14ddb4c182b5b344 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/biosteel.json
 e0e8d4161b4ba542e4e9708ac6848c5b4667beab data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/bronze.json
 bfdbb923810101a39d096d20fadb1804ac131588 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/cadmium.json
+cd11b0095b7a7d1a919e43855bbeaea0d59315be data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/chrome.json
 58adc0df7120a275a6c92cff6ccc14cc90d474af data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/copper.json
 fa502cd74f2b962f677bdcb7beb422a07c813c93 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/gold.json
 782d1ad4fc8dae01fef623e6fcc0954b901b4003 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/invar.json
@@ -446,6 +459,7 @@ d35988ea7052450cd3386ea49a6a67ddcfb8f32d data/emendatusenigmatica/recipe/block/f
 f6f8428bcb708eddcb5272cdb7f72a833628f031 data/emendatusenigmatica/recipe/block/from_ingot/biosteel.json
 657bfefa853d20b01da1b8544925a131ac1df2fb data/emendatusenigmatica/recipe/block/from_ingot/brass.json
 10f3845f09262e7c899816d68adc93c721334229 data/emendatusenigmatica/recipe/block/from_ingot/bronze.json
+8451097db119b5e5797b2ee868a2cb4bdd82a0c6 data/emendatusenigmatica/recipe/block/from_ingot/chrome.json
 29e2f37c4186cfc87386024d7171ae966de9af6a data/emendatusenigmatica/recipe/block/from_ingot/chromium.json
 b23280431c2f0d5973cd4cacc70384740c5fa5a6 data/emendatusenigmatica/recipe/block/from_ingot/constantan.json
 067fd5c325a7ee912cb0a6d867a976d35c365741 data/emendatusenigmatica/recipe/block/from_ingot/cupronickel.json
@@ -486,6 +500,7 @@ ebdd931ced82119e4710f6e5d208f9ae1c878314 data/emendatusenigmatica/recipe/dust/fr
 f004a351c907c5b22d175d6333ae6c249dc32098 data/emendatusenigmatica/recipe/dust/from_ore/lignite_coal.json
 ab098f88f7038906f4dd751e30ec9b3f13f3b4c6 data/emendatusenigmatica/recipe/dust/from_ore/monazite.json
 9259a6d50d5c8b47d17853f078531f4f74d4d874 data/emendatusenigmatica/recipe/dust/from_ore/quartz.json
+8b6c0fa136cf2c8b3d3abd29621b0fb3646e07d7 data/emendatusenigmatica/recipe/dust/from_ore/ruby.json
 accac8cf4bff8ac82f3b952b5468d7842f5d13ab data/emendatusenigmatica/recipe/dust/from_ore/salt.json
 d16a969ccdfac9786c52e3f8c1afaa35979376b8 data/emendatusenigmatica/recipe/dust/from_raw/copper.json
 de7f72bd08c7159af10817cdd0d860083c25df02 data/emendatusenigmatica/recipe/dust/from_raw/gold.json
@@ -544,6 +559,7 @@ af7fcfd536dd06d50b007271b46275323306c083 data/emendatusenigmatica/recipe/ingot/f
 7c49f44d9e866b8a8063379f14f52789d7d143ff data/emendatusenigmatica/recipe/ingot/from_block/biosteel.json
 52d24e2882e79c6c0030d66e5ae2885bdbe08a21 data/emendatusenigmatica/recipe/ingot/from_block/brass.json
 e07edb9c7fc427061a3f9beda1e2e7a90145a023 data/emendatusenigmatica/recipe/ingot/from_block/bronze.json
+6740da45dde11bb07bd835f97f0c27f3de40214d data/emendatusenigmatica/recipe/ingot/from_block/chrome.json
 26111871323b6732eae4a444ba7ca234b5944dad data/emendatusenigmatica/recipe/ingot/from_block/chromium.json
 3af014748418f5af70faa8a16f3ed5375c0b046d data/emendatusenigmatica/recipe/ingot/from_block/constantan.json
 5f9d0b933c04495ec7ded669604377acb971d4d0 data/emendatusenigmatica/recipe/ingot/from_block/cupronickel.json
@@ -584,6 +600,7 @@ bb425665fa4770a909c36a2a2c0c491312c478d5 data/emendatusenigmatica/recipe/ingot/f
 5302b07f357a529f9655f64df032c6a2a5d1224e data/emendatusenigmatica/recipe/ingot/from_dust/blasting/brass.json
 ea22ba00f302c06b498bc2e060975142061c9e53 data/emendatusenigmatica/recipe/ingot/from_dust/blasting/bronze.json
 affbed60d08e6596ae98568cc3daaca4ba69dce7 data/emendatusenigmatica/recipe/ingot/from_dust/blasting/cadmium.json
+60ce524ffa6f1c6ad5b1c611ff2a646f6302db98 data/emendatusenigmatica/recipe/ingot/from_dust/blasting/chrome.json
 d4d99eb7a18e93b97c6b7a85970fefce1229c73c data/emendatusenigmatica/recipe/ingot/from_dust/blasting/chromium.json
 df6fb61fc6b295ded5021b5c95e813d238f53422 data/emendatusenigmatica/recipe/ingot/from_dust/blasting/constantan.json
 37b0b1fefb432fd0bcd040dbcd963a7f1731b546 data/emendatusenigmatica/recipe/ingot/from_dust/blasting/copper.json
@@ -623,6 +640,7 @@ a4a3cb00fb69d282ed1633c05180a0c17d0c965d data/emendatusenigmatica/recipe/ingot/f
 fcbbaaffcd1809b54d1fbcedab81ea04814dca3d data/emendatusenigmatica/recipe/ingot/from_dust/smelting/brass.json
 3ef09cdbe3dbf6938e47fda818a5bab20d3b618c data/emendatusenigmatica/recipe/ingot/from_dust/smelting/bronze.json
 36933a138f14958031c2dffe37026f17bc30dc86 data/emendatusenigmatica/recipe/ingot/from_dust/smelting/cadmium.json
+f65e9849e7027da03166b2fa21fd7306545995a1 data/emendatusenigmatica/recipe/ingot/from_dust/smelting/chrome.json
 9b6890ae4b5b3d8282b98efde955ae38e253ecd1 data/emendatusenigmatica/recipe/ingot/from_dust/smelting/chromium.json
 441771eeebcd041d27a32dc540f39f2ac48cd9c8 data/emendatusenigmatica/recipe/ingot/from_dust/smelting/constantan.json
 ffd683f9ac7fd018fab8fc53622b07012e01b68c data/emendatusenigmatica/recipe/ingot/from_dust/smelting/copper.json
@@ -663,6 +681,7 @@ c6ec0f4ac796e2a944a1cc1afff009494f77e338 data/emendatusenigmatica/recipe/ingot/f
 8d9ee23614946b461c28f772c33f0ce00d8587ba data/emendatusenigmatica/recipe/ingot/from_nugget/biosteel.json
 95d8f52e96326977c5486a4e07a7a4a3c4626a03 data/emendatusenigmatica/recipe/ingot/from_nugget/brass.json
 2f5d6444c0d02f7787ca3649312370513be1edfa data/emendatusenigmatica/recipe/ingot/from_nugget/bronze.json
+cad83ad3e5e5444c16d43bcb5469070e7ec9e087 data/emendatusenigmatica/recipe/ingot/from_nugget/chrome.json
 3f180c662df544a444a3b7fc9e8bec86d4042c90 data/emendatusenigmatica/recipe/ingot/from_nugget/chromium.json
 4d67440fca9a648c0ad677cc05d43d48d571a852 data/emendatusenigmatica/recipe/ingot/from_nugget/constantan.json
 05bc90db0ad17a71a3d672f817f6db70588ae324 data/emendatusenigmatica/recipe/ingot/from_nugget/cupronickel.json
@@ -692,6 +711,7 @@ e274579e40d4f025e4dcc104b6a4592d9b7fbe05 data/emendatusenigmatica/recipe/ingot/f
 b8247a23d73d128d5d7d4167ef2ccea3fbba0f87 data/emendatusenigmatica/recipe/ingot/from_nugget/tungsten.json
 1e3899b3887bd76c1a6a76c84aad21aa41feaf3b data/emendatusenigmatica/recipe/ingot/from_nugget/uranium.json
 1c77af312e06bd32bee218f023b02af25e180aec data/emendatusenigmatica/recipe/ingot/from_ore/blasting/antimony.json
+cfc958058657841ef6acf4e187617d1b64778afa data/emendatusenigmatica/recipe/ingot/from_ore/blasting/chrome.json
 e013dd57c5000396a77bbb66002e7a377664e06c data/emendatusenigmatica/recipe/ingot/from_ore/blasting/copper.json
 7da7936de608fe7aca1ebab810df7de00a7e7817 data/emendatusenigmatica/recipe/ingot/from_ore/blasting/force.json
 b75c904bda9d64114173929f56a852f984c1c21c data/emendatusenigmatica/recipe/ingot/from_ore/blasting/gold.json
@@ -707,6 +727,7 @@ b25966d1c12ad76736755f5320260b532a63254f data/emendatusenigmatica/recipe/ingot/f
 2740c0cba969d735393614954a5d4826405097fa data/emendatusenigmatica/recipe/ingot/from_ore/blasting/tungsten.json
 8b05ddcff80118a8e8063d4488999f26683893e7 data/emendatusenigmatica/recipe/ingot/from_ore/blasting/uranium.json
 2ce0d002caf094ed1a74c75e8d4e6e925033ff67 data/emendatusenigmatica/recipe/ingot/from_ore/smelting/antimony.json
+a9e16b7e63cff3072911febb4cf6eebe7d02e9da data/emendatusenigmatica/recipe/ingot/from_ore/smelting/chrome.json
 a4d78a3f25c7b176d826763d8e1fe9907f759919 data/emendatusenigmatica/recipe/ingot/from_ore/smelting/copper.json
 12d1a21c74613969856a7dad53513da68c343119 data/emendatusenigmatica/recipe/ingot/from_ore/smelting/force.json
 b080b2414ac96aa30dc2330ffa666206f74f5800 data/emendatusenigmatica/recipe/ingot/from_ore/smelting/gold.json
@@ -722,6 +743,7 @@ cb7ff9aa07bc97bb8e998bd963f72abcf4040cb1 data/emendatusenigmatica/recipe/ingot/f
 f9dc3b09125f3a08ed014ec3365ce549c90fc62c data/emendatusenigmatica/recipe/ingot/from_ore/smelting/tungsten.json
 68d46001339272d2b46aaf7daa8a283372a2206a data/emendatusenigmatica/recipe/ingot/from_ore/smelting/uranium.json
 5a90e0ab405d136bc58aca57824eee0bb591d60c data/emendatusenigmatica/recipe/ingot/from_raw/blasting/antimony.json
+beb79116301961907f29c0db4aed99988b150bf0 data/emendatusenigmatica/recipe/ingot/from_raw/blasting/chrome.json
 7a69e0410f4c104608847b0813685c8f55b73904 data/emendatusenigmatica/recipe/ingot/from_raw/blasting/iridium.json
 757f208ed03716cb6f6730317dee84e7a0d995e3 data/emendatusenigmatica/recipe/ingot/from_raw/blasting/lead.json
 08f86674e014b4eef3c63efa7713766efcc4d62f data/emendatusenigmatica/recipe/ingot/from_raw/blasting/nickel.json
@@ -733,6 +755,7 @@ f9dc3b09125f3a08ed014ec3365ce549c90fc62c data/emendatusenigmatica/recipe/ingot/f
 76797496ac6c445bee1d8b3d25913dd325378f83 data/emendatusenigmatica/recipe/ingot/from_raw/blasting/tungsten.json
 f4cfa45b74fed888567b2e4dce2b286bfc1ec633 data/emendatusenigmatica/recipe/ingot/from_raw/blasting/uranium.json
 b847f2888923e482aa00803049f1cab932e63c5c data/emendatusenigmatica/recipe/ingot/from_raw/smelting/antimony.json
+de04efce557a06d6ddfa9a083d1977d17c94c559 data/emendatusenigmatica/recipe/ingot/from_raw/smelting/chrome.json
 7ea4a4cdc60e883af1e8751b7fe5362e027c1b23 data/emendatusenigmatica/recipe/ingot/from_raw/smelting/iridium.json
 3bc313995776e637bf20d19b1e2a8ce87fe93edf data/emendatusenigmatica/recipe/ingot/from_raw/smelting/lead.json
 17b433d417d22b1dcf1a82aa9e514c65758427b5 data/emendatusenigmatica/recipe/ingot/from_raw/smelting/nickel.json
@@ -754,6 +777,7 @@ c747be36cdd1ccac6823cb1c1d87798611cc2133 data/emendatusenigmatica/recipe/nugget/
 06d2de890c771ba94ddff1be602e00d0548962dd data/emendatusenigmatica/recipe/nugget/from_ingot/biosteel.json
 2a4a32393c34eec57b360c75b767e4c75e52a8e0 data/emendatusenigmatica/recipe/nugget/from_ingot/brass.json
 1079fb60dcd34e8880fb5aae5e4d77ac5627e367 data/emendatusenigmatica/recipe/nugget/from_ingot/bronze.json
+82166fb071322240d96d4590c006bcc971393d87 data/emendatusenigmatica/recipe/nugget/from_ingot/chrome.json
 240fac688035dfa1c308b0919ddfeca15baa25d8 data/emendatusenigmatica/recipe/nugget/from_ingot/chromium.json
 c024836ab383471d2ba395945f5abe5747f86efa data/emendatusenigmatica/recipe/nugget/from_ingot/constantan.json
 7cbcf15cca2f380a2e9b9091db980ca532fb570c data/emendatusenigmatica/recipe/nugget/from_ingot/cupronickel.json
@@ -793,6 +817,7 @@ ddfec183fe9c2165a151a1a26ffe5151e69e5231 data/emendatusenigmatica/recipe/plate/f
 7b83197dc8353ace91892cf500040d83eb6efead data/emendatusenigmatica/recipe/plate/from_ingot/brass.json
 55f776bf723f22dfca1f740ee57956792cff29d8 data/emendatusenigmatica/recipe/plate/from_ingot/bronze.json
 ddaedd114cff2cc7afbfbc5cbdac1616bca4b5bd data/emendatusenigmatica/recipe/plate/from_ingot/cadmium.json
+4f60e80b97c1f54ab86ce9c1bd5ce9b7e4af77b8 data/emendatusenigmatica/recipe/plate/from_ingot/chrome.json
 2d847f87cc2604bead17867dc5d5e3bcf10021f9 data/emendatusenigmatica/recipe/plate/from_ingot/chromium.json
 0f21795f649b65aef2951097e27c55380290595b data/emendatusenigmatica/recipe/plate/from_ingot/constantan.json
 0350fea42295e6becb293b10f186685692229529 data/emendatusenigmatica/recipe/plate/from_ingot/copper.json
@@ -825,6 +850,7 @@ d374c96881fc5996cd3c6b5ca40569f6f2f38faf data/emendatusenigmatica/recipe/plate/f
 002b690f824dd5a87d4fce7b66c16640bc11d9ac data/emendatusenigmatica/recipe/rod/from_ingot/biosteel.json
 f34ebf0ceea01a246b8f91ac1570a9b19c1ba3d1 data/emendatusenigmatica/recipe/rod/from_ingot/bronze.json
 2b08d92b14f2f7ab6282d6f918cb965a25f52bf0 data/emendatusenigmatica/recipe/rod/from_ingot/cadmium.json
+14532869362d142f8862f05b10928bf0cedb8f03 data/emendatusenigmatica/recipe/rod/from_ingot/chrome.json
 625bc42086d697e442d44ec650b9cc2b72c05b18 data/emendatusenigmatica/recipe/rod/from_ingot/copper.json
 8493c231a5bbc2a6e9e93bd4d2d0933b3fc90c8f data/emendatusenigmatica/recipe/rod/from_ingot/gold.json
 3541bd881b0e5728dccf7c28192a161cc0ffad74 data/emendatusenigmatica/recipe/rod/from_ingot/invar.json

@@ -1,5 +1,5 @@
-// 1.21.1	2026-10-29T21:30:25.4496425	Emendatus Enigmatica: Block Tags
-52443801863427c8bbced17689801a927fcaa073 data/c/tags/block/storage_blocks.json
+// 1.21.1	2026-10-31T00:54:34.7929681	Emendatus Enigmatica: Block Tags
+a83e5f6f0f1ee150a25394ed74402320ff5a11a4 data/c/tags/block/storage_blocks.json
 c8ff1b6f5309e17b4107f9b1fb887bf034ca0dc7 data/c/tags/block/storage_blocks/adamant.json
 b68c74fe9eb756915affccb895d94e2736b13e40 data/c/tags/block/storage_blocks/aluminum.json
 b4fc45f29e98fb8e8d07c6a9f732bbb7cb545033 data/c/tags/block/storage_blocks/amber.json
@@ -13,6 +13,7 @@ f230259aab85bcb323dbbcfc48e3550e4fbe8ece data/c/tags/block/storage_blocks/bioste
 b6354bebda038a70ec6aedba6d265f87740948d9 data/c/tags/block/storage_blocks/bitumen.json
 86afe004137e11fb7fe5c116391d4e2a712aa01e data/c/tags/block/storage_blocks/brass.json
 34dcd407287ee99fe00f2ec13a7ea89aca479d92 data/c/tags/block/storage_blocks/bronze.json
+708c32845391fce1a28686791c4dd2359d8a97dd data/c/tags/block/storage_blocks/chrome.json
 17fba82b0c5d0515b2de6688e841645685092476 data/c/tags/block/storage_blocks/chromium.json
 46f1922223c4214e98def9032784477400d9d4c8 data/c/tags/block/storage_blocks/coal.json
 75d84663ba422dd98c068ee96983b5cec9be96cf data/c/tags/block/storage_blocks/coke.json
@@ -51,6 +52,7 @@ fcaf79b3c3157a9727a916f3cd74cde5127a2d50 data/c/tags/block/storage_blocks/onyx.j
 2b4d704f76fff521b216fd283a11991b316cee07 data/c/tags/block/storage_blocks/platinum.json
 639974817a268ffac29c359f4c76ead543cbb852 data/c/tags/block/storage_blocks/raw_antimony.json
 25b8b12ee8dad53089499e83e42a6f778e8614cd data/c/tags/block/storage_blocks/raw_bauxite.json
+c7ed4a82727a83e545dbfb17002c1d7cd32b5b7f data/c/tags/block/storage_blocks/raw_chrome.json
 f713e5721b486c0da7425ca730948424815ad276 data/c/tags/block/storage_blocks/raw_iridium.json
 ac6a2a39900f03e2acc2264c1aae0812e02b4b9c data/c/tags/block/storage_blocks/raw_lead.json
 5da706022dff653039c9a9db08e4a52cc22871c6 data/c/tags/block/storage_blocks/raw_nickel.json

@@ -1,8 +1,8 @@
 {
   "mod_priorities": [
-    "minecraft",
     "irons_jewelry",
     "emendatusenigmatica",
+    "minecraft",
     "kaleidoscope_cookery",
     "farmersdelight",
     "ae2",
@@ -53,18 +53,22 @@
     "c:rods/{material}",
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
-    "c:wires/{material}",
-    "c:molten_{material}"
+    "c:wires/{material}"
   ],
-  "ignored_tags": ["c:gems/emerald", "c:storage_blocks/emerald"],
+  "ignored_tags": [
+    "c:gems/emerald",
+    "c:storage_blocks/emerald"
+  ],
   "ignored_items": [
-    "goety:magic_emerald"
+    "goety:magic_emerald", "minecraft:emerald", "goety:awakened_emerald_block"
   ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
   "ignored_recipe_ids": [
-    "goety:magic_emerald_craft", "charcoal_pit:alloy_steel", "farmersdelight:pot/add/cooked_mutton_chops"
+    "goety:magic_emerald_craft",
+    "charcoal_pit:alloy_steel",
+    "farmersdelight:pot/add/cooked_mutton_chops"
   ],
   "recipe_viewer_hiding": true,
   "loot_unification": true,

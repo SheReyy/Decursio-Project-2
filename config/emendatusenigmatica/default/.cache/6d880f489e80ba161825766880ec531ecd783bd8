@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-29T21:30:25.4475993	Emendatus Enigmatica: Block Models
+// 1.21.1	2026-10-31T00:54:34.7898237	Emendatus Enigmatica: Block Models
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/adamant_block.json
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/aluminum_block.json
 f7ac0361f92889b6e706f7df99ac44a80cbab343 assets/emendatusenigmatica/models/block/amber_block.json
@@ -12,6 +12,7 @@ e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block
 8532aaa47a6fbf4c9b1bbe873ebff8ded604d0dd assets/emendatusenigmatica/models/block/bitumen_block.json
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/brass_block.json
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/bronze_block.json
+e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/chrome_block.json
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/chromium_block.json
 f7ac0361f92889b6e706f7df99ac44a80cbab343 assets/emendatusenigmatica/models/block/coal_block.json
 f7ac0361f92889b6e706f7df99ac44a80cbab343 assets/emendatusenigmatica/models/block/coke_block.json
@@ -50,6 +51,7 @@ f7ac0361f92889b6e706f7df99ac44a80cbab343 assets/emendatusenigmatica/models/block
 e7de0b7207787a2d169c2741aa71b20b080b892f assets/emendatusenigmatica/models/block/platinum_block.json
 77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_antimony_block.json
 77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_bauxite_block.json
+77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_chrome_block.json
 77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_iridium_block.json
 77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_lead_block.json
 77b3e025fadc3ead826b9606e7739c302815416d assets/emendatusenigmatica/models/block/raw_nickel_block.json

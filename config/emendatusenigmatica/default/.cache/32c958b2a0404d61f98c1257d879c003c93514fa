@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-29T21:30:25.4335797	Emendatus Enigmatica: Loot Tables
+// 1.21.1	2026-10-31T00:54:34.7437078	Emendatus Enigmatica: Loot Tables
 14270e2de41659a8e33681ee11fad0d789e051b4 data/emendatusenigmatica/loot_table/blocks/adamant_block.json
 affc08ace2cd9418e5b01973b74f8215d58ee485 data/emendatusenigmatica/loot_table/blocks/aluminum_block.json
 8641c441927a6b0081c02cb726d18b37765f034e data/emendatusenigmatica/loot_table/blocks/amber_block.json
@@ -12,6 +12,7 @@ c7ee96928bfd2835067aeca71665c67ede964fde data/emendatusenigmatica/loot_table/blo
 80a648f097e7cb973bee15bdb989c458d095971b data/emendatusenigmatica/loot_table/blocks/bitumen_block.json
 0d24f2ec870801dc816f55ba2f22e840cd726400 data/emendatusenigmatica/loot_table/blocks/brass_block.json
 e12110274c6db35b681be856a2a0414f54bdac05 data/emendatusenigmatica/loot_table/blocks/bronze_block.json
+52810a560dae73f19d9d4472578d67a0b624b092 data/emendatusenigmatica/loot_table/blocks/chrome_block.json
 6c781003479fea9183f5370374713cd8fb6bdeef data/emendatusenigmatica/loot_table/blocks/chromium_block.json
 50ff4619ac4767b074956ed48e246332157adda4 data/emendatusenigmatica/loot_table/blocks/coal_block.json
 1ba50273ea6dd177ddffba4cf580aad733479535 data/emendatusenigmatica/loot_table/blocks/coke_block.json
@@ -50,6 +51,7 @@ cb760613e2a0a5a56975b067f43a85946f452283 data/emendatusenigmatica/loot_table/blo
 d66c63af2864e17c84b73c740e90b7dbdb1fb506 data/emendatusenigmatica/loot_table/blocks/platinum_block.json
 e66bb45b92325f50c1f9aa4ffed4686662a1f5e4 data/emendatusenigmatica/loot_table/blocks/raw_antimony_block.json
 45b1764f1bcad26b598f61bcf7617cc64a949720 data/emendatusenigmatica/loot_table/blocks/raw_bauxite_block.json
+84ffac314d1c41fe867d1fab906f903d70b09486 data/emendatusenigmatica/loot_table/blocks/raw_chrome_block.json
 941cd9841f7f16f11ec6b9ae6258be84a8c9f74c data/emendatusenigmatica/loot_table/blocks/raw_iridium_block.json
 eabdd645e0ce3a92a75cee83c298318298c9a562 data/emendatusenigmatica/loot_table/blocks/raw_lead_block.json
 f1563591b3ed48aa03c038ab3e4923bb9ad7e56e data/emendatusenigmatica/loot_table/blocks/raw_nickel_block.json
