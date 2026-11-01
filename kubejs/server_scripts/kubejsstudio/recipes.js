@@ -1,6 +1,7 @@
 // kubejsstudio recipes; re-apply merges by recipe id
 ServerEvents.generateData('after_mods', event => {
     event.json('emendatusenigmatica:recipe/dust/from_ore/ruby', {"type":"minecraft:crafting_shapeless","group":"emendatusenigmatica","category":"misc","ingredients":[{"tag":"c:gems/ruby"},{"item":"emendatusenigmatica:enigmatic_hammer"}],"result":{"id":"emendatusenigmatica:ruby_dust","count":1}})
+    event.json('kubejsstudio:recipe/redstone_from_cinnabar', {"type":"kaleidoscope_cookery:millstone","result":{"item":"minecraft:redstone"},"ingredient":{"item":"thaumaturge:raw_cinnabar"}})
 })
 ServerEvents.recipes(event => {
     event.remove({ id: 'thaumaturge:plate_thaumium' })
@@ -12,4 +13,16 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'ytech:iron_plate' })
     event.remove({ id: 'thaumaturge:plate_iron' })
     event.remove({ id: 'thaumaturge:plate_brass' })
+    event.remove({ id: 'immersiveengineering:crafting/coke_from_slab' })
+    event.remove({ id: 'immersiveengineering:crafting/coke_to_slab' })
+    event.shapeless('emendatusenigmatica:ruby_block', ['#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby', '#c:gems/ruby']).group('emendatusenigmatica').id('kubejsstudio:ruby_block')
+    event.shapeless('emendatusenigmatica:sapphire_block', ['#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire', '#c:gems/sapphire']).group('emendatusenigmatica').id('kubejsstudio:sapphire_block')
+    event.shapeless('emendatusenigmatica:peridot_block', ['#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot', '#c:gems/peridot']).group('emendatusenigmatica').id('kubejsstudio:peridot_block')
+    event.shapeless('emendatusenigmatica:moonstone_block', ['#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone', '#c:gems/moonstone']).group('emendatusenigmatica').id('kubejsstudio:moonstone_block')
+    event.shapeless('emendatusenigmatica:garnet_block', ['#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet', '#c:gems/garnet']).group('emendatusenigmatica').id('kubejsstudio:garnet_block')
+    event.shapeless('emendatusenigmatica:onyx_block', ['#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx', '#c:gems/onyx']).group('emendatusenigmatica').id('kubejsstudio:onyx_block')
+    event.shapeless('emendatusenigmatica:jade_block', ['#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade', '#c:gems/jade']).group('emendatusenigmatica').id('kubejsstudio:jade_block')
+    event.shapeless('emendatusenigmatica:topaz_block', ['#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz', '#c:gems/topaz']).group('emendatusenigmatica').id('kubejsstudio:topaz_block')
+    event.remove({ id: 'kaleidoscope_cookery:millstone/redstone_from_redstone_ore' })
+    event.remove({ id: 'kaleidoscope_cookery:millstone/redstone_from_deepslate_redstone_ore' })
 })

@@ -102,3 +102,14 @@ ServerEvents.generateData('after_mods', event => {
       }
     )
 })
+// kubejsstudio custom: kubejsstudio:redstone_from_cinnabar
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'kaleidoscope_cookery:recipe/millstone/redstone_from_cinnabar',
+      {
+        "type": "kaleidoscope_cookery:millstone",
+        "result": {"count":10,"id":"minecraft:redstone"},
+        "ingredient": {"item":"thaumaturge:raw_cinnabar"}
+      }
+    )
+})
