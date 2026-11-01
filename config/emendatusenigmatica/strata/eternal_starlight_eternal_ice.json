@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_eternal_ice",
+  "baseTexture": "eternal_starlight:block/eternal_ice",
+  "suffix": "eternal_ice",
+  "fillerType": "eternal_starlight:eternal_ice",
+  "localizedName": "Eternal Ice",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

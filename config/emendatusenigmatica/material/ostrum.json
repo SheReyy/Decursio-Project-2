@@ -3,7 +3,11 @@
   "source": "modded",
   "localizedName": "Ostrum",
   "processedTypes": [
+    "ore",
     "dust",
+    "raw",
+    "nugget",
+    "ingot",
     "plate",
     "slurry",
     "crystal",
@@ -19,7 +23,11 @@
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "754150",
-    "fluidColor": "754150"
+    "materialColor": "754150"
+  },
+  "oreDrop": {
+    "drop": "ad_astra:raw_desh",
+    "min": 1,
+    "max": 1
   }
 }

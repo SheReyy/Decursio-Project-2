@@ -1,22 +1,12 @@
 {
   "values": [
-    "emendatusenigmatica:onyx_gem",
-    "emendatusenigmatica:garnet_gem",
     "emendatusenigmatica:fluorite_gem",
-    "emendatusenigmatica:sulfur_gem",
-    "emendatusenigmatica:sapphire_gem",
     "emendatusenigmatica:bitumen_gem",
     "emendatusenigmatica:petcoke_gem",
-    "emendatusenigmatica:jade_gem",
     "emendatusenigmatica:monazite_gem",
-    "emendatusenigmatica:peridot_gem",
-    "emendatusenigmatica:topaz_gem",
-    "emendatusenigmatica:moonstone_gem",
     "emendatusenigmatica:salt_gem",
     "emendatusenigmatica:lignite_coal_gem",
     "emendatusenigmatica:coke_gem",
-    "emendatusenigmatica:quartz_gem",
-    "emendatusenigmatica:amber_gem",
-    "emendatusenigmatica:ruby_gem"
+    "emendatusenigmatica:amber_gem"
   ]
 }

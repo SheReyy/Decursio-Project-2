@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_deepslate",
+  "baseTexture": "minecraft:block/deepslate",
+  "suffix": "deepslate",
+  "fillerType": "minecraft:deepslate",
+  "localizedName": "Deepslate",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

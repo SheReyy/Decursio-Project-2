@@ -4,16 +4,18 @@
   "localizedName": "Onyx",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 6
+    "harvestLevel": 2
   },
   "colors": {
     "materialColor": "1A1818"
+  },
+  "oreDrop": {
+    "drop": "irons_jewelry:onyx",
+    "min": 1,
+    "max": 1
   }
 }

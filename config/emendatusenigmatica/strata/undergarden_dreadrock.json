@@ -1,0 +1,10 @@
+{
+  "id": "undergarden_dreadrock",
+  "baseTexture": "undergarden:block/dreadrock",
+  "suffix": "dreadrock",
+  "fillerType": "undergarden:dreadrock",
+  "localizedName": "Dreadrock",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

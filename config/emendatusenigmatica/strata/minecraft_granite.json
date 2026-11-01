@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_granite",
+  "baseTexture": "minecraft:block/granite",
+  "suffix": "granite",
+  "fillerType": "minecraft:granite",
+  "localizedName": "Granite",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

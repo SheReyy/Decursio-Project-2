@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_blackstone",
+  "baseTexture": "minecraft:block/blackstone",
+  "suffix": "blackstone",
+  "fillerType": "minecraft:blackstone",
+  "localizedName": "Blackstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

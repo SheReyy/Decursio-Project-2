@@ -3,13 +3,13 @@
     "source": "modded",
     "localizedName": "Sulfur",
     "processedTypes": [
-        "gem",
-        "storage_block",
-        "dust"
+        "dust",
+        "storage_block"
     ],
     "properties": {
-        "materialType": "gem",
-        "blockRecipeType": 9,
-        "gemTexture": 8
+        "materialType": "gem"
+    },
+    "colors": {
+        "materialColor": "736025"
     }
 }

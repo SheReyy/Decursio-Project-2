@@ -1,5 +1,6 @@
 {
   "values": [
+    "emendatusenigmatica:void_metal_plate",
     "emendatusenigmatica:dawnstone_plate",
     "emendatusenigmatica:battery_alloy_plate",
     "emendatusenigmatica:ostrum_plate",
@@ -10,8 +11,6 @@
     "emendatusenigmatica:invar_plate",
     "emendatusenigmatica:beryllium_plate",
     "emendatusenigmatica:hop_graphite_plate",
-    "emendatusenigmatica:void_plate",
-    "emendatusenigmatica:chrome_plate",
     "emendatusenigmatica:calorite_plate",
     "emendatusenigmatica:blastproof_alloy_plate",
     "emendatusenigmatica:stainless_steel_plate",
@@ -21,6 +20,7 @@
     "emendatusenigmatica:desh_plate",
     "emendatusenigmatica:cadmium_plate",
     "emendatusenigmatica:silver_plate",
+    "emendatusenigmatica:uranium_plate",
     "emendatusenigmatica:steel_plate",
     "emendatusenigmatica:titanium_plate",
     "emendatusenigmatica:aluminum_plate",

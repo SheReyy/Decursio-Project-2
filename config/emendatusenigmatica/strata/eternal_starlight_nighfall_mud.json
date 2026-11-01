@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_nighfall_mud",
+  "baseTexture": "eternal_starlight:block/nightfall_mud",
+  "suffix": "nighfall_mud",
+  "fillerType": "eternal_starlight:nightfall_mud",
+  "localizedName": "Nighfall Mud",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

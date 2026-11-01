@@ -9,7 +9,6 @@
   "properties": {
     "materialType": "gem",
     "blockRecipeType": 9,
-    "harvestLevel": 0,
-    "gemTexture": 9
+    "harvestLevel": 0
   }
 }

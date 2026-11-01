@@ -1,0 +1,10 @@
+{
+  "id": "ad_astra_venus_stone",
+  "baseTexture": "ad_astra:block/venus_stone",
+  "suffix": "venus_stone",
+  "fillerType": "ad_astra:venus_stone",
+  "localizedName": "Venus Stone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

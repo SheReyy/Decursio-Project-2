@@ -3,15 +3,22 @@
   "source": "modded",
   "localizedName": "Draconium",
   "processedTypes": [
+    "ore",
     "ingot",
     "nugget",
+    "dust",
     "storage_block"
   ],
   "properties": {
-    "materialType": "alloy",
+    "materialType": "metal",
     "harvestLevel": 3
   },
   "colors": {
     "materialColor": "481D82"
+  },
+  "oreDrop": {
+    "drop": "emendatusenigmatica:draconium_dust",
+    "min": 2,
+    "max": 4
   }
 }

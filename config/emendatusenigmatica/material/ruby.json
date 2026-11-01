@@ -5,16 +5,15 @@
   "processedTypes": [
     "ore",
     "dust",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 1
+    "harvestLevel": 2
   },
-  "colors": {
-    "materialColor": "BD084C"
+  "oreDrop": {
+    "drop": "irons_jewelry:ruby",
+    "min": 1,
+    "max": 1
   }
 }

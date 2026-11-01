@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_radianite",
+  "baseTexture": "eternal_starlight:block/radianite",
+  "suffix": "radianite",
+  "fillerType": "eternal_starlight:radianite",
+  "localizedName": "Radianite",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

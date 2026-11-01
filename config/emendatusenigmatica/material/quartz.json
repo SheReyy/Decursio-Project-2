@@ -4,17 +4,13 @@
   "localizedName": "Quartz",
   "processedTypes": [
     "ore",
-    "gem",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 1,
-    "gemTexture": 0
+    "harvestLevel": 1
   },
-  "colors": {
-    "materialColor": "f1e7d0"
-  },
+  "disableDefaultOre": true,
   "oreDrop": {
     "drop": "minecraft:quartz",
     "min": 1,

@@ -1,0 +1,10 @@
+{
+  "id": "undergarden_shiverstone",
+  "baseTexture": "undergarden:block/shiverstone",
+  "suffix": "shiverstone",
+  "fillerType": "undergarden:shiverstone",
+  "localizedName": "Shiverstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

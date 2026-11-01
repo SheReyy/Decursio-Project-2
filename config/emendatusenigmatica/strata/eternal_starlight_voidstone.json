@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_voidstone",
+  "baseTexture": "eternal_starlight:block/voidstone",
+  "suffix": "voidstone",
+  "fillerType": "eternal_starlight:voidstone",
+  "localizedName": "Voidstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

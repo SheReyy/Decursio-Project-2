@@ -4,16 +4,15 @@
   "localizedName": "Peridot",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 2
+    "harvestLevel": 2
   },
-  "colors": {
-    "materialColor": "8BCC2F"
+  "oreDrop": {
+    "drop": "irons_jewelry:peridot",
+    "min": 1,
+    "max": 1
   }
 }

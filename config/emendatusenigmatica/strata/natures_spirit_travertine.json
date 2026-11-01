@@ -1,0 +1,10 @@
+{
+  "id": "natures_spirit_travertine",
+  "baseTexture": "natures_spirit:block/travertine",
+  "suffix": "travertine",
+  "fillerType": "natures_spirit:travertine",
+  "localizedName": "Travertine",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

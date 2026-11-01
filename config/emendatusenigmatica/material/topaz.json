@@ -4,16 +4,18 @@
   "localizedName": "Topaz",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 7
+    "harvestLevel": 2
   },
   "colors": {
     "materialColor": "e2a340"
+  },
+  "oreDrop": {
+    "drop": "irons_jewelry:topaz",
+    "min": 1,
+    "max": 1
   }
 }

@@ -3,7 +3,11 @@
   "source": "modded",
   "localizedName": "Desh",
   "processedTypes": [
+    "ore",
     "dust",
+    "raw",
+    "nugget",
+    "ingot",
     "plate",
     "slurry",
     "crystal",
@@ -19,7 +23,11 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "B36740",
-    "fluidColor": "B36740"
+    "materialColor": "B36740"
+  },
+  "oreDrop": {
+    "drop": "ad_astra:raw_desh",
+    "min": 1,
+    "max": 1
   }
 }

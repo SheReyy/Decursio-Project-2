@@ -4,11 +4,15 @@
     "localizedName": "Charcoal",
     "processedTypes": [
         "storage_block",
-        "gem",
         "dust"
     ],
+    "colors": {
+        "materialColor": "332B27"
+    },
     "properties": {
         "materialType": "gem",
-        "harvestLevel": 0
+        "harvestLevel": 0,
+        "isBurnable": true,
+        "burnTime": 3200
     }
 }

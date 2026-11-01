@@ -1,0 +1,10 @@
+{
+  "id": "yungscavebiomes_layered_ancient_sandstone",
+  "baseTexture": "yungscavebiomes:block/layered_ancient_sandstone",
+  "suffix": "layered_ancient_sandstone",
+  "fillerType": "yungscavebiomes:layered_ancient_sandstone",
+  "localizedName": "Layered Ancient Sandstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

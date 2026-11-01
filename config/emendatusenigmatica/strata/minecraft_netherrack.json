@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_netherrack",
+  "baseTexture": "minecraft:block/netherrack",
+  "suffix": "netherrack",
+  "fillerType": "minecraft:netherrack",
+  "localizedName": "Netherrack",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

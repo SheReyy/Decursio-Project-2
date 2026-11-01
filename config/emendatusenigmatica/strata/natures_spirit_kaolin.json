@@ -1,0 +1,10 @@
+{
+  "id": "natures_spirit_kaolin",
+  "baseTexture": "natures_spirit:block/kaolin",
+  "suffix": "kaolin",
+  "fillerType": "natures_spirit:kaolin",
+  "localizedName": "Kaolin",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

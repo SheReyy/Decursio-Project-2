@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_basalt",
+  "baseTexture": "minecraft:block/basalt_side",
+  "suffix": "basalt",
+  "fillerType": "minecraft:basalt",
+  "localizedName": "Basalt",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

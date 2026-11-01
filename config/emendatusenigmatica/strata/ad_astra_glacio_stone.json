@@ -1,0 +1,10 @@
+{
+  "id": "ad_astra_glacio_stone",
+  "baseTexture": "ad_astra:block/glacio_stone",
+  "suffix": "glacio_stone",
+  "fillerType": "ad_astra:glacio_stone",
+  "localizedName": "Glacio Stone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

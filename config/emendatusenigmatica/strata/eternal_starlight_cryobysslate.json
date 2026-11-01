@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_cryobysslate",
+  "baseTexture": "eternal_starlight:block/cryobysslate",
+  "suffix": "cryobysslate",
+  "fillerType": "eternal_starlight:cryobysslate",
+  "localizedName": "Cryobysslate",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

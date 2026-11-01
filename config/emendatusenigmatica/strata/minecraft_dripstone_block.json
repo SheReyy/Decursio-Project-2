@@ -1,0 +1,10 @@
+{
+  "id": "minecraft_dripstone_block",
+  "baseTexture": "minecraft:block/dripstone_block",
+  "suffix": "dripstone",
+  "fillerType": "minecraft:dripstone_block",
+  "localizedName": "Dripstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

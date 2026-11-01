@@ -4,16 +4,18 @@
   "localizedName": "Garnet",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 3
+    "harvestLevel": 2
   },
   "colors": {
     "materialColor": "7a1f43"
+  },
+  "oreDrop": {
+    "drop": "irons_jewelry:garnet",
+    "min": 1,
+    "max": 1
   }
 }

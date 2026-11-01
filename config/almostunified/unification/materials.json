@@ -18,7 +18,6 @@
     "pneumaticcraft",
     "immersiveengineering",
     "immersivepetroleum",
-    "immersive_mechanical",
     "ad_astra",
     "undergarden",
     "twilightforest",
@@ -53,7 +52,8 @@
     "c:rods/{material}",
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
-    "c:wires/{material}"
+    "c:wires/{material}",
+    "c:crops/{material}"
   ],
   "ignored_tags": [
     "c:gems/emerald",

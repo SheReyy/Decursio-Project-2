@@ -1,0 +1,10 @@
+{
+  "id": "natures_spirit_chert",
+  "baseTexture": "natures_spirit:block/chert",
+  "suffix": "chert",
+  "fillerType": "natures_spirit:chert",
+  "localizedName": "Chert",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

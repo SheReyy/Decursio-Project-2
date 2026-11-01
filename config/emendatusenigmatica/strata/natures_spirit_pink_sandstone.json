@@ -1,0 +1,10 @@
+{
+  "id": "natures_spirit_pink_sandstone",
+  "baseTexture": "natures_spirit:block/pink_sandstone",
+  "suffix": "pink_sandstone",
+  "fillerType": "natures_spirit:pink_sandstone",
+  "localizedName": "Pink Sandstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_haze_ice",
+  "baseTexture": "eternal_starlight:block/haze_ice",
+  "suffix": "haze_ice",
+  "fillerType": "eternal_starlight:haze_ice",
+  "localizedName": "Haze Ice",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

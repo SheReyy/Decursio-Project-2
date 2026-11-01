@@ -4,16 +4,18 @@
   "localizedName": "Jade",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 2,
-    "gemTexture": 4
+    "harvestLevel": 2
   },
   "colors": {
     "materialColor": "517A52"
+  },
+  "oreDrop": {
+    "drop": "goety:jade",
+    "min": 1,
+    "max": 1
   }
 }

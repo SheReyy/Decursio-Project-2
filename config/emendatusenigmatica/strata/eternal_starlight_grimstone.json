@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_grimstone",
+  "baseTexture": "eternal_starlight:block/grimstone",
+  "suffix": "grimstone",
+  "fillerType": "eternal_starlight:grimstone",
+  "localizedName": "Grimstone",
+  "hardness": 0.5,
+  "resistance": 0.7,
+  "sampleStrata": true
+}

@@ -5,6 +5,7 @@
   "processedTypes": [
     "ingot",
     "nugget",
+    "dust",
     "storage_block"
   ],
   "properties": {
