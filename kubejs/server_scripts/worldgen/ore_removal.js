@@ -47,11 +47,14 @@ ServerEvents.registry('neoforge:biome_modifier', e => {
             /^thaumaturge:ore_.*/,
             'draconicevolution:nether_draconium_ore',
             'draconicevolution:overworld_draconium_ore',
-            /^charcoal_pit:.*/,
-            /^natures_spirit:ore_.*/,
+            /^natures_spirit:ores\/ore_.*/,
             /^ad_astra:.*_ore/,
+            "astralsorcery:placed_aquamarine_shale_ore",
+            "astralsorcery:placed_rock_crystal_ore",
             /^betterend:.*_ore/,
             'legendary_monsters:enderitium_ore_placed',
-            'legendary_monsters:enderstone_deposit_placed'
+            'legendary_monsters:enderstone_deposit_placed',
+            /^undergarden:.*_ore/,
+            /^eternal_starlight:.*_ore/
         ])
 })

@@ -1,7 +1,6 @@
 // kubejsstudio recipes; re-apply merges by recipe id
 ServerEvents.generateData('after_mods', event => {
     event.json('emendatusenigmatica:recipe/dust/from_ore/ruby', {"type":"minecraft:crafting_shapeless","group":"emendatusenigmatica","category":"misc","ingredients":[{"tag":"c:gems/ruby"},{"item":"emendatusenigmatica:enigmatic_hammer"}],"result":{"id":"emendatusenigmatica:ruby_dust","count":1}})
-    event.json('kubejsstudio:recipe/redstone_from_cinnabar', {"type":"kaleidoscope_cookery:millstone","result":{"item":"minecraft:redstone"},"ingredient":{"item":"thaumaturge:raw_cinnabar"}})
 })
 ServerEvents.recipes(event => {
     event.remove({ id: 'thaumaturge:plate_thaumium' })
