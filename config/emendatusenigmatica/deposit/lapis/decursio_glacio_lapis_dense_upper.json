@@ -1,0 +1,32 @@
+{
+  "type": "emendatusenigmatica:dense_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_lapis_dense_normal",
+  "config": {
+    "blocks": [
+      {
+        "material": "lapis",
+        "weight": 80
+      },
+      {
+        "block": "astralsorcery:marble_raw",
+        "weight": 20
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 2,
+    "size": 7,
+    "minYLevel": -32,
+    "maxYLevel": 32,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

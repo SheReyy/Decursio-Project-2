@@ -1,0 +1,32 @@
+{
+  "type": "emendatusenigmatica:dense_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_lapis_dense_buried",
+  "config": {
+    "blocks": [
+      {
+        "material": "lapis",
+        "weight": 80
+      },
+      {
+        "block": "astralsorcery:marble_raw",
+        "weight": 20
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate"
+    ],
+    "chance": 4,
+    "size": 7,
+    "minYLevel": -64,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

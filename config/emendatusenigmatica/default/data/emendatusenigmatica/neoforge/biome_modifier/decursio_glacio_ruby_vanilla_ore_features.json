@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "ad_astra:glacio_ice_peaks",
+    "ad_astra:glacio_snowy_barrens"
+  ],
+  "features": "emendatusenigmatica:decursio_glacio_ruby_vanilla",
+  "step": "underground_ores"
+}

@@ -1,0 +1,36 @@
+{
+  "type": "emendatusenigmatica:dike_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_gold_dike",
+  "config": {
+    "blocks": [
+      {
+        "material": "gold",
+        "weight": 90
+      },
+      {
+        "material": "quartz",
+        "weight": 7
+      },
+      {
+        "material": "silver",
+        "weight": 3
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "size": 20,
+    "minYLevel": -48,
+    "maxYLevel": 32,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

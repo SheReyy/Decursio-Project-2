@@ -1,5 +1,6 @@
 {
   "values": [
-    "emendatusenigmatica:topaz_block"
+    "emendatusenigmatica:topaz_block",
+    "emendatusenigmatica:topaz_cluster_shard_block"
   ]
 }

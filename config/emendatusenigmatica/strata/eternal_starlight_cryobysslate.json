@@ -4,7 +4,7 @@
   "suffix": "cryobysslate",
   "fillerType": "eternal_starlight:cryobysslate",
   "localizedName": "Cryobysslate",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 3.0,
+  "resistance": 6.0,
   "sampleStrata": true
 }

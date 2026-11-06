@@ -1,0 +1,48 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "minecraft:cherry_grove",
+        "minecraft:frozen_peaks",
+        "minecraft:grove",
+        "minecraft:jagged_peaks",
+        "minecraft:meadow",
+        "minecraft:snowy_slopes",
+        "minecraft:stony_peaks",
+        "minecraft:windswept_forest",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:windswept_hills",
+        "natures_spirit:alpine_highlands",
+        "natures_spirit:red_peaks",
+        "natures_spirit:sleeted_slopes",
+        "natures_spirit:snowcapped_red_peaks"
+      ],
+      "config": {
+        "chance": 20,
+        "fillerTypes": [
+          "minecraft_stone",
+          "minecraft_andesite",
+          "minecraft_diorite",
+          "minecraft_granite",
+          "minecraft_tuff",
+          "minecraft_deepslate",
+          "natures_spirit_chert",
+          "natures_spirit_kaolin",
+          "natures_spirit_pink_sandstone",
+          "natures_spirit_travertine",
+          "natures_spirit_white_chalk"
+        ],
+        "material": "salt",
+        "maxYLevel": 192,
+        "minYLevel": 0,
+        "placement": "triangle",
+        "rarity": "common",
+        "size": 16
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_salt_vanilla"
+    }
+  }
+}

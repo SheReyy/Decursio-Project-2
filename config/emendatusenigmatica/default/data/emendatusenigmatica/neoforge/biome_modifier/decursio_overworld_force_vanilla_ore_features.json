@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "natures_spirit:golden_wilds",
+  "features": "emendatusenigmatica:decursio_overworld_force_vanilla",
+  "step": "underground_ores"
+}

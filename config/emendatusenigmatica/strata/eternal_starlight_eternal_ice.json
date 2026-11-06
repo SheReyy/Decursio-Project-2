@@ -4,7 +4,7 @@
   "suffix": "eternal_ice",
   "fillerType": "eternal_starlight:eternal_ice",
   "localizedName": "Eternal Ice",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

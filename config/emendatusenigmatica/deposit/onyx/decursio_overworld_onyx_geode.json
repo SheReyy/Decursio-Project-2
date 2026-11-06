@@ -1,0 +1,68 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "natures_spirit:marsh",
+    "natures_spirit:bamboo_wetlands",
+    "natures_spirit:wisteria_forest",
+    "natures_spirit:tropical_basin"
+  ],
+  "registryName": "decursio_overworld_onyx_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "emendatusenigmatica:onyx_cluster_shard_block",
+        "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:budding_onyx",
+        "weight": 1
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "clusters": [
+      "emendatusenigmatica:small_onyx_bud",
+      "emendatusenigmatica:medium_onyx_bud",
+      "emendatusenigmatica:large_onyx_bud",
+      "emendatusenigmatica:onyx_cluster"
+    ],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": -32,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

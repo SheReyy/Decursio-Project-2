@@ -1,0 +1,67 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "natures_spirit:marigold_meadows",
+    "natures_spirit:golden_wilds",
+    "natures_spirit:maple_woodlands",
+    "natures_spirit:aspen_forest",
+    "natures_spirit:autumnal_river"
+  ],
+  "registryName": "decursio_overworld_garnet_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "emendatusenigmatica:garnet_cluster_shard_block",
+        "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:budding_garnet",
+        "weight": 1
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "clusters": [
+      "emendatusenigmatica:small_garnet_bud",
+      "emendatusenigmatica:medium_garnet_bud",
+      "emendatusenigmatica:large_garnet_bud",
+      "emendatusenigmatica:garnet_cluster"
+    ],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": -32,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

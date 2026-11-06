@@ -1,5 +1,6 @@
 {
   "values": [
-    "emendatusenigmatica:garnet_block"
+    "emendatusenigmatica:garnet_block",
+    "emendatusenigmatica:garnet_cluster_shard_block"
   ]
 }

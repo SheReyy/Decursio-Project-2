@@ -1,0 +1,93 @@
+{
+  "type": "emendatusenigmatica:geode_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:geode_deposit",
+      "biomes": [],
+      "config": {
+        "chance": 100,
+        "clusters": [
+          "emendatusenigmatica:small_onyx_bud",
+          "emendatusenigmatica:medium_onyx_bud",
+          "emendatusenigmatica:large_onyx_bud",
+          "emendatusenigmatica:onyx_cluster"
+        ],
+        "crackChance": 0.1,
+        "fillBlocks": [
+          {
+            "block": "minecraft:air",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "fillerTypes": [
+          "minecraft_stone",
+          "minecraft_andesite",
+          "minecraft_diorite",
+          "minecraft_granite",
+          "minecraft_tuff",
+          "minecraft_deepslate",
+          "natures_spirit_chert",
+          "natures_spirit_kaolin",
+          "natures_spirit_pink_sandstone",
+          "natures_spirit_travertine",
+          "natures_spirit_white_chalk"
+        ],
+        "generateSamples": false,
+        "innerBlocks": [
+          {
+            "block": "emendatusenigmatica:onyx_cluster_shard_block",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          },
+          {
+            "block": "emendatusenigmatica:budding_onyx",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "innerShellBlocks": [
+          {
+            "block": "minecraft:calcite",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "maxYLevel": 64,
+        "minYLevel": -32,
+        "outerShellBlocks": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_onyx_geode"
+    },
+    "target": {
+      "fillerList": [
+        "minecraft_stone",
+        "minecraft_andesite",
+        "minecraft_diorite",
+        "minecraft_granite",
+        "minecraft_tuff",
+        "minecraft_deepslate",
+        "natures_spirit_chert",
+        "natures_spirit_kaolin",
+        "natures_spirit_pink_sandstone",
+        "natures_spirit_travertine",
+        "natures_spirit_white_chalk"
+      ]
+    }
+  }
+}

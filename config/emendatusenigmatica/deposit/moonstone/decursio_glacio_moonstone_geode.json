@@ -1,0 +1,56 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_ice_peaks",
+    "ad_astra:glacio_snowy_barrens"
+  ],
+  "registryName": "decursio_glacio_moonstone_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "emendatusenigmatica:moonstone_cluster_shard_block",
+        "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:budding_moonstone",
+        "weight": 1
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "clusters": [
+      "emendatusenigmatica:small_moonstone_bud",
+      "emendatusenigmatica:medium_moonstone_bud",
+      "emendatusenigmatica:large_moonstone_bud",
+      "emendatusenigmatica:moonstone_cluster"
+    ],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": -32,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

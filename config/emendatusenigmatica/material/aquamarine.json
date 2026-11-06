@@ -1,0 +1,21 @@
+{
+  "id": "aquamarine",
+  "source": "modded",
+  "localizedName": "Aquamarine",
+  "processedTypes": [
+    "ore",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "18DBF2"
+  },
+  "oreDrop": {
+    "drop": "astralsorcery:aquamarine",
+    "min": 1,
+    "max": 1
+  }
+}

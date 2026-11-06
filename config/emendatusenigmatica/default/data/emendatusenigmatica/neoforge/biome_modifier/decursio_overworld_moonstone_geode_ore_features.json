@@ -1,0 +1,26 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes",
+    "minecraft:snowy_taiga",
+    "minecraft:snowy_beach",
+    "minecraft:snowy_slopes",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:grove",
+    "minecraft:frozen_river",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean",
+    "natures_spirit:tundra",
+    "natures_spirit:tundra_river",
+    "natures_spirit:boreal_taiga",
+    "natures_spirit:snowy_fir_forest",
+    "natures_spirit:snowy_redwood_forest",
+    "natures_spirit:sleeted_slopes",
+    "natures_spirit:snowcapped_red_peaks",
+    "yungscavebiomes:frosted_caves"
+  ],
+  "features": "emendatusenigmatica:decursio_overworld_moonstone_geode",
+  "step": "underground_ores"
+}

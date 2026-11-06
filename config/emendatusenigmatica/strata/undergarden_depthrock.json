@@ -4,7 +4,7 @@
   "suffix": "depthrock",
   "fillerType": "undergarden:depthrock",
   "localizedName": "Depthrock",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

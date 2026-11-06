@@ -4,7 +4,7 @@
   "suffix": "grimstone",
   "fillerType": "eternal_starlight:grimstone",
   "localizedName": "Grimstone",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

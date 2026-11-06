@@ -1,0 +1,10 @@
+{
+  "parent": "emendatusenigmatica:item/bud",
+  "textures": {
+    "layer0": "emendatusenigmatica:block/templates/clusters/cluster/00",
+    "layer1": "emendatusenigmatica:block/templates/clusters/cluster/01",
+    "layer2": "emendatusenigmatica:block/templates/clusters/cluster/02",
+    "layer3": "emendatusenigmatica:block/templates/clusters/cluster/03",
+    "layer4": "emendatusenigmatica:block/templates/clusters/cluster/04"
+  }
+}

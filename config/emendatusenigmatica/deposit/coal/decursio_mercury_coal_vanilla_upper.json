@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:mercury",
+  "biomes": [
+    "ad_astra:mercury_deltas"
+  ],
+  "registryName": "decursio_mercury_coal_vanilla_upper",
+  "config": {
+    "material": "coal",
+    "fillerTypes": [
+      "ad_astra_mercury_stone"
+    ],
+    "chance": 30,
+    "size": 16,
+    "minYLevel": 136,
+    "maxYLevel": 319,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

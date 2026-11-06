@@ -1,0 +1,10 @@
+{
+    "id": "astralsorcery_marble_raw",
+    "baseTexture": "astralsorcery:block/marble_raw",
+    "suffix": "marble_raw",
+    "fillerType": "astralsorcery:marble_raw",
+    "localizedName": "Marble",
+    "hardness": 1.5,
+    "resistance": 6.0,
+    "sampleStrata": true
+}

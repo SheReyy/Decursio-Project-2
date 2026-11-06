@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "minecraft:end_barrens",
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:small_end_islands",
+        "minecraft:the_end"
+      ],
+      "config": {
+        "chance": 2,
+        "fillerTypes": [
+          "minecraft_end_stone"
+        ],
+        "material": "draconium",
+        "maxYLevel": 70,
+        "minYLevel": 0,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 3
+      },
+      "dimension": "minecraft:the_end",
+      "registryName": "decursio_end_draconium_vanilla"
+    }
+  }
+}

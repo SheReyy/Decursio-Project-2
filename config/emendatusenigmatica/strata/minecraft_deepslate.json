@@ -4,7 +4,7 @@
   "suffix": "deepslate",
   "fillerType": "minecraft:deepslate",
   "localizedName": "Deepslate",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 3.0,
+  "resistance": 6.0,
   "sampleStrata": true
 }

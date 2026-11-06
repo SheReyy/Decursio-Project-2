@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_ice_peaks",
+    "ad_astra:glacio_snowy_barrens"
+  ],
+  "registryName": "decursio_glacio_osmium_vanilla",
+  "config": {
+    "material": "osmium",
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 6,
+    "size": 9,
+    "minYLevel": -32,
+    "maxYLevel": 56,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

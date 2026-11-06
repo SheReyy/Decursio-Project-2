@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "undergarden:frostfields",
+    "undergarden:frosty_smogstem_forest",
+    "undergarden:icy_sea"
+  ],
+  "features": "emendatusenigmatica:decursio_undergarden_froststeel_vanilla_normal",
+  "step": "underground_ores"
+}

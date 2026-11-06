@@ -1,0 +1,50 @@
+{
+  "type": "emendatusenigmatica:dense_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:dense_deposit",
+      "biomes": [
+        "ad_astra:glacio_snowy_barrens",
+        "ad_astra:glacio_ice_peaks"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "lapis",
+            "max": 500,
+            "min": -500,
+            "weight": 80
+          },
+          {
+            "block": "astralsorcery:marble_raw",
+            "max": 500,
+            "min": -500,
+            "weight": 20
+          }
+        ],
+        "chance": 4,
+        "fillerTypes": [
+          "ad_astra_glacio_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 64,
+        "minYLevel": -64,
+        "placement": "uniform",
+        "rarity": "common",
+        "sampleBlocks": [],
+        "size": 1
+      },
+      "dimension": "ad_astra:glacio",
+      "registryName": "decursio_glacio_lapis_dense_buried"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_glacio_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

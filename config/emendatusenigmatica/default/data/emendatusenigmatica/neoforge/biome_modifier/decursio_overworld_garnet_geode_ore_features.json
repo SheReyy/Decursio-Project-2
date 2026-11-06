@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "natures_spirit:marigold_meadows",
+    "natures_spirit:golden_wilds",
+    "natures_spirit:maple_woodlands",
+    "natures_spirit:aspen_forest",
+    "natures_spirit:autumnal_river"
+  ],
+  "features": "emendatusenigmatica:decursio_overworld_garnet_geode",
+  "step": "underground_ores"
+}

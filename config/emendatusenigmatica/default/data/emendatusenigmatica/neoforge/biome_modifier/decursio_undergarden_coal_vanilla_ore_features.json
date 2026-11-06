@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#undergarden:is_undergarden",
+  "features": "emendatusenigmatica:decursio_undergarden_coal_vanilla",
+  "step": "underground_ores"
+}

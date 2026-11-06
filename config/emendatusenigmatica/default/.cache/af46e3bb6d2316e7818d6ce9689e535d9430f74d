@@ -1,6 +1,6 @@
-// 1.21.1	2026-11-01T06:40:11.0170066	Emendatus Enigmatica: Block Harvest Level Tags
-ac547630dfcd2e0dcb17b1fab24af697d10672a7 data/minecraft/tags/block/needs_diamond_tool.json
-817e94acaa9fee62189557ea72d2c79e96215f36 data/minecraft/tags/block/needs_iron_tool.json
+// 1.21.1	2026-11-07T00:42:36.0285199	Emendatus Enigmatica: Block Harvest Level Tags
+b00e0d6ef184e70780be2b6f90f0aefbe2c01d29 data/minecraft/tags/block/needs_diamond_tool.json
+4fc66178e65eee21658be6725d202ee16382b443 data/minecraft/tags/block/needs_iron_tool.json
 06aba862ee12daa6b3781dfeb3854b952cd15a6e data/minecraft/tags/block/needs_netherite_tool.json
-56b93bc1c9e0c328c0d8b8b2507a6ac598bc6cd7 data/minecraft/tags/block/needs_stone_tool.json
-a8b31fec93f1b44556523143bdf3ba3579e2a439 data/minecraft/tags/block/needs_wood_tool.json
+3389131e219ec26ba5957d7436744872cfd7f3a9 data/minecraft/tags/block/needs_stone_tool.json
+fd847537c0abcfb825c8562b2621b09912ee1adb data/minecraft/tags/block/needs_wood_tool.json

@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [],
+  "registryName": "decursio_undergarden_coal_vanilla",
+  "config": {
+    "material": "coal",
+    "fillerTypes": [
+      "undergarden_depthrock",
+      "undergarden_dreadrock",
+      "undergarden_shiverstone"
+    ],
+    "chance": 20,
+    "size": 16,
+    "minYLevel": 0,
+    "maxYLevel": 192,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

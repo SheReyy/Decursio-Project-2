@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_coal_vanilla_upper",
+  "config": {
+    "material": "coal",
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 30,
+    "size": 16,
+    "minYLevel": 136,
+    "maxYLevel": 319,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

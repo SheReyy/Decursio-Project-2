@@ -1,0 +1,27 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "ad_astra:lunar_wastelands"
+      ],
+      "config": {
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_moon_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "material": "copper",
+        "maxYLevel": 112,
+        "minYLevel": -16,
+        "placement": "triangle",
+        "rarity": "rare",
+        "size": 3
+      },
+      "dimension": "ad_astra:moon",
+      "registryName": "decursio_moon_copper_vanilla"
+    }
+  }
+}

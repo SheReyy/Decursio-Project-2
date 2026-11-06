@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "eternal_starlight:starlight",
+  "biomes": [
+    "eternal_starlight:dark_swamp"
+  ],
+  "registryName": "decursio_eternal_starlight_malarite_vanilla_upper",
+  "config": {
+    "material": "malarite",
+    "fillerTypes": [
+      "eternal_starlight_grimstone",
+      "eternal_starlight_voidstone",
+      "eternal_starlight_nighfall_mud",
+      "eternal_starlight_packed_nightfall_mud"
+    ],
+    "chance": 12,
+    "size": 10,
+    "minYLevel": 0,
+    "maxYLevel": 319,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

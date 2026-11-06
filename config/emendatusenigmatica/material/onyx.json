@@ -3,7 +3,7 @@
   "source": "modded",
   "localizedName": "Onyx",
   "processedTypes": [
-    "ore",
+    "cluster",
     "storage_block"
   ],
   "properties": {
@@ -12,10 +12,5 @@
   },
   "colors": {
     "materialColor": "1A1818"
-  },
-  "oreDrop": {
-    "drop": "irons_jewelry:onyx",
-    "min": 1,
-    "max": 1
   }
 }

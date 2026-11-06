@@ -1,0 +1,39 @@
+{
+  "type": "emendatusenigmatica:sphere_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:sphere_deposit",
+      "biomes": [],
+      "config": {
+        "blocks": [
+          {
+            "material": "lignite_coal",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "undergarden_depthrock",
+          "undergarden_shiverstone"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 80,
+        "minYLevel": -48,
+        "placement": "uniform",
+        "radius": 10,
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "undergarden:undergarden",
+      "registryName": "decursio_undergarden_lignite_coal_sphere"
+    },
+    "target": {
+      "fillerList": [
+        "undergarden_depthrock",
+        "undergarden_shiverstone"
+      ]
+    }
+  }
+}

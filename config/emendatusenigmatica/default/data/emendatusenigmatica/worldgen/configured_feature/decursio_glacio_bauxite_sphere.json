@@ -1,0 +1,62 @@
+{
+  "type": "emendatusenigmatica:sphere_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:sphere_deposit",
+      "biomes": [
+        "ad_astra:glacio_ice_peaks",
+        "ad_astra:glacio_snowy_barrens"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "bauxite",
+            "max": 500,
+            "min": -500,
+            "weight": 85
+          },
+          {
+            "block": "natures_spirit:kaolin",
+            "max": 500,
+            "min": -500,
+            "weight": 8
+          },
+          {
+            "material": "iron",
+            "max": 500,
+            "min": -500,
+            "weight": 5
+          },
+          {
+            "material": "titanium",
+            "max": 500,
+            "min": -500,
+            "weight": 2
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_glacio_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 96,
+        "minYLevel": 0,
+        "placement": "uniform",
+        "radius": 12,
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "ad_astra:glacio",
+      "registryName": "decursio_glacio_bauxite_sphere"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_glacio_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

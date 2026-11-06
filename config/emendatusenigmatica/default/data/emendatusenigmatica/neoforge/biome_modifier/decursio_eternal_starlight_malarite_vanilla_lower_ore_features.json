@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "eternal_starlight:dark_swamp",
+  "features": "emendatusenigmatica:decursio_eternal_starlight_malarite_vanilla_lower",
+  "step": "underground_ores"
+}

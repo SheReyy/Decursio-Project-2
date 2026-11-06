@@ -1,0 +1,33 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [],
+      "config": {
+        "chance": 3,
+        "fillerTypes": [
+          "minecraft_stone",
+          "minecraft_andesite",
+          "minecraft_diorite",
+          "minecraft_granite",
+          "minecraft_tuff",
+          "minecraft_deepslate",
+          "natures_spirit_chert",
+          "natures_spirit_kaolin",
+          "natures_spirit_pink_sandstone",
+          "natures_spirit_travertine",
+          "natures_spirit_white_chalk"
+        ],
+        "material": "peridot",
+        "maxYLevel": 10,
+        "minYLevel": -50,
+        "placement": "triangle",
+        "rarity": "common",
+        "size": 4
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_peridot_vanilla"
+    }
+  }
+}

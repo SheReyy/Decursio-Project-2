@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_emerald_vanilla",
+  "config": {
+    "material": "emerald",
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "size": 3,
+    "minYLevel": -64,
+    "maxYLevel": 320,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

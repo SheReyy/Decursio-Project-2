@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "minecraft:basalt_deltas",
+        "minecraft:crimson_forest",
+        "minecraft:nether_wastes",
+        "minecraft:soul_sand_valley",
+        "minecraft:warped_forest"
+      ],
+      "config": {
+        "chance": 40,
+        "fillerTypes": [
+          "minecraft_netherrack"
+        ],
+        "material": "coal",
+        "maxYLevel": 255,
+        "minYLevel": 0,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 16
+      },
+      "dimension": "minecraft:the_nether",
+      "registryName": "decursio_nether_coal_vanilla"
+    }
+  }
+}

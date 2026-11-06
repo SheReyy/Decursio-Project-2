@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "minecraft:basalt_deltas",
+        "minecraft:crimson_forest",
+        "minecraft:nether_wastes",
+        "minecraft:soul_sand_valley",
+        "minecraft:warped_forest"
+      ],
+      "config": {
+        "chance": 16,
+        "fillerTypes": [
+          "minecraft_netherrack"
+        ],
+        "material": "quartz",
+        "maxYLevel": 117,
+        "minYLevel": 10,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 14
+      },
+      "dimension": "minecraft:the_nether",
+      "registryName": "decursio_nether_quartz_vanilla_normal"
+    }
+  }
+}

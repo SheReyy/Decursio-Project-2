@@ -1,0 +1,41 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:snowy_slopes",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "natures_spirit:alpine_highlands",
+    "natures_spirit:red_peaks",
+    "natures_spirit:snowcapped_red_peaks",
+    "natures_spirit:dusty_slopes",
+    "natures_spirit:sleeted_slopes",
+    "natures_spirit:blooming_highlands"
+  ],
+  "registryName": "decursio_overworld_emerald_vanilla",
+  "config": {
+    "material": "emerald",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 100,
+    "size": 3,
+    "minYLevel": -16,
+    "maxYLevel": 320,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

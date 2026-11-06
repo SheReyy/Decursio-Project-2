@@ -1,0 +1,44 @@
+{
+  "type": "emendatusenigmatica:dense_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:dense_deposit",
+      "biomes": [
+        "ad_astra:venus_wastelands",
+        "ad_astra:infernal_venus_barrens"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "calorite",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_venus_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 80,
+        "minYLevel": -64,
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": [],
+        "size": 48
+      },
+      "dimension": "ad_astra:venus",
+      "registryName": "decursio_venus_calorite_dense"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_venus_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

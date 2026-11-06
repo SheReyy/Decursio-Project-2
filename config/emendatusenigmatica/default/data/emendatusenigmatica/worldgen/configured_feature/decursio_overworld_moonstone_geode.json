@@ -1,0 +1,113 @@
+{
+  "type": "emendatusenigmatica:geode_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:geode_deposit",
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:snowy_beach",
+        "minecraft:snowy_slopes",
+        "minecraft:frozen_peaks",
+        "minecraft:jagged_peaks",
+        "minecraft:grove",
+        "minecraft:frozen_river",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_frozen_ocean",
+        "natures_spirit:tundra",
+        "natures_spirit:tundra_river",
+        "natures_spirit:boreal_taiga",
+        "natures_spirit:snowy_fir_forest",
+        "natures_spirit:snowy_redwood_forest",
+        "natures_spirit:sleeted_slopes",
+        "natures_spirit:snowcapped_red_peaks",
+        "yungscavebiomes:frosted_caves"
+      ],
+      "config": {
+        "chance": 100,
+        "clusters": [
+          "emendatusenigmatica:small_moonstone_bud",
+          "emendatusenigmatica:medium_moonstone_bud",
+          "emendatusenigmatica:large_moonstone_bud",
+          "emendatusenigmatica:moonstone_cluster"
+        ],
+        "crackChance": 0.1,
+        "fillBlocks": [
+          {
+            "block": "minecraft:air",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "fillerTypes": [
+          "minecraft_stone",
+          "minecraft_andesite",
+          "minecraft_diorite",
+          "minecraft_granite",
+          "minecraft_tuff",
+          "minecraft_deepslate",
+          "natures_spirit_chert",
+          "natures_spirit_kaolin",
+          "natures_spirit_pink_sandstone",
+          "natures_spirit_travertine",
+          "natures_spirit_white_chalk"
+        ],
+        "generateSamples": false,
+        "innerBlocks": [
+          {
+            "block": "emendatusenigmatica:moonstone_cluster_shard_block",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          },
+          {
+            "block": "emendatusenigmatica:budding_moonstone",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "innerShellBlocks": [
+          {
+            "block": "minecraft:calcite",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "maxYLevel": 64,
+        "minYLevel": -32,
+        "outerShellBlocks": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_moonstone_geode"
+    },
+    "target": {
+      "fillerList": [
+        "minecraft_stone",
+        "minecraft_andesite",
+        "minecraft_diorite",
+        "minecraft_granite",
+        "minecraft_tuff",
+        "minecraft_deepslate",
+        "natures_spirit_chert",
+        "natures_spirit_kaolin",
+        "natures_spirit_pink_sandstone",
+        "natures_spirit_travertine",
+        "natures_spirit_white_chalk"
+      ]
+    }
+  }
+}

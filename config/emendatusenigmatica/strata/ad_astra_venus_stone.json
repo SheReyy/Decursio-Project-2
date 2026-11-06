@@ -4,7 +4,7 @@
   "suffix": "venus_stone",
   "fillerType": "ad_astra:venus_stone",
   "localizedName": "Venus Stone",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

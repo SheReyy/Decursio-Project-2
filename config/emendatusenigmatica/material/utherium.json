@@ -1,0 +1,20 @@
+{
+  "id": "utherium",
+  "source": "modded",
+  "localizedName": "Utherium",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "992F25"
+  },
+  "oreDrop": {
+    "drop": "undergarden:utheric_shard",
+    "min": 1,
+    "max": 1
+  }
+}

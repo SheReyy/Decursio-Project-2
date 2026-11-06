@@ -1,0 +1,10 @@
+{
+  "id": "ad_astra_mercury_stone",
+  "baseTexture": "ad_astra:block/mercury_stone",
+  "suffix": "mercury_stone",
+  "fillerType": "ad_astra:mercury_stone",
+  "localizedName": "Mercury Stone",
+   "hardness": 1.5,
+  "resistance": 6.0,
+  "sampleStrata": true
+}

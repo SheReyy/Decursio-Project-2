@@ -4,7 +4,8 @@
   "suffix": "nighfall_mud",
   "fillerType": "eternal_starlight:nightfall_mud",
   "localizedName": "Nighfall Mud",
+  "harvestTool": "shovel",
   "hardness": 0.5,
-  "resistance": 0.7,
+  "resistance": 0.5,
   "sampleStrata": true
 }

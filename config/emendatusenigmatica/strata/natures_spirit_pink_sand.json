@@ -1,0 +1,10 @@
+{
+  "id": "natures_spirit_pink_sand",
+  "baseTexture": "natures_spirit:block/pink_sand",
+  "suffix": "pink_sand",
+  "fillerType": "natures_spirit:pink_sand",
+  "localizedName": "Pink Sand",
+  "hardness": 0.5,
+  "resistance": 0.5,
+  "sampleStrata": false
+}

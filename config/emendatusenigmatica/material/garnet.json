@@ -3,7 +3,7 @@
   "source": "modded",
   "localizedName": "Garnet",
   "processedTypes": [
-    "ore",
+    "cluster",
     "storage_block"
   ],
   "properties": {
@@ -12,10 +12,5 @@
   },
   "colors": {
     "materialColor": "7a1f43"
-  },
-  "oreDrop": {
-    "drop": "irons_jewelry:garnet",
-    "min": 1,
-    "max": 1
   }
 }

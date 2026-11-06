@@ -1,0 +1,11 @@
+{
+  "id": "minecraft_red_sand",
+  "baseTexture": "minecraft:block/red_sand",
+  "suffix": "red_sand",
+  "fillerType": "minecraft:red_sand",
+  "localizedName": "Red Sand",
+  "harvestTool": "shovel",
+  "hardness": 0.5,
+  "resistance": 0.5,
+  "sampleStrata": false
+}

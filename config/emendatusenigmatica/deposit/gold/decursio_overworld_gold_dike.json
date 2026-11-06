@@ -1,0 +1,41 @@
+{
+  "type": "emendatusenigmatica:dike_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_gold_dike",
+  "config": {
+    "blocks": [
+      {
+        "material": "gold",
+        "weight": 90
+      },
+      {
+        "material": "quartz",
+        "weight": 7
+      },
+      {
+        "material": "silver",
+        "weight": 3
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 100,
+    "size": 20,
+    "minYLevel": -48,
+    "maxYLevel": 32,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

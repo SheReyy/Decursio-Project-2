@@ -1,0 +1,11 @@
+{
+  "id": "minecraft_gravel",
+  "baseTexture": "minecraft:block/gravel",
+  "suffix": "gravel",
+  "fillerType": "minecraft:gravel",
+  "localizedName": "Gravel",
+  "harvestTool": "shovel",
+  "hardness": 0.6,
+  "resistance": 0.6,
+  "sampleStrata": false
+}

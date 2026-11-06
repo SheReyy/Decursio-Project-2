@@ -1,0 +1,36 @@
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_nickel_sphere_upper",
+  "config": {
+    "blocks": [
+      {
+        "material": "nickel",
+        "weight": 70
+      },
+      {
+        "material": "iron",
+        "weight": 20
+      },
+      {
+        "block": "natures_spirit:chert",
+        "weight": 10
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "radius": 4,
+    "minYLevel": 80,
+    "maxYLevel": 319,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

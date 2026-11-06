@@ -1,0 +1,74 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "natures_spirit:scorched_dunes",
+    "natures_spirit:stratified_desert",
+    "natures_spirit:lively_dunes",
+    "natures_spirit:blooming_dunes",
+    "natures_spirit:drylands",
+    "natures_spirit:red_sandy_river",
+    "natures_spirit:pink_sandy_river",
+    "natures_spirit:sandy_river"
+  ],
+  "registryName": "decursio_overworld_topaz_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "emendatusenigmatica:topaz_cluster_shard_block",
+        "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:budding_topaz",
+        "weight": 1
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "clusters": [
+      "emendatusenigmatica:small_topaz_bud",
+      "emendatusenigmatica:medium_topaz_bud",
+      "emendatusenigmatica:large_topaz_bud",
+      "emendatusenigmatica:topaz_cluster"
+    ],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": -32,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

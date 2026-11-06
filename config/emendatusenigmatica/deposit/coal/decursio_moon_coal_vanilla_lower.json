@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:moon",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "registryName": "decursio_moon_coal_vanilla_lower",
+  "config": {
+    "material": "coal",
+    "fillerTypes": [
+      "ad_astra_moon_stone"
+    ],
+    "chance": 20,
+    "size": 16,
+    "minYLevel": 0,
+    "maxYLevel": 192,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

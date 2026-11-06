@@ -1,0 +1,27 @@
+{
+  "type": "emendatusenigmatica:dense_deposit",
+  "dimension": "ad_astra:moon",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "registryName": "decursio_moon_desh_dense",
+  "config": {
+    "blocks": [
+      {
+        "material": "desh",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_moon_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "size": 48,
+    "minYLevel": -64,
+    "maxYLevel": 80,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

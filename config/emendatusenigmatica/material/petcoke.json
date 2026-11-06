@@ -3,17 +3,14 @@
   "source": "modded",
   "localizedName": "Petcoke",
   "processedTypes": [
-    "gem",
     "storage_block",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
     "harvestLevel": 0,
     "isBurnable": true,
-    "burnTime": 3200,
-    "gemTexture": 9
+    "burnTime": 3200
   },
   "colors": {
     "materialColor": "473E3A"

@@ -1,0 +1,75 @@
+{
+  "type": "emendatusenigmatica:dike_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:dike_deposit",
+      "biomes": [],
+      "config": {
+        "blocks": [
+          {
+            "material": "silver",
+            "max": 500,
+            "min": -500,
+            "weight": 96
+          },
+          {
+            "material": "gold",
+            "max": 500,
+            "min": -500,
+            "weight": 2
+          },
+          {
+            "material": "quartz",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          },
+          {
+            "block": "minecraft:calcite",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "minecraft_stone",
+          "minecraft_andesite",
+          "minecraft_diorite",
+          "minecraft_granite",
+          "minecraft_tuff",
+          "minecraft_deepslate",
+          "natures_spirit_chert",
+          "natures_spirit_kaolin",
+          "natures_spirit_pink_sandstone",
+          "natures_spirit_travertine",
+          "natures_spirit_white_chalk"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 60,
+        "minYLevel": -42,
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": [],
+        "size": 10
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_silver_dike"
+    },
+    "target": {
+      "fillerList": [
+        "minecraft_stone",
+        "minecraft_andesite",
+        "minecraft_diorite",
+        "minecraft_granite",
+        "minecraft_tuff",
+        "minecraft_deepslate",
+        "natures_spirit_chert",
+        "natures_spirit_kaolin",
+        "natures_spirit_pink_sandstone",
+        "natures_spirit_travertine",
+        "natures_spirit_white_chalk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "deepsilver",
+  "source": "modded",
+  "localizedName": "Deepsilver",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "9CB1DB"
+  },
+  "oreDrop": {
+    "drop": "eternal_starlight:raw_deepsilver",
+    "min": 1,
+    "max": 1
+  }
+}

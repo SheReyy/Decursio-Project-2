@@ -1,0 +1,50 @@
+{
+  "type": "emendatusenigmatica:dike_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:dike_deposit",
+      "biomes": [
+        "ad_astra:glacio_snowy_barrens",
+        "ad_astra:glacio_ice_peaks"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "tin",
+            "max": 500,
+            "min": -500,
+            "weight": 96
+          },
+          {
+            "material": "tungsten",
+            "max": 500,
+            "min": -500,
+            "weight": 4
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_glacio_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 80,
+        "minYLevel": -32,
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": [],
+        "size": 40
+      },
+      "dimension": "ad_astra:glacio",
+      "registryName": "decursio_glacio_tin_dike"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_glacio_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:snowy_slopes",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "natures_spirit:alpine_highlands",
+    "natures_spirit:red_peaks",
+    "natures_spirit:snowcapped_red_peaks",
+    "natures_spirit:dusty_slopes",
+    "natures_spirit:sleeted_slopes",
+    "natures_spirit:blooming_highlands"
+  ],
+  "features": "emendatusenigmatica:decursio_overworld_emerald_vanilla",
+  "step": "underground_ores"
+}

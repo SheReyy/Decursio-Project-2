@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "minecraft:deep_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:deep_lukewarm_ocean"
+      ],
+      "config": {
+        "chance": 35,
+        "fillerTypes": [
+          "minecraft_sand",
+          "minecraft_gravel"
+        ],
+        "material": "aquamarine",
+        "maxYLevel": 39,
+        "minYLevel": 29,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 12
+      },
+      "dimension": "minecraft:overworld",
+      "registryName": "decursio_overworld_aquamarine_vanilla"
+    }
+  }
+}

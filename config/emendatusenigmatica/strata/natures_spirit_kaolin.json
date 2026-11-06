@@ -4,7 +4,7 @@
   "suffix": "kaolin",
   "fillerType": "natures_spirit:kaolin",
   "localizedName": "Kaolin",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.25,
+  "resistance": 4.2,
   "sampleStrata": true
 }

@@ -1,0 +1,10 @@
+{
+  "id": "eternal_starlight_packed_nightfall_mud",
+  "baseTexture": "eternal_starlight:block/packed_nightfall_mud",
+  "suffix": "packed_nightfall_mud",
+  "fillerType": "eternal_starlight:packed_nightfall_mud",
+  "localizedName": "Packed Nightfall Mud",
+  "hardness": 1.0,
+  "resistance": 1.0,
+  "sampleStrata": true
+}

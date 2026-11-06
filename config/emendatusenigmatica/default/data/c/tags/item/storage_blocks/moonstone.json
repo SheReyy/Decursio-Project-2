@@ -1,5 +1,6 @@
 {
   "values": [
-    "emendatusenigmatica:moonstone_block"
+    "emendatusenigmatica:moonstone_block",
+    "emendatusenigmatica:moonstone_cluster_shard_block"
   ]
 }

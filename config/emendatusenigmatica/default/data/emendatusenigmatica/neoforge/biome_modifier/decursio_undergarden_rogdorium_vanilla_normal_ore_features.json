@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "undergarden:depths",
+    "undergarden:infected_depths",
+    "undergarden:puff_mushroom_forest"
+  ],
+  "features": "emendatusenigmatica:decursio_undergarden_rogdorium_vanilla_normal",
+  "step": "underground_ores"
+}

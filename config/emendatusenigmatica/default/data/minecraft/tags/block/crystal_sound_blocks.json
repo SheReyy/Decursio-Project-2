@@ -1,0 +1,12 @@
+{
+  "values": [
+    "emendatusenigmatica:budding_onyx",
+    "emendatusenigmatica:onyx_cluster_shard_block",
+    "emendatusenigmatica:budding_garnet",
+    "emendatusenigmatica:garnet_cluster_shard_block",
+    "emendatusenigmatica:budding_topaz",
+    "emendatusenigmatica:topaz_cluster_shard_block",
+    "emendatusenigmatica:budding_moonstone",
+    "emendatusenigmatica:moonstone_cluster_shard_block"
+  ]
+}

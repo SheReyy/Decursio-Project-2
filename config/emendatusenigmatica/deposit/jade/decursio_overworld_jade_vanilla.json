@@ -1,0 +1,36 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:flower_forest",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:dark_forest",
+    "natures_spirit:fir_forest",
+    "natures_spirit:redwood_forest"
+  ],
+  "registryName": "decursio_overworld_jade_vanilla",
+  "config": {
+    "material": "jade",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 4,
+    "size": 6,
+    "minYLevel": -16,
+    "maxYLevel": 48,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

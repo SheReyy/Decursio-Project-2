@@ -1,0 +1,56 @@
+{
+  "type": "emendatusenigmatica:sphere_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:sphere_deposit",
+      "biomes": [
+        "ad_astra:glacio_snowy_barrens",
+        "ad_astra:glacio_ice_peaks"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "lead",
+            "max": 500,
+            "min": -500,
+            "weight": 94
+          },
+          {
+            "material": "silver",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          },
+          {
+            "block": "minecraft:calcite",
+            "max": 500,
+            "min": -500,
+            "weight": 5
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_glacio_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 80,
+        "minYLevel": -32,
+        "placement": "uniform",
+        "radius": 12,
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "ad_astra:glacio",
+      "registryName": "decursio_glacio_lead_sphere"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_glacio_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

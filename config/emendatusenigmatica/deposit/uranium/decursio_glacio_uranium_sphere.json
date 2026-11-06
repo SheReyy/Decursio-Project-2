@@ -1,0 +1,28 @@
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_ice_peaks",
+    "ad_astra:glacio_snowy_barrens"
+  ],
+  "registryName": "decursio_glacio_uranium_sphere",
+  "config": {
+    "blocks": [
+      {
+        "material": "uranium",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "radius": 10,
+    "minYLevel": -48,
+    "maxYLevel": 48,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

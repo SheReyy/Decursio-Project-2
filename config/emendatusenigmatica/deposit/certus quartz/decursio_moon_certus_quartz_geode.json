@@ -1,0 +1,67 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "ad_astra:moon",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "registryName": "decursio_moon_certus_quartz_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "ae2:sky_stone_block",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "ae2:quartz_block",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "block": "ae2:quartz_block",
+        "weight": 50
+      },
+      {
+        "block": "ae2:damaged_budding_quartz",
+        "weight": 25
+      },
+      {
+        "block": "ae2:chipped_budding_quartz",
+        "weight": 15
+      },
+      {
+        "block": "ae2:flawed_budding_quartz",
+        "weight": 8
+      },
+      {
+        "block": "ae2:flawless_budding_quartz",
+        "weight": 2
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_moon_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "clusters": [
+      "ae2:small_quartz_bud",
+      "ae2:medium_quartz_bud",
+      "ae2:large_quartz_bud",
+      "ae2:quartz_cluster"
+    ],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": -42,
+    "maxYLevel": 48,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

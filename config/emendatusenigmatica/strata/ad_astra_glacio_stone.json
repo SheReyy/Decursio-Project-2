@@ -4,7 +4,7 @@
   "suffix": "glacio_stone",
   "fillerType": "ad_astra:glacio_stone",
   "localizedName": "Glacio Stone",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

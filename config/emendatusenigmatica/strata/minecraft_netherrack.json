@@ -4,7 +4,7 @@
   "suffix": "netherrack",
   "fillerType": "minecraft:netherrack",
   "localizedName": "Netherrack",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 0.4,
+  "resistance": 0.4,
   "sampleStrata": true
 }

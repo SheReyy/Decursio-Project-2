@@ -1,0 +1,27 @@
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "ad_astra:moon",
+  "biomes": [
+    "ad_astra:lunar_wastelands"
+  ],
+  "registryName": "decursio_moon_titanium_sphere",
+  "config": {
+    "blocks": [
+      {
+        "material": "titanium",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_moon_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "radius": 10,
+    "minYLevel": -32,
+    "maxYLevel": 48,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

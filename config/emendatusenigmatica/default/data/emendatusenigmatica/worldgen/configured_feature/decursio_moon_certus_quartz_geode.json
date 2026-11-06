@@ -1,0 +1,97 @@
+{
+  "type": "emendatusenigmatica:geode_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:geode_deposit",
+      "biomes": [
+        "ad_astra:lunar_wastelands"
+      ],
+      "config": {
+        "chance": 100,
+        "clusters": [
+          "ae2:small_quartz_bud",
+          "ae2:medium_quartz_bud",
+          "ae2:large_quartz_bud",
+          "ae2:quartz_cluster"
+        ],
+        "crackChance": 0.1,
+        "fillBlocks": [
+          {
+            "block": "minecraft:air",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "fillerTypes": [
+          "ad_astra_moon_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "innerBlocks": [
+          {
+            "block": "ae2:quartz_block",
+            "max": 500,
+            "min": -500,
+            "weight": 50
+          },
+          {
+            "block": "ae2:damaged_budding_quartz",
+            "max": 500,
+            "min": -500,
+            "weight": 25
+          },
+          {
+            "block": "ae2:chipped_budding_quartz",
+            "max": 500,
+            "min": -500,
+            "weight": 15
+          },
+          {
+            "block": "ae2:flawed_budding_quartz",
+            "max": 500,
+            "min": -500,
+            "weight": 8
+          },
+          {
+            "block": "ae2:flawless_budding_quartz",
+            "max": 500,
+            "min": -500,
+            "weight": 2
+          }
+        ],
+        "innerShellBlocks": [
+          {
+            "block": "ae2:quartz_block",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "maxYLevel": 48,
+        "minYLevel": -42,
+        "outerShellBlocks": [
+          {
+            "block": "ae2:sky_stone_block",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "placement": "uniform",
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "ad_astra:moon",
+      "registryName": "decursio_moon_certus_quartz_geode"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_moon_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

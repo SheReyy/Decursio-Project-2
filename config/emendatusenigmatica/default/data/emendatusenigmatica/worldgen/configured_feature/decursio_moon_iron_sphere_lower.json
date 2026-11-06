@@ -1,0 +1,55 @@
+{
+  "type": "emendatusenigmatica:sphere_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:sphere_deposit",
+      "biomes": [
+        "ad_astra:lunar_wastelands"
+      ],
+      "config": {
+        "blocks": [
+          {
+            "material": "iron",
+            "max": 500,
+            "min": -500,
+            "weight": 8
+          },
+          {
+            "material": "titanium",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          },
+          {
+            "block": "natures_spirit:chert",
+            "max": 500,
+            "min": -500,
+            "weight": 1
+          }
+        ],
+        "chance": 100,
+        "fillerTypes": [
+          "ad_astra_moon_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "generateSamples": false,
+        "maxYLevel": 80,
+        "minYLevel": -64,
+        "placement": "uniform",
+        "radius": 4,
+        "rarity": "rare",
+        "sampleBlocks": []
+      },
+      "dimension": "ad_astra:moon",
+      "registryName": "decursio_moon_iron_sphere_lower"
+    },
+    "target": {
+      "fillerList": [
+        "ad_astra_moon_stone",
+        "minecraft_deepslate",
+        "minecraft_tuff"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "type": "emendatusenigmatica:geode_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [],
+  "registryName": "decursio_nether_fluorite_geode",
+  "config": {
+    "outerShellBlocks": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 1
+      }
+    ],
+    "innerShellBlocks": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 1
+      }
+    ],
+    "innerBlocks": [
+      {
+        "material": "fluorite",
+        "weight": 1
+      }
+    ],
+    "fillBlocks": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_netherrack",
+      "minecraft_basalt",
+      "minecraft_blackstone"
+    ],
+    "clusters": [],
+    "chance": 100,
+    "crackChance": 0.1,
+    "minYLevel": 8,
+    "maxYLevel": 120,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

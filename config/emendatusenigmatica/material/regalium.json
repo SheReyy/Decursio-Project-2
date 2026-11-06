@@ -1,0 +1,20 @@
+{
+  "id": "regalium",
+  "source": "modded",
+  "localizedName": "Regalium",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "F2B335"
+  },
+  "oreDrop": {
+    "drop": "undergarden:regalium_crystal",
+    "min": 1,
+    "max": 1
+  }
+}

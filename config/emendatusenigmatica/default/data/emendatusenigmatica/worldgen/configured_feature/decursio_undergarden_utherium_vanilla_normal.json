@@ -1,0 +1,47 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "undergarden:ancient_sea",
+        "undergarden:barren_abyss",
+        "undergarden:blood_mushroom_bog",
+        "undergarden:dead_sea",
+        "undergarden:dense_forest",
+        "undergarden:depths",
+        "undergarden:forgotten_field",
+        "undergarden:frostfields",
+        "undergarden:frosty_smogstem_forest",
+        "undergarden:gronglegrowth",
+        "undergarden:icy_sea",
+        "undergarden:indigo_mushroom_bog",
+        "undergarden:infected_depths",
+        "undergarden:ink_mushroom_bog",
+        "undergarden:puff_mushroom_forest",
+        "undergarden:smog_spires",
+        "undergarden:smogstem_forest",
+        "undergarden:veil_mushroom_bog",
+        "undergarden:wigglewood_forest"
+      ],
+      "config": {
+        "chance": 3,
+        "fillerTypes": [
+          "undergarden_depthrock",
+          "undergarden_shiverstone",
+          "undergarden_dreadrock",
+          "undergarden_tremblecrust",
+          "undergarden_loose_tremblecrust"
+        ],
+        "material": "utherium",
+        "maxYLevel": 32,
+        "minYLevel": -64,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 8
+      },
+      "dimension": "undergarden:undergarden",
+      "registryName": "decursio_undergarden_utherium_vanilla_normal"
+    }
+  }
+}

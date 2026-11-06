@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "ad_astra:mars",
+  "biomes": [
+    "ad_astra:martian_wastelands",
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps"
+  ],
+  "registryName": "decursio_mars_silver_sphere",
+  "config": {
+    "blocks": [
+      {
+        "material": "silver",
+        "weight": 1
+      }
+    ],
+    "fillerTypes": [
+      "ad_astra_mars_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 100,
+    "radius": 3,
+    "minYLevel": -32,
+    "maxYLevel": 80,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

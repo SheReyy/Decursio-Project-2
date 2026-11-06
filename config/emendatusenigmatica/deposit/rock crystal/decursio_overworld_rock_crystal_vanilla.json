@@ -1,0 +1,22 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_rock_crystal_vanilla",
+  "config": {
+    "material": "rock_crystal",
+    "fillerTypes": [
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate"
+    ],
+    "chance": 1,
+    "size": 2,
+    "minYLevel": -60,
+    "maxYLevel": -57,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

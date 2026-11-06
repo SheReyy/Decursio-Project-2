@@ -1,0 +1,19 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "natures_spirit:scorched_dunes",
+    "natures_spirit:stratified_desert",
+    "natures_spirit:lively_dunes",
+    "natures_spirit:blooming_dunes",
+    "natures_spirit:drylands",
+    "natures_spirit:red_sandy_river",
+    "natures_spirit:pink_sandy_river",
+    "natures_spirit:sandy_river"
+  ],
+  "features": "emendatusenigmatica:decursio_overworld_topaz_geode",
+  "step": "underground_ores"
+}

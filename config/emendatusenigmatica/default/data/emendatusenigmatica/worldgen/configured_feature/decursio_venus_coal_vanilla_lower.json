@@ -1,0 +1,26 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "ad_astra:venus_wastelands",
+        "ad_astra:infernal_venus_barrens"
+      ],
+      "config": {
+        "chance": 20,
+        "fillerTypes": [
+          "ad_astra_venus_stone"
+        ],
+        "material": "coal",
+        "maxYLevel": 192,
+        "minYLevel": 0,
+        "placement": "triangle",
+        "rarity": "common",
+        "size": 16
+      },
+      "dimension": "ad_astra:venus",
+      "registryName": "decursio_venus_coal_vanilla_lower"
+    }
+  }
+}

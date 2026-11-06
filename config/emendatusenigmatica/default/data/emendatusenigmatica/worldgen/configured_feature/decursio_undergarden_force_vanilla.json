@@ -1,0 +1,25 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [],
+      "config": {
+        "chance": 2,
+        "fillerTypes": [
+          "undergarden_depthrock",
+          "undergarden_dreadrock",
+          "undergarden_shiverstone"
+        ],
+        "material": "force",
+        "maxYLevel": 127,
+        "minYLevel": -58,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 4
+      },
+      "dimension": "undergarden:undergarden",
+      "registryName": "decursio_undergarden_force_vanilla"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "emendatusenigmatica:sphere_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_nickel_sphere_upper",
+  "config": {
+    "blocks": [
+      {
+        "material": "nickel",
+        "weight": 70
+      },
+            {
+        "material": "iron",
+        "weight": 20
+      },
+      {
+        "block": "natures_spirit:chert",
+        "weight": 10
+      }
+    ],
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 100,
+    "radius": 4,
+    "minYLevel": 100,
+    "maxYLevel": 319,
+    "placement": "uniform",
+    "rarity": "rare"
+  }
+}

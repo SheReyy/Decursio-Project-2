@@ -3,7 +3,7 @@
   "source": "modded",
   "localizedName": "Topaz",
   "processedTypes": [
-    "ore",
+    "cluster",
     "storage_block"
   ],
   "properties": {
@@ -12,10 +12,5 @@
   },
   "colors": {
     "materialColor": "e2a340"
-  },
-  "oreDrop": {
-    "drop": "irons_jewelry:topaz",
-    "min": 1,
-    "max": 1
   }
 }

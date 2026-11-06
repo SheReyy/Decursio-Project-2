@@ -1,0 +1,22 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [
+    "undergarden:depths",
+    "undergarden:infected_depths",
+    "undergarden:puff_mushroom_forest"
+  ],
+  "registryName": "decursio_undergarden_rogdorium_vanilla_normal",
+  "config": {
+    "material": "rogdorium",
+    "fillerTypes": [
+      "undergarden_dreadrock"
+    ],
+    "chance": 1,
+    "size": 9,
+    "minYLevel": -64,
+    "maxYLevel": 0,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

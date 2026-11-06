@@ -1,0 +1,20 @@
+{
+  "id": "starcore",
+  "source": "modded",
+  "localizedName": "Starcore",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "4F2F07"
+  },
+  "oreDrop": {
+    "drop": "eternal_starlight:starcore",
+    "min": 1,
+    "max": 2
+  }
+}

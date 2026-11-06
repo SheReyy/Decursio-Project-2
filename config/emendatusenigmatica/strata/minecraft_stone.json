@@ -5,7 +5,7 @@
   "fillerType": "minecraft:stone",
   "localizedName": "Stone",
   "harvestTool": "pickaxe",
-  "hardness": 0.5,
-  "resistance": 0.7,
+  "hardness": 1.5,
+  "resistance": 6.0,
   "sampleStrata": true
 }

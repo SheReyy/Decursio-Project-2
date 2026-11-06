@@ -6,7 +6,7 @@
         "dust"
     ],
     "properties": {
-        "materialType": "metal",
+        "materialType": "gem",
         "harvestLevel": 0
     },
     "colors": {

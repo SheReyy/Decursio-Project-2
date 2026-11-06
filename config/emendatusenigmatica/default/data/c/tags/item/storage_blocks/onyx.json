@@ -1,5 +1,6 @@
 {
   "values": [
-    "emendatusenigmatica:onyx_block"
+    "emendatusenigmatica:onyx_block",
+    "emendatusenigmatica:onyx_cluster_shard_block"
   ]
 }

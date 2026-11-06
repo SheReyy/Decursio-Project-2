@@ -1,0 +1,12 @@
+{
+  "parent": "emendatusenigmatica:block/bud",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "base": "emendatusenigmatica:block/templates/clusters/small_bud/02",
+    "highlight1": "emendatusenigmatica:block/templates/clusters/small_bud/01",
+    "highlight2": "emendatusenigmatica:block/templates/clusters/small_bud/00",
+    "particle": "emendatusenigmatica:block/templates/clusters/small_bud/02",
+    "shadow1": "emendatusenigmatica:block/templates/clusters/small_bud/03",
+    "shadow2": "emendatusenigmatica:block/templates/clusters/small_bud/04"
+  }
+}

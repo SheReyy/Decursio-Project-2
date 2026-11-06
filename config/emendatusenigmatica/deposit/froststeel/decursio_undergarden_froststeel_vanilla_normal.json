@@ -1,0 +1,22 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [
+    "undergarden:frostfields",
+    "undergarden:frosty_smogstem_forest",
+    "undergarden:icy_sea"
+  ],
+  "registryName": "decursio_undergarden_froststeel_vanilla_normal",
+  "config": {
+    "material": "froststeel",
+    "fillerTypes": [
+      "undergarden_shiverstone"
+    ],
+    "chance": 8,
+    "size": 9,
+    "minYLevel": -64,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

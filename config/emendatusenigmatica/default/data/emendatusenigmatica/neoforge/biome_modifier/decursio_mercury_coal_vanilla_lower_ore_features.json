@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "ad_astra:mercury_deltas",
+  "features": "emendatusenigmatica:decursio_mercury_coal_vanilla_lower",
+  "step": "underground_ores"
+}

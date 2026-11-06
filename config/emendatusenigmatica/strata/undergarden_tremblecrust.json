@@ -1,0 +1,10 @@
+{
+  "id": "undergarden_tremblecrust",
+  "baseTexture": "undergarden:block/tremblecrust",
+  "suffix": "tremblecrust",
+  "fillerType": "undergarden:tremblecrust",
+  "localizedName": "Tremblecrust",
+  "hardness": 6.0,
+  "resistance": 24.0,
+  "sampleStrata": true
+}

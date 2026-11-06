@@ -4,17 +4,19 @@
   "localizedName": "Salt",
   "processedTypes": [
     "ore",
-    "gem",
     "storage_block",
     "dust"
   ],
   "properties": {
     "materialType": "gem",
-    "blockRecipeType": 9,
-    "harvestLevel": 0,
-    "gemTexture": 0
+    "harvestLevel": 0
   },
   "colors": {
     "materialColor": "FFFFFF"
+  },
+  "oreDrop": {
+    "drop": "emendatusenigmatica:salt_dust",
+    "min": 1,
+    "max": 1
   }
 }

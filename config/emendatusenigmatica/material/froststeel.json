@@ -1,0 +1,20 @@
+{
+  "id": "froststeel",
+  "source": "modded",
+  "localizedName": "Froststeel",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "91B3CC"
+  },
+  "oreDrop": {
+    "drop": "undergarden:raw_froststeel",
+    "min": 1,
+    "max": 1
+  }
+}
