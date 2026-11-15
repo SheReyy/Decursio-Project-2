@@ -1,0 +1,10 @@
+{
+  "solar_power": 16,
+  "dimension": "eternal_starlight:starlight",
+  "temperature": 15,
+  "gravity": 9.807,
+  "orbit": "decursio:eternal_starlight_orbit",
+  "solar_system": "ad_astra:solar_system",
+  "oxygen": true,
+  "tier": 3
+}

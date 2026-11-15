@@ -1,0 +1,15 @@
+{
+  "states": {
+    "hovered": {
+      "frame_rate_target": -1,
+      "show_toasts": false,
+      "run_garbage_collector": true
+    },
+    "unplugged": {
+      "enable_vsync": false
+    },
+    "abandoned": {
+      "run_garbage_collector": true
+    }
+  }
+}

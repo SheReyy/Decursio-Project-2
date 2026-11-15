@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "ad_astra:block/aeronos_stem",
+    "particle": "ad_astra:block/aeronos_stem",
+    "top": "ad_astra:block/aeronos_stem",
+    "wood": "ad_astra:block/aeronos_stem"
+  }
+}

@@ -786,28 +786,6 @@
 			# Range: 0.0 ~ 1.7976931348623157E308
 			signalerServantFollowRange = 32.0
 
-		[Attributes."Summoned Mobs"."Imperial Guard Servant"]
-			#How much Max Health Imperial Guard Servants have, Default: 40.0
-			# Default: 40.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			imperialGuardServantHealth = 40.0
-			#How much natural Armor Imperial Guard Servants have, Default: 8.0
-			# Default: 8.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			imperialGuardServantArmor = 8.0
-			#How much natural armor toughness points Imperial Guard Servants have, Default: 2.0
-			# Default: 2.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			imperialGuardServantToughness = 2.0
-			#How much damage Imperial Guard Servants range attack deals, Default: 8.0
-			# Default: 8.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			imperialGuardServantRangeDamage = 8.0
-			#Initially, how many hits until Shield is broken, Default: 1
-			# Default: 1
-			# Range: > 1
-			imperialGuardServantShield = 1
-
 		[Attributes."Summoned Mobs"."Vindicator Servant"]
 			#How much Max Health Vindicator Servants have, Default: 24.0
 			# Default: 24.0
@@ -849,28 +827,6 @@
 			# Default: 12.0
 			# Range: 0.0 ~ 1.7976931348623157E308
 			evokerServantFollowRange = 12.0
-
-		[Attributes."Summoned Mobs"."Enchanter Servant"]
-			#How much Max Health Enchanter Servants have, Default: 20.0
-			# Default: 20.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			enchanterServantHealth = 20.0
-			#How much natural Armor Enchanter Servants have, Default: 0.0
-			# Default: 0.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			enchanterServantArmor = 0.0
-			#How much following/detection range Enchanter Servants have, Default: 12.0
-			# Default: 12.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			enchanterServantFollowRange = 12.0
-			#How much damage Enchanter Servants deals, Default: 5.0
-			# Default: 5.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			enchanterServantDamage = 5.0
-			#How long the Enchanter can maintain enchantment in seconds, set to -1 to make it last forever, Default: 300
-			# Default: 300
-			# Range: > -1
-			enchanterServantEnchantTime = 300
 
 		[Attributes."Summoned Mobs"."Geomancer Servant"]
 			#How much Max Health Geomancer Servants have, Default: 18.0
@@ -1127,42 +1083,6 @@
 			# Default: 8.0
 			# Range: 1.0 ~ 1.7976931348623157E308
 			cerberusDamage = 8.0
-
-		[Attributes."Summoned Mobs"."Breeze Servant"]
-			#How much Max Health Breeze Servants have, Default: 30.0
-			# Default: 30.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			breezeServantHealth = 30.0
-			#How much natural Armor Breeze Servants have, Default: 0.0
-			# Default: 0.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			breezeServantArmor = 0.0
-			#How much damage a direct hit from a Breeze Servant's wind charge deals, Default: 3.0
-			# Default: 3.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			breezeServantRangeDamage = 3.0
-
-		[Attributes."Summoned Mobs".Hurricane]
-			#How much Max Health Hurricanes have, Default: 110.0
-			# Default: 110.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			hurricaneHealth = 110.0
-			#How much natural Armor Hurricanes have, Default: 0.0
-			# Default: 0.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			hurricaneArmor = 0.0
-			#How much damage the Hurricane's Zoom-Punch deals, Default: 15.0
-			# Default: 15.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			hurricanePunchDamage = 15.0
-			#How much damage the Hurricane's landing smash deals, Default: 8.0
-			# Default: 8.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			hurricaneSmashDamage = 8.0
-			#How much damage the Hurricane's cyclone deals each time it strikes, Default: 2.0
-			# Default: 2.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			hurricaneCycloneDamage = 2.0
 
 		[Attributes."Summoned Mobs"."Skeleton Wolf"]
 			#How much Max Health Skeleton Wolves have, Default: 10.0
@@ -1462,24 +1382,6 @@
 			# Range: 1.0 ~ 2048.0
 			redstoneMinistrosityFollowRange = 16.0
 
-		[Attributes."Summoned Mobs"."Flame Construct"]
-			#How much Max Health Flame Constructs have, Default: 35.0
-			# Default: 35.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			flameConstructHealth = 35.0
-			#How much natural armor points Flame Constructs have, Default: 0.0
-			# Default: 0.0
-			# Range: 0.0 ~ 1.7976931348623157E308
-			flameConstructArmor = 0.0
-			#How much damage Flame Constructs deals, Default: 5.0
-			# Default: 5.0
-			# Range: 1.0 ~ 1.7976931348623157E308
-			flameConstructDamage = 5.0
-			#How much following/detection range Flame Constructs have, Default: 10.0
-			# Default: 10.0
-			# Range: 1.0 ~ 2048.0
-			flameConstructFollowRange = 10.0
-
 		[Attributes."Summoned Mobs"."Ice Golem"]
 			#How much Max Health Ice Golems have, Default: 60.0
 			# Default: 60.0
@@ -1613,6 +1515,104 @@
 			# Default: 16.0
 			# Range: 1.0 ~ 2048.0
 			redstoneCubeFollowRange = 16.0
+
+		[Attributes."Summoned Mobs"."Imperial Guard Servant"]
+			#How much Max Health Imperial Guard Servants have, Default: 40.0
+			# Default: 40.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			imperialGuardServantHealth = 40.0
+			#How much natural Armor Imperial Guard Servants have, Default: 8.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantArmor = 8.0
+			#How much natural armor toughness points Imperial Guard Servants have, Default: 2.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantToughness = 2.0
+			#How much damage Imperial Guard Servants range attack deals, Default: 8.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantRangeDamage = 8.0
+			#Initially, how many hits until Shield is broken, Default: 1
+			# Default: 1
+			# Range: > 1
+			imperialGuardServantShield = 1
+
+		[Attributes."Summoned Mobs"."Enchanter Servant"]
+			#How much Max Health Enchanter Servants have, Default: 20.0
+			# Default: 20.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantHealth = 20.0
+			#How much natural Armor Enchanter Servants have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantArmor = 0.0
+			#How much following/detection range Enchanter Servants have, Default: 12.0
+			# Default: 12.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantFollowRange = 12.0
+			#How much damage Enchanter Servants deals, Default: 5.0
+			# Default: 5.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantDamage = 5.0
+			#How long the Enchanter can maintain enchantment in seconds, set to -1 to make it last forever, Default: 300
+			# Default: 300
+			# Range: > -1
+			enchanterServantEnchantTime = 300
+
+		[Attributes."Summoned Mobs"."Breeze Servant"]
+			#How much Max Health Breeze Servants have, Default: 30.0
+			# Default: 30.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			breezeServantHealth = 30.0
+			#How much natural Armor Breeze Servants have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			breezeServantArmor = 0.0
+			#How much damage a direct hit from a Breeze Servant's wind charge deals, Default: 3.0
+			# Default: 3.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			breezeServantRangeDamage = 3.0
+
+		[Attributes."Summoned Mobs".Hurricane]
+			#How much Max Health Hurricanes have, Default: 110.0
+			# Default: 110.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricaneHealth = 110.0
+			#How much natural Armor Hurricanes have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			hurricaneArmor = 0.0
+			#How much damage the Hurricane's Zoom-Punch deals, Default: 15.0
+			# Default: 15.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricanePunchDamage = 15.0
+			#How much damage the Hurricane's landing smash deals, Default: 8.0
+			# Default: 8.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricaneSmashDamage = 8.0
+			#How much damage the Hurricane's cyclone deals each time it strikes, Default: 2.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			hurricaneCycloneDamage = 2.0
+
+		[Attributes."Summoned Mobs"."Flame Construct"]
+			#How much Max Health Flame Constructs have, Default: 35.0
+			# Default: 35.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructHealth = 35.0
+			#How much natural armor points Flame Constructs have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			flameConstructArmor = 0.0
+			#How much damage Flame Constructs deals, Default: 5.0
+			# Default: 5.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructDamage = 5.0
+			#How much following/detection range Flame Constructs have, Default: 10.0
+			# Default: 10.0
+			# Range: 1.0 ~ 2048.0
+			flameConstructFollowRange = 10.0
 
 		[Attributes.Mini-Bosses.Crone]
 			#How much Max Health Crones have, Default: 130.0

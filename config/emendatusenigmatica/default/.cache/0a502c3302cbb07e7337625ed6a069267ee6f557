@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-06T20:54:21.2888758	Emendatus Enigmatica: Recipes
+// 1.21.1	2026-11-15T22:15:40.7121377	Emendatus Enigmatica: Recipes
 67ad3d3d022498688fc54c224a9777fbe658182a data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/amber.json
 1a95e18e2fc19cb7b3e614d46002518f408347c2 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/coke.json
 b5025f467f4d0101b0800451e5ef7460d4c22e82 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/fluorite.json
@@ -235,6 +235,7 @@ b8280739f7dc4e686d3bccde5f3aff1a4f3fb14d data/emendatusenigmatica/advancement/re
 5e25a734095f9423742deac960c9f6021fa32893 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/duratium.json
 d4a5ebc9fd8b3e2f813310a753980252b1391430 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/electrum.json
 7a3226294db23febe2027eade7ec010453006ddc data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/energite.json
+e2d634a60ca08d0d93c050af147517d8651e1943 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/force.json
 5da20727f138888e808515101980c91910648cbf data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/invar.json
 7764b29f4a0a23a5cc867f5e1254a34bf84e2352 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/iridium.json
 6904a6499f0655d2c6f5a83b7e04828425074769 data/emendatusenigmatica/advancement/recipes/misc/ingot/from_nugget/kanthal.json
@@ -337,6 +338,7 @@ c73357f2bdc7bb6dab281a2af114b644a34708ec data/emendatusenigmatica/advancement/re
 0493324973dfc4983eaea3aec08e16575031bb19 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/duratium.json
 cf22e410441c674df17d41f82c724827c7ee29ef data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/electrum.json
 4f0ee7cdb0bcb6f0f40db9c50a42879b009b2a20 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/energite.json
+43e0c9c5af1e46b02e3628acc34c1bcbedc126dc data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/force.json
 59747742c59782c8450e00ec9743c20caf0c125e data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/invar.json
 f67c1b69c99e758a3e688bf9795a893f81f34452 data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/iridium.json
 af4f8e71840d4f0db4046a690134d10e71dde4af data/emendatusenigmatica/advancement/recipes/misc/nugget/from_ingot/kanthal.json
@@ -655,6 +657,7 @@ ec995bb08b751fb0c4bd0d8cd650775f90f3e1a5 data/emendatusenigmatica/recipe/ingot/f
 3d247b36be4982474dcf5c02793b5e3f2e167b57 data/emendatusenigmatica/recipe/ingot/from_nugget/duratium.json
 ad740c1dcf018076d4877796b8d8bc8022769581 data/emendatusenigmatica/recipe/ingot/from_nugget/electrum.json
 e04983f6838229dc377023aa7cb8eab999c63c77 data/emendatusenigmatica/recipe/ingot/from_nugget/energite.json
+e29a92ae500425ca57e120ce1329b6ff6b2ebc33 data/emendatusenigmatica/recipe/ingot/from_nugget/force.json
 bd18422c473ea7e12d9079eb2fcbc04b75d4dd3f data/emendatusenigmatica/recipe/ingot/from_nugget/invar.json
 e1e144749502ec2261aa63a1ef2a87dfd3c08f19 data/emendatusenigmatica/recipe/ingot/from_nugget/iridium.json
 d34008a4aa3c9506a1a2e64c03eb8a0df7c61a69 data/emendatusenigmatica/recipe/ingot/from_nugget/kanthal.json
@@ -757,6 +760,7 @@ c98af6457fac6311576224803bc6233e45161e08 data/emendatusenigmatica/recipe/nugget/
 812da56e58f480e2d0c50736d4f8b64917cd695a data/emendatusenigmatica/recipe/nugget/from_ingot/duratium.json
 fad64cee06df87421aed3554a32aedd29b80f2c7 data/emendatusenigmatica/recipe/nugget/from_ingot/electrum.json
 0ecefb2d754572a895b7ed1216e2714403965cb9 data/emendatusenigmatica/recipe/nugget/from_ingot/energite.json
+16c73b6090797f54b90f7b5fae45922f2940e5a8 data/emendatusenigmatica/recipe/nugget/from_ingot/force.json
 6a2da2ce16b837fbd2d140b23023d3c48255d51d data/emendatusenigmatica/recipe/nugget/from_ingot/invar.json
 2637e38614a2a667506e00db08b666e312996137 data/emendatusenigmatica/recipe/nugget/from_ingot/iridium.json
 34e89a03cb13e8a8e56161dc904a9005d1be6ba1 data/emendatusenigmatica/recipe/nugget/from_ingot/kanthal.json

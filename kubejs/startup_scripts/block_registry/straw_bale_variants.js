@@ -1,0 +1,15 @@
+StartupEvents.registry('block', e => {
+    e.create('farmersdelight:straw_bale_slab', 'slab')
+        .displayName('Straw Bale Slab')
+        .hardness(0.5)
+        .resistance(0.5)
+        .grassSoundType()
+        .texture('farmersdelight:block/straw_bale_side')
+
+    e.create('farmersdelight:straw_bale_stairs', 'stairs')
+        .displayName('Straw Bale Stairs')
+        .hardness(0.5)
+        .resistance(0.5)
+        .grassSoundType()
+        .texture('farmersdelight:block/straw_bale_side')
+})

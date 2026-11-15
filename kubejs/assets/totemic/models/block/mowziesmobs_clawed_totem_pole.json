@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "mowziesmobs:block/clawed_log_1",
+    "particle": "mowziesmobs:block/clawed_log_1",
+    "top": "minecraft:block/stripped_jungle_log",
+    "wood": "mowziesmobs:block/clawed_log_1"
+  }
+}

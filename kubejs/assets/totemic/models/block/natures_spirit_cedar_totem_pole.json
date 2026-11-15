@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "natures_spirit:block/cedar_log",
+    "particle": "natures_spirit:block/stripped_cedar_log",
+    "top": "natures_spirit:block/stripped_cedar_log_top",
+    "wood": "natures_spirit:block/stripped_cedar_log"
+  }
+}

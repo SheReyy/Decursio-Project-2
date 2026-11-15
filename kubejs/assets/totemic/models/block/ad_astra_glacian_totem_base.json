@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "ad_astra:block/glacian_log",
+    "particle": "ad_astra:block/stripped_glacian_log",
+    "top": "ad_astra:block/stripped_glacian_log_top",
+    "wood": "ad_astra:block/stripped_glacian_log"
+  }
+}

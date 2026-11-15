@@ -1,0 +1,6 @@
+#Enable richer hazards in newly written ages. Legacy ages retain their old rules.
+richerInstability = true
+#Allow terrain decay in new ages with instability of 85 or higher.
+terrainDecay = true
+#Newly bound and recorded books stay behind when used from the hand, unless bound with Following ink. Older books are never affected.
+booksStayBehind = true

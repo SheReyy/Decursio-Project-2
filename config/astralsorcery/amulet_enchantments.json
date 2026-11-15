@@ -1,0 +1,402 @@
+[
+  {
+    "enchantment": "goety:absorb",
+    "weight": 3
+  },
+  {
+    "enchantment": "eternal_starlight:abyssal_touch",
+    "weight": 6
+  },
+  {
+    "enchantment": "toxony:acidshot",
+    "weight": 2
+  },
+  {
+    "enchantment": "yo_hooks:agility",
+    "weight": 1
+  },
+  {
+    "enchantment": "biomancy:anesthetic",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:aqua_affinity",
+    "weight": 2
+  },
+  {
+    "enchantment": "farmersdelight:backstabbing",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:bane_of_arthropods",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:blast_protection",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:boss_behaviour",
+    "weight": 200
+  },
+  {
+    "enchantment": "minecraft:breach",
+    "weight": 2
+  },
+  {
+    "enchantment": "goety:burning",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:channeling",
+    "weight": 1
+  },
+  {
+    "enchantment": "twilightforest:chill_aura",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:density",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:depth_strider",
+    "weight": 2
+  },
+  {
+    "enchantment": "biomancy:despoil",
+    "weight": 2
+  },
+  {
+    "enchantment": "twilightforest:destruction",
+    "weight": 1
+  },
+  {
+    "enchantment": "goety:duration",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:efficiency",
+    "weight": 10
+  },
+  {
+    "enchantment": "betterend:end_veil",
+    "weight": 8
+  },
+  {
+    "enchantment": "goety:fealty",
+    "weight": 1
+  },
+  {
+    "enchantment": "eternal_starlight:fearless",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:feather_falling",
+    "weight": 5
+  },
+  {
+    "enchantment": "eternal_starlight:fertile",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fire_aspect",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fire_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "twilightforest:fire_react",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:flame",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fortune",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:frost_walker",
+    "weight": 2
+  },
+  {
+    "enchantment": "eternal_starlight:gathering",
+    "weight": 3
+  },
+  {
+    "enchantment": "yo_hooks:gentle_touch",
+    "weight": 1
+  },
+  {
+    "enchantment": "nova_structures:ghasted",
+    "weight": 5
+  },
+  {
+    "enchantment": "eternal_starlight:glacial_sowing",
+    "weight": 5
+  },
+  {
+    "enchantment": "goety:hardy",
+    "weight": 1
+  },
+  {
+    "enchantment": "eternal_starlight:homing",
+    "weight": 4
+  },
+  {
+    "enchantment": "goety:homing",
+    "weight": 5
+  },
+  {
+    "enchantment": "nova_structures:illagers_bane",
+    "weight": 1
+  },
+  {
+    "enchantment": "toxony:impact",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:impaling",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:infinity",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:knockback",
+    "weight": 5
+  },
+  {
+    "enchantment": "yo_hooks:long_reach",
+    "weight": 3
+  },
+  {
+    "enchantment": "undergarden:longevity",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:looting",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:loyalty",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:luck_of_the_sea",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:lure",
+    "weight": 2
+  },
+  {
+    "enchantment": "goety:magnet",
+    "weight": 3
+  },
+  {
+    "enchantment": "minecraft:mending",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:multishot",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:outreach",
+    "weight": 10
+  },
+  {
+    "enchantment": "eternal_starlight:overheat",
+    "weight": 5
+  },
+  {
+    "enchantment": "biomancy:parasitic_metabolism",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:photosynthesis",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:piercing",
+    "weight": 10
+  },
+  {
+    "enchantment": "eternal_starlight:poisoning",
+    "weight": 10
+  },
+  {
+    "enchantment": "goety:potency",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:power",
+    "weight": 10
+  },
+  {
+    "enchantment": "eternal_starlight:precision",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:projectile_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:protection",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:punch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:quick_charge",
+    "weight": 5
+  },
+  {
+    "enchantment": "kaleidoscope_cookery:quick_knife",
+    "weight": 10
+  },
+  {
+    "enchantment": "goety:radius",
+    "weight": 5
+  },
+  {
+    "enchantment": "goety:range",
+    "weight": 5
+  },
+  {
+    "enchantment": "draconicevolution:reaper",
+    "weight": 10
+  },
+  {
+    "enchantment": "toxony:refill",
+    "weight": 2
+  },
+  {
+    "enchantment": "twilightforest:renewal",
+    "weight": 1
+  },
+  {
+    "enchantment": "betterend:resonance",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:respiration",
+    "weight": 2
+  },
+  {
+    "enchantment": "undergarden:ricochet",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:riptide",
+    "weight": 2
+  },
+  {
+    "enchantment": "goety:royalty",
+    "weight": 1
+  },
+  {
+    "enchantment": "astralsorcery:scorching_heat",
+    "weight": 1
+  },
+  {
+    "enchantment": "biomancy:self_feeding",
+    "weight": 2
+  },
+  {
+    "enchantment": "undergarden:self_sling",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:sharpness",
+    "weight": 10
+  },
+  {
+    "enchantment": "nova_structures:shulker_boss",
+    "weight": 100
+  },
+  {
+    "enchantment": "nova_structures:shulker_miniboss",
+    "weight": 100
+  },
+  {
+    "enchantment": "minecraft:silk_touch",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:smite",
+    "weight": 5
+  },
+  {
+    "enchantment": "goety:soul_eater",
+    "weight": 5
+  },
+  {
+    "enchantment": "eternal_starlight:soul_snatcher",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:soul_speed",
+    "weight": 1
+  },
+  {
+    "enchantment": "biomancy:surgical_precision",
+    "weight": 2
+  },
+  {
+    "enchantment": "kaleidoscope_cookery:sweep",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:sweeping_edge",
+    "weight": 2
+  },
+  {
+    "enchantment": "eternal_starlight:swift_lash",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:swift_sneak",
+    "weight": 1
+  },
+  {
+    "enchantment": "eternal_starlight:tearing",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:thorns",
+    "weight": 1
+  },
+  {
+    "enchantment": "eternal_starlight:tracing",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:unbreaking",
+    "weight": 5
+  },
+  {
+    "enchantment": "goety:velocity",
+    "weight": 5
+  },
+  {
+    "enchantment": "goety:wanting",
+    "weight": 3
+  },
+  {
+    "enchantment": "minecraft:wind_burst",
+    "weight": 2
+  },
+  {
+    "enchantment": "nova_structures:wither_coated",
+    "weight": 2
+  }
+]

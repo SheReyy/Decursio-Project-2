@@ -1,0 +1,283 @@
+#This config option allows you to add custom wood types for Totem Bases and Totem Poles.
+#Must be a list of tables with the following keys:
+#  id: Required: The wood type's ID. Must be a valid resource location (Example: "my_mod:my_wood_type").
+#  logs: Required: Specifies which log blocks are recognized as belonging to this wood type by the Totem Whittling Knife.
+#        Currently, only block tags are supported. Must be a string starting with '#' specifying a valid block tag
+#        (Example: "#minecraft:crimson_stems").
+#  woodColor: Optional: An integer between 0 and 61 specifying the map color of the wood's inside.
+#             See https://minecraft.wiki/w/Map_item_format#Color_table for a list of possible colors. Defaults to 13
+#             (Oak Log's wood color).
+#  barkColor: Optional: An integer between 0 and 61 specifying the map color of the wood's bark, see above. Defaults
+#             to 34 (Oak Log's bark color).
+#
+#Textures and language keys for the corresponding Totem Pole/Base blocks need to be added via a resource pack.
+#See here for an example resource pack: https://github.com/TeamTotemic/Totemic/tree/1.20-neo/CustomWoodTypeTestResources
+#
+#Please note that issues will arise if the wood types are not the same on the server and client.
+#
+#Example entry:
+#[[customTotemWoodTypes]]
+#    id = "my_mod:crimson"
+#    logs = "#minecraft:crimson_stems"
+#    woodColor = 53  #optional
+#    barkColor = 54  #optional
+[[customTotemWoodTypes]]
+#This config option allows you to add custom wood types for Totem Bases and Totem Poles.
+#Must be a list of tables with the following keys:
+#  id: Required: The wood type's ID. Must be a valid resource location (Example: "my_mod:my_wood_type").
+#  logs: Required: Specifies which log blocks are recognized as belonging to this wood type by the Totem Whittling Knife.
+#        Currently, only block tags are supported. Must be a string starting with '#' specifying a valid block tag
+#        (Example: "#minecraft:crimson_stems").
+#  woodColor: Optional: An integer between 0 and 61 specifying the map color of the wood's inside.
+#             See https://minecraft.wiki/w/Map_item_format#Color_table for a list of possible colors. Defaults to 13
+#             (Oak Log's wood color).
+#  barkColor: Optional: An integer between 0 and 61 specifying the map color of the wood's bark, see above. Defaults
+#             to 34 (Oak Log's bark color).
+#
+#Textures and language keys for the corresponding Totem Pole/Base blocks need to be added via a resource pack.
+#See here for an example resource pack: https://github.com/TeamTotemic/Totemic/tree/1.20-neo/CustomWoodTypeTestResources
+#
+#Please note that issues will arise if the wood types are not the same on the server and client.
+#
+#Example entry:
+#[[customTotemWoodTypes]]
+#    id = "my_mod:crimson"
+#    logs = "#minecraft:crimson_stems"
+#    woodColor = 53  #optional
+#    barkColor = 54  #optional
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:ad_astra_aeronos"
+logs = "#decursio_totemic:totem_woods/ad_astra_aeronos"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:ad_astra_glacian"
+logs = "#ad_astra:glacian_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:ad_astra_strophar"
+logs = "#decursio_totemic:totem_woods/ad_astra_strophar"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:astralsorcery_infused_wood"
+logs = "#decursio_totemic:totem_woods/astralsorcery_infused_wood"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:born_in_chaos_v1_scorched"
+logs = "#decursio_totemic:totem_woods/born_in_chaos_v1_scorched"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:cataclysm_chorus"
+logs = "#decursio_totemic:totem_woods/cataclysm_chorus"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_banyin"
+logs = "#eternal_starlight:banyin_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_cradlewood"
+logs = "#eternal_starlight:cradlewood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_jinglestem"
+logs = "#eternal_starlight:jinglestem_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_lunar"
+logs = "#eternal_starlight:lunar_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_northland"
+logs = "#eternal_starlight:northland_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_scarlet"
+logs = "#eternal_starlight:scarlet_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:eternal_starlight_torreya"
+logs = "#eternal_starlight:torreya_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:forcecraft_force"
+logs = "#forcecraft:force_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_chorus"
+logs = "#goety:chorus_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_corrupt_chorus"
+logs = "#goety:corrupt_chorus_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_haunted"
+logs = "#goety:haunted_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_pine"
+logs = "#goety:pine_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_rotten"
+logs = "#goety:rotten_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_windswept"
+logs = "#goety:windswept_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:integrateddynamics_menril"
+logs = "#integrateddynamics:menril_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:mowziesmobs_clawed"
+logs = "#decursio_totemic:totem_woods/mowziesmobs_clawed"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_alluaudia"
+logs = "#natures_spirit:alluaudia_blocks"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_aspen"
+logs = "#natures_spirit:aspen_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_cedar"
+logs = "#natures_spirit:cedar_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_coconut"
+logs = "#natures_spirit:coconut_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_cypress"
+logs = "#natures_spirit:cypress_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_fir"
+logs = "#natures_spirit:fir_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_ghaf"
+logs = "#natures_spirit:ghaf_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_joshua"
+logs = "#natures_spirit:joshua_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_larch"
+logs = "#natures_spirit:larch_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_mahogany"
+logs = "#natures_spirit:mahogany_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_maple"
+logs = "#natures_spirit:maple_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_olive"
+logs = "#natures_spirit:olive_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_palo_verde"
+logs = "#natures_spirit:palo_verde_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_redwood"
+logs = "#natures_spirit:redwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_saxaul"
+logs = "#natures_spirit:saxaul_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_sugi"
+logs = "#natures_spirit:sugi_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_willow"
+logs = "#natures_spirit:willow_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:natures_spirit_wisteria"
+logs = "#natures_spirit:wisteria_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:thaumaturge_greatwood"
+logs = "#thaumaturge:greatwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:thaumaturge_silverwood"
+logs = "#thaumaturge:silverwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_canopy"
+logs = "#twilightforest:canopy_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_cinder"
+logs = "#decursio_totemic:totem_woods/twilightforest_cinder"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_darkwood"
+logs = "#twilightforest:darkwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_mangrove"
+logs = "#twilightforest:mangrove_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_mining"
+logs = "#twilightforest:mining_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_sortwood"
+logs = "#twilightforest:sortwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_timewood"
+logs = "#twilightforest:timewood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_transwood"
+logs = "#twilightforest:transwood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:twilightforest_twilight_oak"
+logs = "#twilightforest:twilight_oak_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:undergarden_ancient_root"
+logs = "#decursio_totemic:totem_woods/undergarden_ancient_root"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:undergarden_grongle"
+logs = "#undergarden:grongle_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:undergarden_smogstem"
+logs = "#undergarden:smogstem_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:undergarden_wigglewood"
+logs = "#undergarden:wigglewood_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:witchery_alder"
+logs = "#witchery:alder_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:witchery_hawthorn"
+logs = "#witchery:hawthorn_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:witchery_rowan"
+logs = "#witchery:rowan_logs"
+
+[[customTotemWoodTypes]]
+id = "decursio_totemic:goety_steep"
+logs = "#decursio_totemic:totem_woods/goety_steep"

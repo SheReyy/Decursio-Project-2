@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-07T00:42:36.0352348	Emendatus Enigmatica: Item Models
+// 1.21.1	2026-11-15T22:15:40.7522024	Emendatus Enigmatica: Item Models
 900122c01e1620cdd13f9ebc31cf8728752b9a1e assets/emendatusenigmatica/models/item/adamant_block.json
 fee1b3da3495ce7d915d26fd9f595afe570f3663 assets/emendatusenigmatica/models/item/adamant_bucket.json
 720db9a00af37b6f027ec87d9d2a773e3a80a58b assets/emendatusenigmatica/models/item/adamant_dust.json
@@ -798,6 +798,7 @@ f6cad2bd5ad78f5cd3950229dab4290228ccb251 assets/emendatusenigmatica/models/item/
 e4cc96f4d11ebe4d234ad4b08c5e2569160b3f01 assets/emendatusenigmatica/models/item/force_moon_stone_ore.json
 2b389f9ff6f1439519b8e0c6afda75b2736d99ba assets/emendatusenigmatica/models/item/force_netherrack_ore.json
 33e4882aceefc1f350cba3a1c7d6ba8645e2a6de assets/emendatusenigmatica/models/item/force_nighfall_mud_ore.json
+c3bed00628fe52a15411a1dd758b1e1e7e8a7287 assets/emendatusenigmatica/models/item/force_nugget.json
 1dca1f33edcdca726abd47bd124c8e2df33906e1 assets/emendatusenigmatica/models/item/force_ore.json
 797a169c570b6385ce33afca5a6d1ede07df0291 assets/emendatusenigmatica/models/item/force_packed_nightfall_mud_ore.json
 d665969e94f494fbe5340b4487a78f63021dabce assets/emendatusenigmatica/models/item/force_pink_sandstone_ore.json
@@ -2385,3 +2386,4 @@ ac33068e096ef0faa37dd9b1276303a19db3ce01 assets/emendatusenigmatica/models/item/
 8eeeb3efeccd294d56c758b377f5a3e4e38578cd assets/emendatusenigmatica/models/item/utherium_white_chalk_ore.json
 d06b980ab305fdb93c2e7a4972e44584a083c1b0 assets/emendatusenigmatica/models/item/void_metal_ingot.json
 19a892fa7293d20119f268ec03b816e64e2262b3 assets/emendatusenigmatica/models/item/void_metal_plate.json
+9cefed04ea541840f63473c336a7791167e11197 assets/emendatusenigmatica/models/item/wood_gear.json

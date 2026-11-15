@@ -1,6 +1,14 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
+  "biomes": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle",
+    "minecraft:bamboo_jungle",
+    "natures_spirit:bamboo_wetlands",
+    "natures_spirit:tropical_woods",
+    "natures_spirit:sparse_tropical_woods",
+    "natures_spirit:tropical_basin"
+  ],
   "features": "emendatusenigmatica:decursio_overworld_bauxite_sphere",
   "step": "underground_ores"
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "goety:block/windswept_log",
+    "particle": "goety:block/stripped_windswept_log",
+    "top": "goety:block/stripped_windswept_log_top",
+    "wood": "goety:block/stripped_windswept_log"
+  }
+}

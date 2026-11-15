@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "goety:block/corrupt_chorus_log",
+    "particle": "goety:block/corrupt_chorus_log",
+    "top": "goety:block/corrupt_chorus_log_top",
+    "wood": "goety:block/corrupt_chorus_log"
+  }
+}

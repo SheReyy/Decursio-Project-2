@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "goety:block/steep_log",
+    "particle": "goety:block/steep_log",
+    "top": "goety:block/steep_log",
+    "wood": "goety:block/steep_log"
+  }
+}

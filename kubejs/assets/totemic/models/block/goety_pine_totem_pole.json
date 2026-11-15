@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "goety:block/pine_log",
+    "particle": "goety:block/stripped_pine_log",
+    "top": "goety:block/stripped_pine_log_top",
+    "wood": "goety:block/stripped_pine_log"
+  }
+}

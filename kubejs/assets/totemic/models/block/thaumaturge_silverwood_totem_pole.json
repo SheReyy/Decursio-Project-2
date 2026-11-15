@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "thaumaturge:block/log_silverwood",
+    "particle": "thaumaturge:block/stripped_log_silverwood",
+    "top": "thaumaturge:block/stripped_log_silverwood_top",
+    "wood": "thaumaturge:block/stripped_log_silverwood"
+  }
+}

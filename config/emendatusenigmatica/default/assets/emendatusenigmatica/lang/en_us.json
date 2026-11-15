@@ -2260,6 +2260,7 @@
   "item.emendatusenigmatica.force_bucket": "Force Bucket",
   "item.emendatusenigmatica.force_gear": "Force Gear",
   "item.emendatusenigmatica.force_ingot": "Force Ingot",
+  "item.emendatusenigmatica.force_nugget": "Force Nugget",
   "item.emendatusenigmatica.garnet_cluster_shard": "Garnet Cluster Shard",
   "item.emendatusenigmatica.gold_bucket": "Gold Bucket",
   "item.emendatusenigmatica.gold_dust": "Gold Dust",
@@ -2408,5 +2409,6 @@
   "item.emendatusenigmatica.uranium_plate": "Uranium Plate",
   "item.emendatusenigmatica.uranium_rod": "Uranium Rod",
   "item.emendatusenigmatica.void_metal_ingot": "Void Metal Ingot",
-  "item.emendatusenigmatica.void_metal_plate": "Void Metal Plate"
+  "item.emendatusenigmatica.void_metal_plate": "Void Metal Plate",
+  "item.emendatusenigmatica.wood_gear": "Wooden Gear"
 }

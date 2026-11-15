@@ -25,8 +25,8 @@
       "minecraft_sand",
       "minecraft_gravel"
     ],
-    "chance": 15,
-    "size": 8,
+    "chance": 5,
+    "size": 3,
     "minYLevel": 54,
     "maxYLevel": 64,
     "placement": "uniform",

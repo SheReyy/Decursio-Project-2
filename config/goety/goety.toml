@@ -37,8 +37,6 @@
 	wheelGuiMovement = true
 	#Show numerical amount of Souls on the Soul Energy Bar, Default: false
 	showNumber = false
-	#Show how much soul energy is added or removed on the Soul Energy Bar, Default: true
-	showChange = true
 	#Horizontal Position of where the Soul Energy Bar is located, Default: 100
 	# Default: 100
 	# Range: > -2147483647
@@ -61,6 +59,8 @@
 	bossMusic = true
 	#Players camera can shake. Default: true
 	cameraShake = true
+	#Show how much soul energy is added or removed on the Soul Energy Bar, Default: true
+	showChange = true
 
 ["Mod Compatibility"]
 	#If enabled, Ender Dragon's Fireballs will leave clouds that damages even undead and will not hit itself. Default: false

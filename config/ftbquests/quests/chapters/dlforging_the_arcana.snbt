@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dlforging_the_arcana"
+	group: "78E9B05AD96C5D6D"
+	icon: {
+		id: "thaumaturge:primal_charm"
+	}
+	id: "2262EE97D514FDAC"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "natures_spirit:block/joshua_log",
+    "particle": "natures_spirit:block/stripped_joshua_log",
+    "top": "natures_spirit:block/stripped_joshua_log_top",
+    "wood": "natures_spirit:block/stripped_joshua_log"
+  }
+}

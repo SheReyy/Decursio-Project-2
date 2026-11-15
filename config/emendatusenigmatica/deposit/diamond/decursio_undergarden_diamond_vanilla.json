@@ -1,0 +1,18 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [],
+  "registryName": "decursio_undergarden_diamond_vanilla",
+  "config": {
+    "material": "diamond",
+    "fillerTypes": [
+      "undergarden_shiverstone"
+    ],
+    "chance": 5,
+    "size": 3,
+    "minYLevel": 0,
+    "maxYLevel": 121,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

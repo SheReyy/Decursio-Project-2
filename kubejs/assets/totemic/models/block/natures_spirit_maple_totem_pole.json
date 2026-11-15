@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "natures_spirit:block/maple_log",
+    "particle": "natures_spirit:block/stripped_maple_log",
+    "top": "natures_spirit:block/stripped_maple_log_top",
+    "wood": "natures_spirit:block/stripped_maple_log"
+  }
+}

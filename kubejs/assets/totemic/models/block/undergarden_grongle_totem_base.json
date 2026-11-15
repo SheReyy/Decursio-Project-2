@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "undergarden:block/grongle_log_side",
+    "particle": "undergarden:block/stripped_grongle_log_side",
+    "top": "undergarden:block/stripped_grongle_log_end",
+    "wood": "undergarden:block/stripped_grongle_log_side"
+  }
+}

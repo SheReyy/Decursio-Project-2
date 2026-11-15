@@ -1,0 +1,125 @@
+#Replace leather from entity types in #firstworks:leather_drops_as_raw_hide with Firstworks raw hide,
+#and rewrite vanilla's 4-rabbit-hide crafting recipe to yield raw hide instead of finished leather.
+##firstworks:no_raw_hide_drops takes priority, allowing datapacks to exclude entries without replacing the default tag.
+#Disable this when a modpack manages hide acquisition entirely through loot tables.
+replaceAnimalLeatherDrops = true
+#Add 1-2 bones to entities in #firstworks:drops_bones.
+##firstworks:no_bone_drops takes priority, allowing datapacks to exclude entries without replacing the default tag.
+#The default list contains vertebrate animals and deliberately excludes squid, bees, allays, and undead horses.
+addAnimalBoneDrops = true
+#Require fibre bindings in vanilla wooden and stone tools, and rope in vanilla metal and diamond tools.
+#Disable this to retain vanilla tool recipes while keeping the Firstworks cordage materials available.
+#Changing this option requires a datapack reload or game restart.
+bindVanillaToolRecipes = false
+#Require #firstworks:primitive_bindings for vanilla wooden and stone tools.
+bindPrimitiveVanillaTools = false
+#Require #firstworks:strong_bindings for vanilla iron, gold, and diamond tools.
+bindMetalVanillaTools = false
+#Replace sheep wool drops with colored fleece, remove String-to-Wool, and require Cloth and Clean Wool for beds.
+#Disable this to restore vanilla sheep, wool, and bed progression while keeping Firstworks textile items available.
+#Changing this option requires a datapack reload or game restart.
+enableTextileProgression = false
+#Require configurable-press unfired brick molding, brick firing, barrel mortar, and mortar-bound brick blocks for masonry.
+#Disable this to retain vanilla brick progression while keeping Firstworks masonry items available.
+#Changing this option requires a datapack reload or game restart.
+enableMasonryProgression = false
+#Route wheat through the Firstworks flour/dough pipeline: override the winning Bread, Cookie, and Cake recipes
+#so they require #c:doughs/wheat / #c:flours/wheat instead of raw wheat.
+#Disable this to stop Firstworks from rewriting those recipe ids; vanilla or another datapack/mod may then supply them.
+#The Quern, Flour, and Dough items remain available either way.
+#Changing this option requires a datapack reload or game restart.
+enableGrainProgression = false
+#Remove vanilla copper smelting/blasting routes so copper ingots must pass through Firstworks primitive casting,
+#annealing, and Stone Anvil work.
+#Disable this to leave the winning vanilla/datapack copper smelting and blasting recipes untouched while keeping
+#all Firstworks copper workshop recipes, items, and stations available.
+#Changing this option requires a datapack reload or game restart.
+enablePrimitiveCopperProgression = false
+#Allow rain to naturally fill open Barrels whose input store holds no fluid or only water.
+#Enabled by default; disable to keep open Barrels dry unless filled manually.
+#Rain does not fill Barrels whose input store already contains a non-water fluid.
+#Existing output fluid is never modified. Cover or enclose a Barrel to keep it dry.
+rainFillsBarrels = true
+#Water (in millibuckets) gathered from rain per precipitation event.
+#Only used when rainFillsBarrels is enabled.
+# Default: 100
+# Range: 1 ~ 4000
+rainFillAmount = 100
+#Ticks required for an earthen charcoal mound to carbonize (default: 6000 ticks / 5 minutes).
+# Default: 6000
+# Range: 20 ~ 72000
+charcoalCarbonizeDuration = 6000
+#Minimum number of connected logs required for a valid charcoal mound.
+# Default: 4
+# Range: 4 ~ 64
+charcoalMinLogs = 4
+#Maximum connected logs allowed in a single charcoal mound.
+# Default: 64
+# Range: 4 ~ 256
+charcoalMaxLogs = 64
+#Ticks allowed to seal the opening after ignition before the charge fails (default: 1200 ticks / 60 seconds).
+# Default: 1200
+# Range: 20 ~ 6000
+charcoalSealWindow = 1200
+#Charcoal yield multiplier when the mound carbonizes without being breached.
+# Default: 0.75
+# Range: 0.05 ~ 1.0
+charcoalNormalYield = 0.75
+#Charcoal yield multiplier if the mound is opened before carbonization completes.
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+charcoalBreachedYield = 0.25
+#Chance (0.0 to 1.0) to gather Plant Fibre with an empty hand or non-knife tool.
+#Default: 0.30
+#Range: 0.0 ~ 1.0
+# Default: 0.3
+# Range: 0.0 ~ 1.0
+plantFibreHandChance = 0.3
+#Work progress added per manual empty-hand crank of the Quern.
+#Default: 5
+#Range: 1 ~ 100
+# Default: 5
+# Range: 1 ~ 100
+quernManualWorkPerCrank = 5
+#Maximum modeled temperature for heatable items without an override. Cold is 20 Celsius; forge readiness uses the recipe minimum temperature.
+# Default: 1000
+# Range: 21 ~ 5000
+defaultMaxHeatCelsius = 1000
+#Per-item maximum temperature, as namespace:item=degreesCelsius. Synced to clients. Last duplicate wins; supports modded item IDs.
+itemMaxHeatCelsius = []
+#Unassisted crucible temperature ceiling in Celsius.
+# Default: 800
+# Range: 21 ~ 5000
+crucibleBaseTemperature = 800
+#Bellows-assisted temperature ceiling in Celsius; never below the base ceiling.
+# Default: 1150
+# Range: 21 ~ 5000
+crucibleBoostTemperature = 1150
+#Crucible temperature rise per tick in Celsius.
+# Default: 1.0
+# Range: 0.01 ~ 100.0
+crucibleHeatingRate = 1.0
+#Idle crucible cooling per tick in Celsius.
+# Default: 0.25
+# Range: 0.01 ~ 100.0
+stationCoolingRate = 0.25
+#Ticks to heat one kiln workpiece from ambient to its maximum; 600 ticks is 30 seconds.
+# Default: 600
+# Range: 20 ~ 72000
+kilnHeatingTicks = 600
+#Full ceiling boost duration after a successful blow.
+# Default: 600
+# Range: 1 ~ 1200
+bellowsHoldTicks = 600
+#Ticks over which the boosted ceiling returns to the base ceiling.
+# Default: 300
+# Range: 1 ~ 1200
+bellowsDecayTicks = 300
+#Minimum time between successful blows on one furnace.
+# Default: 20
+# Range: 1 ~ 1200
+bellowsCooldownTicks = 20
+#Food points charged per successful survival blow; one point is half a hunger icon.
+# Default: 1
+# Range: 1 ~ 20
+bellowsFoodCost = 1

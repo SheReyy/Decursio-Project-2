@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "witchery:block/alder_log",
+    "particle": "witchery:block/stripped_alder_log",
+    "top": "witchery:block/stripped_alder_log_top",
+    "wood": "witchery:block/stripped_alder_log"
+  }
+}

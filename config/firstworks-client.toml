@@ -1,0 +1,5 @@
+#Hold Use on the shuttle to weave without repeated aiming movements. Uses the same crossing and packing timing.
+loomInputAssistance = false
+#Temperature display unit: CELSIUS, FAHRENHEIT, or KELVIN. Converts automatically; does not change heat or forging.
+#Allowed Values: CELSIUS, FAHRENHEIT, KELVIN
+heatTemperatureUnit = "CELSIUS"

@@ -19,7 +19,7 @@
 	calcite_generator = false
 	deepslate_generator = false
 	creative_tab = true
-	sugi_and_stratified_pillars = true
+	sugi_and_stratified_pillars = false
 
 [datapack]
 	vanilla_trees_toggle = false
@@ -39,7 +39,7 @@
 [biome]
 	has_sugi_forest = false
 	has_windswept_sugi_forest = false
-	has_blooming_sugi_forest = true
+	has_blooming_sugi_forest = false
 	has_lavender_fields = true
 	has_marsh = true
 	has_bamboo_wetlands = true

@@ -5,6 +5,7 @@
   "processedTypes": [
     "ore",
     "ingot",
+    "nugget",
     "storage_block",
     "gear",
     "fluid"

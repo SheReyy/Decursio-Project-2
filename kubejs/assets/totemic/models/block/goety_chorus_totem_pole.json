@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "goety:block/chorus_log",
+    "particle": "goety:block/chorus_log",
+    "top": "goety:block/chorus_log_top",
+    "wood": "goety:block/chorus_log"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "solar_power": 16,
+  "dimension": "twilightforest:twilight_forest",
+  "temperature": 15,
+  "gravity": 9.807,
+  "orbit": "decursio:twilight_forest_orbit",
+  "solar_system": "ad_astra:solar_system",
+  "oxygen": true,
+  "tier": 1
+}

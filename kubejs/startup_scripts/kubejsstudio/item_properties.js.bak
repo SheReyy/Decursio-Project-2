@@ -1,0 +1,6 @@
+// kubejsstudio item/block properties; re-apply merges by id
+ItemEvents.modification(event => {
+    event.modify('minecraft:egg', m => { m.maxStackSize = 64 })
+    event.modify('ytech:bronze_shears', m => { m.maxDamage = 238 })
+    event.modify('minecraft:shears', m => { m.maxDamage = 384 })
+})

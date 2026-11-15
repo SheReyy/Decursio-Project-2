@@ -33,7 +33,7 @@
         "placement": "uniform",
         "rarity": "rare",
         "sampleBlocks": [],
-        "size": 5
+        "size": 2
       },
       "dimension": "minecraft:overworld",
       "registryName": "decursio_overworld_diamond_dike"

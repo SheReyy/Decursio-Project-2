@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "natures_spirit:block/olive_log",
+    "particle": "natures_spirit:block/stripped_olive_log",
+    "top": "natures_spirit:block/stripped_olive_log_top",
+    "wood": "natures_spirit:block/stripped_olive_log"
+  }
+}

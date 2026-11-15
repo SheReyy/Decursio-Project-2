@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "natures_spirit:block/wisteria_log",
+    "particle": "natures_spirit:block/stripped_wisteria_log",
+    "top": "natures_spirit:block/stripped_wisteria_log_top",
+    "wood": "natures_spirit:block/stripped_wisteria_log"
+  }
+}

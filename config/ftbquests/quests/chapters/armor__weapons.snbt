@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armor__weapons"
+	group: "5FD07F638631F465"
+	icon: {
+		id: "witchery:dress_coat"
+	}
+	id: "618653A9C1479494"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+}

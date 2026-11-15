@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "eternal_starlight:block/torreya_log",
+    "particle": "eternal_starlight:block/stripped_torreya_log",
+    "top": "eternal_starlight:block/stripped_torreya_log_top",
+    "wood": "eternal_starlight:block/stripped_torreya_log"
+  }
+}

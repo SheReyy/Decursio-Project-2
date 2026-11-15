@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "witchery:block/rowan_log",
+    "particle": "witchery:block/stripped_rowan_log",
+    "top": "witchery:block/stripped_rowan_log_top",
+    "wood": "witchery:block/stripped_rowan_log"
+  }
+}

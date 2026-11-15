@@ -11,7 +11,7 @@
         "minecraft:the_end"
       ],
       "config": {
-        "chance": 2,
+        "chance": 8,
         "fillerTypes": [
           "minecraft_end_stone"
         ],

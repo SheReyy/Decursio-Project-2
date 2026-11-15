@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6lembers_reignited"
+	group: "720511F3FD5CEB2B"
+	icon: {
+		id: "embers:ember_crystal_cluster"
+	}
+	id: "14E0448DC554A399"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [ ]
+}

@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "eternal_starlight:block/northland_log",
+    "particle": "eternal_starlight:block/stripped_northland_log",
+    "top": "eternal_starlight:block/stripped_northland_log_top",
+    "wood": "eternal_starlight:block/stripped_northland_log"
+  }
+}

@@ -1,0 +1,25 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alcooking_fl_6lfarming"
+	group: "5FD07F638631F465"
+	icon: {
+		id: "farmersdelight:pumpkin_soup"
+	}
+	id: "4FC62FB2BBF29928"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["0954C55E11ECAE64"]
+		id: "22123A3ECA90A973"
+		shape: "gear"
+		tasks: [{
+			id: "4C9C5D5CE11E07BA"
+			item: { count: 1, id: "minecraft:bread" }
+			type: "item"
+		}]
+		x: -1.0d
+		y: -0.5d
+	}]
+}

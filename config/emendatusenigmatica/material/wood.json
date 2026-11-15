@@ -1,0 +1,15 @@
+{
+  "id": "wood",
+  "source": "modded",
+  "localizedName": "Wooden",
+  "processedTypes": [
+    "gear"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "6E4B07"
+  }
+}

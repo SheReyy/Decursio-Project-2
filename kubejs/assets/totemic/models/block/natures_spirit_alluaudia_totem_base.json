@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "natures_spirit:block/alluaudia",
+    "particle": "natures_spirit:block/stripped_alluaudia",
+    "top": "natures_spirit:block/stripped_alluaudia_top",
+    "wood": "natures_spirit:block/stripped_alluaudia"
+  }
+}

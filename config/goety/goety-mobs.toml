@@ -83,8 +83,6 @@
 			crusherServantTexture = true
 			#If Evoker Servants have custom textures, Default: true
 			evokerServantTexture = true
-			#If Enchanter Servants have custom textures, Default: true
-			enchanterServantTexture = true
 			#If Geomancer Servants have custom textures, Default: true
 			geomancerServantTexture = true
 			#If Iceologer Servants have custom textures, Default: true
@@ -95,6 +93,8 @@
 			windCallerServantTexture = true
 			#If Storm Caster Servants have custom textures, Default: true
 			stormCasterServantTexture = true
+			#If Enchanter Servants have custom textures, Default: true
+			enchanterServantTexture = true
 
 		[Textures."Summoned Mobs"."Raider Servants"]
 			#If Ripper Servants have custom textures, Default: true

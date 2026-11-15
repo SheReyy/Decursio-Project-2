@@ -21,7 +21,7 @@
     "dawnstone",
     "diamond",
     "awakened_chaos",
-    "awakened_draconium",
+    "draconium_awakened",
     "draconium",
     "duratium",
     "energite",
@@ -79,7 +79,20 @@
     "quartz",
     "void_metal",
     "force",
-    "tomato",
-    "lettuce"
+    "cloggrum",
+    "deepsilver",
+    "froststeel",
+    "ice_shard",
+    "malarite",
+    "plutonium",
+    "redstone",
+    "regalium",
+    "rogdorium",
+    "saltpeter",
+    "starcore",
+    "starlit_diamond",
+    "utherium",
+    "wood",
+    "wheat"
   ]
 }

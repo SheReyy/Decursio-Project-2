@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "twilightforest:block/cinder_log",
+    "particle": "twilightforest:block/cinder_log",
+    "top": "twilightforest:block/cinder_log_top",
+    "wood": "twilightforest:block/cinder_log"
+  }
+}

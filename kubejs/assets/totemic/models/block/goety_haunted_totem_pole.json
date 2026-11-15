@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "goety:block/haunted_log",
+    "particle": "goety:block/stripped_haunted_log",
+    "top": "goety:block/stripped_haunted_log_top",
+    "wood": "goety:block/stripped_haunted_log"
+  }
+}

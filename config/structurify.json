@@ -1,0 +1,174 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-11-07_18-08-53",
+  "general": {},
+  "structure_namespaces": [],
+  "structures": [
+    {
+      "name": "biomancy:abandoned_lab",
+      "is_disabled": true
+    },
+    {
+      "name": "biomancy:carcass_worm",
+      "is_disabled": true
+    },
+    {
+      "name": "biomancy:keter_worm",
+      "is_disabled": true
+    },
+    {
+      "name": "biomancy:vault",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_plains",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_savanna",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:clown_caravan_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_plain",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:dark_tower_taiga",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:farm",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:firewell",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_2003wise",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_2_dling",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_d_4rk_devil_x",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_darktitan",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_derivas",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_euthymia",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_feral",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_fubuki_banzai",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_mike_and_rory",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_nino_4416",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_orion",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_petasi",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_plug",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_rotborne",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_somfunambulist",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_tem_187",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:grave_the_gentleman_frog",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:gravecarrionexe",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:mound_of_hounds",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "born_in_chaos_v1:observation_tower_plains",
+      "is_disabled": true
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_cold",
+      "is_disabled": true
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_common",
+      "is_disabled": true
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_forest",
+      "is_disabled": true
+    },
+    {
+      "name": "eternal_starlight:portal_ruins_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "toxony:old_adventure_guild",
+      "is_disabled": true
+    },
+    {
+      "name": "witchery:small_well",
+      "is_disabled": true
+    },
+    {
+      "name": "witchery:well",
+      "is_disabled": true
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}

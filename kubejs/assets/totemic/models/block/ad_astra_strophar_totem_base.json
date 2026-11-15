@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "ad_astra:block/strophar_stem",
+    "particle": "ad_astra:block/strophar_stem",
+    "top": "ad_astra:block/strophar_stem",
+    "wood": "ad_astra:block/strophar_stem"
+  }
+}

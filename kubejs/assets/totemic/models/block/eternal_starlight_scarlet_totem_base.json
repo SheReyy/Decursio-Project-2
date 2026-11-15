@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "eternal_starlight:block/scarlet_log",
+    "particle": "eternal_starlight:block/stripped_scarlet_log",
+    "top": "eternal_starlight:block/stripped_scarlet_log_top",
+    "wood": "eternal_starlight:block/stripped_scarlet_log"
+  }
+}

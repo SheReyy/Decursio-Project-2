@@ -1,0 +1,8 @@
+{
+  "item": {
+    "ytech:primitive_smelter": {
+      "key": "block.ytech.primitive_smelter",
+      "name": "Pottery Kiln"
+    }
+  }
+}

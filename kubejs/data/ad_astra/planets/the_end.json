@@ -1,0 +1,10 @@
+{
+  "solar_power": 16,
+  "dimension": "minecraft:the_end",
+  "temperature": 15,
+  "gravity": 9.807,
+  "orbit": "decursio:the_end_orbit",
+  "solar_system": "ad_astra:solar_system",
+  "oxygen": true,
+  "tier": 4
+}

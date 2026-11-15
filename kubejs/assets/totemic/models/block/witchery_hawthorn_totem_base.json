@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "witchery:block/hawthorn_log",
+    "particle": "witchery:block/stripped_hawthorn_log",
+    "top": "witchery:block/stripped_hawthorn_log_top",
+    "wood": "witchery:block/stripped_hawthorn_log"
+  }
+}

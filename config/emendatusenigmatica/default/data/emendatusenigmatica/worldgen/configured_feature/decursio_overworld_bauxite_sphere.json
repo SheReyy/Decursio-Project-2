@@ -3,7 +3,15 @@
   "config": {
     "model": {
       "type": "emendatusenigmatica:sphere_deposit",
-      "biomes": [],
+      "biomes": [
+        "minecraft:jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:bamboo_jungle",
+        "natures_spirit:bamboo_wetlands",
+        "natures_spirit:tropical_woods",
+        "natures_spirit:sparse_tropical_woods",
+        "natures_spirit:tropical_basin"
+      ],
       "config": {
         "blocks": [
           {

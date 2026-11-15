@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "integrateddynamics:block/menril_log",
+    "particle": "integrateddynamics:block/menril_log_stripped",
+    "top": "integrateddynamics:block/menril_log_top_stripped",
+    "wood": "integrateddynamics:block/menril_log_stripped"
+  }
+}

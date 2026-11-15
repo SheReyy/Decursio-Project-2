@@ -9,7 +9,9 @@
   ],
   "properties": {
     "materialType": "gem",
-    "harvestLevel": 0
+    "harvestLevel": 0,
+    "isBurnable": true,
+    "burnTime": 3200
   },
   "colors": {
     "materialColor": "282828"

@@ -14,7 +14,7 @@
     "fillerTypes": [
       "minecraft_end_stone"
     ],
-    "chance": 2,
+    "chance": 8,
     "size": 3,
     "minYLevel": 0,
     "maxYLevel": 70,

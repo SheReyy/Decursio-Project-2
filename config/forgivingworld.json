@@ -1,0 +1,72 @@
+{
+  "disableVanillaPortals": {
+    "disableVanillaPortals": true
+  },
+  "teleportCooldown": {
+    "teleportCooldown": 15
+  },
+  "instantTeleport": {
+    "instantTeleport": false
+  },
+  "teleportedRidden": {
+    "teleportedRidden": true
+  },
+  "teleportLeashed": {
+    "teleportLeashed": true
+  },
+  "debuglogging": {
+    "debuglogging": false
+  },
+  "dimensionconnections": [
+    {
+      "from": "minecraft:overworld",
+      "to": "undergarden:undergarden",
+      "xcoordmultiplier": 0.125,
+      "zcoordmultiplier": 0.125,
+      "teleporttype": {
+        "teleporttype": "CAVE",
+        "teleport_to_y": 121
+      },
+      "belowy": -60
+    },
+    {
+      "from": "undergarden:undergarden",
+      "to": "minecraft:overworld",
+      "xcoordmultiplier": 8.0,
+      "zcoordmultiplier": 8.0,
+      "teleporttype": {
+        "teleporttype": "CAVE",
+        "teleport_to_y": -60
+      },
+      "abovey": 125
+    },
+    {
+      "from": "undergarden:undergarden",
+      "to": "minecraft:the_nether",
+      "teleporttype": {
+        "teleporttype": "CAVE",
+        "teleport_to_y": 121
+      },
+      "belowy": -60
+    },
+    {
+      "from": "minecraft:the_nether",
+      "to": "undergarden:undergarden",
+      "teleporttype": {
+        "teleporttype": "CAVE",
+        "teleport_to_y": -60
+      },
+      "abovey": 125
+    },
+    {
+      "from": "minecraft:overworld",
+      "to": "ad_astra:earth_orbit",
+      "teleporttype": {
+        "teleporttype": "AIR",
+        "teleport_to_y": -60
+      },
+      "abovey": 10000,
+      "slowFallDuration": 400
+    }
+  ]
+}

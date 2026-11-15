@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "astralsorcery:block/infused_wood",
+    "particle": "astralsorcery:block/infused_wood",
+    "top": "astralsorcery:block/infused_wood",
+    "wood": "astralsorcery:block/infused_wood"
+  }
+}

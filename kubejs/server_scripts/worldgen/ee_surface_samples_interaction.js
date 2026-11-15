@@ -21,46 +21,36 @@ ServerEvents.generateData('after_mods', e => {
     console.info('[Decursio indicators] Bound surface markers to ' + catalog.deposits.length + ' sphere/dike features.')
 })
 
-// EE requires empty loot tables for these blocks, so the drops are given here
+
+// Right-clicking a sample performs the same player block break as left-clicking.
 if (global.decursioSurfaceCatalogJSON) {
     let catalog = JSON.parse(String(global.decursioSurfaceCatalogJSON))
     let registry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-    let sampleNames = {}
+    let sounds = Java.loadClass('net.minecraft.sounds.SoundEvents')
+    let soundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
+    let sampleNames = {
+        'emendatusenigmatica:decursio_flint_sample': true
+    }
 
     catalog.sampleMaterials.forEach(material => {
         let id = 'emendatusenigmatica:decursio_' + material + '_sample'
-        sampleNames[id] = material
+        sampleNames[id] = true
+    })
 
+    Object.keys(sampleNames).forEach(id => {
         BlockEvents.rightClicked(id, e => {
-            let drop = global.eeSampleDropId(material)
-            if (!global.eeSampleRemove(e.block)) return
-
-            global.eeSamplePlaySound(e, e.block, 'place')
-            if (drop !== null && !e.player.creative) {
-                e.player.give(Item.of(drop))
-            }
+            let broken = e.player.gameMode.destroyBlock(e.block.pos)
+            if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, soundSource.BLOCKS, 1, 1)
             e.cancel()
-        })
-
-        BlockEvents.broken(id, e => {
-            if (e.player.creative) return
-            let drop = global.eeSampleDropId(material)
-            if (drop !== null) e.block.popItem(Item.of(drop))
         })
     })
 
-    // Breaking the block under a sample also removes the sample
+    // When a player breaks the supporting block, break the sample above it too.
     BlockEvents.broken(e => {
         let above = e.block.up
-        let material = sampleNames[String(registry.BLOCK.getKey(above.blockState.block))]
-        if (!material) return
-
-        let drop = global.eeSampleDropId(material)
-        if (!global.eeSampleRemove(above)) return
-
-        global.eeSamplePlaySound(e, above, 'break')
-        if (drop !== null && !e.player.creative) {
-            above.popItem(Item.of(drop))
-        }
+        let id = String(registry.BLOCK.getKey(above.blockState.block))
+        if (!sampleNames[id]) return
+        let broken = e.player.gameMode.destroyBlock(above.pos)
+        if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, soundSource.BLOCKS, 1, 1)
     })
 }

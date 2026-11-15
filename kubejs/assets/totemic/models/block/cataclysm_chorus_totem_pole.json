@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "cataclysm:block/chorus_stem",
+    "particle": "cataclysm:block/chorus_stem",
+    "top": "cataclysm:block/chorus_stem",
+    "wood": "cataclysm:block/chorus_stem"
+  }
+}

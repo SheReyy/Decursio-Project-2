@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "thaumaturge:block/log_greatwood",
+    "particle": "thaumaturge:block/stripped_log_greatwood",
+    "top": "thaumaturge:block/stripped_log_greatwood_top",
+    "wood": "thaumaturge:block/stripped_log_greatwood"
+  }
+}

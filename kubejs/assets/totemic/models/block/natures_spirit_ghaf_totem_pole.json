@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "natures_spirit:block/ghaf_log",
+    "particle": "natures_spirit:block/stripped_ghaf_log",
+    "top": "natures_spirit:block/stripped_ghaf_log_top",
+    "wood": "natures_spirit:block/stripped_ghaf_log"
+  }
+}

@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-07T00:42:36.0919973	Emendatus Enigmatica: Item Tags
+// 1.21.1	2026-11-15T22:15:40.8905268	Emendatus Enigmatica: Item Tags
 5b4572c7d69218fed0f9fa9f3d50fe00492addd8 data/c/tags/item/buckets.json
 bac2b7846e5be5482b3c6c0c61cafe507e6e7db7 data/c/tags/item/buckets/adamant.json
 505f9940c6bfdebee150bde24d4cd45519414287 data/c/tags/item/buckets/aluminum.json
@@ -89,7 +89,7 @@ df1d3911da836f17fd66b41d32e8b6fc2ade83ef data/c/tags/item/dusts/tin.json
 4668747b2564cb758d1602756494f79d7e075837 data/c/tags/item/dusts/titanium.json
 08d369134618b6f95192d3c053471e67e7448fc9 data/c/tags/item/dusts/tungsten.json
 f373f87718d37289915d11ef88c20f7b0c1360f4 data/c/tags/item/dusts/uranium.json
-6dd2b0e2a490939565f4ebac594d432ba222dddf data/c/tags/item/gears.json
+0d8dbcc782eb523197330f9eb66e7e7f2e98ba43 data/c/tags/item/gears.json
 1c49a5b41ab5688fd951d5d2990b41f54ee293aa data/c/tags/item/gears/adamant.json
 90808b477cd6a624fbfbb521f6f43207725f6228 data/c/tags/item/gears/aluminum.json
 d3f613eb2610af97583f80287f86e9720a4c6b40 data/c/tags/item/gears/biosteel.json
@@ -105,6 +105,7 @@ e3a2cc8ebb340bd0087eb50cd3568199df6c1efe data/c/tags/item/gears/osmium.json
 c421a7b06def1603e09981eef6ac49b425409120 data/c/tags/item/gears/steel.json
 80a8e9314ef3b1ea6f324c53c299ebda965c5d16 data/c/tags/item/gears/tin.json
 d5de6fd2f98db52bb2c118aa992baae0792eb8e0 data/c/tags/item/gears/titanium.json
+469f2f79b7acb44ffe593dd651925ac30b51e4b4 data/c/tags/item/gears/wood.json
 7f9fb857f29952098c5ac69a14cec8b351279453 data/c/tags/item/gems.json
 514a2a5a993d1081b132820d12e8bd11e6a9f5ad data/c/tags/item/gems/amber.json
 d12fd37bd01eee8f1d9cb04441ef842bf692777a data/c/tags/item/gems/coke.json
@@ -162,7 +163,7 @@ e70ddadd91234af8a2c40d47d3e36d85f4cc345c data/c/tags/item/ingots/thaumium.json
 7e0773064b20bbc629d9472423c9a0fcbacaf3b9 data/c/tags/item/ingots/tungsten.json
 3bb634c4c5ce05bf16c9c49b7041a32a84ba70a4 data/c/tags/item/ingots/uranium.json
 130cd36009ab806c93bd2235c1c934dfd22c341e data/c/tags/item/ingots/void_metal.json
-bbe0efcfdcf65f7e03d3c1c6946e166358d31abd data/c/tags/item/nuggets.json
+ab86ba133f29bf2b5c3f8b539c4097d881d06f7b data/c/tags/item/nuggets.json
 3a7b2aaff6f208845d1b735ae64c427442491831 data/c/tags/item/nuggets/adamant.json
 1aff70f5b14ebd0fe74914f728eff4ffbe28cc36 data/c/tags/item/nuggets/aluminum.json
 091c33a7d80f5550c1f498c9c12fa5f73f015f6b data/c/tags/item/nuggets/annealed_copper.json
@@ -185,6 +186,7 @@ e435fa9f48da3c15e4e05b49f5309ba9fe0544be data/c/tags/item/nuggets/draconium.json
 95431e65a7aca5da58c80ce32668f06ca7ab1a55 data/c/tags/item/nuggets/duratium.json
 bf3147a2ef5d0658c06b2ac0d2d1be59c6c6c78c data/c/tags/item/nuggets/electrum.json
 56a6d53846f74409d93fffd8bba277f0fd20de49 data/c/tags/item/nuggets/energite.json
+c1afcb0fe54a62891b79ec40d454e08e4f981005 data/c/tags/item/nuggets/force.json
 50f60cbf00a68c83127b8bb072548f77f91dbbf0 data/c/tags/item/nuggets/gold.json
 d1e44333c3df3d29ab4c3d55f4d571abd8d5de33 data/c/tags/item/nuggets/invar.json
 83f1fe84c6dfb09c8deb3a026efb9fad02b7690e data/c/tags/item/nuggets/iridium.json

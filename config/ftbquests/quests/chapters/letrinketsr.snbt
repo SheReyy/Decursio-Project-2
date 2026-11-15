@@ -1,0 +1,39 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "letrinketsr"
+	group: "5FD07F638631F465"
+	icon: {
+		id: "artifacts:fire_gauntlet"
+	}
+	id: "36500F79A9413ADB"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E5FC0CCB24278BF"]
+			id: "1F07BE0AE6192B9C"
+			shape: "gear"
+			tasks: [{
+				id: "0E44DEBF8CB736C9"
+				item: { count: 1, id: "totemic:tipi" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["377A6E87676E6B5C"]
+			id: "761C52AB67636DE0"
+			shape: "gear"
+			tasks: [{
+				id: "75F0EB5B33636B94"
+				item: { count: 1, id: "ytech:grass_bed" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+	]
+}

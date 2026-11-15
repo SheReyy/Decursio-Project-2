@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "born_in_chaos_v1:block/brievno",
+    "particle": "born_in_chaos_v1:block/obdreve",
+    "top": "born_in_chaos_v1:block/obtes",
+    "wood": "born_in_chaos_v1:block/obdreve"
+  }
+}

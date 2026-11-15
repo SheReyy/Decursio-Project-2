@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "undergarden:block/ancient_root_side",
+    "particle": "undergarden:block/ancient_root_side",
+    "top": "undergarden:block/ancient_root_end",
+    "wood": "undergarden:block/ancient_root_side"
+  }
+}

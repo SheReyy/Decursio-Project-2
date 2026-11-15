@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "bark": "eternal_starlight:block/jinglestem_log",
+    "particle": "eternal_starlight:block/stripped_jinglestem_log",
+    "top": "eternal_starlight:block/stripped_jinglestem_log_top",
+    "wood": "eternal_starlight:block/stripped_jinglestem_log"
+  }
+}

@@ -1,0 +1,26 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "artifacts:crystal_heart"
+	}
+	id: "27F8ECF6AE0C68FE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		icon: {
+			id: "thaumaturge:sapling_greatwood"
+		}
+		id: "3A3B93F8D8F03CFC"
+		shape: "square"
+		tasks: [{
+			id: "4037DD67BDEBE346"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: -1.0d
+	}]
+}

@@ -3,7 +3,14 @@
   "config": {
     "model": {
       "type": "emendatusenigmatica:geode_deposit",
-      "biomes": [],
+      "biomes": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "natures_spirit:marsh",
+        "natures_spirit:bamboo_wetlands",
+        "natures_spirit:wisteria_forest",
+        "natures_spirit:tropical_basin"
+      ],
       "config": {
         "chance": 100,
         "clusters": [

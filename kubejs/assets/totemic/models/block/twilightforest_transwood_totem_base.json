@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "twilightforest:block/transformation_log",
+    "particle": "twilightforest:block/stripped_transformation_log",
+    "top": "twilightforest:block/stripped_transformation_log_top",
+    "wood": "twilightforest:block/stripped_transformation_log"
+  }
+}

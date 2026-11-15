@@ -1,0 +1,9 @@
+{
+  "parent": "totemic:block/totem_base",
+  "textures": {
+    "bark": "forcecraft:block/force_log",
+    "particle": "forcecraft:block/force_log",
+    "top": "forcecraft:block/force_log_top",
+    "wood": "forcecraft:block/force_log"
+  }
+}
