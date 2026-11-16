@@ -108,7 +108,7 @@
 		#Chance (%) of a wild node placement attempt per Overworld chunk. Default: ~2.7778% (1 in 36 chunks). 0 disables wild node generation.
 		# Default: 2.7777777777777777
 		# Range: 0.0 ~ 100.0
-		wildSpawnChance = 2.7777777777777777
+		wildSpawnChance = 1.0
 		#Additional node spawn chance (%) per Magical Forest chunk. Stacks with wild node chance. Default: 0%.
 		# Default: 0.0
 		# Range: 0.0 ~ 100.0
@@ -116,11 +116,11 @@
 		#Additional node spawn chance (%) per Eerie biome chunk. Stacks with wild node chance. These nodes are always dark. Default: 12.5%.
 		# Default: 12.5
 		# Range: 0.0 ~ 100.0
-		eerieBonusSpawnChance = 12.5
+		eerieBonusSpawnChance = 1.0
 		#Chance (%) of a node placement attempt per Nether chunk. Default: ~2.7778% (1 in 36 chunks). 0 disables Nether nodes.
 		# Default: 2.7777777777777777
 		# Range: 0.0 ~ 100.0
-		netherSpawnChance = 2.7777777777777777
+		netherSpawnChance = 1.0
 
 		#Node type percentages for ordinary random nodes. Defaults leave ~93.3333% normal nodes. Above 100% total, values become relative weights and normal nodes cannot spawn.
 		[world.nodes.types]

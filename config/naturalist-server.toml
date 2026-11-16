@@ -13,7 +13,7 @@
 		piranha_removed = false
 		ray_removed = false
 		starfish_removed = false
-		whale_removed = false
+		whale_removed = true
 
 	[disable_mobs.land_mobs]
 		alligator_removed = false

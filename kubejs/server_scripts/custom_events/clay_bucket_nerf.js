@@ -1,6 +1,6 @@
-// the bucket can't insert liquids into other tanks
-// that will require additional logic
-// because this is a clay bucket and not a nuclear reactor, it will be kept simple for now
+// This bucket can't insert liquids into other tanks.
+// This will require additional logic.
+// Because this is a clay bucket and not a nuclear reactor, it will be kept simple for now
 BlockEvents.rightClicked(e => {
     if (e.item.id != 'firstworks:water_clay_bucket') return
 

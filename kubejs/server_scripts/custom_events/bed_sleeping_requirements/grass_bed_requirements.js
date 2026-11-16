@@ -3,20 +3,29 @@ BlockEvents.rightClicked(e => {
     if (e.block.id != 'ytech:grass_bed') return
 
     let bed = e.block
-    let camfireIsWet = false
-    let campfireIsValid = false
 
-    for (let x = -8; x <= 8; x++) {
-        for (let y = 0; y <= 4; y++) {
-            for (let z = -8; z <= 8; z++) {
+    let campfireIsWet = false
+    let campfireIsValid = false
+    let campfireIsInside = false
+
+    for (let x = -16; x <= 16; x++) {
+        for (let y = -4; y <= 4; y++) {
+            for (let z = -16; z <= 16; z++) {
                 let campfire = bed.offset(x, y, z)
 
                 if (campfire.id != 'minecraft:campfire') continue
+
+                if (e.level.isRainingAt(campfire.pos.above())) {
+                    campfireIsWet = true
+                    continue
+                }
+
                 if (campfire.properties.lit != 'true') continue
-                if (!campfire.up.canSeeSky) continue
-                if (!e.level.isRainingAt(campfire.pos.above())) {
-                    camfireIsWet = true
-                } else continue
+
+                if (global.calculateBlockEnclosure(campfire, 30)) {
+                    campfireIsInside = true
+                    continue
+                }
 
                 campfireIsValid = true
                 break
@@ -28,20 +37,31 @@ BlockEvents.rightClicked(e => {
         if (campfireIsValid) break
     }
 
-    let bedIsInsideBuilding = global.calculateEnclosure(e.player, 30)
-
+    let bedIsInsideBuilding = global.calculateBlockEnclosure(bed, 30)
 
     if (!bedIsInsideBuilding) {
         if (!campfireIsValid) {
-            e.player.statusMessage = Text.translatable("It's not safe or comfortable here. I need a shelter and a fire outside.")
+            e.player.statusMessage = Text.translatable("It's not safe or comfortable here. I need a shelter and a covered campfire, outside")
+
         } else {
-            e.player.statusMessage = Text.translatable("The fire is warm, but I still need a shelter for my bed.")
+            e.player.statusMessage = Text.translatable("The fire is warm, but I still need a shelter for my bed")
+
         }
         e.cancel()
 
     } else if (!campfireIsValid) {
-        e.player.statusMessage = Text.translatable("Still can't sleep. It's too cold. I need campfire. At least my spawn point is now set.")
-        e.player.setSpawnLocation(e.player.block.getUp())
+        if (campfireIsInside) {
+            e.player.statusMessage = Text.translatable("*Cough* *Cough* The smoke.. IT'S BURNING MY THROAT!"
+
+            )
+        } else if (campfireIsWet) {
+            e.player.statusMessage = Text.translatable("It's raining! I should cover my campfire")
+
+        } else {
+            e.player.statusMessage = Text.translatable("It's too cold! I need a campfire outside")
+
+        }
         e.cancel()
+
     }
 })

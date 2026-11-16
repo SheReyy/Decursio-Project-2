@@ -3,7 +3,6 @@ ServerEvents.recipes(e => {
         { id: 'goety_chorus_planks_from_goety_chorus_logs', ingredient: { tag: 'goety:chorus_logs' }, result: 'goety:chorus_planks' },
         { id: 'goety_corrupt_chorus_planks_from_goety_corrupt_chorus_logs', ingredient: { tag: 'goety:corrupt_chorus_logs' }, result: 'goety:corrupt_chorus_planks' },
         { id: 'goety_haunted_planks_from_goety_haunted_logs', ingredient: { tag: 'goety:haunted_logs' }, result: 'goety:haunted_planks' },
-        { id: 'goety_marsh_planks_from_goety_marsh_logs', ingredient: { tag: 'goety:marsh_logs' }, result: 'goety:marsh_planks' },
         { id: 'goety_pine_planks_from_goety_pine_logs', ingredient: { tag: 'goety:pine_logs' }, result: 'goety:pine_planks' },
         { id: 'goety_rotten_planks_from_goety_rotten_logs', ingredient: { tag: 'goety:rotten_logs' }, result: 'goety:rotten_planks' },
         { id: 'goety_steep_planks_from_goety_steep_wood', ingredient: { item: 'goety:steep_wood' }, result: 'goety:steep_planks' },
@@ -28,13 +27,10 @@ ServerEvents.recipes(e => {
         { id: 'goety_compacted_windswept_slab_from_goety_compacted_windswept_planks', plank: 'goety:compacted_windswept_planks', slab: 'goety:compacted_windswept_slab' },
         { id: 'goety_corrupt_chorus_slab_from_goety_corrupt_chorus_planks', plank: 'goety:corrupt_chorus_planks', slab: 'goety:corrupt_chorus_slab' },
         { id: 'goety_haunted_slab_from_goety_haunted_planks', plank: 'goety:haunted_planks', slab: 'goety:haunted_slab' },
-        { id: 'goety_marsh_slab_from_goety_marsh_planks', plank: 'goety:marsh_planks', slab: 'goety:marsh_slab' },
         { id: 'goety_pine_slab_from_goety_pine_planks', plank: 'goety:pine_planks', slab: 'goety:pine_slab' },
         { id: 'goety_rotten_slab_from_goety_rotten_planks', plank: 'goety:rotten_planks', slab: 'goety:rotten_slab' },
         { id: 'goety_sky_wood_slab_from_goety_sky_wood_planks', plank: 'goety:sky_wood_planks', slab: 'goety:sky_wood_slab' },
         { id: 'goety_steep_slab_from_goety_steep_planks', plank: 'goety:steep_planks', slab: 'goety:steep_slab' },
-        { id: 'goety_weathered_dark_oak_slab_from_goety_weathered_dark_oak_planks', plank: 'goety:weathered_dark_oak_planks', slab: 'goety:weathered_dark_oak_slab' },
-        { id: 'goety_weathered_oak_slab_from_goety_weathered_oak_planks', plank: 'goety:weathered_oak_planks', slab: 'goety:weathered_oak_slab' },
         { id: 'goety_windswept_slab_from_goety_windswept_planks', plank: 'goety:windswept_planks', slab: 'goety:windswept_slab' }
     ]
 

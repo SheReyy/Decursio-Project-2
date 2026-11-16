@@ -1,6 +1,5 @@
-const structureReplacementRegistry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-const structureReplacementResource = Java.loadClass('net.minecraft.resources.ResourceLocation')
-
+/*
+// Disabled. We'll use reliable replacer for now
 let structureBlockReplacements = {
     'minecraft:white_bed': 'ytech:grass_bed',
     'minecraft:orange_bed': 'ytech:grass_bed',
@@ -72,18 +71,6 @@ MoreJS.structureLoad(e => {
     e.forEachPalettes(palette => {
         palette.forEach(block => {
             let oldBlock = String(block.id)
-            let isJigsaw = oldBlock == 'minecraft:jigsaw'
-            let jigsawData = null
-            let finalState = ''
-
-            if (isJigsaw) {
-                jigsawData = block.nbt
-                if (!jigsawData) return
-
-                finalState = String(jigsawData.getString('final_state'))
-                oldBlock = finalState.split('[')[0]
-            }
-
             let newBlock = structureBlockReplacements[oldBlock]
 
             if (structureId.startsWith('immersiveengineering:village/houses/') || structureId.startsWith('immersiveengineering:villages/houses/')) {
@@ -100,41 +87,6 @@ MoreJS.structureLoad(e => {
 
             if (!newBlock) return
 
-            if (isJigsaw) {
-                let targetId = structureReplacementResource.parse(newBlock)
-                let targetBlock = structureReplacementRegistry.BLOCK.getOptional(targetId)
-                if (!targetBlock.isPresent()) {
-                    console.error('[Structure replacements] Block not found: ' + newBlock)
-                    return
-                }
-
-                let propertyList = []
-                let start = finalState.indexOf('[')
-
-                if (start != -1 && finalState.endsWith(']')) {
-                    let oldProperties = finalState.substring(start + 1, finalState.length - 1).split(',')
-                    let targetProperties = targetBlock.get().getStateDefinition()
-
-                    oldProperties.forEach(property => {
-                        let parts = property.split('=')
-                        let targetProperty = targetProperties.getProperty(parts[0])
-
-                        if (targetProperty && targetProperty.getValue(parts[1]).isPresent()) {
-                            propertyList.push(property)
-                        }
-                    })
-                }
-
-                let newState = newBlock
-                if (propertyList.length > 0) {
-                    newState += '[' + propertyList.join(',') + ']'
-                }
-
-                jigsawData.putString('final_state', newState)
-                block.setNbt(jigsawData)
-                return
-            }
-
             let properties = block.properties
             block.setBlock(newBlock, properties)
 
@@ -144,3 +96,4 @@ MoreJS.structureLoad(e => {
         })
     })
 })
+    */

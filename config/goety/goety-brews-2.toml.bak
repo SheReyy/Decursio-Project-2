@@ -459,10 +459,6 @@
 		# Default: 10
 		# Range: > 1
 		shearCost = 10
-		#Slimy Soul Cost, Default: 50
-		# Default: 50
-		# Range: > 1
-		slimyCost = 50
 		#Snowy Soul Cost, Default: 25
 		# Default: 25
 		# Range: > 1
@@ -649,10 +645,6 @@
 		# Default: 2
 		# Range: > 0
 		raiseDeadCapacity = 2
-		#Slimy Extra Capacity, Default: 2
-		# Default: 2
-		# Range: > 0
-		slimyCapacity = 2
 		#Strip Armor Extra Capacity, Default: 2
 		# Default: 2
 		# Range: > 0
