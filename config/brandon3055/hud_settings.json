@@ -1,0 +1,7 @@
+{
+    "brandonscore:item_hud": "{enabled:0b,pos_x:0.0d,pos_y:0.20494d}",
+    "draconicevolution:shield_hud": "{enabled:1b,pos_x:0.0136d,pos_y:0.9787d,scale:1.0f,show_numeric:1b,show_undying:1b}",
+    "brandonscore:block_hud": "{enabled:0b,pos_x:0.0d,pos_y:0.04593d}",
+    "brandonscore:block_item_hud": "{enabled:1b,pos_x:0.99023d,pos_y:0.72438d}",
+    "retrodraconic:retro_upgrade_hud": "{enabled:1b,fade_delay_ticks:80,fade_duration_ticks:20,fade_transparency:0.95f,pos_x:0.985d,pos_y:0.82d,scale:1.0f,show_settings:1b,show_upgrades:1b}"
+}

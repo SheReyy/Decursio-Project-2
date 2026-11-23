@@ -75,6 +75,7 @@
   ],
   "tags": [
     "c:dusts/{material}",
+    "c:tiny_dusts/{material}",
     "c:gears/{material}",
     "c:gems/{material}",
     "c:ingots/{material}",
@@ -90,6 +91,7 @@
     "c:flours/{material}",
     "c:straws",
     "c:doughs/{material}",
+    "c:foods/{material}",
     "firstworks:primitive_bindings"
   ],
   "ignored_tags": [],

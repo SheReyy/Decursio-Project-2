@@ -1,0 +1,25 @@
+StartupEvents.registry('item', e => {
+    e.create('decursio_companion:skeletal_boots', 'boots')
+        .material('decursio_companion:bone')
+        .maxDamage(195)
+        .texture('decursio_companion:item/armor/skeletal_boots')
+        .rarity('uncommon')
+
+    e.create('decursio_companion:skeletal_leggings', 'leggings')
+        .material('decursio_companion:bone')
+        .maxDamage(225)
+        .texture('decursio_companion:item/armor/skeletal_leggings')
+        .rarity('uncommon')
+
+    e.create('decursio_companion:skeletal_chestplate', 'chestplate')
+        .material('decursio_companion:bone')
+        .maxDamage(240)
+        .texture('decursio_companion:item/armor/skeletal_chestplate')
+        .rarity('uncommon')
+
+    e.create('decursio_companion:skeletal_helmet', 'helmet')
+        .material('decursio_companion:bone')
+        .maxDamage(165)
+        .texture('decursio_companion:item/armor/skeletal_helmet')
+        .rarity('uncommon')
+})

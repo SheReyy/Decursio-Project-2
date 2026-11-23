@@ -9,15 +9,13 @@
     "dust",
     "plate",
     "rod",
-    "gear",
-    "fluid"
+    "gear"
   ],
   "properties": {
     "materialType": "alloy",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "cd8f55",
-    "fluidColor": "cd8f55"
+    "materialColor": "cd8f55"
   }
 }

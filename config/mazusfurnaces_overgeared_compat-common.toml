@@ -1,0 +1,3 @@
+#Metal that comes out of the bloomery, Iron Furnace and Nether Forge comes out hot when Overgeared has
+#a heated version of it (ingots from ore, crude steel, recycling). Hot pieces stack in the result slot.
+hotOutputs = false

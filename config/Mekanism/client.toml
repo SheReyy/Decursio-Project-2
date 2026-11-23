@@ -158,16 +158,16 @@
 	#The last position the Rename window was in when it was closed.
 	[window.rename]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = 27
 		#The y component of this window's last position.
-		y = 2147483647
+		y = 16
 
 	#The last position the Skin Select window was in when it was closed.
 	[window.skin_select]
 		#The x component of this window's last position.
-		x = 2147483647
+		x = 4
 		#The y component of this window's last position.
-		y = 2147483647
+		y = -12
 
 	#The last position the Side Config window was in when it was closed, and whether it was pinned.
 	[window.side_config]

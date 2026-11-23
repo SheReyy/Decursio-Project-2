@@ -1,0 +1,3443 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "forcecraft"
+	group: ""
+	icon: {
+		id: "forcecraft:force_gem"
+	}
+	id: "39CFDC7F786DDD91"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "32739B40686C1E90"
+			rewards: [{
+				id: "7EBB78BA4C50507C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3F18D98111535FCD"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			icon: {
+				id: "forcecraft:angry_enderman_spawn_egg"
+			}
+			id: "331F08415FF3401B"
+			rewards: [{
+				id: "57178C9960599F1B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:angry_enderman_spawn_egg"
+				}
+				id: "16425A53801C8461"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:angry_enderman"
+				type: "observation"
+			}]
+			x: -7.75d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			icon: {
+				id: "forcecraft:blue_chu_chu_spawn_egg"
+			}
+			id: "20868DEE7E426CD1"
+			rewards: [{
+				id: "1017D5885707B4DB"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:blue_chu_chu_spawn_egg"
+				}
+				id: "4F69FED2B5203664"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:blue_chu_chu"
+				type: "observation"
+			}]
+			x: -7.75d
+			y: -7.75d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			icon: {
+				id: "forcecraft:cold_chicken_spawn_egg"
+			}
+			id: "11E0AAA241303C34"
+			rewards: [{
+				id: "1692341F3D530CDF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:cold_chicken_spawn_egg"
+				}
+				id: "7FBD5603EA15B1FF"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:cold_chicken"
+				type: "observation"
+			}]
+			x: -7.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:cold_cow_spawn_egg"
+			}
+			id: "5D8D6A981F15FC88"
+			rewards: [{
+				id: "261437D14C065E91"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:cold_cow_spawn_egg"
+				}
+				id: "097AC16E6E0E65A1"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:cold_cow"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:cold_pig_spawn_egg"
+			}
+			id: "35DD5AE59203EECD"
+			rewards: [{
+				id: "4166D4F3DC7FA78B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:cold_pig_spawn_egg"
+				}
+				id: "6E2CCB4EA426CC1E"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:cold_pig"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: -7.75d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			icon: {
+				id: "forcecraft:creeper_tot_spawn_egg"
+			}
+			id: "60A3FB5A3C927DD0"
+			rewards: [{
+				id: "448DA6A2169FD544"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:creeper_tot_spawn_egg"
+				}
+				id: "6D0E1DB9F4B1759F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:creeper_tot"
+				type: "observation"
+			}]
+			x: -9.75d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:ender_tot_spawn_egg"
+			}
+			id: "46EFFA3504DF8432"
+			rewards: [{
+				id: "0F6ED7F192E9738B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:ender_tot_spawn_egg"
+				}
+				id: "44373A76AA11D2DD"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:ender_tot"
+				type: "observation"
+			}]
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:fairy_spawn_egg"
+			}
+			id: "0B5CC5C525380D7B"
+			rewards: [{
+				id: "65C61A896309AD8A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:fairy_spawn_egg"
+				}
+				id: "59684B23F28FF22B"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:fairy"
+				type: "observation"
+			}]
+			x: -4.25d
+			y: -9.5d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:gold_chu_chu_spawn_egg"
+			}
+			id: "184B1E7380D82C15"
+			rewards: [{
+				id: "6F1372F83CAE0465"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:gold_chu_chu_spawn_egg"
+				}
+				id: "54D5CE6C77DCEFC2"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:gold_chu_chu"
+				type: "observation"
+			}]
+			x: -4.25d
+			y: -7.75d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:green_chu_chu_spawn_egg"
+			}
+			id: "539E8F2DA19820C1"
+			rewards: [{
+				id: "4D31C23CC1E59EA4"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:green_chu_chu_spawn_egg"
+				}
+				id: "49DE40E1ED1D772C"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:green_chu_chu"
+				type: "observation"
+			}]
+			x: -4.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0CE1C2F8016CB5B7"]
+			icon: {
+				id: "forcecraft:red_chu_chu_spawn_egg"
+			}
+			id: "335BF889B703789D"
+			rewards: [{
+				id: "3D9D1E5A207BA235"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "forcecraft:red_chu_chu_spawn_egg"
+				}
+				id: "64EDE0DE32FE278F"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "forcecraft:red_chu_chu"
+				type: "observation"
+			}]
+			x: -11.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			id: "7720959A40BA0CF3"
+			rewards: [{
+				id: "565393C5289954B0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "25B8BDEA2CCD57ED"
+				item: { count: 1, id: "forcecraft:milk_force_flask" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: -11.25d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			id: "1F0BFE283C73BF71"
+			rewards: [{
+				id: "289FF6569A3BE423"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "04A46B66E36EB702"
+				item: { count: 1, id: "forcecraft:inert_core" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["335BF889B703789D"]
+			id: "44EA5CD99B835F78"
+			rewards: [{
+				id: "79023C791DBB3064"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5F0BB6E0096B71C2"
+				item: { count: 1, id: "forcecraft:red_chu_jelly" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -7.75d
+		}
+		{
+			dependencies: ["60A3FB5A3C927DD0"]
+			id: "268034BF6CCE51CB"
+			rewards: [
+				{
+					id: "4075E2A98EBC5E11"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "1F16D8C02C11E43E"
+					item: {
+						count: 1
+						id: "minecraft:light_blue_dye"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "23F60BF46DE81A21"
+				item: { count: 1, id: "forcecraft:pile_of_gunpowder" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: -7.75d
+		}
+		{
+			dependencies: [
+				"413874532D5E2805"
+				"44EA5CD99B835F78"
+			]
+			id: "5F632A1ED13D528A"
+			rewards: [{
+				id: "47544111DB011F09"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0D14E0B38A6741AD"
+				item: { count: 1, id: "forcecraft:red_potion" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0D3EC0C9009EAE29"]
+			id: "4FD4525CDDC532F8"
+			rewards: [{
+				id: "7B8C573A696ED779"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "623D6D1F32A32365"
+				item: { count: 1, id: "forcecraft:force_sapling" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: -9.5d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			id: "0D3EC0C9009EAE29"
+			rewards: [{
+				id: "3D3740E3942C0AE2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "51CD2445B8D639C0"
+				item: { count: 1, id: "forcecraft:force_leaves" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: -11.25d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "1967DA940F9FDED6"
+			rewards: [{
+				id: "5EACA967E52258C6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7EADCA1028629F31"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			icon: {
+				id: "forcecraft:angry_enderman_spawn_egg"
+			}
+			id: "0CE1C2F8016CB5B7"
+			rewards: [{
+				id: "08ACCAAE5111EF49"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "00A6A89D0DE9DEEE"
+				type: "checkmark"
+			}]
+			x: -10.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "61BC230B72807E66"
+			rewards: [
+				{
+					id: "13416A13233603EA"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "7076A11CC3657E54"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					count: 2
+					id: "12289F8A085F2A1B"
+					item: {
+						count: 1
+						id: "minecraft:clock"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0A9C7B0B36DC7FE1"
+				item: { count: 1, id: "forcecraft:infuser" }
+				type: "item"
+			}]
+			x: 18.55d
+			y: -13.174999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "089A60E51052D9F0"
+			rewards: [{
+				id: "5BCB40E5966FACA9"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "249969E91CCD1927"
+				item: { count: 1, id: "forcecraft:infuser" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["089A60E51052D9F0"]
+			icon: {
+				id: "forcecraft:claw"
+			}
+			id: "06F03E6A2B5FC4E9"
+			optional: true
+			rewards: [{
+				id: "40E586166CA83F62"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2EB771E7BE586431"
+				item: { count: 1, id: "forcecraft:infuser" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["06F03E6A2B5FC4E9"]
+			icon: {
+				id: "forcecraft:force_nugget"
+			}
+			id: "4C31E48FA28CE215"
+			optional: true
+			rewards: [{
+				id: "65D85B334BAA5AFB"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "7C9B991740C26833"
+				item: { count: 1, id: "forcecraft:infuser" }
+				type: "item"
+			}]
+			x: 10.3d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "4479ED17A2B484AF"
+			rewards: [{
+				id: "1345A1D28D23CF06"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier1/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "5E0AB5001027F103"
+				type: "advancement"
+			}]
+			x: 14.05d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["4479ED17A2B484AF"]
+			icon: {
+				id: "forcecraft:golden_power_source"
+			}
+			id: "35F5D68D63C1FDFA"
+			optional: true
+			rewards: [{
+				id: "463519E146E2837A"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier1/heat"
+				criterion: ""
+				icon: {
+					id: "forcecraft:golden_power_source"
+				}
+				id: "21919E180CFD3B62"
+				type: "advancement"
+			}]
+			x: 14.05d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["35F5D68D63C1FDFA"]
+			icon: {
+				id: "forcecraft:force_log"
+			}
+			id: "22879AEF99A2B31A"
+			optional: true
+			rewards: [{
+				id: "093FF6B2CF8D8462"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier1/lumberjack"
+				criterion: ""
+				icon: {
+					id: "forcecraft:force_log"
+				}
+				id: "5D9666BE262F185D"
+				type: "advancement"
+			}]
+			x: 14.05d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["22879AEF99A2B31A"]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "10F0E6F5D863992E"
+			optional: true
+			rewards: [{
+				id: "0E32E5D92364484B"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier1/speed"
+				criterion: ""
+				icon: {
+					id: "minecraft:sugar"
+				}
+				id: "673DF91C9C773188"
+				type: "advancement"
+			}]
+			x: 14.05d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "60B648536EE581C8"
+			rewards: [{
+				id: "075200B9750F3F1E"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier2/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "6DEAAEDAF3985E8E"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["60B648536EE581C8"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "6FCB5D43909A1BED"
+			optional: true
+			rewards: [{
+				id: "1031D937D2EE66E7"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier2/experience"
+				criterion: ""
+				icon: {
+					id: "minecraft:experience_bottle"
+				}
+				id: "4274100A8A509F1E"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["6FCB5D43909A1BED"]
+			icon: {
+				id: "forcecraft:snow_cookie"
+			}
+			id: "494299179A5F8C71"
+			optional: true
+			rewards: [{
+				id: "51565A8FEE687AE8"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier2/freezing"
+				criterion: ""
+				icon: {
+					id: "forcecraft:snow_cookie"
+				}
+				id: "1063FA7EFC4CD816"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["494299179A5F8C71"]
+			icon: {
+				id: "minecraft:flint"
+			}
+			id: "05DD8814DFBF6021"
+			optional: true
+			rewards: [{
+				id: "48234E3E6CE4DD4A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier2/grinding"
+				criterion: ""
+				icon: {
+					id: "minecraft:flint"
+				}
+				id: "41817C2901D110C5"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["05DD8814DFBF6021"]
+			icon: {
+				id: "forcecraft:force_pack_upgrade"
+			}
+			id: "5EA284E9BF4AA30A"
+			optional: true
+			rewards: [{
+				id: "78D1AC19EB3088B5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier2/holding"
+				criterion: ""
+				icon: {
+					id: "forcecraft:force_pack_upgrade"
+				}
+				id: "51E3666D18C87E8F"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -4.424999999999999d
+		}
+		{
+			dependencies: ["5EA284E9BF4AA30A"]
+			icon: {
+				id: "forcecraft:fortune_cookie"
+			}
+			id: "3E2CBA9E3263335E"
+			optional: true
+			rewards: [
+				{
+					id: "70FF58E81893D376"
+					type: "xp"
+					xp: 115
+				}
+				{
+					count: 2
+					id: "3F54049CBA3BCFBD"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "forcecraft:tier2/luck"
+				criterion: ""
+				icon: {
+					id: "forcecraft:fortune_cookie"
+				}
+				id: "7B08589553D2A09D"
+				type: "advancement"
+			}]
+			x: 7.8d
+			y: -2.674999999999999d
+		}
+		{
+			dependencies: ["3E2CBA9E3263335E"]
+			icon: {
+				id: "minecraft:blue_dye"
+			}
+			id: "30E4FD569DF2EB76"
+			optional: true
+			rewards: [{
+				id: "2107B036E3429847"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier2/rainbow"
+				criterion: ""
+				icon: {
+					id: "minecraft:blue_dye"
+				}
+				id: "38C2425B64585628"
+				type: "advancement"
+			}]
+			x: 8.55d
+			y: -0.9249999999999989d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "17118F2E181597F5"
+			rewards: [{
+				id: "1B5DC5F14CCC5CEC"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier3/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "5A324B100B5E40A0"
+				type: "advancement"
+			}]
+			x: 16.05d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["17118F2E181597F5"]
+			icon: {
+				id: "minecraft:arrow"
+			}
+			id: "1E75B68A39AE6A6E"
+			optional: true
+			rewards: [{
+				id: "025C63BEF21F5EF9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier3/bleeding"
+				criterion: ""
+				icon: {
+					id: "minecraft:arrow"
+				}
+				id: "029D170919048A1D"
+				type: "advancement"
+			}]
+			x: 16.05d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["1E75B68A39AE6A6E"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "40B922850D812428"
+			optional: true
+			rewards: [{
+				id: "118E55F308B4DD45"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier3/camo"
+				criterion: ""
+				icon: {
+					id: "minecraft:potion"
+				}
+				id: "62B5DFB67A44997D"
+				type: "advancement"
+			}]
+			x: 16.05d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["40B922850D812428"]
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "39492035C793302D"
+			optional: true
+			rewards: [{
+				id: "1ED1B26E76B0D37B"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier3/silk"
+				criterion: ""
+				icon: {
+					id: "minecraft:cobweb"
+				}
+				id: "000C127A3B425116"
+				type: "advancement"
+			}]
+			x: 16.05d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "7F2C4FD98C6392AB"
+			rewards: [{
+				id: "5035B015B7F91F0B"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier4/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "61B6EF6D1834303F"
+				type: "advancement"
+			}]
+			x: 25.8d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["7F2C4FD98C6392AB"]
+			icon: {
+				id: "minecraft:spider_eye"
+			}
+			id: "3FBA4E8D2D4690B3"
+			optional: true
+			rewards: [{
+				id: "79F45CC87AE2FC07"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier4/bane"
+				criterion: ""
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "6626CB8D672B0F7E"
+				type: "advancement"
+			}]
+			x: 25.8d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "487FBDB6BCE0689A"
+			rewards: [{
+				id: "418D085B527D6C07"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier5/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "7649BEF7E7F2EF40"
+				type: "advancement"
+			}]
+			x: 21.8d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["487FBDB6BCE0689A"]
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "04B405DE23BBF9BD"
+			optional: true
+			rewards: [{
+				id: "0BDD5FBC4C4DD4B7"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier5/healing"
+				criterion: ""
+				icon: {
+					id: "minecraft:ghast_tear"
+				}
+				id: "6B11759A0EE4C648"
+				type: "advancement"
+			}]
+			x: 21.8d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["04B405DE23BBF9BD"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "44E9C796E10D480D"
+			optional: true
+			rewards: [{
+				id: "25BA4443BF2E2399"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier5/wing"
+				criterion: ""
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "4756DBDDC0FA20B1"
+				type: "advancement"
+			}]
+			x: 21.8d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "399F0641EACBFF28"
+			rewards: [{
+				id: "12E524229C0A6A22"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier6/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "48D554BB32DE3130"
+				type: "advancement"
+			}]
+			x: 18.05d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["399F0641EACBFF28"]
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "3817997172DD5314"
+			optional: true
+			rewards: [{
+				id: "265EB09A623DA04C"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier6/ender"
+				criterion: ""
+				icon: {
+					id: "minecraft:glowstone_dust"
+				}
+				id: "74CFEFE8C09C6B0D"
+				type: "advancement"
+			}]
+			x: 18.05d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["3817997172DD5314"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "0EC8041C91C22833"
+			optional: true
+			rewards: [{
+				id: "6AC3D2C5695D64BE"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier6/sturdy"
+				criterion: ""
+				icon: {
+					id: "minecraft:obsidian"
+				}
+				id: "48055269565CB9A8"
+				type: "advancement"
+			}]
+			x: 18.05d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["0EC8041C91C22833"]
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "00BB0885487DF1DF"
+			optional: true
+			rewards: [{
+				id: "7D6381D9800D3096"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier6/time"
+				criterion: ""
+				icon: {
+					id: "minecraft:glowstone_dust"
+				}
+				id: "28D1D76EF8E3C697"
+				type: "advancement"
+			}]
+			x: 18.05d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "0FCACEC990D9C4CA"
+			rewards: [{
+				id: "20261CD5D542CA42"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "forcecraft:tier7/tier"
+				criterion: ""
+				icon: {
+					id: "forcecraft:infuser"
+				}
+				id: "331D745E42366B4D"
+				type: "advancement"
+			}]
+			x: 23.8d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["0FCACEC990D9C4CA"]
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "552FF2619FAC8EA3"
+			optional: true
+			rewards: [{
+				id: "5821C1BD836F97A8"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier7/light"
+				criterion: ""
+				icon: {
+					id: "minecraft:glowstone_dust"
+				}
+				id: "51EFA12979157F4D"
+				type: "advancement"
+			}]
+			x: 23.8d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["552FF2619FAC8EA3"]
+			icon: {
+				id: "forcecraft:treasure_core"
+			}
+			id: "05E42EC03DFD07E3"
+			optional: true
+			rewards: [{
+				id: "4D1EF8B80EA996A1"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "forcecraft:tier7/treasure"
+				criterion: ""
+				icon: {
+					id: "forcecraft:treasure_core"
+				}
+				id: "69A23AA0ED1789F6"
+				type: "advancement"
+			}]
+			x: 23.8d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			id: "455BE2035369958F"
+			rewards: [{
+				id: "57854E333A2C0E7C"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "77AD2E0EA0E1880B"
+				item: { count: 1, id: "forcecraft:experience_tome" }
+				type: "item"
+			}]
+			x: 27.8d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: [
+				"6E9DA0C38CDFE11E"
+				"61BC230B72807E66"
+			]
+			id: "3D8C3AC266C402FB"
+			rewards: [{
+				id: "47C2DCF4BB39FA52"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "2BFE401AD4262AB6"
+				item: { count: 1, id: "forcecraft:time_torch" }
+				type: "item"
+			}]
+			x: 29.55d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["14E8F51DF5EC8635"]
+			id: "41ABAE3CA383046C"
+			rewards: [
+				{
+					id: "774A0BAB825BA54B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "359192DA35349C5A"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "18BA2C1B7FD3F4C6"
+				item: { count: 1, id: "forcecraft:snow_cookie" }
+				type: "item"
+			}]
+			x: 20.05d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["3E2CBA9E3263335E"]
+			id: "51026A54519B62A3"
+			rewards: [{
+				id: "068226F713ADA121"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "787F16D6CB1F970A"
+				item: { count: 1, id: "forcecraft:fortune_cookie" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: -0.9249999999999989d
+		}
+		{
+			dependencies: [
+				"29566D20B2D8A828"
+				"51026A54519B62A3"
+			]
+			id: "2B192DFE03A77E92"
+			rewards: [{
+				id: "59C68C9F3B1A6BA0"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "72368ADB76B998C2"
+				item: { count: 1, id: "forcecraft:fortune" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: 0.8250000000000011d
+		}
+		{
+			dependencies: [
+				"41ABAE3CA383046C"
+				"268034BF6CCE51CB"
+			]
+			id: "5F6B210C378D0FAF"
+			rewards: [{
+				id: "3EC2B45A1604C16D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "50B1F8ECED0364CD"
+				item: { count: 1, id: "forcecraft:soul_wafer" }
+				type: "item"
+			}]
+			x: 20.05d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["06F03E6A2B5FC4E9"]
+			id: "590EDC7425C6A23A"
+			rewards: [{
+				id: "478CD357050148ED"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "608FC9B9AAA2CE1A"
+				item: { count: 1, id: "forcecraft:claw" }
+				type: "item"
+			}]
+			x: 12.05d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["61BC230B72807E66"]
+			icon: {
+				id: "forcecraft:infuser"
+			}
+			id: "14E8F51DF5EC8635"
+			rewards: [{
+				id: "3107A7C04F011FFC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "4143096F5AEE718C"
+				type: "checkmark"
+			}]
+			x: 20.05d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["68361EA3CD642290"]
+			id: "5DEF442BC1FF9E12"
+			rewards: [{
+				id: "253C0CD6C3B2A9BC"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3989E8B9E983159D"
+				item: { count: 1, id: "forcecraft:baconator" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "68361EA3CD642290"
+			rewards: [{
+				id: "41D3B5C19382BE0E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "557153A23291FA12"
+				item: { count: 1, id: "forcecraft:pig_flask" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "6214831DF7F03078"
+			rewards: [{
+				id: "5B9EF866665D3A96"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4F363C582E11392B"
+				item: { count: 1, id: "forcecraft:darkness_card" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "413874532D5E2805"
+			rewards: [{
+				id: "20235EDEDEBED142"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0BAE105FB4506605"
+				item: { count: 1, id: "forcecraft:force_filled_force_flask" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "54ED2460CA3797AA"
+			rewards: [
+				{
+					id: "4C20D7474EC4414B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "2764FB1F20F83F32"
+					item: {
+						count: 1
+						id: "minecraft:piston"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26DD542BB038B356"
+				item: { count: 1, id: "forcecraft:force_gear" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "65D1CD13FDE8ABEC"
+			rewards: [{
+				id: "437F9DF998479211"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1B29560E30C58015"
+				item: { count: 1, id: "forcecraft:life_card" }
+				type: "item"
+			}]
+			x: -10.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "7D4FC6463FA42F73"
+			rewards: [{
+				id: "56FC5F76883FEFFA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "54367CDC6769360E"
+				item: { count: 1, id: "forcecraft:power_ore" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "36F9506E1F0B1C46"
+			rewards: [{
+				id: "200C157A718A8491"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "059D4F2F8FD17EBA"
+				item: { count: 1, id: "forcecraft:undeath_card" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["03909F9AE531FA7C"]
+			id: "7AE598D5E21FCFCE"
+			rewards: [{
+				id: "5D134F16662049F0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "175466E9DF1E20C1"
+				item: { count: 1, id: "forcecraft:force_flask" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["65D1CD13FDE8ABEC"]
+			id: "0BC45227ED525954"
+			rewards: [{
+				id: "00834767AE15E363"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "03BC85FD5E1DBAC5"
+				item: { count: 1, id: "forcecraft:spoils_bag" }
+				type: "item"
+			}]
+			x: -10.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "5B287442E9B4C8B0"
+			rewards: [{
+				id: "56AADD29C1CC6627"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "33D9E10678364F54"
+				item: { count: 1, id: "forcecraft:bat_flask" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "720E2952A2EBE451"
+			rewards: [{
+				id: "6572F4BAD6700130"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "477CD6F7C89EFF13"
+				item: { count: 1, id: "forcecraft:cat_flask" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "3C18F83B7014983D"
+			rewards: [{
+				id: "5970428686B15FD8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6293CA04230F9DBF"
+				item: { count: 1, id: "forcecraft:cave_spider_flask" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "77C9D4CE6C26380D"
+			rewards: [{
+				id: "1E9BF63CDD0477A1"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "246C8E4744E18899"
+				item: { count: 1, id: "forcecraft:cow_flask" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "6307F41E5C95A8E8"
+			rewards: [{
+				id: "30C8BEC96FE7470B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1532EF8BE722B7FC"
+				item: { count: 1, id: "forcecraft:dolphin_flask" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "4D7E4A97575B3A02"
+			rewards: [{
+				id: "17987C88C6D6818F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "480BAAE07ADF5E36"
+				item: { count: 1, id: "forcecraft:donkey_flask" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "6160EBC021B24135"
+			rewards: [{
+				id: "719B2D3B082AD932"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "56AA2ABAA6A85FD8"
+				item: { count: 1, id: "forcecraft:enderman_flask" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "03909F9AE531FA7C"
+			rewards: [{
+				id: "39F0DD0AB476197C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2D3C06BEB50B60E9"
+				item: { count: 1, id: "forcecraft:entity_flask" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "3A977B83BB70C67F"
+			rewards: [{
+				id: "1201A1F6341CEC3E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "35A93C4DA983012C"
+				item: { count: 1, id: "forcecraft:fox_flask" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "730E7CB828BCDD6E"
+			rewards: [{
+				id: "014E1CC45D4EF269"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1ACA235312AFCAEE"
+				item: { count: 1, id: "forcecraft:horse_flask" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "39A80FAFD7595E98"
+			rewards: [{
+				id: "54A44DD4FD4B3517"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2952C7928684021A"
+				item: { count: 1, id: "forcecraft:iron_golem_flask" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "39F49614A5F1B64D"
+			rewards: [{
+				id: "778B0662CF652870"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "27CC999034A07C70"
+				item: { count: 1, id: "forcecraft:llama_flask" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "56F3F09AFEFE6523"
+			rewards: [{
+				id: "36226B44A9EFD964"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0529109DAB4836AC"
+				item: { count: 1, id: "forcecraft:mooshroom_flask" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "1CF17FB5AC84FC66"
+			rewards: [{
+				id: "7CD5C817A0A5E8DB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "36062DE012784CB8"
+				item: { count: 1, id: "forcecraft:mule_flask" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "399A93873105EF7E"
+			rewards: [{
+				id: "752D99DA3FBF52D7"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "66BD94FFDF1C54B5"
+				item: { count: 1, id: "forcecraft:panda_flask" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "1C13DC51F3CC13CD"
+			rewards: [{
+				id: "69E57B4B383154F9"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4BACD2C85C9BC3ED"
+				item: { count: 1, id: "forcecraft:parrot_flask" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "1BF06B9C3196E6A4"
+			rewards: [{
+				id: "6863A6094421B2E6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "26E7CAA8CD399B9C"
+				item: { count: 1, id: "forcecraft:piglin_flask" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "49860B9B36CA7AD7"
+			rewards: [{
+				id: "12424706E85B7731"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "247600E7AF19E268"
+				item: { count: 1, id: "forcecraft:polar_bear_flask" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "415077C965DF972D"
+			rewards: [{
+				id: "7719C0DDC208EB7D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2DB1F7A80B909751"
+				item: { count: 1, id: "forcecraft:sheep_flask" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "193A7053022F5B8F"
+			rewards: [{
+				id: "3EA0452F9AF63E3C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6339BD040F7EE9DF"
+				item: { count: 1, id: "forcecraft:skeleton_flask" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "4B9B173D22CF20D1"
+			rewards: [{
+				id: "4AF8856A4EEF99A4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "796B96A3731FCB91"
+				item: { count: 1, id: "forcecraft:snow_golem_flask" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "76A61D3F455DFD4D"
+			rewards: [{
+				id: "7C28EF430FE3CD0B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "5F7668AE5D8A7531"
+				item: { count: 1, id: "forcecraft:spider_flask" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "050302D5F6FA6D39"
+			rewards: [{
+				id: "3A3642AABDFB9A0A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "775F45B53E765556"
+				item: { count: 1, id: "forcecraft:squid_flask" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "52D5E031633E1ED7"
+			rewards: [{
+				id: "0E3DBAA53CA578CF"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4FCB4C0C2A6162C8"
+				item: { count: 1, id: "forcecraft:strider_flask" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "7EA94A6ABA820B7E"
+			rewards: [{
+				id: "6CB193536283C318"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "420F616C6CEC745F"
+				item: { count: 1, id: "forcecraft:turtle_flask" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "519E9893E1A33CD2"
+			rewards: [{
+				id: "39AB19E0089B2DAD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4F2F1C5C734CB2F0"
+				item: { count: 1, id: "forcecraft:villager_flask" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "7A4CE7BFC84EE3C0"
+			rewards: [{
+				id: "5A5CD010E0076F38"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4888ED47BF90C8CC"
+				item: { count: 1, id: "forcecraft:wandering_trader_flask" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "3C62A555231E9CB8"
+			rewards: [{
+				id: "5BAC6CAD21BBF9C4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "7B8CDBCF57DF00C0"
+				item: { count: 1, id: "forcecraft:wolf_flask" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			hide_dependency_lines: true
+			id: "6F5E77602EBDBD0E"
+			rewards: [{
+				id: "2EEC4D43AAA3B6F0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3444912582E1342B"
+				item: { count: 1, id: "forcecraft:zombified_piglin_flask" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "5C75965EBED412FC"
+			rewards: [{
+				id: "449DCE12EC22D903"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "289FB457BB21279D"
+				item: { count: 1, id: "forcecraft:bottled_wither" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32739B40686C1E90"]
+			icon: {
+				id: "forcecraft:force_ingot"
+			}
+			id: "50A2F9DCC8FDFCEA"
+			rewards: [{
+				id: "331BECDFECB0D71E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4F7D958B22593293"
+				type: "checkmark"
+			}]
+			x: -10.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "7CE31B6E46270E5D"
+			rewards: [{
+				id: "38B6421320EA523E"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6770122621EC0A4F"
+				item: { count: 1, id: "forcecraft:force_brick_cyan" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "1A653ECE0A202726"
+			rewards: [{
+				id: "06DF0515C01A0D7F"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5D910E8EED930D91"
+				item: { count: 1, id: "forcecraft:force_brick_gray" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DBD57C9182272EA"]
+			id: "512066C0FAEFB02A"
+			rewards: [
+				{
+					id: "068992C4125BEFD0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "2522318E6F0BD480"
+					item: {
+						count: 1
+						id: "minecraft:black_dye"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "69D03532666195F4"
+				item: { count: 1, id: "forcecraft:force_gem" }
+				type: "item"
+			}]
+			x: 17.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			id: "4FF52AD4D0E3AEF3"
+			rewards: [{
+				id: "3905730C5DE2A397"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "25A02684ECF8877D"
+				item: { count: 1, id: "forcecraft:force_brick_black" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "04FE32D475FB7E63"
+			rewards: [{
+				id: "4E0F5CA6D65D29EE"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5FB9E52B8EA56051"
+				item: { count: 1, id: "forcecraft:force_brick_blue" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: -2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "306AF8998F1BBF9D"
+			rewards: [{
+				id: "677636F74E193725"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "278ED7C3B3D733C6"
+				item: { count: 1, id: "forcecraft:force_brick_brown" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "57CCB2B5A700549D"
+			rewards: [{
+				id: "20AE937DA7C4CE56"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "390CEBAA8C3F0952"
+				item: { count: 1, id: "forcecraft:force_brick_green" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			id: "28B689C07E38CA2F"
+			rewards: [{
+				id: "720CE29CE9DBC5D4"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6EEFEB0DCE1730D2"
+				item: { count: 1, id: "forcecraft:force_brick_light_blue" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "63D23A73EB196592"
+			rewards: [{
+				id: "2652733B96E354C9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "660C6FC114923AEA"
+				item: { count: 1, id: "forcecraft:force_brick_light_gray" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: -1.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "5AF303D0A8583231"
+			rewards: [{
+				id: "44975FDFC00D7781"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5991AE3F781EA983"
+				item: { count: 1, id: "forcecraft:force_brick_lime" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "38A443E23F5F9E5B"
+			rewards: [{
+				id: "39F4B6CF23124C8E"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "594BA6F2888BAF17"
+				item: { count: 1, id: "forcecraft:force_brick_magenta" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: -1.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			id: "47883D9E731363DD"
+			rewards: [{
+				id: "201EB14E6E78199A"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "76E8FC38F4951E28"
+				item: { count: 1, id: "forcecraft:force_brick_orange" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "004E176792AFAA4F"
+			rewards: [{
+				id: "0964BA740F8A3E1D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "695472539F2CC133"
+				item: { count: 1, id: "forcecraft:force_brick_pink" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 0.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "51923DE71B0F6875"
+			rewards: [{
+				id: "0CC22CB1C57A6D02"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "268CF81DBF16990A"
+				item: { count: 1, id: "forcecraft:force_brick_purple" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "60DF5CDD574915D2"
+			rewards: [{
+				id: "7439506D5E8A8989"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "38F27CAC1BD8449F"
+				item: { count: 1, id: "forcecraft:force_brick_red" }
+				type: "item"
+			}]
+			x: 24.75d
+			y: 0.5d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			id: "66D2E1710F20C234"
+			rewards: [{
+				id: "282A599194CF0BBD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6EEAD55E83A00AF2"
+				item: { count: 1, id: "forcecraft:force_brick_white" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["512066C0FAEFB02A"]
+			hide_dependency_lines: true
+			id: "0EED2C66A14715AE"
+			rewards: [{
+				id: "0125D455FCFE5F0F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5CF56E137A5E3ED7"
+				item: { count: 1, id: "forcecraft:force_brick_yellow" }
+				type: "item"
+			}]
+			x: 21.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "6DBD57C9182272EA"
+			rewards: [{
+				id: "31184208491A956A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "46B67FECAD3EDE90"
+				item: { count: 1, id: "forcecraft:deepslate_power_ore" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "forcecraft:force_helmet"
+			}
+			id: "114D578E9C6E86B3"
+			rewards: [
+				{
+					id: "47D255C702AC6193"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5B62B78325A75D87"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "0484F7845E563096"
+					item: { count: 1, id: "forcecraft:force_helmet" }
+					type: "item"
+				}
+				{
+					id: "02424C6D1C493051"
+					item: { count: 1, id: "forcecraft:force_chest" }
+					type: "item"
+				}
+				{
+					id: "2C5DBEF9CDE3881E"
+					item: { count: 1, id: "forcecraft:force_legs" }
+					type: "item"
+				}
+				{
+					id: "5215592A51A351CC"
+					item: { count: 1, id: "forcecraft:force_boots" }
+					type: "item"
+				}
+			]
+			x: 37.15d
+			y: 8.225d
+		}
+		{
+			dependencies: ["5EC92DB9368F1D6A"]
+			id: "19FB9A33F4956D08"
+			rewards: [
+				{
+					id: "3F7B902EE4862D35"
+					type: "xp"
+					xp: 145
+				}
+				{
+					count: 2
+					id: "3B25D8AC427D76F1"
+					item: {
+						count: 1
+						id: "minecraft:porkchop"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "29A468712E2BBCF1"
+				item: { count: 1, id: "forcecraft:grinding_core" }
+				type: "item"
+			}]
+			x: 17.9d
+			y: 9.725d
+		}
+		{
+			dependencies: [
+				"5EC92DB9368F1D6A"
+				"41ABAE3CA383046C"
+			]
+			id: "4FB7A5EAC6A4FA3A"
+			rewards: [{
+				id: "12A3501723285250"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "3C9425FD2E638718"
+				item: { count: 1, id: "forcecraft:freezing_core" }
+				type: "item"
+			}]
+			x: 21.4d
+			y: 9.725d
+		}
+		{
+			dependencies: [
+				"29566D20B2D8A828"
+				"455BE2035369958F"
+			]
+			id: "5EC92DB9368F1D6A"
+			rewards: [
+				{
+					id: "77FE6F7575085305"
+					type: "xp"
+					xp: 130
+				}
+				{
+					count: 2
+					id: "1618ADCC0DD73D99"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7C5D409BF5D1CEA6"
+				item: { count: 1, id: "forcecraft:upgrade_core" }
+				type: "item"
+			}]
+			x: 23.15d
+			y: 7.975d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			id: "150408428AC2AD12"
+			rewards: [
+				{
+					id: "31EBDEB7A472FC13"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "368F7D2B647638E8"
+					item: {
+						count: 1
+						id: "minecraft:white_dye"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1BF386BAA971D0B5"
+				item: { count: 1, id: "forcecraft:force_furnace" }
+				type: "item"
+			}]
+			x: 33.15d
+			y: 2.975d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			id: "29566D20B2D8A828"
+			rewards: [{
+				id: "384D7A96CC0E0E33"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "49FEF12DBE5F1832"
+				item: { count: 1, id: "forcecraft:force_rod" }
+				type: "item"
+			}]
+			x: 26.65d
+			y: 6.225d
+		}
+		{
+			dependencies: ["5EC92DB9368F1D6A"]
+			id: "45DA42482C395A23"
+			rewards: [
+				{
+					id: "242A60141C6CC69B"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "0AE7A415F6A67D78"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "133C79D8501D889E"
+				item: { count: 1, id: "forcecraft:experience_core" }
+				type: "item"
+			}]
+			x: 23.65d
+			y: 9.725d
+		}
+		{
+			dependencies: [
+				"5EC92DB9368F1D6A"
+				"3B25F34FCE895E96"
+			]
+			id: "10359DFBAF81E39F"
+			rewards: [
+				{
+					id: "2A6F9050F76BD2AB"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "24C5028C1B71B5EA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "21959EC0BD28A6DD"
+				item: { count: 1, id: "forcecraft:heat_core" }
+				type: "item"
+			}]
+			x: 25.9d
+			y: 9.725d
+		}
+		{
+			dependencies: ["5EC92DB9368F1D6A"]
+			id: "66AB12FF56F389BC"
+			rewards: [
+				{
+					id: "657AB9077424918B"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "6E1B0B95BB95F5FF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4BD91377E1D48812"
+				item: { count: 1, id: "forcecraft:speed_core" }
+				type: "item"
+			}]
+			x: 28.15d
+			y: 9.725d
+		}
+		{
+			dependencies: ["19FB9A33F4956D08"]
+			id: "19665EB41CF67D18"
+			rewards: [{
+				id: "0A71334C93FD4BE0"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "03494B4B98D1FB63"
+				item: { count: 1, id: "forcecraft:raw_bacon" }
+				type: "item"
+			}]
+			x: 17.9d
+			y: 11.475d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "3B8DD4932D9B74BB"
+			rewards: [
+				{
+					id: "084815E376A92306"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "2413BDA036803559"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "41AEEA2D7D8EC813"
+				item: { count: 1, id: "forcecraft:force_ingot" }
+				type: "item"
+			}]
+			x: 29.4d
+			y: 4.475d
+		}
+		{
+			dependencies: ["19FB9A33F4956D08"]
+			id: "33A41C7772E8CA06"
+			rewards: [{
+				id: "177F5225A6D22F14"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "39B951E60D9423DB"
+				item: { count: 1, id: "forcecraft:cooked_bacon" }
+				type: "item"
+			}]
+			x: 16.15d
+			y: 11.475d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			id: "4F01BFEEBEC7BA32"
+			rewards: [
+				{
+					id: "5B8593B4BAF3ACAE"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "447A9DE7FBA58B67"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3E742BA7EF6B34AB"
+				item: { count: 1, id: "forcecraft:treasure_core" }
+				type: "item"
+			}]
+			x: 41.9d
+			y: 8.225d
+		}
+		{
+			dependencies: ["150408428AC2AD12"]
+			id: "795A00F12A880C8A"
+			rewards: [
+				{
+					id: "28FAD9ADF0069EB0"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "772EDAD98294DEFF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "16789C3A799C422F"
+				item: { count: 1, id: "forcecraft:white_force_furnace" }
+				type: "item"
+			}]
+			x: 36.4d
+			y: 2.975d
+		}
+		{
+			dependencies: [
+				"3B8DD4932D9B74BB"
+				"54ED2460CA3797AA"
+			]
+			hide_dependency_lines: true
+			id: "3AB24086F58F7082"
+			rewards: [
+				{
+					id: "6E26A3604D852C6C"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "0D44DA05AD88D468"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "25F081082C2309C4"
+				item: { count: 1, id: "forcecraft:force_engine" }
+				type: "item"
+			}]
+			x: 41.9d
+			y: 6.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			id: "7D1DA193B15D3910"
+			rewards: [{
+				id: "6E05C12F5110CBB8"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "518D44EA1BD75B67"
+				item: { count: 1, id: "forcecraft:force_belt" }
+				type: "item"
+			}]
+			x: 39.65d
+			y: 10.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			id: "2766DC53188FA5B8"
+			rewards: [
+				{
+					id: "0AD77F4E8A8727C4"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "4EE58655DCAA5E85"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "22BED0C15CA63355"
+				item: { count: 1, id: "forcecraft:magnet_glove" }
+				type: "item"
+			}]
+			x: 39.65d
+			y: 8.225d
+		}
+		{
+			dependencies: ["29566D20B2D8A828"]
+			id: "7808FA129EA6DD50"
+			rewards: [{
+				id: "32A8E87A79CD1F37"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "0CDEE67F53AD81C0"
+				item: { count: 1, id: "forcecraft:upgrade_tome" }
+				type: "item"
+			}]
+			x: 30.15d
+			y: 7.975d
+		}
+		{
+			dependencies: [
+				"3B8DD4932D9B74BB"
+				"54ED2460CA3797AA"
+			]
+			hide_dependency_lines: true
+			id: "1A41E792BF7B163D"
+			rewards: [{
+				id: "5BF224304FF76A85"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "72BE2BB9AFCF8551"
+				item: { count: 1, id: "forcecraft:force_wrench" }
+				type: "item"
+			}]
+			x: 39.65d
+			y: 6.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			id: "47BABEE3FD838A98"
+			rewards: [{
+				id: "2FAEFBF0B346976F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "692169E1115A74A4"
+				item: { count: 1, id: "forcecraft:force_mitt" }
+				type: "item"
+			}]
+			x: 34.9d
+			y: 10.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			id: "499EB4908833A48A"
+			rewards: [{
+				id: "2B41D45086D885E4"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3D06E4C140A93A95"
+				item: { count: 1, id: "forcecraft:item_card" }
+				type: "item"
+			}]
+			x: 37.15d
+			y: 6.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			id: "10BF937732E5C32B"
+			rewards: [{
+				id: "6F491B3F0EAEEB8F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "39B43896E08129BF"
+				item: { count: 1, id: "forcecraft:force_pack" }
+				type: "item"
+			}]
+			x: 34.9d
+			y: 6.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			id: "12BDAFFF7E61F6F9"
+			rewards: [{
+				id: "77DB465FBE80AFC6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "628EBDB805C98B80"
+				item: { count: 1, id: "forcecraft:force_pack_upgrade" }
+				type: "item"
+			}]
+			x: 34.9d
+			y: 8.225d
+		}
+		{
+			dependencies: ["3B8DD4932D9B74BB"]
+			hide_dependency_lines: true
+			id: "116AF32EEB75CD10"
+			rewards: [{
+				id: "22F756154A9A8DBD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "70DF190D784734E4"
+				item: { count: 1, id: "forcecraft:force_shears" }
+				type: "item"
+			}]
+			x: 37.15d
+			y: 10.225d
+		}
+		{
+			dependencies: ["19FB9A33F4956D08"]
+			icon: {
+				id: "forcecraft:grinding_core"
+			}
+			id: "2F209D0F7ABB7024"
+			rewards: [{
+				id: "24E7C261EDB5F3E1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "5C73DA7DC9721922"
+				type: "checkmark"
+			}]
+			x: 19.65d
+			y: 11.475d
+		}
+		{
+			dependencies: ["4FB7A5EAC6A4FA3A"]
+			icon: {
+				id: "forcecraft:freezing_core"
+			}
+			id: "7E69A1787936F5BA"
+			rewards: [{
+				id: "66EB2EFB0BEC758C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "25363FF7D9BE060B"
+				type: "checkmark"
+			}]
+			x: 21.4d
+			y: 11.475d
+		}
+		{
+			dependencies: [
+				"3B8DD4932D9B74BB"
+				"08FA24C3D3ABC4F9"
+			]
+			icon: {
+				id: "forcecraft:force_sword"
+			}
+			id: "73CA26AA4E0CF9D0"
+			rewards: [
+				{
+					id: "11AEE334D3CD7C5A"
+					type: "xp"
+					xp: 220
+				}
+				{
+					id: "7F856C97EF4DF6CE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C2A96BD8F8C5876"
+					item: { count: 1, id: "forcecraft:force_sword" }
+					type: "item"
+				}
+				{
+					id: "5CCE4D5580B90A5A"
+					item: { count: 1, id: "forcecraft:force_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "0B055BAE0219F9D2"
+					item: { count: 1, id: "forcecraft:force_axe" }
+					type: "item"
+				}
+				{
+					id: "5D9F4D0F04450B59"
+					item: { count: 1, id: "forcecraft:force_shovel" }
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1B95584F7EAD0C0C"]
+			id: "08FA24C3D3ABC4F9"
+			rewards: [
+				{
+					id: "3D1BDCFEC5E45B50"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "5285B8A0D4D99F80"
+					item: {
+						count: 1
+						id: "undergarden:twistytwig"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3BB0500B66451477"
+				item: { count: 1, id: "forcecraft:force_stick" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 16.25d
+		}
+		{
+			dependencies: ["3B25F34FCE895E96"]
+			id: "6E9DA0C38CDFE11E"
+			rewards: [
+				{
+					id: "237861F9030670C3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "3F523E248D69EF7C"
+					item: {
+						count: 1
+						id: "minecraft:black_dye"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3D866722D8E0B05E"
+				item: { count: 1, id: "forcecraft:force_torch" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["08FA24C3D3ABC4F9"]
+			id: "54B29BD8B61310D1"
+			rewards: [
+				{
+					id: "7A35F78DE562C08F"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "1642E0FFC88565CC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "043A60AAC33FA75F"
+				item: { count: 1, id: "forcecraft:force_bow" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1B95584F7EAD0C0C"]
+			id: "3B25F34FCE895E96"
+			rewards: [{
+				id: "76DCF93FB11A182C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5EAB22B354E7EB70"
+				item: { count: 1, id: "forcecraft:golden_power_source" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["08FA24C3D3ABC4F9"]
+			id: "3C5C35451DB86157"
+			rewards: [{
+				id: "00A5E8D8BCD8176A"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6EB05DDE0F0F5ACE"
+				item: { count: 1, id: "forcecraft:force_arrow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			id: "2F0829A9476755EA"
+			rewards: [{
+				id: "308805621C28A46B"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5AA07822987424F7"
+				item: { count: 1, id: "forcecraft:force_black_torch" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 19.75d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			id: "27907FBBB0883864"
+			rewards: [{
+				id: "5B7B056AC8062B7B"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "1613E545AD032582"
+				item: { count: 1, id: "forcecraft:force_blue_torch" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			id: "3EFAC8ED31B59ABC"
+			rewards: [{
+				id: "1E5AF463F50A8F51"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "61957A1F37B7291E"
+				item: { count: 1, id: "forcecraft:force_brown_torch" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 23.25d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "32223CBD9BDF52FA"
+			rewards: [{
+				id: "61E768B10414F387"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "42CA4CAEBA80C30D"
+				item: { count: 1, id: "forcecraft:force_cyan_torch" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 19.75d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "2159055C48FDE066"
+			rewards: [{
+				id: "60E8E379FCE1F0D2"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "47769F2648CFF69E"
+				item: { count: 1, id: "forcecraft:force_gray_torch" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "11A59CE3458963AE"
+			rewards: [{
+				id: "28EFD31B693C4DD6"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "4904AAED0012F5FB"
+				item: { count: 1, id: "forcecraft:force_green_torch" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 23.25d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "231D22AF32159BC8"
+			rewards: [{
+				id: "32BB7A1B0D48BB8F"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "12F3107C374F74E7"
+				item: { count: 1, id: "forcecraft:force_light_blue_torch" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 19.75d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "1B39FDEA625E3198"
+			rewards: [{
+				id: "557D9EF7F442B672"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "41B1F50EF05B1042"
+				item: { count: 1, id: "forcecraft:force_light_gray_torch" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "77DAD416E8BF67B5"
+			rewards: [{
+				id: "4576A53440717E33"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6B5F66109F14CFD8"
+				item: { count: 1, id: "forcecraft:force_lime_torch" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "696D091195FA0AF6"
+			rewards: [{
+				id: "336846B69BF2AE48"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "69FDD3951090C098"
+				item: { count: 1, id: "forcecraft:force_magenta_torch" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 19.75d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "1D9E53C0BEA0A0E8"
+			rewards: [{
+				id: "68D749CFF30A848C"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "0710C5D16D1271FF"
+				item: { count: 1, id: "forcecraft:force_orange_torch" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "46839C458198E1BE"
+			rewards: [{
+				id: "36C7A1C26FFBBACC"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "483FF11C2107D24E"
+				item: { count: 1, id: "forcecraft:force_pink_torch" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 23.25d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "7E74B476D4343F5D"
+			rewards: [{
+				id: "2F208D061CCDE129"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "3C2DD08DEB30F8DD"
+				item: { count: 1, id: "forcecraft:force_purple_torch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 19.75d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "5139F65B0A9BD9B1"
+			rewards: [{
+				id: "02B0DBF94F83285B"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "63ADCED21785000C"
+				item: { count: 1, id: "forcecraft:force_red_torch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6E9DA0C38CDFE11E"]
+			hide_dependency_lines: true
+			id: "646D7DE4CFB59ABD"
+			rewards: [{
+				id: "55DF8C6F19100B55"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "72217A30B5E90D3E"
+				item: { count: 1, id: "forcecraft:force_white_torch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 23.25d
+		}
+		{
+			dependencies: ["50A2F9DCC8FDFCEA"]
+			id: "1B95584F7EAD0C0C"
+			rewards: [{
+				id: "5E112A9F5AE691A4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3512C5DEF876D1FF"
+				item: { count: 1, id: "forcecraft:force_log" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1B95584F7EAD0C0C"]
+			id: "78BE3325BA5533F0"
+			rewards: [{
+				id: "324064ACF881B8E9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "665F44B73D5D2BA9"
+				item: { count: 1, id: "forcecraft:force_wood" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 16.25d
+		}
+	]
+}

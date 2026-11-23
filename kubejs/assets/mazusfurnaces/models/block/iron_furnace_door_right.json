@@ -1,0 +1,23 @@
+{
+  "__comment": "Gerado por tools/GenIronFurnaceModel.java — não editar à mão. Desenhada pelo IronFurnaceRenderer.",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "mazusfurnaces:block/iron_furnace_door",
+    "door": "mazusfurnaces:block/iron_furnace_door",
+    "plate": "mazusfurnaces:block/iron_furnace_plate"
+  },
+  "elements": [
+    {
+      "__comment": "Folha direita da porta (dobradiça em x 21)",
+      "from": [16, 1, -1], "to": [21, 10, 0],
+      "faces": {
+        "north": { "uv": [0, 0, 2.5, 4.5], "texture": "#door" },
+        "south": { "uv": [2.5, 0, 0, 4.5], "texture": "#door" },
+        "west": { "uv": [0, 0, 0.5, 4.5], "texture": "#plate" },
+        "east": { "uv": [0, 0, 0.5, 4.5], "texture": "#plate" },
+        "up": { "uv": [0, 0, 2.5, 0.5], "texture": "#plate" },
+        "down": { "uv": [0, 0, 2.5, 0.5], "texture": "#plate" }
+      }
+    }
+  ]
+}

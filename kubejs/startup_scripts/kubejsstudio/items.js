@@ -1,4 +1,18 @@
 // kubejsstudio registry additions; re-apply merges by id
 StartupEvents.registry('item', event => {
     event.create('embers:unfired_caminite_brick').displayName('Unfired Caminite Brick').texture('embers:item/unfired_caminite_brick')
+    event.create('overgeared:heated_bronze_ingot').displayName('Heated Bronze Ingot').texture('overgeared:item/heated_bronze_ingot').tag('overgeared:heated_metals')
+    event.create('embers:lead_sword_blade').displayName('Lead Sword Blade').texture('embers:item/lead_sword_blade')
+    event.create('embers:silver_sword_blade').displayName('Silver Sword Blade').texture('embers:item/silver_sword_blade')
+    event.create('embers:lead_pickaxe_head').displayName('Lead Pickaxe_Head').texture('embers:item/lead_pickaxe_head')
+    event.create('embers:silver_pickaxe_head').displayName('Silver Pickaxe Head').texture('embers:item/silver_pickaxe_head')
+    event.create('embers:lead_axe_head').displayName('Lead Axe Head').texture('embers:item/lead_axe_head')
+    event.create('embers:silver_axe_head').displayName('Silver Axe Head').texture('embers:item/silver_axe_head')
+    event.create('embers:lead_shovel_head').displayName('Lead Shovel Head').texture('embers:item/lead_shovel_head')
+    event.create('embers:silver_shovel_head').displayName('Silver Shovel Head').texture('embers:item/silver_shovel_head')
+    event.create('embers:lead_hoe_head').displayName('Lead Hoe Head').texture('embers:item/lead_hoe_head')
+    event.create('embers:silver_hoe_head').displayName('Silver Hoe Head').texture('embers:item/silver_hoe_head')
+    event.create('overgeared:heated_lead_ingot').displayName('Heated Lead Ingot').texture('overgeared:item/heated_copper_ingot').tag('overgeared:heated_metals')
+    event.create('decursio_companion:gps').displayName('GPS').texture('decursio_companion:item/gps').maxStackSize(1).rarity('uncommon').fireResistant(true).tooltip('Used to unlock the FTB Chunks Map')
+    event.create('decursio_companion:portable_dioptra').displayName('Portable Dioptra').texture('decursio_companion:item/portable_dioptra').maxStackSize(1).rarity('uncommon').fireResistant(true).tooltip('Used to unlock the FTB Chunks Map')
 })

@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "gear"
 	filename: "armor__weapons"
 	group: "5FD07F638631F465"
 	icon: {
@@ -10,5 +10,65 @@
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "175A0B960EC7B82C"
+			tasks: [{
+				id: "0F5F9A87E9C00F11"
+				item: { count: 1, id: "legendary_monsters:dinosaur_bone_club" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["00C2C7B14AC99514"]
+			icon: {
+				id: "decursio_companion:skeletal_chestplate"
+			}
+			id: "5A4D3C5B6A826248"
+			shape: "gear"
+			tasks: [
+				{
+					id: "2F0FA0B41D5C1EA2"
+					item: { count: 1, id: "decursio_companion:skeletal_helmet" }
+					type: "item"
+				}
+				{
+					id: "5707BF385C839F90"
+					item: { count: 1, id: "decursio_companion:skeletal_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6458AB1CAD5AAE9A"
+					item: { count: 1, id: "decursio_companion:skeletal_leggings" }
+					type: "item"
+				}
+				{
+					id: "55C3D352081C986E"
+					item: { count: 1, id: "decursio_companion:skeletal_boots" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["00C2C7B14AC99514"]
+			id: "14A93EB552621FCF"
+			rewards: [{
+				id: "688CAE44197E1B76"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5C805E22F1C9E032"
+				item: { count: 1, id: "launchers_and_arrows:long_bow" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+	]
 }

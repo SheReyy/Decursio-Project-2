@@ -1,0 +1,7506 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deep_dive_into_necromancy"
+	group: "0CA5D277D00787DF"
+	icon: {
+		components: {
+			"ftbquests:icon": "goety:item/mid_totem"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "143E531D898C15A4"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "65AE21D7A5BE4478"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.3d
+			y: -11.424999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "7B00273FE604F6FD"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: -7.819999999999999d
+			y: -6.174999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "169B7540DB30D4B0"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.3d
+			y: -9.674999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "6C6515637278A946"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -6.949999999999999d
+			y: -9.674999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "356172A4C3FB6096"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.3d
+			y: -7.924999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "10155EFC2DF7E94D"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: -7.819999999999999d
+			y: -7.924999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "1695A05A602E4763"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.05000000000000071d
+			y: -7.924999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "660B95D195AB8B18"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 0.9300000000000015d
+			y: -9.674999999999999d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "40F6ECB5BDFB193B"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 11.75d
+			x: 23.380000000000003d
+			y: 3.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "6483C15570391C3C"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 22.25d
+			y: 9.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "758B6708C1A8B026"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 22.25d
+			y: 7.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "3299DE2837EB8E77"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 11.75d
+			x: 23.380000000000003d
+			y: 5.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "16C48583709BF6C7"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.630000000000001d
+			y: 30.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2C70D5AE040B0F56"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.630000000000001d
+			y: 28.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "148DBBA2C49C4C16"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.630000000000001d
+			y: 25.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "65DB154581D678BB"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.630000000000001d
+			y: 27.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "3155BC59E47BF779"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: -9.75d
+			y: 20.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "486BE985C9ADA9EB"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: -8.870000000000001d
+			y: 19.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "349901E1ED579D98"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: -8.870000000000001d
+			y: 17.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "1E6152CAEB6CE146"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.3500000000000014d
+			y: 40.475d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "03A5087D5B6E9EF2"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 2.4800000000000004d
+			y: 42.225d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "6E018901F48FCF0C"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.75d
+			y: 52.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "430FF1CA1C9CD423"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 3.629999999999999d
+			y: 51.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "17401F56738219B9"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 3.629999999999999d
+			y: 49.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4996DA56C2F00297"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -10.5d
+			y: 60.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2BDF6B7E9B8DF471"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -10.5d
+			y: 58.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "77F381774450FF4B"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -10.5d
+			y: 57.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "518A70E003647E8A"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -5.25d
+			y: 82.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "57C2F0A3486181FC"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 4.5d
+			x: -4.0d
+			y: 80.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2C265266312E83E3"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 4.129999999999999d
+			y: 72.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "75C414EB60EA3110"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 4.129999999999999d
+			y: 75.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4A4B7DE85E755AE0"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 4.129999999999999d
+			y: 74.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "54926EFA550DF03C"
+			rewards: [{
+				id: "3E902671527AADA7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7D2A6EB58182BD09"
+				type: "checkmark"
+			}]
+			x: -14.45d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["54926EFA550DF03C"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "5AC1C34DBD42818A"
+			rewards: [{
+				id: "4C27FF962D5CCD41"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "02D93333981A9B33"
+				type: "checkmark"
+			}]
+			x: -14.45d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["5AC1C34DBD42818A"]
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "5FCD33688DD09FB3"
+			rewards: [{
+				id: "43122441FC662D6D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5E83F42EE3068C16"
+				type: "checkmark"
+			}]
+			x: -14.45d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["5FCD33688DD09FB3"]
+			icon: {
+				id: "goety:totem_of_roots"
+			}
+			id: "4061B27AD5EF9FCF"
+			rewards: [{
+				id: "6C5ED7A909D18BEC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7EDE6EC53B798582"
+				type: "checkmark"
+			}]
+			x: -14.45d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["4061B27AD5EF9FCF"]
+			icon: {
+				id: "goety:magic_emerald"
+			}
+			id: "68D28D4BE90CFF10"
+			rewards: [{
+				id: "06A8AC2FBEECD0EC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5AB7069B64EA3E3A"
+				type: "checkmark"
+			}]
+			x: -14.45d
+			y: -4.424999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0FD82EABF6C78E79"
+			rewards: [{
+				id: "009FA5D8BF9B2CD4"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "4EDF8A5B6DEECEA7"
+				structure: "goety:buried_ritual"
+				type: "structure"
+			}]
+			x: -1.6999999999999993d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			icon: {
+				id: "goety:ectoplasm"
+			}
+			id: "125A84A903BAFF79"
+			rewards: [{
+				id: "4A72AF9C95BF0C87"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:ectoplasm"
+				}
+				id: "48E0A016928690CD"
+				structure: "goety:graveyard"
+				type: "structure"
+			}]
+			x: -1.6999999999999993d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0CBCC046EC89F1D1"
+			rewards: [{
+				id: "2DDE0A0C26B7A750"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "600CFF155D90F17A"
+				structure: "goety:mangrove_tower"
+				type: "structure"
+			}]
+			x: 0.05000000000000071d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "5CCF2818AF6E925A"
+			rewards: [{
+				id: "5B21201D04521B7D"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "10A37B160FA95F55"
+				structure: "goety:royal_tribute"
+				type: "structure"
+			}]
+			x: 0.05000000000000071d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:ectoplasm"
+			}
+			id: "12441A33690AE7C0"
+			rewards: [{
+				id: "29D03B5C4CEF734E"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:ectoplasm"
+				}
+				id: "0794D25BC444D8A7"
+				structure: "goety:ruined_monastery"
+				type: "structure"
+			}]
+			x: 1.8000000000000007d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "7227935F57D4C921"
+			rewards: [{
+				id: "0013605845D50892"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "5BA24F82C052C922"
+				structure: "goety:secluded_igloo"
+				type: "structure"
+			}]
+			x: 1.8000000000000007d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "2D524B53AD4DA57D"
+			rewards: [{
+				id: "623F6FBD47797EC8"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "5A817392F49A7FF2"
+				structure: "goety:wrecked_mansion"
+				type: "structure"
+			}]
+			x: 3.5500000000000007d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			id: "529F4D1087EB44C9"
+			rewards: [
+				{
+					id: "31DA462D6A428732"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "3B166E8192CEF862"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0E257F3D80DC3041"
+				item: { count: 1, id: "goety:brick_brazier" }
+				type: "item"
+			}]
+			x: 5.050000000000001d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "5BF5BA9B37DE23E0"
+			rewards: [{
+				id: "56B26817D1A220A0"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "4775E5CA372DFD97"
+				item: { count: 1, id: "goety:occult_fabric" }
+				type: "item"
+			}]
+			x: -6.949999999999999d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "650CD634098C3DD4"
+			rewards: [{
+				id: "179C541179B0FEE2"
+				type: "xp"
+				xp: 220
+			}]
+			tasks: [{
+				id: "14FE44DEB8D87799"
+				item: { count: 1, id: "goety:pedestal_prismarine" }
+				type: "item"
+			}]
+			x: 9.3d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "7A86529023FD6CF9"
+			rewards: [{
+				id: "1B4CE5800183446D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "10F5CCC97BACF24E"
+				item: { count: 1, id: "goety:end_soil_debris" }
+				type: "item"
+			}]
+			x: -3.4499999999999993d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["71CB9087960E0F97"]
+			id: "1B00D574368AF19B"
+			rewards: [{
+				id: "7F610759B31195F2"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5D166297CF82408A"
+				item: { count: 1, id: "goety:cobbled_end_stone" }
+				type: "item"
+			}]
+			x: -12.45d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "2A7F6379D6442D53"
+			rewards: [{
+				id: "195053E8EA7AE4C9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "51EAE0D6B0A61219"
+				item: { count: 1, id: "goety:dark_dirt" }
+				type: "item"
+			}]
+			x: -8.7d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "6240556D385A0752"
+			rewards: [{
+				id: "6C9E9C856120AAA7"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6E9763CC8F4BA966"
+				item: { count: 1, id: "goety:end_dirt" }
+				type: "item"
+			}]
+			x: -5.199999999999999d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "5223CFE4B860AD13"
+			rewards: [{
+				id: "58F47EEF9C9637C1"
+				type: "xp"
+				xp: 205
+			}]
+			tasks: [{
+				id: "3C1DF2F2C19D0E1C"
+				item: { count: 1, id: "goety:sea_amulet" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "257232DBB97CBF64"
+			rewards: [
+				{
+					id: "68786213C70DFEE3"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "56678D9393A7AE02"
+					item: {
+						count: 1
+						id: "minecraft:note_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7D019AB662643CA5"
+				item: { count: 1, id: "goety:waystone" }
+				type: "item"
+			}]
+			x: -5.199999999999999d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "63D2750E3E822906"
+			rewards: [
+				{
+					id: "1C6E4142D6B67BE6"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "4B0D4B7D333D4B4E"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3E3CDFAE8A4A038A"
+				item: { count: 1, id: "goety:chill_fabric" }
+				type: "item"
+			}]
+			x: -6.949999999999999d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			id: "34198197D4C5E88E"
+			rewards: [
+				{
+					id: "36074E13AE18CE40"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "367739A784330EB7"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "31B01EE43C2D738A"
+				item: { count: 1, id: "goety:overgrown_roots" }
+				type: "item"
+			}]
+			x: -10.45d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "7C5CEB7842C5A6A0"
+			rewards: [{
+				id: "51B6407A823D9559"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4B2818DB94E7604C"
+				item: { count: 1, id: "goety:ominous_stone" }
+				type: "item"
+			}]
+			x: -6.949999999999999d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			id: "4C5E74B717953264"
+			rewards: [{
+				id: "16B3896B4F599CAB"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7ED375DE2B257C4C"
+				item: { count: 1, id: "goety:red_moss_growth" }
+				type: "item"
+			}]
+			x: -10.45d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "662EAEA13E24CCB3"
+			rewards: [{
+				id: "75B9A385984CC5AD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "44471702E89DDE2D"
+				item: { components: { "ftbquests:missing_item": "goety:end_limestone" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.199999999999999d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "4D0EADC77623256E"
+			rewards: [
+				{
+					id: "19CBB5CFF466F2CD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "0D6335848C45FB53"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0B1CB80106131145"
+				item: { count: 1, id: "goety:highrock" }
+				type: "item"
+			}]
+			x: -8.7d
+			y: -6.174999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "39B47700E31BB696"
+			rewards: [
+				{
+					id: "47FFE24DE3837E50"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "30EB036B8CDB8BBD"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "42DA07C4987D58D4"
+				item: { count: 1, id: "goety:henbane_flower" }
+				type: "item"
+			}]
+			x: 9.3d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "777FCF4CF5FF8BB4"
+			rewards: [{
+				id: "46118FDD47B39D31"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "16AAD32AB86451FC"
+				item: { count: 1, id: "goety:nightshade_blossom" }
+				type: "item"
+			}]
+			x: 9.3d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			id: "71CB9087960E0F97"
+			rewards: [{
+				id: "4A89859CD6EFE758"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "30C9301B436135E6"
+				item: { count: 1, id: "goety:end_stone_slate" }
+				type: "item"
+			}]
+			x: -12.45d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			hide_dependency_lines: true
+			id: "1C2D4494555AAB45"
+			rewards: [{
+				id: "597ED674180BB9C2"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "65E071E560FDFC6F"
+				item: { count: 1, id: "goety:poison_quill_seed" }
+				type: "item"
+			}]
+			x: -8.7d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["7821EB40E893537B"]
+			id: "0136918F527D739C"
+			rewards: [{
+				id: "63CB42D36361419A"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				id: "70AAE1430879AB42"
+				item: { count: 1, id: "goety:grimoire_of_grounding" }
+				type: "item"
+			}]
+			x: -10.45d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "38D2D054A909B973"
+			rewards: [{
+				id: "34E3575BBC1E712F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4A286EBA984BB03C"
+				item: { count: 1, id: "goety:pithos" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			hide_dependency_lines: true
+			id: "39DC9C4FAB53B075"
+			rewards: [{
+				id: "7093A06169AA9BCB"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3EEF6C34F1034BCE"
+				item: { count: 1, id: "goety:void_key" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["529F4D1087EB44C9"]
+			icon: {
+				id: "goety:brick_brazier"
+			}
+			id: "41FF2DD4A3D35709"
+			rewards: [{
+				id: "753DEBBA852A69CF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "0543C8540EAE73FE"
+				type: "checkmark"
+			}]
+			x: 5.050000000000001d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			id: "0BA52AE5350D680E"
+			rewards: [{
+				id: "3AFAF8C65E708501"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "0573B8CE6469C034"
+				item: { components: { "minecraft:potion_contents": { potion: "goety:climbing" } }, count: 1, id: "minecraft:potion" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 7.300000000000001d
+			y: -9.674999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			id: "5734F1ED103BD684"
+			rewards: [{
+				id: "152767ECB73C5FA9"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3D8099D386DE7A86"
+				item: { components: { "minecraft:potion_contents": { potion: "goety:long_climbing" } }, count: 1, id: "minecraft:potion" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 7.300000000000001d
+			y: -7.924999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			id: "29FA268EFB1FAB20"
+			rewards: [{
+				id: "26B263B56C1BC77B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "737D2D2F68A84693"
+				type: "checkmark"
+			}]
+			x: -1.6999999999999993d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "goety:occult_fabric"
+			}
+			id: "7821EB40E893537B"
+			rewards: [{
+				id: "6FFAEF0BA38C9ECC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "0708844042788BF7"
+				type: "checkmark"
+			}]
+			x: -12.45d
+			y: -11.424999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "goety:weathered_dark_oak_slab"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "54C04CB659F3775B"
+			rewards: [{
+				id: "73854238492AB503"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4F1F086FBBBFB85C"
+				type: "checkmark"
+			}]
+			x: 7.300000000000001d
+			y: -11.424999999999999d
+		}
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "37120C610C9EEB4E"
+			rewards: [{
+				id: "1955D9B31CB59205"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "42233F871698D57F"
+				type: "checkmark"
+			}]
+			x: -4.699999999999999d
+			y: -13.174999999999999d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "goety:dark_wand"
+			}
+			id: "1E20B6AC2C96A0AC"
+			rewards: [{
+				id: "67B9E4B1FA878F4D"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "goety:goety/root"
+				criterion: ""
+				icon: {
+					id: "goety:dark_wand"
+				}
+				id: "5794A566D75D93FC"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "46E930EF501359D7"
+			optional: true
+			rewards: [{
+				id: "102B0711212682EA"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/convert_neollager"
+				criterion: ""
+				icon: {
+					id: "minecraft:emerald"
+				}
+				id: "6B44185EE73BAF61"
+				type: "advancement"
+			}]
+			x: -17.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["46E930EF501359D7"]
+			icon: {
+				id: "minecraft:emerald_block"
+			}
+			id: "2A963C59B2362E8B"
+			optional: true
+			rewards: [{
+				id: "0735A85BC48E198E"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/servant_raid_victory"
+				criterion: ""
+				icon: {
+					id: "minecraft:emerald_block"
+				}
+				id: "5CC0229CEDCABEB9"
+				type: "advancement"
+			}]
+			x: -17.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:witch_hat"
+			}
+			id: "0D2813EA478154F5"
+			rewards: [
+				{
+					id: "16C94A9CFD8B576F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "5108581C72CA151A"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4803446C21422751"
+				item: { count: 1, id: "goety:witch_hat" }
+				type: "item"
+			}]
+			x: -19.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "42AC7A4EBCCD0D1C"
+			rewards: [{
+				id: "78FA9C2FDB5AE418"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_black_assembly"
+				criterion: ""
+				icon: {
+					id: "minecraft:blackstone"
+				}
+				id: "3A1CCBF4C2D25013"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:rotten_log"
+			}
+			id: "5D30D5134B6CEAAC"
+			rewards: [{
+				id: "5A393D949DC952A9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_blighted_shack"
+				criterion: ""
+				icon: {
+					id: "goety:rotten_log"
+				}
+				id: "2B18DE9E127861A1"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:crypt_stone_chiseled"
+			}
+			id: "4B22B214DDE4E09A"
+			rewards: [{
+				id: "569D2F54D1CFC03C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_crypt"
+				criterion: ""
+				icon: {
+					id: "goety:crypt_stone_chiseled"
+				}
+				id: "04B1649E1E432E3F"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 9.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:cragrocks"
+			}
+			id: "56B8081C42C3E0B3"
+			rewards: [{
+				id: "33E53AC6579E62F9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_dark_manor"
+				criterion: ""
+				icon: {
+					id: "goety:cragrocks"
+				}
+				id: "6E7FE5C5192A4659"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:void_spawner"
+			}
+			id: "1D271A8117E5F445"
+			rewards: [{
+				id: "3AD55FF45B2472B3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_final_terminal"
+				criterion: ""
+				icon: {
+					id: "goety:void_spawner"
+				}
+				id: "6212331EF057DA3B"
+				type: "advancement"
+			}]
+			x: -15.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1D271A8117E5F445"]
+			icon: {
+				id: "goety:void_shard"
+			}
+			id: "37349ED306638F3C"
+			rewards: [
+				{
+					id: "723B97F9AF50C50A"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "6A0F539A38A35574"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_an_endersent"
+				criterion: ""
+				icon: {
+					id: "goety:void_shard"
+				}
+				id: "3317E634AEEEB68F"
+				type: "advancement"
+			}]
+			x: -15.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["37349ED306638F3C"]
+			icon: {
+				id: "goety:shrouded_blueprint"
+			}
+			id: "5DA9729D8B9B5064"
+			rewards: [
+				{
+					id: "24C6D175259FC210"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "4174FA86A0ADCFD0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_an_ender_keeper"
+				criterion: ""
+				icon: {
+					id: "goety:shrouded_blueprint"
+				}
+				id: "1288A1B5C4F75174"
+				type: "advancement"
+			}]
+			x: -15.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:highrock_bricks"
+			}
+			id: "2E352A938C6C5810"
+			rewards: [{
+				id: "3772D78EFF12B981"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_ominous_blacksmith"
+				criterion: ""
+				icon: {
+					id: "goety:highrock_bricks"
+				}
+				id: "13E7968FA2C52817"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:cragrocks"
+			}
+			id: "00ED6C60674B5E26"
+			rewards: [{
+				id: "59E7C40C96813EA0"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_sorcerous_keep"
+				criterion: ""
+				icon: {
+					id: "goety:cragrocks"
+				}
+				id: "3C6DFD08B0422184"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:spider_sac"
+			}
+			id: "2C16E8E40E18C8F3"
+			rewards: [{
+				id: "29520238B314E9B8"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_spider_den"
+				criterion: ""
+				icon: {
+					id: "goety:spider_sac"
+				}
+				id: "5A3303F53216C22B"
+				type: "advancement"
+			}]
+			x: 20.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:slate_patterned_marble"
+			}
+			id: "1F06E40E239B4EC1"
+			rewards: [{
+				id: "348C4D13476D2DA5"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/find_wind_shrine"
+				criterion: ""
+				icon: {
+					id: "goety:slate_patterned_marble"
+				}
+				id: "48B830690A08BF66"
+				type: "advancement"
+			}]
+			x: 22.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:undeath_potion"
+			}
+			id: "35A7CCB78659DE69"
+			rewards: [
+				{
+					id: "7709456DEA244EF3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "73B6EFFA35A6F266"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/become_lich"
+				criterion: ""
+				icon: {
+					id: "goety:undeath_potion"
+				}
+				id: "1C9E9367BD5F5F03"
+				type: "advancement"
+			}]
+			x: 17.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:great_hammer"
+			}
+			id: "760F425D0C8344FC"
+			rewards: [{
+				id: "305697F40D891351"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5A9AF764FEAA1D6B"
+				item: { count: 1, id: "goety:great_hammer" }
+				type: "item"
+			}]
+			x: 22.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "16A7744D14F40F4B"
+			optional: true
+			rewards: [{
+				id: "5E354B965A40521D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/kill_a_brood_mother"
+				criterion: ""
+				icon: {
+					id: "minecraft:cobweb"
+				}
+				id: "0584E08E9F41316F"
+				type: "advancement"
+			}]
+			x: 22.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:crone_hat"
+			}
+			id: "51C29D73A1373889"
+			optional: true
+			rewards: [
+				{
+					id: "4DBD6DD54BEE488F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4DBD01ADB53ED36D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_crone"
+				criterion: ""
+				icon: {
+					id: "goety:crone_hat"
+				}
+				id: "70CEDDFB336D1C55"
+				type: "advancement"
+			}]
+			x: -13.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["51C29D73A1373889"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "0E6477840A1AFF3A"
+			optional: true
+			rewards: [{
+				id: "764B6D1CB831C8A5"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_apostle"
+				criterion: ""
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "5BDC43DC63968234"
+				type: "advancement"
+			}]
+			x: -13.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0E6477840A1AFF3A"]
+			icon: {
+				id: "goety:unholy_blood"
+			}
+			id: "33655265442CFF59"
+			optional: true
+			rewards: [
+				{
+					id: "34EF1A87CE44B382"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "5378662D3BC802DA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_apostle"
+				criterion: ""
+				icon: {
+					id: "goety:unholy_blood"
+				}
+				id: "26D887BDD1E41E60"
+				type: "advancement"
+			}]
+			x: -13.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "1A5371AD58760018"
+			optional: true
+			rewards: [{
+				id: "02AD7C43C419ADE7"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/kill_a_envioker"
+				criterion: ""
+				icon: {
+					id: "minecraft:totem_of_undying"
+				}
+				id: "73C1B1E7AFE2663E"
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1A5371AD58760018"]
+			icon: {
+				id: "goety:tall_skull"
+			}
+			id: "6CD3C9FB0A517CB7"
+			optional: true
+			rewards: [{
+				id: "6856ECFC58989EF7"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "goety:goety/kill_hunting_illagers"
+				criterion: ""
+				icon: {
+					id: "goety:tall_skull"
+				}
+				id: "6F1F7E1F3F4BF4C8"
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:malefic_helm"
+			}
+			id: "52308847FFC62F92"
+			optional: true
+			rewards: [
+				{
+					id: "08B68813BF3C724B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "20E7589C7F4B21E7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_heresiarch"
+				criterion: ""
+				icon: {
+					id: "goety:malefic_helm"
+				}
+				id: "3DE69985126CBB56"
+				type: "advancement"
+			}]
+			x: 22.25d
+			y: 9.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:missing_item": "goety:hurricane_core"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "72875A29210604BA"
+			optional: true
+			rewards: [{
+				id: "04F1E28157184B6A"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/kill_a_hurricane"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:missing_item": "goety:hurricane_core"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "197AE719808B7A0A"
+				type: "advancement"
+			}]
+			x: 24.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:ominous_orb"
+			}
+			id: "341382A841B52A02"
+			optional: true
+			rewards: [{
+				id: "49DA66D1F2DCA3BF"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/kill_a_minister"
+				criterion: ""
+				icon: {
+					id: "goety:ominous_orb"
+				}
+				id: "3EC92F0E1976B6CC"
+				type: "advancement"
+			}]
+			x: 24.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "44264986B3B671ED"
+			optional: true
+			rewards: [
+				{
+					id: "4F72B5E91AE7011C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7B83B08A4EF50EF3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_skull_lord"
+				criterion: ""
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "4B81FF2C61029D15"
+				type: "advancement"
+			}]
+			x: 24.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:soul_ruby"
+			}
+			id: "571DC3E947C2528B"
+			optional: true
+			rewards: [
+				{
+					id: "010CC4F6EA9FCC66"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6005DFED519DF770"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_vizier"
+				criterion: ""
+				icon: {
+					id: "goety:soul_ruby"
+				}
+				id: "179E2A1626D5C755"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:shadow_essence"
+			}
+			id: "058578AF1A87AFB7"
+			optional: true
+			rewards: [{
+				id: "2280D975F889A649"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/kill_a_wight"
+				criterion: ""
+				icon: {
+					id: "goety:shadow_essence"
+				}
+				id: "063332BDF1C53586"
+				type: "advancement"
+			}]
+			x: 24.5d
+			y: 9.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:withered_manuscript"
+			}
+			id: "3079F3DC8B04C101"
+			optional: true
+			rewards: [
+				{
+					id: "5EB4DC3F6F3888A3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3636168FD367CA1A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/kill_a_wither_necromancer"
+				criterion: ""
+				icon: {
+					id: "goety:withered_manuscript"
+				}
+				id: "049F8274B60CFE49"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:bygone_scroll"
+			}
+			id: "68EBFD06128F513F"
+			optional: true
+			rewards: [{
+				id: "02FC21C05D770718"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_bygone_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:bygone_scroll"
+				}
+				id: "6F5E367B79E05948"
+				type: "advancement"
+			}]
+			x: -6.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["68EBFD06128F513F"]
+			icon: {
+				id: "goety:blazing_helm"
+			}
+			id: "5AD63CCE2BB7DB67"
+			optional: true
+			rewards: [{
+				id: "7F1CBF362D47320E"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/convert_wildfire"
+				criterion: ""
+				icon: {
+					id: "goety:blazing_helm"
+				}
+				id: "77BA52D9AC022E90"
+				type: "advancement"
+			}]
+			x: -6.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:floral_scroll"
+			}
+			id: "4640365F96901DBE"
+			optional: true
+			rewards: [{
+				id: "2BDD9AB654FE0983"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_floral_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:floral_scroll"
+				}
+				id: "3CE0451F90948D9E"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:forbidden_scroll"
+			}
+			id: "579C4F92DD3C7043"
+			optional: true
+			rewards: [
+				{
+					id: "5C17EC4B0304352E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "4FB4F8434E1CB13A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/read_forbidden_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:forbidden_scroll"
+				}
+				id: "0DE6A254649D048D"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:front_scroll"
+			}
+			id: "400C09CA79C7B925"
+			optional: true
+			rewards: [{
+				id: "00E0EA7AE93FC1B4"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_front_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:front_scroll"
+				}
+				id: "70BFFBA7A25587C3"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:haunting_scroll"
+			}
+			id: "5A4B44EECEA9DA98"
+			optional: true
+			rewards: [{
+				id: "260F49B968DFCCF1"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_haunting_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:haunting_scroll"
+				}
+				id: "27A605FFA11D2989"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["5A4B44EECEA9DA98"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "0E64769E10B2DC23"
+			optional: true
+			rewards: [{
+				id: "563E0D731F90D6FB"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/convert_black_beast"
+				criterion: ""
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "5850C6386C513519"
+				type: "advancement"
+			}]
+			x: -4.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A4B44EECEA9DA98"]
+			icon: {
+				id: "goety:haunted_armor_stand"
+			}
+			id: "700F5790C2DD50E0"
+			rewards: [{
+				id: "6B92A3A69F6E437A"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "7671DB457E1C36C6"
+				item: { count: 1, id: "goety:haunted_armor_stand" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "2B81BE28202D0BE3"
+			optional: true
+			rewards: [{
+				id: "4AA025D93DDA9ECD"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_mistral_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "7433C5BF2F6060FB"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["2B81BE28202D0BE3"]
+			icon: {
+				id: "goety:resonance_crystal"
+			}
+			id: "3056FF235A28F24B"
+			rewards: [{
+				id: "7F7CD1937A8142EA"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "24CA4DCE8C0F9923"
+				item: { count: 1, id: "goety:resonance_crystal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["571DC3E947C2528B"]
+			icon: {
+				id: "goety:ravaging_scroll"
+			}
+			id: "1ABB207A57474E6F"
+			optional: true
+			rewards: [{
+				id: "461DB584FA2C6724"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_ravaging_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:ravaging_scroll"
+				}
+				id: "51E226A6C90D94C3"
+				type: "advancement"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:warred_scroll"
+			}
+			id: "0CFE59501C354EB5"
+			optional: true
+			rewards: [{
+				id: "2E56A43A33142B5B"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_warred_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:warred_scroll"
+				}
+				id: "0278462907D32A3F"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0CFE59501C354EB5"]
+			icon: {
+				id: "goety:terminus_scroll"
+			}
+			id: "1F1D64BF1297A3D9"
+			optional: true
+			rewards: [{
+				id: "7683D3A029C9F326"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "goety:goety/read_terminus_scroll"
+				criterion: ""
+				icon: {
+					id: "goety:terminus_scroll"
+				}
+				id: "077BFC9E0591EEF0"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F1D64BF1297A3D9"]
+			icon: {
+				id: "goety:redstone_monstrosity_head"
+			}
+			id: "126D040B0F5BC475"
+			optional: true
+			rewards: [
+				{
+					id: "051AAFE8B2E0F35C"
+					type: "xp"
+					xp: 255
+				}
+				{
+					id: "631352CB1C80CC18"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_redstone_monstrosity"
+				criterion: ""
+				icon: {
+					id: "goety:redstone_monstrosity_head"
+				}
+				id: "3D5B5F3CCEBBDD02"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["0CFE59501C354EB5"]
+			icon: {
+				id: "minecraft:diamond_block"
+			}
+			id: "4F005D8284CAE98C"
+			optional: true
+			rewards: [
+				{
+					id: "252668BAAFBF8DF2"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "37FEBD117CF1D028"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_golems"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond_block"
+				}
+				id: "126340D710D511ED"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"1E20B6AC2C96A0AC"
+				"38D2D054A909B973"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:respawn_anchor"
+			}
+			id: "37F0EDE7500DB6C3"
+			optional: true
+			rewards: [{
+				id: "2EB91F8631478FC9"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/respawn_miniboss"
+				criterion: ""
+				icon: {
+					id: "minecraft:respawn_anchor"
+				}
+				id: "5CB49E23FF476B81"
+				type: "advancement"
+			}]
+			x: 29.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "minecraft:stone_sword"
+			}
+			id: "343EC5C0F9B0FB56"
+			rewards: [{
+				id: "51921F62322ADB3F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/servant_kill_mob"
+				criterion: ""
+				icon: {
+					id: "minecraft:stone_sword"
+				}
+				id: "7D8518D99816277D"
+				type: "advancement"
+			}]
+			x: 10.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["343EC5C0F9B0FB56"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "509ECD0C11D7CAB1"
+			optional: true
+			rewards: [
+				{
+					id: "20415E407B5CA87D"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "226D4549BB38013D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/blaze_servant_kill_blaze"
+				criterion: ""
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "7CA28D774B93E506"
+				type: "advancement"
+			}]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["343EC5C0F9B0FB56"]
+			icon: {
+				id: "minecraft:glow_ink_sac"
+			}
+			id: "45065D07B91B5309"
+			optional: true
+			rewards: [
+				{
+					id: "09EDADB37AAB6F89"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "7A70B24FDAD722F7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/bound_iceologer_kill_glow_squid"
+				criterion: ""
+				icon: {
+					id: "minecraft:glow_ink_sac"
+				}
+				id: "4C2DAB1513609225"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["343EC5C0F9B0FB56"]
+			icon: {
+				id: "goety:reinforced_redstone_block"
+			}
+			id: "786F76AF0F5E397C"
+			optional: true
+			rewards: [
+				{
+					id: "0FA137BB91C52AB2"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "3DC74969C6A0F029"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/monstrosity_kill_boss"
+				criterion: ""
+				icon: {
+					id: "goety:reinforced_redstone_block"
+				}
+				id: "598D3D2999E2659F"
+				type: "advancement"
+			}]
+			x: 10.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["343EC5C0F9B0FB56"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "4C93FA2A81FCE3C7"
+			optional: true
+			rewards: [
+				{
+					id: "0D9033A13CAD3DA2"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "78509FFB53FB4F49"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/servant_kill_apostle"
+				criterion: ""
+				icon: {
+					id: "minecraft:netherite_sword"
+				}
+				id: "0526408DBF8F707C"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["343EC5C0F9B0FB56"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "7B8F0F1F8A2DC98E"
+			optional: true
+			rewards: [
+				{
+					id: "5FFCDEBD40C59E2D"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "72ACC9DE7B10A6A6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/servant_kill_vizier"
+				criterion: ""
+				icon: {
+					id: "minecraft:diamond_sword"
+				}
+				id: "38015DD50B9C0B0E"
+				type: "advancement"
+			}]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:buried_scroll"
+			}
+			id: "0C7529EC1FC4A657"
+			optional: true
+			rewards: [{
+				id: "713A203DA66E7C32"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "goety:goety/unlock_necromancer"
+				criterion: ""
+				icon: {
+					id: "goety:buried_scroll"
+				}
+				id: "2E728B928F0376BA"
+				type: "advancement"
+			}]
+			x: 29.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0D2813EA478154F5"]
+			id: "62E0D6DE9E00C62F"
+			rewards: [
+				{
+					id: "4C49A94217CAF445"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "78B549A8DCB86B9A"
+					item: {
+						count: 1
+						id: "minecraft:anvil"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "03034EADE89B9E32"
+				item: { count: 1, id: "goety:dark_fabric" }
+				type: "item"
+			}]
+			x: -19.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "43A1D0833AD4EC60"
+			rewards: [{
+				id: "1B2C217372BFC366"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7251C73408019DBA"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "6FFD92D72312E521"
+			rewards: [{
+				id: "578D13839D26E9A9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "252D34818A2CCD13"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "0EDA95C06500A693"
+			rewards: [{
+				id: "21727FDA95EFB834"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "16859D54A2707A64"
+				type: "checkmark"
+			}]
+			x: -9.75d
+			y: 17.25d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "3619C9AE9930924B"
+			rewards: [{
+				id: "1C869376F26E3041"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "158D30BC9B37B0EF"
+				type: "checkmark"
+			}]
+			x: -9.75d
+			y: 19.0d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "78567C7246FCEEFC"
+			rewards: [{
+				id: "48848C0EBB7495EC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "45A9596F0ABCD353"
+				type: "checkmark"
+			}]
+			x: -9.75d
+			y: 20.75d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "2223F79356A2D227"
+			rewards: [{
+				id: "0773C5520043CDDD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0397A0190CA1F38B"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "5970321F6C4CF218"
+			rewards: [{
+				id: "337D33A1620B76E5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5D728AC658A1B8A1"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "318DD552E0859DE9"
+			rewards: [{
+				id: "36A34042A8A94287"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "725B0E9E64A724EA"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 20.75d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "3F3AF9D05D12E631"
+			rewards: [{
+				id: "26C6DBA6B8155614"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "42290FA17A5A3708"
+				type: "checkmark"
+			}]
+			x: -6.25d
+			y: 17.25d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "17589D03F2726983"
+			rewards: [{
+				id: "1177F5CA052401B5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3E7FFAB1C7D6D913"
+				type: "checkmark"
+			}]
+			x: -6.25d
+			y: 19.0d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "738DC99B2EDB7AAE"
+			rewards: [{
+				id: "466F456F87129169"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2390865CD9A8283D"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["43A1D0833AD4EC60"]
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "2D2A0554F9E2FAFA"
+			rewards: [{
+				id: "53A0BC90020D537D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6E187EB81EEFFCC0"
+				type: "checkmark"
+			}]
+			x: -11.5d
+			y: 20.75d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "43FDDCDEA0CCDA35"
+			rewards: [{
+				id: "5A32F7FBF216C65F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "637F160C4190392D"
+				type: "checkmark"
+			}]
+			x: -4.25d
+			y: 15.5d
+		}
+		{
+			dependencies: ["43FDDCDEA0CCDA35"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "40603DA6734F134E"
+			rewards: [{
+				id: "43EAF665FCE9ECD7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7CF7EAD90C472D6C"
+				type: "checkmark"
+			}]
+			x: -4.25d
+			y: 17.25d
+		}
+		{
+			dependencies: ["0CFC029294588AD6"]
+			icon: {
+				id: "goety:biting_focus"
+			}
+			id: "16DC5318E17F36A0"
+			rewards: [{
+				id: "50B29D85F8E2B7AC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "345B601B8AB6ED65"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["2E53659759E6A45E"]
+			icon: {
+				id: "goety:ring_of_want"
+			}
+			id: "06876606A22E92EA"
+			rewards: [{
+				id: "766FBB40DEA19C9B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "01DF329D77555141"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:blackguard_servant_spawn_egg"
+			}
+			id: "3DF4A39B8DA325C2"
+			rewards: [{
+				id: "28385BA5A0587F84"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:blackguard_servant"
+				icon: {
+					id: "goety:blackguard_servant_spawn_egg"
+				}
+				id: "5F425676234C6C08"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:blastling_spawn_egg"
+			}
+			id: "167F9EB287DBB2A4"
+			rewards: [{
+				id: "1A19BEC16026F947"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:blastling"
+				icon: {
+					id: "goety:blastling_spawn_egg"
+				}
+				id: "00DFD47499F3DB24"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:bone_spider_spawn_egg"
+			}
+			id: "00079F262B6ADFE3"
+			rewards: [{
+				id: "58BB18E0CEB46E2C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bone_spider"
+				icon: {
+					id: "goety:bone_spider_spawn_egg"
+				}
+				id: "0B535CF1426D8ABC"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bone_spider_servant_spawn_egg"
+			}
+			id: "66935D96D7796D68"
+			rewards: [{
+				id: "2BF297BE91953E43"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bone_spider_servant"
+				icon: {
+					id: "goety:bone_spider_servant_spawn_egg"
+				}
+				id: "621D286CB20674E2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:border_wraith_spawn_egg"
+			}
+			id: "58E53C95A4FA0A10"
+			rewards: [{
+				id: "37541FF3E4160DC5"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:border_wraith"
+				icon: {
+					id: "goety:border_wraith_spawn_egg"
+				}
+				id: "695F338AFDB03034"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bound_cryologer_spawn_egg"
+			}
+			id: "35BB95003D959941"
+			rewards: [{
+				id: "0C5B5D08112EC704"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bound_cryologer"
+				icon: {
+					id: "goety:bound_cryologer_spawn_egg"
+				}
+				id: "3B13509538793E0E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bound_evoker_spawn_egg"
+			}
+			id: "32821C94BAFA87B1"
+			rewards: [{
+				id: "4EEE54257622E53A"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bound_evoker"
+				icon: {
+					id: "goety:bound_evoker_spawn_egg"
+				}
+				id: "7F84BAA0C657CC25"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.75d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bound_geomancer_spawn_egg"
+			}
+			id: "2B04F1700D726A5D"
+			rewards: [{
+				id: "4E355D07CF97C9C2"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bound_geomancer"
+				icon: {
+					id: "goety:bound_geomancer_spawn_egg"
+				}
+				id: "53B06D4C666E18FA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.75d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bound_storm_caster_spawn_egg"
+			}
+			id: "115E6F38228C2E0E"
+			rewards: [{
+				id: "4BCE5B4628B17723"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bound_storm_caster"
+				icon: {
+					id: "goety:bound_storm_caster_spawn_egg"
+				}
+				id: "36F2BFC901322735"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.75d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:bound_wind_caller_spawn_egg"
+			}
+			id: "7D4191AA44B41FDF"
+			rewards: [{
+				id: "1CD1A4C9D80139F9"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:bound_wind_caller"
+				icon: {
+					id: "goety:bound_wind_caller_spawn_egg"
+				}
+				id: "59B06E3A745C080D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.75d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:brood_mother_servant_spawn_egg"
+			}
+			id: "7784B963F562A28D"
+			rewards: [{
+				id: "325A2A981D477A30"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:brood_mother_servant"
+				icon: {
+					id: "goety:brood_mother_servant_spawn_egg"
+				}
+				id: "226884DAADB6E6A5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:cairn_necromancer_spawn_egg"
+			}
+			id: "303321D1DCF3DE73"
+			rewards: [{
+				id: "0F2A9F964CB1E245"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:cairn_necromancer"
+				icon: {
+					id: "goety:cairn_necromancer_spawn_egg"
+				}
+				id: "6237AD75B344A8F8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.75d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:cairn_necromancer_servant_spawn_egg"
+			}
+			id: "31680743E2BD8D88"
+			rewards: [{
+				id: "1E937B0F8B1CB798"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:cairn_necromancer_servant"
+				icon: {
+					id: "goety:cairn_necromancer_servant_spawn_egg"
+				}
+				id: "0575B94AF9488C5F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:carrion_fly_spawn_egg"
+			}
+			id: "11B3196F3EC0B991"
+			rewards: [{
+				id: "56A8F6333655CF50"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:carrion_fly"
+				icon: {
+					id: "goety:carrion_fly_spawn_egg"
+				}
+				id: "62EE82FA78FF91E1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:carrion_maggot_spawn_egg"
+			}
+			id: "00234B6081EF868C"
+			rewards: [{
+				id: "7F85933C4E419AEB"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:carrion_maggot"
+				icon: {
+					id: "goety:carrion_maggot_spawn_egg"
+				}
+				id: "19F1CC99051E9DBC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:cave_spider_servant_spawn_egg"
+			}
+			id: "1ED4EA4D9DA7290B"
+			rewards: [{
+				id: "34E9CF162017D23C"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:cave_spider_servant"
+				icon: {
+					id: "goety:cave_spider_servant_spawn_egg"
+				}
+				id: "0E6203B311343939"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.25d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:crusher_spawn_egg"
+			}
+			id: "67AAFE0F31DD5F24"
+			rewards: [{
+				id: "2E737DA2D082A1F9"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:crusher"
+				icon: {
+					id: "goety:crusher_spawn_egg"
+				}
+				id: "35820AE38E156C5D"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			icon: {
+				id: "goety:cryologer_spawn_egg"
+			}
+			id: "72EA7B84A90B1141"
+			rewards: [{
+				id: "48E872467D4BB292"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:cryologer"
+				icon: {
+					id: "goety:cryologer_spawn_egg"
+				}
+				id: "33EA524CE301D111"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:crypt_slime_servant_spawn_egg"
+			}
+			id: "61A2314AC47EBF63"
+			rewards: [{
+				id: "7738FC81E399724F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:crypt_slime_servant"
+				icon: {
+					id: "goety:crypt_slime_servant_spawn_egg"
+				}
+				id: "662ABC29908BDA04"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.25d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:drowned_necromancer_servant_spawn_egg"
+			}
+			id: "30D510CB5527EB84"
+			rewards: [{
+				id: "6C6A9829619D0191"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:drowned_necromancer_servant"
+				icon: {
+					id: "goety:drowned_necromancer_servant_spawn_egg"
+				}
+				id: "0D4BEF63CF74FF65"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.25d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:drowned_servant_spawn_egg"
+			}
+			id: "551D0406CCB025D0"
+			rewards: [{
+				id: "011933B37912132F"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:drowned_servant"
+				icon: {
+					id: "goety:drowned_servant_spawn_egg"
+				}
+				id: "2A53BA52CB1E4CC5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.25d
+			y: 30.5d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:frayed_spawn_egg"
+			}
+			id: "6307E7654E34C167"
+			rewards: [{
+				id: "1792F8C899293AB8"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:frayed"
+				icon: {
+					id: "goety:frayed_spawn_egg"
+				}
+				id: "0C6F95DA4DEC08CA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:geomancer_servant_spawn_egg"
+			}
+			id: "6EE6D116AC682A15"
+			rewards: [{
+				id: "3AF92EF694CEAD12"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "goety:geomancer_servant_spawn_egg"
+				}
+				id: "2C7044515A3A4D53"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "goety:geomancer_servant"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 25.25d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:gnasher_spawn_egg"
+			}
+			id: "6F2E136E3375D3E7"
+			rewards: [{
+				id: "53CC0FC33EABD6E0"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					id: "goety:gnasher_spawn_egg"
+				}
+				id: "3480F95E147D90E6"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "goety:gnasher"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:missing_item": "goety:grave_cube_spawn_egg"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0FA52E8310A8D1C4"
+			rewards: [{
+				id: "14DC0346CB29172B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:grave_cube"
+				icon: {
+					components: {
+						"ftbquests:missing_item": "goety:grave_cube_spawn_egg"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "3AAD9AD2F99517D7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["3623404265824E25"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:haunt_spawn_egg"
+			}
+			id: "48C78EDF453AA6C0"
+			rewards: [{
+				id: "70BD8E3902107860"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:haunt"
+				icon: {
+					id: "goety:haunt_spawn_egg"
+				}
+				id: "6F263C8E140C5114"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"2B91353611E6A072"
+				"72D5C8E33CF0785A"
+			]
+			icon: {
+				id: "goety:unholy_hat"
+			}
+			id: "1FD59733CA723D7E"
+			rewards: [
+				{
+					id: "6FE8959D9D0E1FE8"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "03BAC8B964188CE9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "4F74082C63CF8A65"
+					item: { count: 1, id: "goety:unholy_hat" }
+					type: "item"
+				}
+				{
+					id: "2661FC5445CD1842"
+					item: { count: 1, id: "goety:unholy_robe" }
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"0185A0E9B4479E29"
+				"345165D25C94C636"
+				"529F4D1087EB44C9"
+			]
+			id: "157F79741E422B54"
+			rewards: [{
+				id: "610B1EB4148FFBA6"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "685BF97042556524"
+				item: { count: 1, id: "goety:forbidden_piece" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: 28.75d
+		}
+		{
+			dependencies: ["58E53C95A4FA0A10"]
+			id: "0185A0E9B4479E29"
+			rewards: [
+				{
+					id: "62FE35B97A2D9629"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "0C8DC9B995D14B28"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3491726EE28F49FA"
+				item: { count: 1, id: "goety:ectoplasm" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["4B9F390FC5CC2578"]
+			id: "52B172C4F9775FE4"
+			rewards: [{
+				id: "382771F12A8AD91F"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "754F84184BAD54EA"
+				item: { count: 1, id: "goety:skull_focus" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["0185A0E9B4479E29"]
+			id: "6C1BD52691EA3B56"
+			rewards: [
+				{
+					id: "2634CD879433B528"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "4A6BB616EDC58D3A"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2ADD1EBD476CE94A"
+				item: { count: 1, id: "goety:spirit_fabric" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 28.75d
+		}
+		{
+			dependencies: [
+				"3DB51003448D82B1"
+				"72D5C8E33CF0785A"
+			]
+			id: "5A75C129F3D6AB8D"
+			rewards: [{
+				id: "0423B493225E9D26"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "6DCF43FA2D88C26E"
+				item: { count: 1, id: "goety:ring_of_the_forge" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"62E0D6DE9E00C62F"
+				"157F79741E422B54"
+			]
+			id: "2B91353611E6A072"
+			rewards: [{
+				id: "66F50F7A3EE4EAE3"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "1A7FA706E13C784E"
+				item: { count: 1, id: "goety:unholy_fabric" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: 30.5d
+		}
+		{
+			dependencies: ["0185A0E9B4479E29"]
+			id: "3DB51003448D82B1"
+			rewards: [
+				{
+					id: "0A023AD8D1836727"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "1F2C4A2D780950C9"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "191A50AA092AB477"
+				item: { count: 1, id: "goety:shadow_essence" }
+				type: "item"
+			}]
+			x: -8.75d
+			y: 28.75d
+		}
+		{
+			dependencies: ["0185A0E9B4479E29"]
+			id: "4B9F390FC5CC2578"
+			rewards: [
+				{
+					id: "68E531D07A09109F"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 8
+					id: "5754AB1884AA487B"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4B9CAF7EDFBF6198"
+				item: { count: 1, id: "goety:soul_bolt_focus" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 28.75d
+		}
+		{
+			dependencies: ["303321D1DCF3DE73"]
+			id: "345165D25C94C636"
+			rewards: [
+				{
+					id: "3472B91DE0B2D15E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "437510FED65C5BFA"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6BA238B999B9645F"
+				item: { count: 1, id: "goety:grave_dust" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 27.0d
+		}
+		{
+			dependencies: ["3DB51003448D82B1"]
+			id: "3CBCE0C5E1C3B0B4"
+			rewards: [{
+				id: "193A94E05AA597AD"
+				type: "xp"
+				xp: 205
+			}]
+			tasks: [{
+				id: "60E63B8E042CEBD7"
+				item: { count: 1, id: "goety:end_walk_focus" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 30.5d
+		}
+		{
+			dependencies: ["37120C610C9EEB4E"]
+			icon: {
+				id: "goety:blackguard_servant_spawn_egg"
+			}
+			id: "3623404265824E25"
+			rewards: [{
+				id: "1E8C7D36068EDFB2"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "245AFC89F506FEC3"
+				type: "checkmark"
+			}]
+			x: -5.25d
+			y: 23.5d
+		}
+		{
+			dependencies: ["1E20B6AC2C96A0AC"]
+			icon: {
+				id: "goety:totem_of_roots"
+			}
+			id: "0808A69D5200321A"
+			rewards: [
+				{
+					id: "30B2DE2A8DDBF7F2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "7AE339279A750925"
+					item: {
+						count: 1
+						id: "minecraft:red_sandstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4E260B34E7299E55"
+				item: { count: 1, id: "goety:totem_of_roots" }
+				type: "item"
+			}]
+			x: -4.899999999999999d
+			y: 36.975d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			icon: {
+				id: "goety:cursed_ingot"
+			}
+			id: "1CA2D14147F10542"
+			rewards: [
+				{
+					id: "4A8872895999BADF"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "7A155169A561E37A"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3D73D08876F52C60"
+				item: { count: 1, id: "goety:cursed_ingot" }
+				type: "item"
+			}]
+			x: -1.3999999999999986d
+			y: 38.725d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			icon: {
+				id: "goety:cursed_cage"
+			}
+			id: "5846D142292EE004"
+			rewards: [{
+				id: "7FE5E54BE7433D6E"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "05AAFFCD916B482D"
+				item: { count: 1, id: "goety:cursed_cage" }
+				type: "item"
+			}]
+			x: 1.6000000000000014d
+			y: 42.225d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			icon: {
+				id: "goety:soul_candlestick"
+			}
+			id: "2589B2AD3A6923A7"
+			rewards: [{
+				id: "3C38926F292E00E1"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "2EDFFA1763CE8CAB"
+				item: { count: 1, id: "goety:soul_candlestick" }
+				type: "item"
+			}]
+			x: -2.3999999999999986d
+			y: 40.475d
+		}
+		{
+			dependencies: ["2589B2AD3A6923A7"]
+			icon: {
+				id: "goety:witch_cauldron"
+			}
+			id: "2330877E25DDB1E9"
+			rewards: [
+				{
+					id: "4A219C2E8B018941"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "66FCB116C6410B0C"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5ADEB8F8414890E9"
+				item: { count: 1, id: "goety:witch_cauldron" }
+				type: "item"
+			}]
+			x: -2.3999999999999986d
+			y: 42.225d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:focus_pack"
+			}
+			id: "17653C80D3F46DC7"
+			rewards: [
+				{
+					id: "0DF43F79B4E9EE37"
+					type: "xp"
+					xp: 210
+				}
+				{
+					id: "5B227F79C84A2B7B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/craft_all_focus"
+				criterion: ""
+				icon: {
+					id: "goety:focus_pack"
+				}
+				id: "6BD210A4E5EBC273"
+				type: "advancement"
+			}]
+			x: -9.399999999999999d
+			y: 42.475d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			icon: {
+				id: "goety:cursed_infuser"
+			}
+			id: "73567B745FCD707F"
+			rewards: [{
+				id: "27E20561140218B9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "1549FAD37050027F"
+				item: { count: 1, id: "goety:cursed_infuser" }
+				type: "item"
+			}]
+			x: -5.899999999999999d
+			y: 38.725d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			icon: {
+				id: "goety:magic_emerald"
+			}
+			id: "53E5BB546EBDF334"
+			rewards: [
+				{
+					id: "251E075EA6E3DE07"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "2465A142012179B7"
+					item: {
+						count: 1
+						id: "minecraft:fire_charge"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "111C89C8AB2E2F6B"
+				item: { count: 1, id: "goety:magic_emerald" }
+				type: "item"
+			}]
+			x: 7.600000000000001d
+			y: 38.725d
+		}
+		{
+			dependencies: ["53E5BB546EBDF334"]
+			icon: {
+				id: "goety:totem_of_souls"
+			}
+			id: "5CD6001FFAC88AF4"
+			rewards: [{
+				id: "64C91AA5AFB4FF18"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "2384C45FCAB867AE"
+				item: { count: 1, id: "goety:totem_of_souls" }
+				type: "item"
+			}]
+			x: 6.600000000000001d
+			y: 40.475d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:black_iron_helmet"
+			}
+			id: "16123E1343614C9F"
+			rewards: [
+				{
+					id: "104AE57EF5A8D17A"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "2BCDA99ADBC63A0E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					count: 4
+					id: "188D7C10C0BF8255"
+					item: {
+						count: 1
+						id: "minecraft:anvil"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5D87291336BD5EC5"
+					item: { count: 1, id: "goety:black_iron_helmet" }
+					type: "item"
+				}
+				{
+					id: "77635065AB805754"
+					item: { count: 1, id: "goety:black_iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "47CFA1BD71F82135"
+					item: { count: 1, id: "goety:black_iron_leggings" }
+					type: "item"
+				}
+				{
+					id: "11C63EA65742AD47"
+					item: { count: 1, id: "goety:black_iron_boots" }
+					type: "item"
+				}
+			]
+			x: 3.3500000000000014d
+			y: 42.225d
+		}
+		{
+			dependencies: [
+				"72D5C8E33CF0785A"
+				"5BF5BA9B37DE23E0"
+				"0185A0E9B4479E29"
+			]
+			icon: {
+				id: "goety:void_crown"
+			}
+			id: "561A78472950C2EB"
+			rewards: [
+				{
+					id: "2C66937A8F99E651"
+					type: "xp"
+					xp: 820
+				}
+				{
+					id: "0B9ECA19CF254B1D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "473C9A2598EE2EE8"
+					item: { count: 1, id: "goety:void_crown" }
+					type: "item"
+				}
+				{
+					id: "35F832487222D6D9"
+					item: { count: 1, id: "goety:void_robe" }
+					type: "item"
+				}
+			]
+			x: -16.65d
+			y: 42.225d
+		}
+		{
+			hide_dependency_lines: true
+			id: "36185C2D8E5D9518"
+			rewards: [
+				{
+					id: "277C9A3467C85F89"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 8
+					id: "3F5BCF05ACD42C23"
+					item: {
+						count: 1
+						id: "minecraft:phantom_membrane"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "31CA60811DAD3EE4"
+				item: { count: 1, id: "goety:wind_core" }
+				type: "item"
+			}]
+			x: -9.399999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: ["7D46B6B6DB8EC68B"]
+			id: "4A784911E8203F4B"
+			rewards: [
+				{
+					id: "7119DB2A3B6D3442"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "442D5A75A6A51699"
+					item: {
+						count: 1
+						id: "minecraft:beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "45DA1BB500118955"
+				item: { count: 1, id: "goety:hunger_core" }
+				type: "item"
+			}]
+			x: -18.65d
+			y: 40.475d
+		}
+		{
+			id: "72D5C8E33CF0785A"
+			rewards: [
+				{
+					id: "519AD56553923C6B"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "773497335DFF5E0B"
+					item: {
+						count: 1
+						id: "minecraft:chain"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A0B44AB0260C57B"
+				item: { count: 1, id: "goety:soul_emerald" }
+				type: "item"
+			}]
+			x: -16.65d
+			y: 40.475d
+		}
+		{
+			dependencies: ["4A784911E8203F4B"]
+			id: "7B2392958EB907C2"
+			rewards: [
+				{
+					id: "4069DDA5BEDC2BDF"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "2A6B0509D76F62D2"
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "68F1A0D29E1E261E"
+				item: { count: 1, id: "goety:hunting_focus" }
+				type: "item"
+			}]
+			x: -18.65d
+			y: 42.225d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			id: "4435B215DBF8577F"
+			rewards: [{
+				id: "03F4A7D1A15834B7"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2A50E21E5FA36377"
+				item: { count: 1, id: "goety:pale_steel_ingot" }
+				type: "item"
+			}]
+			x: 1.6000000000000014d
+			y: 40.475d
+		}
+		{
+			hide_dependency_lines: true
+			id: "5B6090CC2964CC25"
+			rewards: [{
+				id: "2BC0F915F1E16490"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "5D1C5578BF60034E"
+				item: { count: 1, id: "goety:ender_chest_focus" }
+				type: "item"
+			}]
+			x: -13.899999999999999d
+			y: 42.475d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			id: "577B4D17F7D9D641"
+			rewards: [{
+				id: "7C50A357AC05519C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "6606612A0D559846"
+				item: { count: 1, id: "goety:marble" }
+				type: "item"
+			}]
+			x: -20.4d
+			y: 38.725d
+		}
+		{
+			dependencies: ["53E5BB546EBDF334"]
+			id: "66872839954AE53C"
+			rewards: [
+				{
+					id: "3BEF9F831D711FB2"
+					type: "xp"
+					xp: 410
+				}
+				{
+					id: "243022D3B5FFAD15"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6FE874FACDE3F589"
+				item: { count: 1, id: "goety:dark_altar_prismarine" }
+				type: "item"
+			}]
+			x: 8.600000000000001d
+			y: 40.475d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			id: "2A01E55203D0035B"
+			rewards: [{
+				id: "21891350D80ADD19"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "378D8405B3E1CE81"
+				item: { count: 1, id: "goety:siltstone" }
+				type: "item"
+			}]
+			x: 10.600000000000001d
+			y: 38.725d
+		}
+		{
+			dependencies: ["0808A69D5200321A"]
+			id: "7D46B6B6DB8EC68B"
+			rewards: [
+				{
+					id: "48408A320B92B5F4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "467C2CFCC2EEC091"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "496DA719F5DA2405"
+				item: { count: 1, id: "goety:savage_tooth" }
+				type: "item"
+			}]
+			x: -18.65d
+			y: 38.725d
+		}
+		{
+			dependencies: [
+				"7957575E5FABA320"
+				"73567B745FCD707F"
+			]
+			id: "3D54F408C938AC54"
+			rewards: [{
+				id: "0978915D367730A3"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "34C8CB4377B94981"
+				item: { count: 1, id: "goety:warlock_robe_dark" }
+				type: "item"
+			}]
+			x: -4.149999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: ["7B2392958EB907C2"]
+			id: "6AEF788E8C7C08AD"
+			rewards: [{
+				id: "701B5E99C28E049C"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2206DA99A4E15407"
+				item: { count: 1, id: "goety:mauling_focus" }
+				type: "item"
+			}]
+			x: -18.65d
+			y: 43.975d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			id: "7DFDAACE24D7E8F8"
+			rewards: [{
+				id: "22AE94173C5014CE"
+				type: "xp"
+				xp: 205
+			}]
+			tasks: [{
+				id: "45BC2545C64DC1B9"
+				item: { count: 1, id: "goety:call_focus" }
+				type: "item"
+			}]
+			x: -0.3999999999999986d
+			y: 40.475d
+		}
+		{
+			hide_dependency_lines: true
+			id: "0280D77C403A4BA3"
+			rewards: [
+				{
+					id: "61049ED479960633"
+					type: "xp"
+					xp: 205
+				}
+				{
+					count: 4
+					id: "75C2F170765475BB"
+					item: {
+						count: 1
+						id: "minecraft:pufferfish"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "533029AB3CBA52C0"
+				item: { count: 1, id: "goety:prisma_beam_focus" }
+				type: "item"
+			}]
+			x: -11.649999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: [
+				"7DFDAACE24D7E8F8"
+				"257232DBB97CBF64"
+			]
+			id: "307D95D99F3DC962"
+			rewards: [{
+				id: "4CA9061BE60B1918"
+				type: "xp"
+				xp: 220
+			}]
+			tasks: [{
+				id: "649CF8F0B6028AC4"
+				item: { count: 1, id: "goety:troop_focus" }
+				type: "item"
+			}]
+			x: -0.3999999999999986d
+			y: 42.225d
+		}
+		{
+			dependencies: [
+				"1FD59733CA723D7E"
+				"73567B745FCD707F"
+			]
+			id: "585332C5810454BE"
+			rewards: [{
+				id: "3E1D349C9D9DDBA0"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				id: "15036E31D4E94625"
+				item: { count: 1, id: "goety:unholy_hat_halo" }
+				type: "item"
+			}]
+			x: -5.899999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: ["257232DBB97CBF64"]
+			hide_dependency_lines: true
+			id: "3BA9491929E9350F"
+			rewards: [
+				{
+					id: "7B7ABA6B727C6C5E"
+					type: "xp"
+					xp: 145
+				}
+				{
+					count: 4
+					id: "2F8ED80A7544D5E4"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "126AA87EB5FC4882"
+				item: { count: 1, id: "goety:recall_focus" }
+				type: "item"
+			}]
+			x: -11.649999999999999d
+			y: 42.475d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			hide_dependency_lines: true
+			id: "76D5AB843586DEF1"
+			rewards: [{
+				id: "3B5D73D6BE42EC8F"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "31313DB72B50BCCF"
+				item: { count: 1, id: "goety:black_beast_cursed_armor" }
+				type: "item"
+			}]
+			x: 3.3500000000000014d
+			y: 40.475d
+		}
+		{
+			dependencies: ["1CA2D14147F10542"]
+			hide_dependency_lines: true
+			id: "04A54308C4573E4C"
+			rewards: [{
+				id: "351C065537942CE6"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "1C910D92518CB956"
+				item: { count: 1, id: "goety:warg_cursed_armor" }
+				type: "item"
+			}]
+			x: 5.100000000000001d
+			y: 40.475d
+		}
+		{
+			dependencies: ["577B4D17F7D9D641"]
+			id: "4BCBE99CDA3EFCB0"
+			rewards: [{
+				id: "76BF9359C1701383"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "71A03CD3BC23CEE0"
+				item: { count: 1, id: "goety:slate_marble" }
+				type: "item"
+			}]
+			x: -20.4d
+			y: 40.475d
+		}
+		{
+			hide_dependency_lines: true
+			id: "73B5ACD816BEE303"
+			rewards: [{
+				id: "23264D55AE0D2D7A"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				id: "62DC6501E911FE9F"
+				item: { count: 1, id: "goety:blink_focus" }
+				type: "item"
+			}]
+			x: -13.899999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: ["73567B745FCD707F"]
+			icon: {
+				id: "goety:cursed_infuser"
+			}
+			id: "030A9D57D0D12460"
+			rewards: [{
+				id: "4889AA0A7B8C4FE7"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "3ECF227CC3801831"
+				type: "checkmark"
+			}]
+			x: -7.649999999999999d
+			y: 40.475d
+		}
+		{
+			dependencies: ["2330877E25DDB1E9"]
+			icon: {
+				id: "goety:witch_cauldron"
+			}
+			id: "28F709EAA9F128C0"
+			rewards: [{
+				id: "59387B569F582CC3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "277A2B555C88F85B"
+				type: "checkmark"
+			}]
+			x: -2.3999999999999986d
+			y: 43.975d
+		}
+		{
+			dependencies: ["29FA268EFB1FAB20"]
+			icon: {
+				id: "goety:pine_leaves"
+			}
+			id: "22A0E126F4743CAB"
+			rewards: [{
+				id: "37D90151C6E488A5"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "goety:windswept_peaks"
+				icon: {
+					id: "goety:pine_leaves"
+				}
+				id: "12BDF77C4DF32260"
+				type: "biome"
+			}]
+			x: -16.0d
+			y: 55.25d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "092649DECA056DBA"
+			rewards: [{
+				id: "7ADACC99609B7D2D"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "190CFBE9B53E748D"
+				structure: "goety:crypt_boss"
+				type: "structure"
+			}]
+			x: -14.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			icon: {
+				id: "goety:cursed_paladin_boots"
+			}
+			id: "58C6C480B1015916"
+			rewards: [{
+				id: "4CEAFDB12301B278"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:cursed_paladin_boots"
+				}
+				id: "1787B949ECE92559"
+				structure: "goety:crypt_vault"
+				type: "structure"
+			}]
+			x: -16.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "4F37FCCF830034C3"
+			rewards: [{
+				id: "656DD88E51ABCC53"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "2F0FBEF186CC6FCC"
+				structure: "goety:crypt_wing_a"
+				type: "structure"
+			}]
+			x: -14.0d
+			y: 58.75d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "0DA9E8A0AF414BA9"
+			rewards: [{
+				id: "3FBBF938AF445199"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "305A7F8E32949AFE"
+				structure: "goety:crypt_wing_b"
+				type: "structure"
+			}]
+			x: -14.0d
+			y: 60.5d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "47CEE783558C962B"
+			rewards: [{
+				id: "6BB9F1D1667FFE1E"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "12C3318790466715"
+				structure: "goety:crypt_wing_c"
+				type: "structure"
+			}]
+			x: -12.25d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "52D41CDC5FB30451"
+			rewards: [{
+				id: "29AA07BB7558B872"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "463713657BD1DF11"
+				structure: "goety:crypt_wing_d"
+				type: "structure"
+			}]
+			x: -12.25d
+			y: 58.75d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "641B74ED5C822CBE"
+			rewards: [{
+				id: "42AB49F10F7F0AC0"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "6496C8DBB4C9D4F5"
+				structure: "goety:crypt_wing_e"
+				type: "structure"
+			}]
+			x: -12.25d
+			y: 60.5d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "150EA1538DA474B4"
+			rewards: [{
+				id: "7999BAC16C417C49"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "minecraft:filled_map"
+				}
+				id: "03F6D4129FDC63D4"
+				structure: "goety:crypt_wing_f"
+				type: "structure"
+			}]
+			x: -10.5d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "6841B109140A857B"
+			rewards: [{
+				id: "0AAA63A239DD0779"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "5626908C4ADC970C"
+				structure: "goety:wind_shrine_expansion_a"
+				type: "structure"
+			}]
+			x: -10.5d
+			y: 58.75d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "38A6C859801A5256"
+			rewards: [{
+				id: "225F99415C29EE4D"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "465B5C823B757F62"
+				structure: "goety:wind_shrine_expansion_b"
+				type: "structure"
+			}]
+			x: -10.5d
+			y: 60.5d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "0C9D5A0AA2C3DBBC"
+			rewards: [{
+				id: "40C5099345752B03"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "4EF10CF6D7BA42C3"
+				structure: "goety:wind_shrine_expansion_c"
+				type: "structure"
+			}]
+			x: -8.75d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "472180EB4269DD41"
+			rewards: [{
+				id: "6DA3D4349FF39B15"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "1DCC8F6DF48509AF"
+				structure: "goety:wind_shrine_expansion_d"
+				type: "structure"
+			}]
+			x: -8.75d
+			y: 58.75d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "7D2AE4026AE22F0A"
+			rewards: [{
+				id: "324D2E6F0DB2F5B3"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "10593372638532EF"
+				structure: "goety:wind_shrine_expansion_e"
+				type: "structure"
+			}]
+			x: -8.75d
+			y: 60.5d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "2CBE92AAC4D623D3"
+			rewards: [{
+				id: "1AFAE08E6205CE8E"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "72D5F36BF73AC1AA"
+				structure: "goety:wind_shrine_expansion_f"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 57.0d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "39EA4EEFF31D3782"
+			rewards: [{
+				id: "72A0F12AC8076F33"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "0BB1F70FE271A443"
+				structure: "goety:wind_shrine_expansion_g"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 58.75d
+		}
+		{
+			dependencies: ["22A0E126F4743CAB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:mistral_scroll"
+			}
+			id: "562B545AB746115D"
+			rewards: [{
+				id: "0002D71B513BC036"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: {
+					id: "goety:mistral_scroll"
+				}
+				id: "08D22BE28363A3A4"
+				structure: "goety:wind_shrine_expansion_h"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 60.5d
+		}
+		{
+			dependencies: ["58C6C480B1015916"]
+			icon: {
+				id: "goety:cursed_paladin_helmet"
+			}
+			id: "192C602F04FDB5B8"
+			rewards: [
+				{
+					id: "2403B81ED4959C2B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "10A3E9E50619FF7C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "3F4231901B960E3C"
+					item: { count: 1, id: "goety:cursed_paladin_helmet" }
+					type: "item"
+				}
+				{
+					id: "5FEAFCBB6217378B"
+					item: { count: 1, id: "goety:cursed_paladin_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4C179E0C2E7E002D"
+					item: { count: 1, id: "goety:cursed_paladin_leggings" }
+					type: "item"
+				}
+				{
+					id: "4101D4FA3E5220C9"
+					item: { count: 1, id: "goety:cursed_paladin_boots" }
+					type: "item"
+				}
+			]
+			x: -16.0d
+			y: 58.75d
+		}
+		{
+			icon: {
+				id: "goety:dark_wand"
+			}
+			id: "3FAFD0E62E430ED8"
+			rewards: [
+				{
+					id: "7893ABF9BA3CE280"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "14DAF7AD7001A243"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "67E7942E07711459"
+				item: { count: 1, id: "goety:dark_wand" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 47.5d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:barricade_focus"
+			}
+			id: "01BEA86D86A96745"
+			rewards: [{
+				id: "3439122949EFFEE8"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2F81E9B97E55B436"
+				item: { count: 1, id: "goety:barricade_focus" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:biting_focus"
+			}
+			id: "0CFC029294588AD6"
+			rewards: [{
+				id: "6BC36B353ED13843"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "7872DF605266F6B7"
+				item: { count: 1, id: "goety:biting_focus" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:command_focus"
+			}
+			id: "7C9E215BF189435C"
+			rewards: [
+				{
+					id: "0B7BE4EA2FEC5898"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 4
+					id: "3C69D64F76B60EDE"
+					item: {
+						count: 1
+						id: "minecraft:note_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2B7D30B96B8F1A47"
+				item: { count: 1, id: "goety:command_focus" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 52.75d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:dark_robe"
+			}
+			id: "05FE17ABAD9E55EA"
+			rewards: [{
+				id: "1F8D48C93109B39F"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "33943B78F9278ED1"
+				item: { count: 1, id: "goety:dark_robe" }
+				type: "item"
+			}]
+			x: -12.25d
+			y: 49.25d
+		}
+		{
+			dependencies: ["05FE17ABAD9E55EA"]
+			icon: {
+				id: "goety:magic_fabric"
+			}
+			id: "2F1D51466D2789FF"
+			rewards: [{
+				id: "6FBFC030895C213D"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/craft_all_robes"
+				criterion: ""
+				icon: {
+					id: "goety:magic_fabric"
+				}
+				id: "4AB9AA29AF1F9C8B"
+				type: "advancement"
+			}]
+			x: -12.25d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:fire_breath_focus"
+			}
+			id: "71D17ABB7B9A456D"
+			rewards: [
+				{
+					id: "4CC41CD9C403BAC5"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 4
+					id: "5EC443B32127481B"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26A2B5FED87C5CCA"
+				item: { count: 1, id: "goety:fire_breath_focus" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:fireball_focus"
+			}
+			id: "19BB5B256E8A7363"
+			rewards: [
+				{
+					id: "3FFB5436715B37CC"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "6C76F91C9BD2183B"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "116E350487C6AD94"
+				item: { count: 1, id: "goety:fireball_focus" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 49.25d
+		}
+		{
+			dependencies: ["19BB5B256E8A7363"]
+			icon: {
+				id: "goety:magma_bomb_focus"
+			}
+			id: "398EB4867E7CADB0"
+			rewards: [{
+				id: "436818FCF336021C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3F8BFFC705A98657"
+				item: { count: 1, id: "goety:magma_bomb_focus" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:frost_breath_focus"
+			}
+			id: "74150671AAD03DF7"
+			rewards: [
+				{
+					id: "3249A9FA566BF940"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 4
+					id: "7032ED21EDB8B00D"
+					item: {
+						count: 1
+						id: "minecraft:blue_ice"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "54493061C1E552B2"
+				item: { count: 1, id: "goety:frost_breath_focus" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:iceology_focus"
+			}
+			id: "3532E98105C5D774"
+			rewards: [{
+				id: "286181DD99D0F1B0"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4FA5B7D7AC6B0F13"
+				item: { count: 1, id: "goety:iceology_focus" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:lightning_focus"
+			}
+			id: "7C7E423DD2412326"
+			rewards: [{
+				id: "021B80D08185E481"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "74C38B3E561C1188"
+				item: { count: 1, id: "goety:lightning_focus" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 52.75d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:overgrowth_focus"
+			}
+			id: "3241A41D31502725"
+			rewards: [
+				{
+					id: "18D86F8F06DE3704"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 4
+					id: "70934838FEF94BFD"
+					item: {
+						count: 1
+						id: "goety:corpse_blossom"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "56ACC44D21D16303"
+				item: { count: 1, id: "goety:overgrowth_focus" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:pulverize_focus"
+			}
+			id: "28727170541A52DA"
+			rewards: [{
+				id: "5E24CE7C6296BE76"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "32BC620DEB04EDF2"
+				item: { count: 1, id: "goety:pulverize_focus" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:shocking_focus"
+			}
+			id: "44BC4A50E837F8E4"
+			rewards: [
+				{
+					id: "48D7D2D329C40F91"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "75607B681899CF32"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01661F2FC5FFA9D4"
+				item: { count: 1, id: "goety:shocking_focus" }
+				type: "item"
+			}]
+			x: -14.25d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:swarm_focus"
+			}
+			id: "6B123C496AEC13A5"
+			rewards: [{
+				id: "2E82526E32489F20"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "17923B298E0C7612"
+				item: { count: 1, id: "goety:swarm_focus" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 52.75d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			icon: {
+				id: "goety:telekinesis_focus"
+			}
+			id: "14F52D49DFFF6058"
+			rewards: [{
+				id: "3B3BEB00FF908703"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "44D00411B9F04AFE"
+				item: { count: 1, id: "goety:telekinesis_focus" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 49.25d
+		}
+		{
+			dependencies: ["14F52D49DFFF6058"]
+			icon: {
+				id: "goety:ring_of_force"
+			}
+			id: "61A6DEA7426A57A9"
+			rewards: [{
+				id: "13EA60821A41E474"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7230367161C8E145"
+				item: { count: 1, id: "goety:ring_of_force" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 51.0d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:tunnel_focus"
+			}
+			id: "094A589DAA5C8921"
+			rewards: [{
+				id: "23B3AE14016B85D6"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "1E244FD92BC0C176"
+				item: { count: 1, id: "goety:tunnel_focus" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 51.0d
+		}
+		{
+			dependencies: [
+				"343EC5C0F9B0FB56"
+				"1513B58813256C43"
+			]
+			icon: {
+				id: "goety:savage_tooth"
+			}
+			id: "20FAD915DF28FC30"
+			optional: true
+			rewards: [
+				{
+					id: "5440FC2686F37FBB"
+					type: "xp"
+					xp: 165
+				}
+				{
+					id: "3129C15FB8339375"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/bear_servant_kill_baby_villager"
+				criterion: ""
+				icon: {
+					id: "goety:savage_tooth"
+				}
+				id: "2E8BB7CF88B23F75"
+				type: "advancement"
+			}]
+			x: -10.25d
+			y: 51.0d
+		}
+		{
+			dependencies: ["571F6947555B6B45"]
+			icon: {
+				id: "goety:crypt_slime_spawn_egg"
+			}
+			id: "7E06A88A81BBC0F4"
+			rewards: [{
+				id: "5345659FC2B4A423"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:crypt_slime"
+				icon: {
+					id: "goety:crypt_slime_spawn_egg"
+				}
+				id: "075EC7B095C4B410"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 51.0d
+		}
+		{
+			dependencies: [
+				"3FAFD0E62E430ED8"
+				"6C1BD52691EA3B56"
+				"1CA2D14147F10542"
+				"5BF5BA9B37DE23E0"
+			]
+			id: "571F6947555B6B45"
+			rewards: [{
+				id: "498129EB4AFC94EE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4EFEE2B0495786BD"
+				item: { count: 1, id: "goety:nether_staff" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 49.25d
+		}
+		{
+			dependencies: [
+				"3FAFD0E62E430ED8"
+				"4D0EADC77623256E"
+				"63D2750E3E822906"
+				"1CA2D14147F10542"
+			]
+			id: "1513B58813256C43"
+			rewards: [{
+				id: "5A7375011075E6C7"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "3253E1ADB48471FE"
+				item: { count: 1, id: "goety:frost_staff" }
+				type: "item"
+			}]
+			x: -10.25d
+			y: 49.25d
+		}
+		{
+			dependencies: ["3FAFD0E62E430ED8"]
+			hide_dependency_lines: true
+			id: "367F69BA047D6629"
+			rewards: [
+				{
+					id: "69D1D02C78D55AD3"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "3674CAD3398ADD94"
+					item: {
+						count: 1
+						id: "minecraft:lightning_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0A019DE9AE971948"
+				item: { count: 1, id: "goety:magic_fabric" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 49.25d
+		}
+		{
+			dependencies: ["19BB5B256E8A7363"]
+			id: "329AF8BE4301BEDF"
+			rewards: [
+				{
+					id: "10579798AB351DC3"
+					type: "xp"
+					xp: 115
+				}
+				{
+					count: 4
+					id: "5AD67FA1A5AE2806"
+					item: {
+						count: 1
+						id: "minecraft:ghast_tear"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "38D3D23B6096AFBF"
+				item: { count: 1, id: "goety:lavaball_focus" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 51.0d
+		}
+		{
+			dependencies: ["74150671AAD03DF7"]
+			id: "225D0922D68FAB9A"
+			rewards: [{
+				id: "6C91949915100129"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "68BAF6D3C88F82B6"
+				item: { count: 1, id: "goety:ice_spike_focus" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 51.0d
+		}
+		{
+			dependencies: ["44BC4A50E837F8E4"]
+			id: "032B54E6D0CF159E"
+			rewards: [{
+				id: "3023CF07B509347A"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0B2DE567C44EE50D"
+				item: { count: 1, id: "goety:thunderbolt_focus" }
+				type: "item"
+			}]
+			x: -14.25d
+			y: 51.0d
+		}
+		{
+			dependencies: [
+				"19BB5B256E8A7363"
+				"36185C2D8E5D9518"
+			]
+			id: "01C9C5568A472D4A"
+			rewards: [{
+				id: "569709827AFE557C"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "7A0FC14DC1EADD97"
+				item: { count: 1, id: "goety:bombardment_focus" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: 51.0d
+		}
+		{
+			dependencies: ["5846D142292EE004"]
+			icon: {
+				id: "goety:dark_altar"
+			}
+			id: "5D3A29FCF1DFCFE8"
+			rewards: [{
+				id: "2C084C4E4B8EEEBD"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "goety:goety/craft_dark_altar"
+				criterion: ""
+				icon: {
+					id: "goety:dark_altar"
+				}
+				id: "0C72DE677E24D506"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 70.5d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:abyss_robe"
+			}
+			id: "584F06F86128C633"
+			rewards: [{
+				id: "2C9BC2742039A69C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "05412AECA98CED80"
+				item: { count: 1, id: "goety:abyss_robe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:black_crystal"
+			}
+			id: "4A557E38FAB3527D"
+			rewards: [{
+				id: "487A9C9FE0767F6E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "231B996A7BE5714E"
+				item: { count: 1, id: "goety:black_crystal" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 75.75d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:black_iron_helmet"
+			}
+			id: "604F00227F6E3F12"
+			rewards: [{
+				id: "477EBBC8D26B3278"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "goety:goety/craft_black_iron_armor"
+				criterion: ""
+				icon: {
+					id: "goety:black_iron_helmet"
+				}
+				id: "7E11BEB73EFEDBEF"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:dark_scythe"
+			}
+			id: "4BDB66A82E9CEA95"
+			rewards: [{
+				id: "30236A83421B8578"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "59C816D2E6BF9667"
+				item: { count: 1, id: "goety:dark_scythe" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 72.25d
+		}
+		{
+			dependencies: ["4BDB66A82E9CEA95"]
+			icon: {
+				id: "goety:grave_glove"
+			}
+			id: "7054B4B622E1A9CC"
+			rewards: [{
+				id: "66B7FADDFB7E7614"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "4B8C29D64AC15E38"
+				item: { count: 1, id: "goety:grave_glove" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:feline_amulet"
+			}
+			id: "56ED93EBB3DCC5E5"
+			rewards: [{
+				id: "1D26903F7C3EE842"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "58B6B6E1DFDACA9F"
+				item: { count: 1, id: "goety:feline_amulet" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:frost_robe"
+			}
+			id: "27A9E80B9549E625"
+			rewards: [{
+				id: "23B804303E2D45CB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2B5ABC07DD46C1B7"
+				item: { count: 1, id: "goety:frost_robe" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 75.75d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:illusion_robe"
+			}
+			id: "5647588C8DDC30A4"
+			rewards: [{
+				id: "45E465A911491B49"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1677051FBC3D8C60"
+				item: { count: 1, id: "goety:illusion_robe" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:necro_brazier"
+			}
+			id: "2CB45AC4E981D1CC"
+			rewards: [{
+				id: "0A7C4804E2CBD445"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0AB8FECCAC338E8A"
+				item: { count: 1, id: "goety:necro_brazier" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 72.25d
+		}
+		{
+			dependencies: ["2CB45AC4E981D1CC"]
+			icon: {
+				id: "goety:dark_ingot"
+			}
+			id: "29401C7305E01C2B"
+			rewards: [{
+				id: "335CC465DB6E1261"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "3538975A5A4165F9"
+				item: { count: 1, id: "goety:dark_ingot" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["29401C7305E01C2B"]
+			icon: {
+				id: "goety:dark_helmet"
+			}
+			id: "1A72330D2D9CEC63"
+			rewards: [
+				{
+					id: "7C5BB796E6F723C8"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "6E1538C7CB2F96DB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/craft_dark_armor"
+				criterion: ""
+				icon: {
+					id: "goety:dark_helmet"
+				}
+				id: "0CBC86B02AB095CB"
+				type: "advancement"
+			}]
+			x: -7.25d
+			y: 75.75d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:necro_crown"
+			}
+			id: "50D7AD10ACEDBEC4"
+			rewards: [{
+				id: "66B76C0A1465332B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "26FAB34D8FA2B2D1"
+					item: { count: 1, id: "goety:necro_crown" }
+					type: "item"
+				}
+				{
+					id: "789E2E2CB2C4B066"
+					item: { count: 1, id: "goety:necro_cape" }
+					type: "item"
+				}
+				{
+					id: "7B35BCC91A634591"
+					item: { count: 1, id: "goety:necro_staff" }
+					type: "item"
+				}
+			]
+			x: -4.75d
+			y: 72.25d
+		}
+		{
+			dependencies: ["50D7AD10ACEDBEC4"]
+			icon: {
+				id: "goety:nameless_crown"
+			}
+			id: "62EB4C89D812EFFD"
+			optional: true
+			rewards: [
+				{
+					id: "0DD41C4800337283"
+					type: "xp"
+					xp: 345
+				}
+				{
+					id: "170CBFA9023A66DA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5689BB0F29E2AD76"
+					item: { count: 1, id: "goety:nameless_crown" }
+					type: "item"
+				}
+				{
+					id: "6FB8A007EBD67FE1"
+					item: { count: 1, id: "goety:nameless_cape" }
+					type: "item"
+				}
+				{
+					id: "0F3B0C6376583CA6"
+					item: { count: 1, id: "goety:nameless_staff" }
+					type: "item"
+				}
+			]
+			x: -4.75d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:ring_of_the_dragon"
+			}
+			id: "7EB4CDADEB2ECCE2"
+			rewards: [{
+				id: "77689CB84B3E6672"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "02AF52C2E028F307"
+				item: { count: 1, id: "goety:ring_of_the_dragon" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:ring_of_want"
+			}
+			id: "2E53659759E6A45E"
+			rewards: [{
+				id: "0E40CB53EA921FB1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "629B5924860CF6B4"
+				item: { count: 1, id: "goety:ring_of_want" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:sculk_converter"
+			}
+			id: "03F05FE6D5D255D6"
+			rewards: [{
+				id: "24D25CFAB7C96C68"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A5525F9B7363256"
+				item: { count: 1, id: "goety:sculk_converter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 75.75d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:star_amulet"
+			}
+			id: "1902A3B7B41982C1"
+			rewards: [{
+				id: "48B72CC671FD0867"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1F373D32DC6E9996"
+				item: { count: 1, id: "goety:star_amulet" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:warlock_robe"
+			}
+			id: "7957575E5FABA320"
+			rewards: [
+				{
+					id: "1C1826498FB8EB57"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "2AB211254E283F7E"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "05C7A04EC318839D"
+				item: { count: 1, id: "goety:warlock_robe" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 72.25d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:wild_robe"
+			}
+			id: "4B92F43CFCAE1E76"
+			rewards: [{
+				id: "2A28184C83739521"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5B41BEC109E5C9FB"
+				item: { count: 1, id: "goety:wild_robe" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:wind_robe"
+			}
+			id: "155D40E8FB4B9B86"
+			rewards: [{
+				id: "24BC986ECCFC7F23"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4882F8C87B0AA703"
+				item: { count: 1, id: "goety:wind_robe" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 72.25d
+		}
+		{
+			dependencies: ["155D40E8FB4B9B86"]
+			icon: {
+				id: "goety:storm_robe"
+			}
+			id: "01316FA3168BB6AF"
+			rewards: [{
+				id: "6F92DB81675C2253"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "69AF9159FFB17F61"
+				item: { count: 1, id: "goety:storm_robe" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 74.0d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:porkchop"
+			}
+			id: "149574A3EEB4364D"
+			optional: true
+			rewards: [{
+				id: "3E273B3C1E15AF2C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "goety:goety/ride_hoglin_servant"
+				criterion: ""
+				icon: {
+					id: "minecraft:porkchop"
+				}
+				id: "23B6B308AA90D2FD"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 75.75d
+		}
+		{
+			dependencies: ["1155093CF9F65C17"]
+			icon: {
+				id: "goety:wartling_spawn_egg"
+			}
+			id: "5B8842710A07DB57"
+			rewards: [
+				{
+					id: "39B375506D398AEF"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0D2DD531A63F1867"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "goety:wartling"
+				icon: {
+					id: "goety:wartling_spawn_egg"
+				}
+				id: "3B396D069E2C6187"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 75.75d
+		}
+		{
+			dependencies: ["29401C7305E01C2B"]
+			icon: {
+				id: "goety:dark_sword"
+			}
+			id: "2D2572AA56D62819"
+			rewards: [
+				{
+					id: "64232AA37AB54DBE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "28458ED146C87382"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "42FE241DD9331C9C"
+					item: { count: 1, id: "goety:dark_sword" }
+					type: "item"
+				}
+				{
+					id: "2618CA41BB1F0F86"
+					item: { count: 1, id: "goety:dark_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "213853946300EB5D"
+					item: { count: 1, id: "goety:dark_axe" }
+					type: "item"
+				}
+				{
+					id: "4FEF8CCCC6B82F32"
+					item: { count: 1, id: "goety:dark_shovel" }
+					type: "item"
+				}
+				{
+					id: "54C052131850F6C4"
+					item: { count: 1, id: "goety:dark_hoe" }
+					type: "item"
+				}
+			]
+			x: -12.75d
+			y: 75.75d
+		}
+		{
+			dependencies: [
+				"16123E1343614C9F"
+				"53E5BB546EBDF334"
+				"6C1BD52691EA3B56"
+				"29401C7305E01C2B"
+			]
+			icon: {
+				id: "goety:dark_helmet"
+			}
+			id: "6DCC2ABCD4415F12"
+			rewards: [
+				{
+					id: "18035E073B7DC852"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0E333E1AB041E6CB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "525994DC92279E4C"
+					item: { count: 1, id: "goety:dark_helmet" }
+					type: "item"
+				}
+				{
+					id: "7430DC3CF5511BFC"
+					item: { count: 1, id: "goety:dark_chestplate" }
+					type: "item"
+				}
+				{
+					id: "53F17E279BE12378"
+					item: { count: 1, id: "goety:dark_leggings" }
+					type: "item"
+				}
+				{
+					id: "4C4C5123F860E951"
+					item: { count: 1, id: "goety:dark_boots" }
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: 75.75d
+		}
+		{
+			dependencies: ["7957575E5FABA320"]
+			id: "1155093CF9F65C17"
+			rewards: [{
+				id: "454F33DE5C2CA539"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "057CE37DAA3357BA"
+				item: { count: 1, id: "goety:wartful_egg" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 74.0d
+		}
+		{
+			dependencies: [
+				"29401C7305E01C2B"
+				"5BF5BA9B37DE23E0"
+			]
+			id: "5FC100AEFE920411"
+			rewards: [{
+				id: "1B0FCBF1E5B5E8A8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2D708A7D08517ABD"
+				item: { count: 1, id: "goety:dark_metal_scythe" }
+				type: "item"
+			}]
+			x: -9.25d
+			y: 75.75d
+		}
+		{
+			dependencies: ["5D3A29FCF1DFCFE8"]
+			icon: {
+				id: "goety:animation_core"
+			}
+			id: "04BFF7888332055D"
+			rewards: [
+				{
+					id: "2A4D04E5B63ABFE8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "74C589F348D332EA"
+					item: {
+						count: 1
+						id: "minecraft:fletching_table"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3927ED20CDF10B3E"
+				item: { count: 1, id: "goety:animation_core" }
+				type: "item"
+			}]
+			x: -13.25d
+			y: 78.5d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "7D2D739DD4D59A0C"
+			rewards: [{
+				id: "0E1C64767EC5E98D"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_skeleton"
+				criterion: ""
+				icon: {
+					id: "minecraft:bone"
+				}
+				id: "37367CB14CC59213"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 80.25d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "3A2E8A6861BA7E8C"
+			rewards: [{
+				id: "27F25DFA8B896EBD"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_slime"
+				criterion: ""
+				icon: {
+					id: "minecraft:slime_ball"
+				}
+				id: "2DDFAC125CD50AE5"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 82.25d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spider_eye"
+			}
+			id: "1BEC65C8CA3A5204"
+			rewards: [{
+				id: "74F26C7DE49C028B"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_spider"
+				criterion: ""
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "68D539DA7264459A"
+				type: "advancement"
+			}]
+			x: -1.75d
+			y: 80.25d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "742C8E1733D764AE"
+			rewards: [{
+				id: "676012DB26BD7C34"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_zombie"
+				criterion: ""
+				icon: {
+					id: "minecraft:rotten_flesh"
+				}
+				id: "386F0B78D29A818A"
+				type: "advancement"
+			}]
+			x: -1.75d
+			y: 82.25d
+		}
+		{
+			dependencies: [
+				"4640365F96901DBE"
+				"04BFF7888332055D"
+			]
+			icon: {
+				id: "minecraft:jungle_leaves"
+			}
+			id: "4F6AA9E622DF3CAB"
+			optional: true
+			rewards: [
+				{
+					id: "0609246E67416087"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "24BCB2987F571CCB"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_leapleaf"
+				criterion: ""
+				icon: {
+					id: "minecraft:jungle_leaves"
+				}
+				id: "34F2AA11AFEF7C9F"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 80.25d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "goety:grave_monstrosity_head"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "00C3F48E1BB33209"
+			optional: true
+			rewards: [
+				{
+					id: "2648D1A1B61BE638"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "630AFA36AC4B9AAC"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_grave_monstrosity"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:missing_item": "goety:grave_monstrosity_head"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "13DD9A17D0059742"
+				type: "advancement"
+			}]
+			x: -8.75d
+			y: 82.25d
+		}
+		{
+			dependencies: [
+				"0CFE59501C354EB5"
+				"04BFF7888332055D"
+			]
+			icon: {
+				id: "goety:skull_pile"
+			}
+			id: "2C3C43519F569FE9"
+			optional: true
+			rewards: [
+				{
+					id: "4B0FE1D5E65A7930"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "3B723448B2B02315"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_grave_golem"
+				criterion: ""
+				icon: {
+					id: "goety:skull_pile"
+				}
+				id: "60A77AD685C6A8ED"
+				type: "advancement"
+			}]
+			x: -11.75d
+			y: 80.25d
+		}
+		{
+			dependencies: [
+				"0CFE59501C354EB5"
+				"04BFF7888332055D"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:redstone_block"
+			}
+			id: "07929635A8B9BEB6"
+			optional: true
+			rewards: [
+				{
+					id: "6FDF5C61A4BF29A6"
+					type: "xp"
+					xp: 110
+				}
+				{
+					id: "10AC7B4A7BDAF432"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_redstone_golem"
+				criterion: ""
+				icon: {
+					id: "minecraft:redstone_block"
+				}
+				id: "3D6BB098BE2270E8"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 82.25d
+		}
+		{
+			dependencies: ["2586B914FA437E44"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "goety:breeze_servant_spawn_egg"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "7EF25CA4D47BE0B3"
+			rewards: [{
+				id: "5EC5F778960F85B7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:missing_item": "goety:breeze_servant_spawn_egg"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "6BD3EBB54BDAD2DB"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "goety:breeze_servant"
+				type: "observation"
+			}]
+			x: -14.5d
+			y: 82.0d
+		}
+		{
+			dependencies: [
+				"53E5BB546EBDF334"
+				"6917B129684AF2A2"
+			]
+			id: "78BAFE7AE5298B5B"
+			rewards: [{
+				id: "67DA81497EE3B680"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "59D40243ABA1FAFA"
+				item: { count: 1, id: "goety:dark_altar_crypt_stone" }
+				type: "item"
+			}]
+			x: -12.75d
+			y: 85.5d
+		}
+		{
+			dependencies: [
+				"53E5BB546EBDF334"
+				"167217BBCA80954A"
+			]
+			id: "7BA9CA001E05EF99"
+			rewards: [{
+				id: "7AB86AAF5D385713"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "40F95A3C1CA788E7"
+				item: { count: 1, id: "goety:dark_altar" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 83.75d
+		}
+		{
+			dependencies: [
+				"2C3C43519F569FE9"
+				"4D0EADC77623256E"
+			]
+			id: "167217BBCA80954A"
+			rewards: [
+				{
+					id: "570AF93190F9B233"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "34DD8167C868DD52"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1BC840628DEF140A"
+				item: { count: 1, id: "goety:shade_stone" }
+				type: "item"
+			}]
+			x: -11.75d
+			y: 82.0d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			id: "2586B914FA437E44"
+			rewards: [{
+				id: "5F215074C59F1987"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "24B0B1F6A0E6C408"
+				item: { components: { "ftbquests:missing_item": "goety:breeze_focus" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: 80.25d
+		}
+		{
+			dependencies: [
+				"167217BBCA80954A"
+				"3DB51003448D82B1"
+			]
+			id: "6917B129684AF2A2"
+			rewards: [{
+				id: "3C5B289D52176BAA"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "3DF860B21188293F"
+				item: { count: 1, id: "goety:crypt_stone_polished" }
+				type: "item"
+			}]
+			x: -12.75d
+			y: 83.75d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			icon: {
+				id: "goety:vexing_focus"
+			}
+			id: "523C228DCEF887B5"
+			rewards: [{
+				id: "0FAB03A6960E8763"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "198E5E525EEACC8F"
+				item: { count: 1, id: "goety:vexing_focus" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: 94.0d
+		}
+		{
+			dependencies: [
+				"4B9F390FC5CC2578"
+				"19BB5B256E8A7363"
+				"523C228DCEF887B5"
+			]
+			id: "009097A3019AEAD2"
+			rewards: [{
+				id: "5109B52DC03BBEC6"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "11E731D42C736AD5"
+				item: { count: 1, id: "goety:sword_focus" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 94.0d
+		}
+		{
+			dependencies: [
+				"3056FF235A28F24B"
+				"04BFF7888332055D"
+			]
+			icon: {
+				id: "goety:jade_block"
+			}
+			id: "0202B799BAD43B47"
+			optional: true
+			rewards: [
+				{
+					id: "2342D4164AA48AB4"
+					type: "xp"
+					xp: 140
+				}
+				{
+					id: "302CE840919D4345"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "goety:goety/summon_squall_golem"
+				criterion: ""
+				icon: {
+					id: "goety:jade_block"
+				}
+				id: "2991ADB45C5C1F13"
+				type: "advancement"
+			}]
+			x: -11.25d
+			y: 94.25d
+		}
+		{
+			dependencies: [
+				"0185A0E9B4479E29"
+				"0F0DDFBDFD06A5B2"
+				"71D17ABB7B9A456D"
+			]
+			id: "10FC27516A674B69"
+			rewards: [{
+				id: "09D6E776CC086180"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "65E4A9F4D07E9FB0"
+				item: { count: 1, id: "goety:hogging_focus" }
+				type: "item"
+			}]
+			x: -4.25d
+			y: 94.25d
+		}
+		{
+			dependencies: [
+				"53E5BB546EBDF334"
+				"341B61AE09C255D1"
+			]
+			id: "0F0DDFBDFD06A5B2"
+			rewards: [
+				{
+					id: "18A420E800ACBE7E"
+					type: "xp"
+					xp: 145
+				}
+				{
+					count: 4
+					id: "055A38A9E2DDC9DE"
+					item: {
+						count: 1
+						id: "minecraft:crimson_fungus"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "16538D5A95353569"
+				item: { count: 1, id: "goety:infernal_tome" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 94.25d
+		}
+		{
+			dependencies: ["0202B799BAD43B47"]
+			id: "745DCAE6822C1FA9"
+			rewards: [
+				{
+					id: "5F2C7B2F0A9417CE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "682FC0245C01BDAC"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01E926819ED675DA"
+				item: { count: 1, id: "goety:jade" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 94.25d
+		}
+		{
+			dependencies: [
+				"745DCAE6822C1FA9"
+				"7D46B6B6DB8EC68B"
+			]
+			id: "341B61AE09C255D1"
+			rewards: [
+				{
+					id: "53BDF99993FFD1B1"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "003062F97B135EB9"
+					item: {
+						count: 1
+						id: "minecraft:magma_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0BB01A11502B74A2"
+				item: { count: 1, id: "goety:updraft_focus" }
+				type: "item"
+			}]
+			x: -7.75d
+			y: 94.25d
+		}
+		{
+			dependencies: [
+				"68EBFD06128F513F"
+				"5FB6CF4D391BE3ED"
+			]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "61E0CB27595C8C08"
+			optional: true
+			rewards: [{
+				id: "704BD775D453E9DB"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_blaze"
+				criterion: ""
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "1F2DB4F67B2F26B7"
+				type: "advancement"
+			}]
+			x: -9.75d
+			y: 97.0d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"19BB5B256E8A7363"
+			]
+			id: "5FB6CF4D391BE3ED"
+			rewards: [{
+				id: "6C481BFD95CD204C"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "5EB566D8C6D57DEA"
+				item: { count: 1, id: "goety:blazing_focus" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 97.0d
+		}
+		{
+			dependencies: [
+				"4640365F96901DBE"
+				"6815F425FA6FD398"
+			]
+			icon: {
+				id: "minecraft:vine"
+			}
+			id: "29C262CE7A2EA463"
+			optional: true
+			rewards: [{
+				id: "6FD7D04FA7355504"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "goety:goety/summon_whisperer"
+				criterion: ""
+				icon: {
+					id: "minecraft:vine"
+				}
+				id: "0EC86E52F3F408A5"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 97.25d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"34198197D4C5E88E"
+			]
+			id: "1881D6D8AA921CAB"
+			rewards: [
+				{
+					id: "20FCAF2D1EC3FBEE"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "30BDC97EE836E218"
+					item: {
+						count: 1
+						id: "goety:corpse_blossom"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1057DE4C1F55C52C"
+				item: { count: 1, id: "goety:entangling_focus" }
+				type: "item"
+			}]
+			x: -7.25d
+			y: 97.25d
+		}
+		{
+			dependencies: [
+				"3241A41D31502725"
+				"1881D6D8AA921CAB"
+			]
+			id: "6815F425FA6FD398"
+			rewards: [{
+				id: "6B639C1CB4E630FA"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "58C1F8FD71D19BF5"
+				item: { count: 1, id: "goety:whispering_focus" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 97.25d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"4D0EADC77623256E"
+			]
+			id: "78FF413095F9DC00"
+			rewards: [{
+				id: "306024835BBC8763"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "75A1BF47A2663765"
+				item: { count: 1, id: "goety:ministrous_focus" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 102.75d
+		}
+		{
+			dependencies: ["109B47A443A1E392"]
+			icon: {
+				id: "goety:ectoplasm"
+			}
+			id: "5D7E882CEDA697AA"
+			rewards: [{
+				id: "04A0843809641711"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_wraith"
+				criterion: ""
+				icon: {
+					id: "goety:ectoplasm"
+				}
+				id: "71EBFC85C5215E2C"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 97.0d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			id: "44A6637DDA31A67D"
+			rewards: [
+				{
+					id: "2D0E7B345F5B7ED0"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "3FBCF9BD948459A2"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4703E0D475181AC2"
+				item: { count: 1, id: "goety:osseous_focus" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 98.5d
+		}
+		{
+			dependencies: [
+				"44A6637DDA31A67D"
+				"4B9F390FC5CC2578"
+				"6C1BD52691EA3B56"
+				"63D2750E3E822906"
+			]
+			id: "109B47A443A1E392"
+			rewards: [{
+				id: "02507214E4C40514"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5FD65BE131282CDA"
+				item: { count: 1, id: "goety:spooky_focus" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 97.0d
+		}
+		{
+			dependencies: [
+				"44A6637DDA31A67D"
+				"345165D25C94C636"
+				"6C1BD52691EA3B56"
+				"4BDB66A82E9CEA95"
+			]
+			id: "099EFA63ED55D1CB"
+			rewards: [{
+				id: "5998196DFA132D9C"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "3BC7CA79BB147788"
+				item: { count: 1, id: "goety:reaping_focus" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 98.5d
+		}
+		{
+			dependencies: ["44A6637DDA31A67D"]
+			id: "582E53720C79EBE2"
+			rewards: [{
+				id: "4E6C5BBCFFBB917D"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2853B4E93BB1D63B"
+				item: { count: 1, id: "goety:vanguard_focus" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 100.0d
+		}
+		{
+			dependencies: ["56E6F3EB6DA626AA"]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "703A689177F1C30E"
+			rewards: [{
+				id: "4F9F47BB26BB1CE7"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "goety:goety/summon_phantom"
+				criterion: ""
+				icon: {
+					id: "minecraft:phantom_membrane"
+				}
+				id: "7956908AD83FB8DF"
+				type: "advancement"
+			}]
+			x: -9.75d
+			y: 102.75d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"36185C2D8E5D9518"
+				"0185A0E9B4479E29"
+			]
+			id: "56E6F3EB6DA626AA"
+			rewards: [{
+				id: "0F5A1082E623CAA6"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0E969B320157A4A7"
+				item: { count: 1, id: "goety:phantasm_focus" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 102.75d
+		}
+		{
+			dependencies: ["04BFF7888332055D"]
+			id: "283DC2FA4FF5F2B7"
+			rewards: [
+				{
+					id: "759EE880E373CF79"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "2F0600883745C468"
+					item: {
+						count: 1
+						id: "minecraft:anvil"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "187D65AE87F2F335"
+				item: { count: 1, id: "goety:rotting_focus" }
+				type: "item"
+			}]
+			x: -7.25d
+			y: 102.75d
+		}
+		{
+			dependencies: ["283DC2FA4FF5F2B7"]
+			id: "60BD9DC366EB01BE"
+			rewards: [{
+				id: "6C9BE8B9C376A2AA"
+				type: "xp"
+				xp: 205
+			}]
+			tasks: [{
+				id: "042FA9BCA5373B13"
+				item: { count: 1, id: "goety:watching_focus" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 102.75d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"0185A0E9B4479E29"
+			]
+			id: "4C7DB5D297C9C7C8"
+			rewards: [{
+				id: "72F91D0F7671BFBF"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4772029CCAAFF888"
+				item: { count: 1, id: "goety:slimy_focus" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 102.75d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"1E20B6AC2C96A0AC"
+			]
+			id: "37CDE1678FF6B19A"
+			rewards: [{
+				id: "27BBE037BBA2798C"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				id: "1194A8821C3312A0"
+				item: { count: 1, id: "goety:snaring_focus" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 102.75d
+		}
+		{
+			dependencies: [
+				"04BFF7888332055D"
+				"0185A0E9B4479E29"
+				"44BC4A50E837F8E4"
+			]
+			id: "3363E7869921F3B4"
+			rewards: [{
+				id: "559A3EEB5A796FA7"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "5193BDAE5BC2CD8C"
+				item: { count: 1, id: "goety:sprightly_focus" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 102.75d
+		}
+	]
+}

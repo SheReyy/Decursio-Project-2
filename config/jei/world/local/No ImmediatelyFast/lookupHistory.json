@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"enderio:alloy_smelter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderio:redstone_alloy_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"enderio:vibrant_alloy_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

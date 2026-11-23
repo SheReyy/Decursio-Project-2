@@ -1,0 +1,3591 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qw_retrodraconic"
+	group: "5644AB8B1E234C77"
+	icon: {
+		id: "draconicevolution:awakened_core"
+	}
+	id: "775EE35C35D5965B"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "65B078E58C8BF62B"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 12.0d
+			y: 7.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "19C8C7B28D4E4238"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 12.0d
+			y: 9.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "3BC568215FD6F7E7"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 12.0d
+			y: 5.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "6894CB4FFA27DFBE"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.5d
+			x: 12.0d
+			y: 11.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4DFDE67E1359B8EC"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 27.5d
+			y: 1.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "45A969F4A5BE537C"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 27.5d
+			y: 3.5d
+		}
+		{
+			height: 1.2d
+			id: "0A146F1794CAF3A6"
+			image: "questwright:pictures/page_logo-3.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 31.95d
+			y: -2.55d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "3BD1521C780892D9"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 49.5d
+			y: 20.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "73FF849990688880"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 57.379999999999995d
+			y: 15.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2379819CE45D8046"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 50.379999999999995d
+			y: 17.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "329F292AF1E8C99F"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 49.5d
+			y: 19.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "50C7A6F675D7C604"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 57.379999999999995d
+			y: 13.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "4959CC5AC7EEC0E1"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 46.13d
+			y: 40.75d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "207C35663B059AC4"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 46.13d
+			y: 42.5d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:chaotic_helmet"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6FDE836D6F4D295F"
+			rewards: [
+				{
+					id: "2C0ECA6147925D8F"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "282A7BC06AC45F3A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "438560EEB0AE9223"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_helmet" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "1C8FF3C122B00C09"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_leggings" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "15C18151B5CA0FBC"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_boots" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 25.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3D72C9E6CBB69654"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:draconic_helmet"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "7A26016FA67F3F8D"
+			rewards: [
+				{
+					id: "238972F0D13628B7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7C10B72BFB597770"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "7708662E8D720F84"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:draconic_helmet" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "570AFE2E7C9C8A6E"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:draconic_leggings" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0D08EB8E3261BA47"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:draconic_boots" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 23.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:wyvern_helmet"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3D72C9E6CBB69654"
+			rewards: [
+				{
+					id: "26C0EC4E21F34ACC"
+					type: "xp"
+					xp: 170
+				}
+				{
+					id: "448CF95D7C622A9B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "10061955C167328F"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:wyvern_helmet" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "070303440D8AB911"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:wyvern_leggings" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "317A23876ABEB9ED"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:wyvern_boots" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 23.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2FA32706BCD05832"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:awakened_chaotic_sword"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "35B9E1C734776B07"
+			rewards: [
+				{
+					id: "1A036882B8C59524"
+					type: "xp"
+					xp: 520
+				}
+				{
+					id: "751D5344ADD237D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3829FC386AFDB38A"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_sword" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "26BD11F6CF1DE397"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_pickaxe" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "40996B5AFFC427CC"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_axe" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "12C73FDB28D98153"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_shovel" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2569B910F1FB7603"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_hoe" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:awakened_chaotic_helmet"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0736E6DA9DE9A795"
+			rewards: [
+				{
+					id: "5959C57696322AB3"
+					type: "xp"
+					xp: 260
+				}
+				{
+					id: "556B953A38B0E157"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "68C869D2DD16F854"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_helmet" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2D4ACD2F99B755C8"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_chestpiece" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "60FE743D48619D94"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_leggings" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "552C7ADB207E7360"
+					item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_boots" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 27.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["07A2037D4A6AD094"]
+			id: "290B3D8C769DB61A"
+			rewards: [{
+				id: "655506DCBCB2C59D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3C9BA7543D237793"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaos_core" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			id: "2FA32706BCD05832"
+			rewards: [{
+				id: "6DB0FB7589AED16A"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "07F77985D8088D1B"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaos_energy_core" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			id: "187C1A7D205CB8BA"
+			rewards: [{
+				id: "629E85FB81051EDC"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "22A57F4D5B963ABD"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_draconic_mining_depth" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["187C1A7D205CB8BA"]
+			id: "1B7DEEF4837D1493"
+			rewards: [{
+				id: "770189162C0F6305"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "41F9A27C30FE405A"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_chaotic_mining_depth" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "6E998E1D1579E197"
+			rewards: [{
+				id: "3CA25321236A3522"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				id: "493E882E89189AA2"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_energy_link" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			id: "6C81A87E2BB0AF51"
+			rewards: [{
+				id: "47948D689E2205B4"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "0399887B6AAC5674"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_energy" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "3C888A9F061D27FF"
+			rewards: [{
+				id: "291A56C93CB8D9A1"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "6A7BCA4C76E9A4F7"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_speed" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "7B9195C7AF3A10F6"
+			rewards: [{
+				id: "47845B335FBFE1A8"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "5C42210D0C6A6801"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_mining_depth" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.25d
+			y: 9.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "52ADDE4EEEED9EAF"
+			rewards: [{
+				id: "672AE9D967D55DA4"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "5690F48C44AD66F1"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_shield_capacity" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "50DDF2E917F4B298"
+			rewards: [{
+				id: "44D2976C6C7E2A3D"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "11D41BBD5617F5B7"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_shield_recovery" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: 7.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "5531534F092192A0"
+			rewards: [{
+				id: "440A3E9059C67722"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "69789021EE02A068"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_aoe" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "3E55AE0E843AEB15"
+			rewards: [
+				{
+					id: "24EE94130BBEF409"
+					type: "xp"
+					xp: 260
+				}
+				{
+					id: "46718A725878214B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0FE93C3ED4B8C4A2"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_large_shield_capacity" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: 9.25d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			id: "70FDEE920D265698"
+			rewards: [
+				{
+					id: "49161D295E123641"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "4348EEF8A476B138"
+					item: {
+						count: 1
+						id: "minecraft:tnt"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "382E05A0A3704555"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_draconic_proj_explosive" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "0A47DF0092DFEC27"
+			rewards: [{
+				id: "23DD6DE9F98B9E8F"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "0B9A511A6EE20C93"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_tree_harvest" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["70FDEE920D265698"]
+			id: "0289A3AE51D589B1"
+			rewards: [{
+				id: "556846B471E37829"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "0CC0D3C0E1EF7E2B"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_chaotic_proj_explosive" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "2FDD9BD3DC192728"
+			rewards: [{
+				id: "2FBC3D145A4E00F5"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "36853AC74CAD04B4"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_damage" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["2FA32706BCD05832"]
+			id: "1E00D93EFEA349AF"
+			rewards: [
+				{
+					id: "172A4F255B5EE2B6"
+					type: "xp"
+					xp: 260
+				}
+				{
+					id: "673B9478FAA84C29"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "647F9EED2F4A4025"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_crafting_injector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			id: "07A2037D4A6AD094"
+			rewards: [{
+				id: "1527EC6E4E3032E4"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "11C1BF009332AAD5"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaos_ingot" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			id: "44F904E9A75E0400"
+			rewards: [{
+				id: "4126CA10928EEE4E"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "44D425477DCCED8C"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_relay_crystal" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 20.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			hide_dependency_lines: true
+			id: "3E61AF99A45E8560"
+			rewards: [{
+				id: "693466C52E19D2FA"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "64D860CECEC9F0FB"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_staff" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "7F4819288DFEF10C"
+			rewards: [
+				{
+					id: "681742A45E15202F"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "3EE024E0CE4A3EE8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "672DAB7E93EFA018"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_shield_control" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["44F904E9A75E0400"]
+			id: "583A72C89DAD12CD"
+			rewards: [{
+				id: "35676A425A16FD95"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "67CEB3B711A18181"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_io_crystal" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 20.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "7E1664A44E7241C7"
+			rewards: [{
+				id: "310D548F9C491816"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "15EFBCA99CB99744"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_jump" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "76922A3BE242C0AF"
+			rewards: [{
+				id: "2999A380C348AB55"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "2BF142C3547BAA1C"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_explosive" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "0F0FF5B5AC101024"
+			rewards: [{
+				id: "6D279D6FF99ED263"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "25FEF787C69D2C89"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_undying" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["2FA32706BCD05832"]
+			id: "26023BED0E4B8BB5"
+			rewards: [
+				{
+					id: "2C48878D5003706F"
+					type: "xp"
+					xp: 260
+				}
+				{
+					id: "2858FEC286834B8E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "23B82BA5A282D30D"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaotic_bow" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			hide_dependency_lines: true
+			id: "2645285189033FC7"
+			rewards: [{
+				id: "6498A51CE2F7CB44"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18CE74E037A9AF98"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:chaos_dragon_heart" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 29.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			id: "18A024D41B203965"
+			rewards: [{
+				id: "6BC9B77F2CDFDCA5"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "3F5066EEB63C555D"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_flight" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			id: "37E9882B9FC7C585"
+			rewards: [{
+				id: "5165D4D1083A2629"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "6C102A648FA0FB77"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_accuracy" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 9.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			id: "630C8B852C24CFDA"
+			rewards: [{
+				id: "34806B8CC5707D57"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "4FD6B891015A9736"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_damage" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "1FEBDDEBCF617E14"
+			rewards: [{
+				id: "76322481F5563057"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "67AC0B63652ED748"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_grav_comp" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "5C3B316F26AE87BC"
+			rewards: [{
+				id: "7E04FD1C0AFF9358"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "66F02585AE22C285"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_penetration" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 7.25d
+		}
+		{
+			dependencies: ["290B3D8C769DB61A"]
+			hide_dependency_lines: true
+			id: "2B7A0AC692624839"
+			rewards: [{
+				id: "09789E28E4A7D994"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "14276983950FEEDB"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:item_awakened_chaotic_proj_velocity" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 9.25d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			hide_dependency_lines: true
+			id: "7E353AF03ED6A43D"
+			rewards: [{
+				id: "670329067C4E2C48"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1C5D44F14BE9BD42"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:awakened_chaos_block" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 29.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3F4FC29E3659F4F1"]
+			id: "3EB70C59F1AFF76C"
+			rewards: [{
+				id: "4FE6EC45B6C2E762"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "14A6330B955FAF48"
+				item: { components: { "ftbquests:missing_item": "retrodraconic:chaotic_wireless_crystal" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 25.75d
+			y: 1.75d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "retrodraconic:awakened_chaos_core"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3F4FC29E3659F4F1"
+			rewards: [{
+				id: "4BF73B6FE1B5CC57"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "253E28FCC1AD5344"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			icon: {
+				id: "draconicevolution:large_chaos_frag"
+			}
+			id: "57A3DD905F94145E"
+			rewards: [{
+				id: "37AC72DFE970B878"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "459EB2A65A7B2437"
+					item: { count: 1, id: "draconicevolution:small_chaos_frag" }
+					type: "item"
+				}
+				{
+					id: "4D9F369BB2B989C9"
+					item: { count: 1, id: "draconicevolution:medium_chaos_frag" }
+					type: "item"
+				}
+				{
+					id: "1D13CA7C0574372B"
+					item: { count: 1, id: "draconicevolution:large_chaos_frag" }
+					type: "item"
+				}
+			]
+			x: 56.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["7528EE6FB46474B7"]
+			id: "64A43650C909F3E3"
+			rewards: [
+				{
+					id: "7F0ADC7DC4FB5ABB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "4790D6713102B665"
+					item: {
+						count: 1
+						id: "minecraft:piston"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "19289148B97BF7CD"
+				item: { count: 1, id: "draconicevolution:draconium_core" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["67C1DC67B52E8D12"]
+			id: "45C0A7C4B1613F73"
+			rewards: [{
+				id: "589D39B915FBBF87"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1002ED09C06DA6E7"
+				item: { count: 1, id: "draconicevolution:item_draconic_aoe" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 20.75d
+		}
+		{
+			dependencies: [
+				"7828E9B172EF5FA8"
+				"4A4094CB95274AE4"
+			]
+			id: "67C1DC67B52E8D12"
+			rewards: [{
+				id: "01E66FB98A3ADCFF"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "434CC92341C1A2C0"
+				item: { count: 1, id: "draconicevolution:item_wyvern_aoe" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "703467E371947B77"
+			rewards: [
+				{
+					id: "5682D99511167DFD"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "0B13A3B65ABF850C"
+					item: {
+						count: 1
+						id: "minecraft:comparator"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2137BC25D09ACF42"
+				item: { count: 1, id: "draconicevolution:item_wyvern_ender_collection" }
+				type: "item"
+			}]
+			x: 42.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["703467E371947B77"]
+			id: "1D20D2B1E1623C37"
+			rewards: [{
+				id: "254B18C7ECEFD247"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "28808F5FC09F33AF"
+				item: { count: 1, id: "draconicevolution:item_draconic_ender_collection" }
+				type: "item"
+			}]
+			x: 42.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"45C0A7C4B1613F73"
+				"402915F6DF0CE602"
+			]
+			id: "51378CEB3344D280"
+			rewards: [{
+				id: "5BFE9FBC3A101BA7"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "0EF9A26E30A8DD36"
+				item: { count: 1, id: "draconicevolution:item_chaotic_aoe" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			id: "623DA8F02E82A0FA"
+			rewards: [{
+				id: "34D91C1E776389AB"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2E564037EE9B1F46"
+				item: { count: 1, id: "draconicevolution:particle_generator" }
+				type: "item"
+			}]
+			x: 45.5d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			hide_dependency_lines: true
+			id: "50E6364063473F68"
+			rewards: [{
+				id: "433413621580C435"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "7107464A3F6AD1A1"
+				item: { count: 1, id: "draconicevolution:item_wyvern_junk_filter" }
+				type: "item"
+			}]
+			x: 49.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "7828E9B172EF5FA8"
+			rewards: [{
+				id: "0E58DFDD030EF2CB"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "77AE78D33DC3A40E"
+				item: { count: 1, id: "draconicevolution:item_draconium_aoe" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			hide_dependency_lines: true
+			id: "07E7BCEA8226C21E"
+			rewards: [{
+				id: "47AC7CAFB30A992E"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2A0ABEF129B54684"
+				item: { count: 1, id: "draconicevolution:item_wyvern_mining_stability" }
+				type: "item"
+			}]
+			x: 49.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["52C737CBFF507D3B"]
+			id: "5D91F00B011506E5"
+			rewards: [
+				{
+					id: "16929C41396E0A89"
+					type: "xp"
+					xp: 470
+				}
+				{
+					id: "1D9B538D9C9EEE2D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0C23B99424B8AF31"
+				item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"27CBF04D29C431D2"
+				"4A4094CB95274AE4"
+			]
+			id: "099A45B4F58FA230"
+			rewards: [{
+				id: "288DE1EE009B05F5"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "3EAD3E03CE6BE2D4"
+				item: { count: 1, id: "draconicevolution:item_draconic_tree_harvest" }
+				type: "item"
+			}]
+			x: 40.25d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			hide_dependency_lines: true
+			id: "19E2175E4B8BE8EA"
+			rewards: [{
+				id: "68CE5B3C76C140F8"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "0653C5B36CDB7520"
+				item: { count: 1, id: "draconicevolution:item_wyvern_aqua_adapt" }
+				type: "item"
+			}]
+			x: 51.25d
+			y: 17.25d
+		}
+		{
+			dependencies: ["099A45B4F58FA230"]
+			id: "40F3A290D8C2A02A"
+			rewards: [{
+				id: "7B63376534AE7234"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "314B26F58A8B12B6"
+				item: { count: 1, id: "draconicevolution:item_chaotic_tree_harvest" }
+				type: "item"
+			}]
+			x: 40.25d
+			y: 20.75d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "27CBF04D29C431D2"
+			rewards: [{
+				id: "40F59FD275E2571F"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6D4EE12BCCF935C1"
+				item: { count: 1, id: "draconicevolution:item_wyvern_tree_harvest" }
+				type: "item"
+			}]
+			x: 40.25d
+			y: 17.25d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			id: "7528EE6FB46474B7"
+			rewards: [{
+				id: "784992557227301F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "06A93D98E89ED0EF"
+				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["73BE82575A28C62D"]
+			id: "52C737CBFF507D3B"
+			rewards: [{
+				id: "4B10CE12973A1AD1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "21D4D79529D7ACBB"
+				item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 20.75d
+		}
+		{
+			dependencies: ["623DA8F02E82A0FA"]
+			id: "01F4BD1DC6463F14"
+			rewards: [{
+				id: "55186A784246ED78"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5DD528FBB1A9D31E"
+				item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }
+				type: "item"
+			}]
+			x: 45.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			hide_dependency_lines: true
+			id: "77D30E326748B341"
+			rewards: [
+				{
+					id: "3875258E98A681F3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 2
+					id: "407219B7FC33F644"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "734746626D72D997"
+				item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+				type: "item"
+			}]
+			x: 58.25d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"123A0E1A1DAA251F"
+				"4A4094CB95274AE4"
+			]
+			id: "440E455508881175"
+			rewards: [{
+				id: "3749D5263AF2DADC"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "08B8E1175F9C4303"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_damage" }
+				type: "item"
+			}]
+			x: 33.25d
+			y: 19.0d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			id: "61879493F8C4024F"
+			rewards: [{
+				id: "2BCF055F1947847A"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "3B169BAA41D9320F"
+				item: { count: 1, id: "draconicevolution:reactor_prt_in_rotor" }
+				type: "item"
+			}]
+			x: 43.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"61879493F8C4024F"
+				"4A4094CB95274AE4"
+			]
+			id: "698B301390E9BB0A"
+			rewards: [{
+				id: "4E7FC4118D6E106C"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4D4D5B6864707578"
+				item: { count: 1, id: "draconicevolution:reactor_prt_rotor_full" }
+				type: "item"
+			}]
+			x: 43.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"2B92782D73ECF800"
+				"4A4094CB95274AE4"
+			]
+			id: "73BE82575A28C62D"
+			rewards: [{
+				id: "4FDDBFDBAA1F20AE"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "58FC3B42EB76A4F3"
+				item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"0984CF104C830F2E"
+				"4A4094CB95274AE4"
+			]
+			id: "0F41DBE9652BFF9C"
+			rewards: [{
+				id: "66B77AC6D1A7878E"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "04382AC7F051F2AA"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_accuracy" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1D8FA46165D3D2EA"
+				"4A4094CB95274AE4"
+			]
+			id: "1E5D2FC60BFFD184"
+			rewards: [{
+				id: "5E7D3030A20E46D4"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4B31E1DB16635D25"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_grav_comp" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"15C6DF2240167F4E"
+				"4A4094CB95274AE4"
+			]
+			id: "38F175F330C1F872"
+			rewards: [{
+				id: "217C59862D777188"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "1D168442EFF4BC18"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_penetration" }
+				type: "item"
+			}]
+			x: 36.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"1363E2492396B631"
+				"4A4094CB95274AE4"
+			]
+			id: "29F5825DA5D2E70D"
+			rewards: [{
+				id: "2AC9E691C26C4E8A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "621DD5B8B7F8D95D"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_velocity" }
+				type: "item"
+			}]
+			x: 38.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["0F41DBE9652BFF9C"]
+			id: "4AC5E3AD8F6A8D51"
+			rewards: [{
+				id: "1768BFD00BC9522E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "473FA8CA4E57843D"
+				item: { count: 1, id: "draconicevolution:item_chaotic_proj_accuracy" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 20.75d
+		}
+		{
+			dependencies: ["440E455508881175"]
+			id: "422FEB6EB9976155"
+			rewards: [{
+				id: "5C3742782109CE0A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3AA245C24115177B"
+				item: { count: 1, id: "draconicevolution:item_chaotic_proj_damage" }
+				type: "item"
+			}]
+			x: 33.25d
+			y: 20.75d
+		}
+		{
+			dependencies: ["1E5D2FC60BFFD184"]
+			id: "146460449340E698"
+			rewards: [{
+				id: "6654E5756EB9DCC0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "46D6D895E2CA264B"
+				item: { count: 1, id: "draconicevolution:item_chaotic_proj_grav_comp" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 20.75d
+		}
+		{
+			dependencies: ["38F175F330C1F872"]
+			id: "628702CEF66E77D0"
+			rewards: [{
+				id: "716B2F7970CE9F9B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6045CFE3218B5D5D"
+				item: { count: 1, id: "draconicevolution:item_chaotic_proj_penetration" }
+				type: "item"
+			}]
+			x: 36.75d
+			y: 20.75d
+		}
+		{
+			dependencies: ["29F5825DA5D2E70D"]
+			id: "1001F079750016E2"
+			rewards: [{
+				id: "746E3ED9E3B7801C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5D776280A45FE5B8"
+				item: { count: 1, id: "draconicevolution:item_chaotic_proj_velocity" }
+				type: "item"
+			}]
+			x: 38.5d
+			y: 20.75d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			id: "13F6C4872E9D8CE7"
+			rewards: [{
+				id: "612ECAB71A460ED3"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "35521D547C328DF3"
+				item: { count: 1, id: "draconicevolution:dislocator" }
+				type: "item"
+			}]
+			x: 54.25d
+			y: 13.75d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			hide_dependency_lines: true
+			id: "7C359FF8D9D2BF00"
+			rewards: [{
+				id: "7E50C1D704397B4E"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "3DE8B91D152CB416"
+				item: { count: 1, id: "draconicevolution:item_wyvern_night_vision" }
+				type: "item"
+			}]
+			x: 49.5d
+			y: 20.75d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "1BBEACE5300081FF"
+			rewards: [
+				{
+					id: "49B0D218DA2D790B"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "020C710F299560B9"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0DF9FC56DADEB761"
+				item: { count: 1, id: "draconicevolution:item_wyvern_flight" }
+				type: "item"
+			}]
+			x: 47.75d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "0984CF104C830F2E"
+			rewards: [{
+				id: "75BD17183E8ED364"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6F33AD538057C148"
+				item: { count: 1, id: "draconicevolution:item_wyvern_proj_accuracy" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "123A0E1A1DAA251F"
+			rewards: [{
+				id: "29FE90EA83C03702"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5BA61735B1C95145"
+				item: { count: 1, id: "draconicevolution:item_wyvern_proj_damage" }
+				type: "item"
+			}]
+			x: 33.25d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "1D8FA46165D3D2EA"
+			rewards: [{
+				id: "73B8A83B4BF07A00"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6C33324683775566"
+				item: { count: 1, id: "draconicevolution:item_wyvern_proj_grav_comp" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "15C6DF2240167F4E"
+			rewards: [{
+				id: "67983517201620A4"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "025FD2467CB3AC6A"
+				item: { count: 1, id: "draconicevolution:item_wyvern_proj_penetration" }
+				type: "item"
+			}]
+			x: 36.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "1363E2492396B631"
+			rewards: [{
+				id: "3390622B753F7D07"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "3C401E23F90CDD83"
+				item: { count: 1, id: "draconicevolution:item_wyvern_proj_velocity" }
+				type: "item"
+			}]
+			x: 38.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			id: "2B92782D73ECF800"
+			rewards: [{
+				id: "7FA48E08D4CAC8D9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2055F2C063DB8D48"
+				item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			hide_dependency_lines: true
+			id: "5829E69E964EA9F7"
+			rewards: [{
+				id: "34E2DE5E13D4EF8E"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "77C31900A0110DC2"
+				item: { count: 1, id: "draconicevolution:reactor_prt_out_rotor" }
+				type: "item"
+			}]
+			x: 53.0d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "75678C6512988E56"
+			rewards: [{
+				id: "38E84C424A4ED934"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6CE5748F6C6414D5"
+				item: { count: 1, id: "draconicevolution:item_wyvern_auto_fire" }
+				type: "item"
+			}]
+			x: 47.75d
+			y: 17.25d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"21BDC106F6C495D5"
+			]
+			id: "6830045981499E18"
+			rewards: [{
+				id: "208231B730076F8C"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "673324CA615F7343"
+				item: { count: 1, id: "draconicevolution:item_wyvern_hill_step" }
+				type: "item"
+			}]
+			x: 47.75d
+			y: 20.75d
+		}
+		{
+			dependencies: ["13F6C4872E9D8CE7"]
+			id: "445E448B62A6767F"
+			rewards: [{
+				id: "7B8CAE38687505E7"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2A5E39D4A3BBD1F4"
+				item: { count: 1, id: "draconicevolution:magnet" }
+				type: "item"
+			}]
+			x: 54.25d
+			y: 15.5d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			hide_dependency_lines: true
+			id: "5D88C9B3D0C3C94B"
+			rewards: [{
+				id: "152C2B23E410C4E4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3D0BD08B1E797412"
+				item: { count: 1, id: "draconicevolution:chaos_shard" }
+				type: "item"
+			}]
+			x: 58.25d
+			y: 13.75d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			hide_dependency_lines: true
+			id: "06BAD3985B5FA067"
+			rewards: [{
+				id: "1BCBAFE82CB1BDB0"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "1E57F721C6592EDF"
+				item: { count: 1, id: "draconicevolution:crafting_core" }
+				type: "item"
+			}]
+			x: 51.25d
+			y: 19.0d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			hide_dependency_lines: true
+			id: "264DFDCB4AC03CA0"
+			rewards: [{
+				id: "001546CFF69334BE"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "717AA85CDE5B6FF3"
+				item: { count: 1, id: "draconicevolution:generator" }
+				type: "item"
+			}]
+			x: 51.25d
+			y: 20.75d
+		}
+		{
+			dependencies: ["1A978A898E543717"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "5F12D8A49E08ABC8"
+			rewards: [{
+				id: "00ACE77CC69AB11B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "523A9EE5DAFDC60E"
+				type: "checkmark"
+			}]
+			x: 56.5d
+			y: 15.5d
+		}
+		{
+			icon: {
+				id: "draconicevolution:wyvern_core"
+			}
+			id: "1A978A898E543717"
+			rewards: [{
+				id: "129AA6273C1327E3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2163C3B4F5A9090A"
+				type: "checkmark"
+			}]
+			x: 45.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7528EE6FB46474B7"]
+			id: "21BDC106F6C495D5"
+			rewards: [
+				{
+					id: "4B072A7D1977C493"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "5C107D879E3786BB"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6D751691FAF264BD"
+				item: { count: 1, id: "draconicevolution:module_core" }
+				type: "item"
+			}]
+			x: 42.5d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"719AE6DB334CDC6A"
+				"64A43650C909F3E3"
+			]
+			id: "50BE6E71ED1D3DFD"
+			rewards: [{
+				id: "07821CEAE8F3B15D"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5D752F5D7D32AEA9"
+				item: { count: 1, id: "draconicevolution:item_wyvern_energy" }
+				type: "item"
+			}]
+			x: 40.5d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"50BE6E71ED1D3DFD"
+				"4A4094CB95274AE4"
+			]
+			id: "0DD23FF0AC5AD95A"
+			rewards: [{
+				id: "323CAA776FA5203A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "135FD8F05CE72D8C"
+				item: { count: 1, id: "draconicevolution:item_draconic_energy" }
+				type: "item"
+			}]
+			x: 40.5d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"599EF7986002B7E3"
+				"64A43650C909F3E3"
+			]
+			id: "05239F3024F4901D"
+			rewards: [{
+				id: "0C42952BAB965FEB"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "66B0A5633F19981C"
+				item: { count: 1, id: "draconicevolution:item_wyvern_speed" }
+				type: "item"
+			}]
+			x: 45.75d
+			y: 30.5d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "719AE6DB334CDC6A"
+			rewards: [{
+				id: "4EC0DD5CD7EBC7DE"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "502CC1625A8F5822"
+				item: { count: 1, id: "draconicevolution:item_draconium_energy" }
+				type: "item"
+			}]
+			x: 40.5d
+			y: 28.75d
+		}
+		{
+			dependencies: [
+				"05239F3024F4901D"
+				"4A4094CB95274AE4"
+			]
+			id: "65BF4FEB2E93831B"
+			rewards: [{
+				id: "1A6205D9207FE336"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4C23C494644EAD7E"
+				item: { count: 1, id: "draconicevolution:item_draconic_speed" }
+				type: "item"
+			}]
+			x: 45.75d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"77D30E326748B341"
+				"30902D499A365A35"
+				"4A4094CB95274AE4"
+			]
+			id: "01657ECE57A675A8"
+			rewards: [{
+				id: "0DEA06A011D135D0"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "740732ECDA8C512B"
+				item: { count: 1, id: "draconicevolution:item_draconic_shield_capacity" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"0DD23FF0AC5AD95A"
+				"57A3DD905F94145E"
+				"77D30E326748B341"
+			]
+			id: "3867CBAFA1F1D4CE"
+			rewards: [{
+				id: "7FB90474DAF8840C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "19F47F800681D456"
+				item: { count: 1, id: "draconicevolution:item_chaotic_energy" }
+				type: "item"
+			}]
+			x: 40.5d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"57A3DD905F94145E"
+				"01657ECE57A675A8"
+			]
+			id: "423993A2F4E3D4B8"
+			rewards: [{
+				id: "10BA6EBBF7C86F4E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C821E5319AFA02D"
+				item: { count: 1, id: "draconicevolution:item_chaotic_shield_capacity" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 32.25d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "599EF7986002B7E3"
+			rewards: [{
+				id: "6873FEBB1E0C10B5"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5C7B0F497369E9AC"
+				item: { count: 1, id: "draconicevolution:item_draconium_speed" }
+				type: "item"
+			}]
+			x: 45.75d
+			y: 28.75d
+		}
+		{
+			dependencies: [
+				"77D30E326748B341"
+				"77E94EF7E369E88C"
+				"4A4094CB95274AE4"
+			]
+			id: "2CB905A01DA6243D"
+			rewards: [{
+				id: "7AADF34CC2BD4045"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "73AF2B023A22386B"
+				item: { count: 1, id: "draconicevolution:item_draconic_shield_recovery" }
+				type: "item"
+			}]
+			x: 49.25d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"65BF4FEB2E93831B"
+				"57A3DD905F94145E"
+				"77D30E326748B341"
+			]
+			id: "342A5096466C329D"
+			rewards: [{
+				id: "411F35BBCC7C38C2"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "280C57435ADECACD"
+				item: { count: 1, id: "draconicevolution:item_chaotic_speed" }
+				type: "item"
+			}]
+			x: 45.75d
+			y: 34.0d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "30902D499A365A35"
+			rewards: [{
+				id: "192222F64DE0EB06"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "4342F437E760E874"
+				item: { count: 1, id: "draconicevolution:item_wyvern_shield_capacity" }
+				type: "item"
+			}]
+			x: 36.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "77E94EF7E369E88C"
+			rewards: [{
+				id: "52FBB7D0E5D1BE41"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "56F67700A55B7D91"
+				item: { count: 1, id: "draconicevolution:item_wyvern_shield_recovery" }
+				type: "item"
+			}]
+			x: 49.25d
+			y: 28.75d
+		}
+		{
+			dependencies: [
+				"57A3DD905F94145E"
+				"2CB905A01DA6243D"
+			]
+			id: "4B8D15F5EF31BF11"
+			rewards: [{
+				id: "4A7686673422C4B6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2827B127A3369F80"
+				item: { count: 1, id: "draconicevolution:item_chaotic_shield_recovery" }
+				type: "item"
+			}]
+			x: 49.25d
+			y: 32.25d
+		}
+		{
+			dependencies: ["423993A2F4E3D4B8"]
+			id: "39CA4437D51FEA91"
+			rewards: [
+				{
+					id: "5AB94173932261A3"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "3125A57166241812"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4BC8FEA1B99EAD64"
+				item: { count: 1, id: "draconicevolution:item_chaotic_large_shield_capacity" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["01657ECE57A675A8"]
+			id: "0CB12B445040502F"
+			rewards: [{
+				id: "296EB1CFA4A62A05"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "798AEECCDCE2F566"
+				item: { count: 1, id: "draconicevolution:item_draconic_large_shield_capacity" }
+				type: "item"
+			}]
+			x: 35.25d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"017265150C3297B1"
+				"4A4094CB95274AE4"
+			]
+			id: "7A35D65BCEF17BF0"
+			rewards: [{
+				id: "224F4C09665C8D47"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "74EDAC81401C7A19"
+				item: { count: 1, id: "draconicevolution:item_draconic_damage" }
+				type: "item"
+			}]
+			x: 42.25d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"30902D499A365A35"
+				"64A43650C909F3E3"
+			]
+			id: "0DADA87E11F07803"
+			rewards: [{
+				id: "576DCDD4B12BCA60"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5853BF923A403496"
+				item: { count: 1, id: "draconicevolution:item_wyvern_large_shield_capacity" }
+				type: "item"
+			}]
+			x: 38.75d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"527F5E25F5921AF5"
+				"64A43650C909F3E3"
+			]
+			id: "017265150C3297B1"
+			rewards: [{
+				id: "01D21D54B57F48C5"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "138CAECAC23BE723"
+				item: { count: 1, id: "draconicevolution:item_wyvern_damage" }
+				type: "item"
+			}]
+			x: 42.25d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"7A35D65BCEF17BF0"
+				"57A3DD905F94145E"
+				"77D30E326748B341"
+			]
+			id: "630B006E8A4C59F3"
+			rewards: [{
+				id: "31D68B04419845D6"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "463FAE505D45B983"
+				item: { count: 1, id: "draconicevolution:item_chaotic_damage" }
+				type: "item"
+			}]
+			x: 42.25d
+			y: 34.0d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "527F5E25F5921AF5"
+			rewards: [{
+				id: "33B0237AA716FF46"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0C6898D2B5D9E2D1"
+				item: { count: 1, id: "draconicevolution:item_draconium_damage" }
+				type: "item"
+			}]
+			x: 42.25d
+			y: 28.75d
+		}
+		{
+			dependencies: [
+				"57E6A14C21E36029"
+				"4A4094CB95274AE4"
+			]
+			id: "49F98F27385FCBDC"
+			rewards: [{
+				id: "58DAC507B55624ED"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0CB383CFEDD6268D"
+				item: { count: 1, id: "draconicevolution:item_draconic_jump" }
+				type: "item"
+			}]
+			x: 44.0d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"175647EF447A4F44"
+				"01657ECE57A675A8"
+			]
+			id: "0493554959E63862"
+			rewards: [{
+				id: "0531174FBC2B974A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "34CB5C0B38AE9F64"
+				item: { count: 1, id: "draconicevolution:item_draconic_undying" }
+				type: "item"
+			}]
+			x: 33.5d
+			y: 32.25d
+		}
+		{
+			dependencies: [
+				"0386EC6E624996D5"
+				"64A43650C909F3E3"
+			]
+			id: "57E6A14C21E36029"
+			rewards: [{
+				id: "368E05210EE57983"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "51FBCA3C4461E0EE"
+				item: { count: 1, id: "draconicevolution:item_wyvern_jump" }
+				type: "item"
+			}]
+			x: 44.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"49F98F27385FCBDC"
+				"57A3DD905F94145E"
+				"77D30E326748B341"
+			]
+			id: "0EA9542BB809740A"
+			rewards: [{
+				id: "102E793FA06B3C9E"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "3E3BAAE1DD124D38"
+				item: { count: 1, id: "draconicevolution:item_chaotic_jump" }
+				type: "item"
+			}]
+			x: 44.0d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"0493554959E63862"
+				"423993A2F4E3D4B8"
+			]
+			id: "0E511030B0BC39EF"
+			rewards: [{
+				id: "2B8D77C3797F7448"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "3848E8F32977F373"
+				item: { count: 1, id: "draconicevolution:item_chaotic_undying" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["21BDC106F6C495D5"]
+			id: "0386EC6E624996D5"
+			rewards: [{
+				id: "5D98F837BEA0ED1D"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "21C8EACCB30A20F5"
+				item: { count: 1, id: "draconicevolution:item_draconium_jump" }
+				type: "item"
+			}]
+			x: 44.0d
+			y: 28.75d
+		}
+		{
+			dependencies: ["09CCD665969AABDA"]
+			id: "360B1D8471F1735E"
+			rewards: [
+				{
+					id: "4B693452533151AC"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "1E2D806868B8860E"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "54898CBC66E983B0"
+				item: { count: 1, id: "draconicevolution:item_wyvern_auto_feed" }
+				type: "item"
+			}]
+			x: 47.5d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"64A43650C909F3E3"
+				"30902D499A365A35"
+			]
+			id: "175647EF447A4F44"
+			rewards: [{
+				id: "5D4546898FB0FFA1"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "4A6D3C7E3C605CB9"
+				item: { count: 1, id: "draconicevolution:item_wyvern_undying" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"21BDC106F6C495D5"
+				"64A43650C909F3E3"
+			]
+			id: "09CCD665969AABDA"
+			rewards: [
+				{
+					id: "291F38A298BE49B5"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "6B91D27AAEF98A49"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "68D9C67E4C2A5C10"
+				item: { count: 1, id: "draconicevolution:item_draconium_auto_feed" }
+				type: "item"
+			}]
+			x: 47.5d
+			y: 28.75d
+		}
+		{
+			dependencies: ["360B1D8471F1735E"]
+			id: "5E4C95843251C401"
+			rewards: [{
+				id: "1FA3484558280364"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "44871B42107A613E"
+				item: { count: 1, id: "draconicevolution:item_draconic_auto_feed" }
+				type: "item"
+			}]
+			x: 47.5d
+			y: 32.25d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			id: "4A4094CB95274AE4"
+			rewards: [
+				{
+					id: "00B1FBD92D76B729"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "7AD0BA4FF6B21884"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "690486CFDD0617F3"
+				item: { count: 1, id: "draconicevolution:wyvern_core" }
+				type: "item"
+			}]
+			x: 40.0d
+			y: 39.0d
+		}
+		{
+			dependencies: [
+				"57A3DD905F94145E"
+				"77D30E326748B341"
+				"4A4094CB95274AE4"
+			]
+			hide_dependency_lines: true
+			id: "402915F6DF0CE602"
+			rewards: [{
+				id: "2AB175136D118932"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4EA1F40282F88B39"
+				item: { count: 1, id: "draconicevolution:chaotic_core" }
+				type: "item"
+			}]
+			x: 47.0d
+			y: 42.5d
+		}
+		{
+			dependencies: ["4A4094CB95274AE4"]
+			id: "59CCB917F95344F6"
+			rewards: [{
+				id: "53D3EF0FF41375AD"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "13507886D5E38941"
+				item: { count: 1, id: "draconicevolution:reactor_prt_focus_ring" }
+				type: "item"
+			}]
+			x: 43.25d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"08EF8305B83FA011"
+				"69763994AD935CA5"
+			]
+			id: "32D3F1E119A4F698"
+			rewards: [{
+				id: "49BCB21A99FDC7B4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "26C9191DBB4FBEE9"
+				item: { count: 1, id: "draconicevolution:draconic_capacitor" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 42.5d
+		}
+		{
+			dependencies: ["34866030B4447E1B"]
+			id: "2F144925CB0854D8"
+			rewards: [
+				{
+					id: "43BBDBDE22F1429D"
+					type: "xp"
+					xp: 260
+				}
+				{
+					id: "4BEF544B9A45A5F9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6C2E104171F1ED99"
+				item: { count: 1, id: "draconicevolution:item_chaotic_shield_control" }
+				type: "item"
+			}]
+			x: 39.25d
+			y: 44.25d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"77D30E326748B341"
+			]
+			hide_dependency_lines: true
+			id: "09A77EFDAB030A69"
+			rewards: [{
+				id: "08AD01FED98D1CDC"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "04B6F02C4B63C820"
+				item: { count: 1, id: "draconicevolution:reactor_prt_stab_frame" }
+				type: "item"
+			}]
+			x: 47.0d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"617D1216829D64A6"
+			]
+			id: "08EF8305B83FA011"
+			rewards: [{
+				id: "2C4763A76008381E"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2CC8B5394332C946"
+				item: { count: 1, id: "draconicevolution:wyvern_capacitor" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"3AD6D9C792ABE68A"
+				"77D30E326748B341"
+			]
+			id: "34866030B4447E1B"
+			rewards: [{
+				id: "3F771684CFD28274"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "14310680F76EE00E"
+				item: { count: 1, id: "draconicevolution:item_draconic_shield_control" }
+				type: "item"
+			}]
+			x: 39.25d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"77D30E326748B341"
+				"4A4094CB95274AE4"
+				"1BBEACE5300081FF"
+			]
+			id: "10384316E1F62A0E"
+			rewards: [{
+				id: "1431A961BE49DE89"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "24EE3DC13647C3A7"
+				item: { count: 1, id: "draconicevolution:item_draconic_flight" }
+				type: "item"
+			}]
+			x: 41.5d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"10384316E1F62A0E"
+				"57A3DD905F94145E"
+			]
+			id: "536866662E515393"
+			rewards: [{
+				id: "1892E3192872D84D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6455C507746DD39B"
+				item: { count: 1, id: "draconicevolution:item_chaotic_flight" }
+				type: "item"
+			}]
+			x: 41.5d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"21BDC106F6C495D5"
+				"623DA8F02E82A0FA"
+			]
+			id: "3AD6D9C792ABE68A"
+			rewards: [{
+				id: "6091AD7D2DDDD3D6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1B75BA304432AE37"
+				item: { count: 1, id: "draconicevolution:item_wyvern_shield_control" }
+				type: "item"
+			}]
+			x: 39.25d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"32D3F1E119A4F698"
+				"2D845C73337007F2"
+			]
+			id: "70F81AE3C4320DBD"
+			rewards: [
+				{
+					id: "6D264BDE1F9D7FEA"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "61677120CF4C3691"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7ADF7BB327C06470"
+				item: { count: 1, id: "draconicevolution:chaotic_capacitor" }
+				type: "item"
+			}]
+			x: 37.0d
+			y: 44.25d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"21BDC106F6C495D5"
+			]
+			id: "2BD51A81C5DC74BA"
+			rewards: [{
+				id: "0459D752AB1715E6"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "3AF4311B16190695"
+				item: { count: 1, id: "draconicevolution:item_draconic_proj_anti_immune" }
+				type: "item"
+			}]
+			x: 45.25d
+			y: 40.75d
+		}
+		{
+			dependencies: [
+				"09A77EFDAB030A69"
+				"69763994AD935CA5"
+				"698B301390E9BB0A"
+				"59CCB917F95344F6"
+			]
+			id: "42CD7AEA9A2BBC4F"
+			rewards: [{
+				id: "5690801FA6513EAA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4AB81DBCDCDBA8C7"
+				item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+				type: "item"
+			}]
+			x: 43.25d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"61879493F8C4024F"
+			]
+			id: "67ACBB6C1BE1321A"
+			rewards: [{
+				id: "612EFA4E3CC0B5C2"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6EB576E793B92EEC"
+				item: { count: 1, id: "draconicevolution:reactor_injector" }
+				type: "item"
+			}]
+			x: 45.25d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"086BF7EE6CE2BDD6"
+				"402915F6DF0CE602"
+			]
+			icon: {
+				id: "draconicevolution:chaotic_sword"
+			}
+			id: "3BBF9B918AB3203F"
+			rewards: [
+				{
+					id: "54FAEFC160708A27"
+					type: "xp"
+					xp: 460
+				}
+				{
+					id: "669D30BF841F0AF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2B5084CC646676CF"
+					item: { count: 1, id: "draconicevolution:chaotic_sword" }
+					type: "item"
+				}
+				{
+					id: "3580EDAB0A0C0841"
+					item: { count: 1, id: "draconicevolution:chaotic_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2D3379C6E90A830A"
+					item: { count: 1, id: "draconicevolution:chaotic_axe" }
+					type: "item"
+				}
+				{
+					id: "675878A9FFC5598E"
+					item: { count: 1, id: "draconicevolution:chaotic_shovel" }
+					type: "item"
+				}
+				{
+					id: "2910071A9D1E84A2"
+					item: { count: 1, id: "draconicevolution:chaotic_hoe" }
+					type: "item"
+				}
+			]
+			x: 67.25d
+			y: 38.5d
+		}
+		{
+			dependencies: ["72F0114E81549949"]
+			icon: {
+				id: "draconicevolution:draconic_sword"
+			}
+			id: "086BF7EE6CE2BDD6"
+			rewards: [
+				{
+					id: "55B8F2E74D1040A7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "003455DA430C2F89"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "448D88157DFD8580"
+					item: { count: 1, id: "draconicevolution:draconic_sword" }
+					type: "item"
+				}
+				{
+					id: "40B22A3A37783DC6"
+					item: { count: 1, id: "draconicevolution:draconic_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "1A1B3D2BB9B49C27"
+					item: { count: 1, id: "draconicevolution:draconic_axe" }
+					type: "item"
+				}
+				{
+					id: "2F7E310811786DD1"
+					item: { count: 1, id: "draconicevolution:draconic_shovel" }
+					type: "item"
+				}
+				{
+					id: "13D7BC31AA533634"
+					item: { count: 1, id: "draconicevolution:draconic_hoe" }
+					type: "item"
+				}
+			]
+			x: 68.25d
+			y: 36.75d
+		}
+		{
+			dependencies: ["63EEEB828CA80903"]
+			icon: {
+				id: "draconicevolution:wyvern_sword"
+			}
+			id: "72F0114E81549949"
+			rewards: [
+				{
+					id: "6275A9829264681A"
+					type: "xp"
+					xp: 170
+				}
+				{
+					id: "0619B786C382FC93"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					id: "1259FFFA352569A6"
+					item: { count: 1, id: "draconicevolution:wyvern_sword" }
+					type: "item"
+				}
+				{
+					id: "14F591A0D390F1AC"
+					item: { count: 1, id: "draconicevolution:wyvern_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "1327ED45EDF71BA3"
+					item: { count: 1, id: "draconicevolution:wyvern_axe" }
+					type: "item"
+				}
+				{
+					id: "5AD72149DF387066"
+					item: { count: 1, id: "draconicevolution:wyvern_shovel" }
+					type: "item"
+				}
+				{
+					id: "7E40188EB6EEAC00"
+					item: { count: 1, id: "draconicevolution:wyvern_hoe" }
+					type: "item"
+				}
+			]
+			x: 68.25d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"57A3DD905F94145E"
+				"69763994AD935CA5"
+			]
+			id: "2D845C73337007F2"
+			rewards: [{
+				id: "49264740D6F2F81A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "54BAD9675C2A1B5E"
+				item: { count: 1, id: "draconicevolution:chaotic_energy_core" }
+				type: "item"
+			}]
+			x: 77.25d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"4A4094CB95274AE4"
+				"21BDC106F6C495D5"
+				"42A59CEC3643BF99"
+			]
+			id: "68BE579FFA2B0DCA"
+			rewards: [{
+				id: "37BC042B7FA6D571"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "31A781DF48DFADC7"
+				item: { count: 1, id: "draconicevolution:item_wyvern_energy_link" }
+				type: "item"
+			}]
+			x: 64.75d
+			y: 36.75d
+		}
+		{
+			dependencies: [
+				"77D30E326748B341"
+				"68BE579FFA2B0DCA"
+				"7F4B15AB1C7766F8"
+			]
+			id: "60869CF2C68EA306"
+			rewards: [{
+				id: "6B532A31FBEFC7DF"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "6D06C6E61BFB4A8A"
+				item: { count: 1, id: "draconicevolution:item_draconic_energy_link" }
+				type: "item"
+			}]
+			x: 64.75d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"77D30E326748B341"
+				"617D1216829D64A6"
+				"4A4094CB95274AE4"
+			]
+			id: "69763994AD935CA5"
+			rewards: [{
+				id: "11B8AB2331BE80EA"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4FBECD960D1542E6"
+				item: { count: 1, id: "draconicevolution:draconic_energy_core" }
+				type: "item"
+			}]
+			x: 77.25d
+			y: 33.25d
+		}
+		{
+			dependencies: [
+				"402915F6DF0CE602"
+				"7268B06604BF5CE3"
+			]
+			id: "080F0988AD0E384B"
+			rewards: [{
+				id: "102C1B5D23E020FF"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				id: "075FF3E1F62DE6C4"
+				item: { count: 1, id: "draconicevolution:item_chaotic_energy_link" }
+				type: "item"
+			}]
+			x: 57.5d
+			y: 40.25d
+		}
+		{
+			dependencies: ["64A43650C909F3E3"]
+			id: "617D1216829D64A6"
+			rewards: [{
+				id: "005A030860AEB0B2"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6870FFF544D14CD0"
+				item: { count: 1, id: "draconicevolution:wyvern_energy_core" }
+				type: "item"
+			}]
+			x: 74.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["617D1216829D64A6"]
+			id: "63EEEB828CA80903"
+			rewards: [{
+				id: "4DA65A99E317ADD6"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5C93E5C30D2FB8FA"
+				item: { count: 1, id: "draconicevolution:basic_relay_crystal" }
+				type: "item"
+			}]
+			x: 68.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["60869CF2C68EA306"]
+			id: "6F719EA29D6466D0"
+			rewards: [
+				{
+					id: "3E0C20ADDE086B7D"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "4F91867E0F68327B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0CABD7CB83ECDCE1"
+				item: { count: 1, id: "draconicevolution:chaotic_staff" }
+				type: "item"
+			}]
+			x: 64.75d
+			y: 40.25d
+		}
+		{
+			dependencies: [
+				"086BF7EE6CE2BDD6"
+				"086BF7EE6CE2BDD6"
+				"086BF7EE6CE2BDD6"
+			]
+			id: "0B28CF34F129B8EB"
+			rewards: [
+				{
+					id: "0D80780A074B5048"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "6AF1F846C70597C0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "318816C8294036D4"
+				item: { count: 1, id: "draconicevolution:draconic_staff" }
+				type: "item"
+			}]
+			x: 69.5d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"7F1EAE5F074543BD"
+				"402915F6DF0CE602"
+				"2D845C73337007F2"
+			]
+			id: "3D756641970A83E2"
+			rewards: [
+				{
+					id: "53230AFEE12FF6FE"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "412ED8550BB9069C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "70DDE8047F1A678B"
+				item: { count: 1, id: "draconicevolution:chaotic_bow" }
+				type: "item"
+			}]
+			x: 71.75d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"45CA04C463321108"
+				"4A4094CB95274AE4"
+			]
+			id: "3967AEFF07113732"
+			rewards: [{
+				id: "64068984BF5205D6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "108BB34FEE2CB75F"
+				item: { count: 1, id: "draconicevolution:draconic_relay_crystal" }
+				type: "item"
+			}]
+			x: 58.5d
+			y: 36.75d
+		}
+		{
+			dependencies: [
+				"7E946B2D01E9C018"
+				"69763994AD935CA5"
+			]
+			id: "7F1EAE5F074543BD"
+			rewards: [{
+				id: "269C25F23B3F88A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A33FCAF6AC2F1AB"
+				item: { count: 1, id: "draconicevolution:draconic_bow" }
+				type: "item"
+			}]
+			x: 71.75d
+			y: 36.75d
+		}
+		{
+			dependencies: ["63EEEB828CA80903"]
+			id: "45CA04C463321108"
+			rewards: [{
+				id: "41F6A33B014A12C7"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "1A549AA5E7CF48F9"
+				item: { count: 1, id: "draconicevolution:wyvern_relay_crystal" }
+				type: "item"
+			}]
+			x: 60.5d
+			y: 35.0d
+		}
+		{
+			dependencies: ["63EEEB828CA80903"]
+			id: "7E946B2D01E9C018"
+			rewards: [{
+				id: "71072DF6FFD89B90"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "452109FA1052CB04"
+				item: { count: 1, id: "draconicevolution:wyvern_bow" }
+				type: "item"
+			}]
+			x: 71.75d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"450BCBCA363750C6"
+				"402915F6DF0CE602"
+				"2D845C73337007F2"
+			]
+			id: "3D7B9F3456CDD092"
+			rewards: [{
+				id: "31424C0EEF1070DC"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "5FD026030A50FEE3"
+				item: { count: 1, id: "draconicevolution:chaotic_chestpiece" }
+				type: "item"
+			}]
+			x: 73.75d
+			y: 38.5d
+		}
+		{
+			dependencies: ["3967AEFF07113732"]
+			id: "56A2B2BEE559E576"
+			rewards: [{
+				id: "50717EA575C3D04A"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "4208C4D6C38D3773"
+				item: { count: 1, id: "draconicevolution:draconic_io_crystal" }
+				type: "item"
+			}]
+			x: 59.25d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"623DA8F02E82A0FA"
+				"3967AEFF07113732"
+			]
+			id: "7268B06604BF5CE3"
+			rewards: [{
+				id: "5989B8030DC96867"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "3EA0CA948FBAB2C1"
+				item: { count: 1, id: "draconicevolution:draconic_wireless_crystal" }
+				type: "item"
+			}]
+			x: 57.5d
+			y: 38.5d
+		}
+		{
+			dependencies: [
+				"617D1216829D64A6"
+				"4A4094CB95274AE4"
+			]
+			id: "6C51B067F5EA788C"
+			rewards: [{
+				id: "339365FBE99A2999"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "06FAE7A2BF6B5D47"
+				item: { count: 1, id: "draconicevolution:energy_core" }
+				type: "item"
+			}]
+			x: 80.75d
+			y: 33.25d
+		}
+		{
+			dependencies: [
+				"623DA8F02E82A0FA"
+				"63EEEB828CA80903"
+			]
+			id: "42A59CEC3643BF99"
+			rewards: [{
+				id: "471CF2BC2DD29490"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6C5C8880370B9EC8"
+				item: { count: 1, id: "draconicevolution:basic_wireless_crystal" }
+				type: "item"
+			}]
+			x: 64.75d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"191B4227DD54AF3E"
+				"69763994AD935CA5"
+			]
+			id: "450BCBCA363750C6"
+			rewards: [{
+				id: "03F875A748C54ECE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1C7671E3881DD7C8"
+				item: { count: 1, id: "draconicevolution:draconic_chestpiece" }
+				type: "item"
+			}]
+			x: 73.75d
+			y: 36.75d
+		}
+		{
+			dependencies: ["45CA04C463321108"]
+			id: "2C642CB448B70224"
+			rewards: [{
+				id: "61B814CCF45EFA4C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "07AF0BB5B361571F"
+				item: { count: 1, id: "draconicevolution:wyvern_io_crystal" }
+				type: "item"
+			}]
+			x: 61.0d
+			y: 36.75d
+		}
+		{
+			dependencies: [
+				"623DA8F02E82A0FA"
+				"45CA04C463321108"
+			]
+			id: "7F4B15AB1C7766F8"
+			rewards: [{
+				id: "3386AAC9125D8D83"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1D4049CB893E770E"
+				item: { count: 1, id: "draconicevolution:wyvern_wireless_crystal" }
+				type: "item"
+			}]
+			x: 62.75d
+			y: 36.75d
+		}
+		{
+			dependencies: ["617D1216829D64A6"]
+			id: "082CC35E3E58C89A"
+			rewards: [{
+				id: "380F07A53C68D8B3"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "12E1D2E131BDDCE5"
+				item: { count: 1, id: "draconicevolution:grinder" }
+				type: "item"
+			}]
+			x: 79.0d
+			y: 33.25d
+		}
+		{
+			dependencies: ["63EEEB828CA80903"]
+			id: "43E110F69872EE00"
+			rewards: [{
+				id: "7F355A2873BF83D3"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "040B3BD23FB9D5DE"
+				item: { count: 1, id: "draconicevolution:basic_io_crystal" }
+				type: "item"
+			}]
+			x: 75.5d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"63EEEB828CA80903"
+				"4A4094CB95274AE4"
+			]
+			id: "191B4227DD54AF3E"
+			rewards: [{
+				id: "6720320A8FD1D99D"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "46D2659A3AA9D4CA"
+				item: { count: 1, id: "draconicevolution:wyvern_chestpiece" }
+				type: "item"
+			}]
+			x: 73.75d
+			y: 35.0d
+		}
+	]
+}

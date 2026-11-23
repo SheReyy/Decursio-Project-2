@@ -13,7 +13,10 @@
 	grid_scale: 0.5d
 	hide_excluded_quests: false
 	icon: {
-		id: "thaumaturge:sapling_greatwood"
+		components: {
+			"ftbquests:icon": "stellara:textures/sky/the_end/dark_purple_star_5.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	lock_message: ""
 	loot_crate_no_drop: {
@@ -21,10 +24,10 @@
 		monster: 600
 		passive: 4000
 	}
-	pause_game: false
+	pause_game: true
 	presets: { }
 	progression_mode: "linear"
-	show_lock_icons: false
+	show_lock_icons: true
 	verify_on_load: false
 	version: 13
 }

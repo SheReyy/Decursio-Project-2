@@ -6,8 +6,7 @@
     "ore",
     "storage_block",
     "dust",
-    "plate",
-    "gear"
+    "plate"
   ],
   "properties": {
     "materialType": "gem",

@@ -16,4 +16,6 @@ ServerEvents.tags('block', event => {
     event.add('framedblocks:frameable', 'goety:shade_glass')
     event.add('minecraft:mineable/hoe', 'farmersdelight:straw_bale_stairs', 'farmersdelight:straw_bale_slab')
     event.remove('artifacts:mineable/digging_claws', 'embers:raw_caminite_block')
+    event.add('overgeared:iron_anvil_bases', 'emendatusenigmatica:bronze_block')
+    event.remove('overgeared:iron_anvil_bases', 'minecraft:anvil')
 })

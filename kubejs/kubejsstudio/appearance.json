@@ -1,8 +1,34 @@
 {
   "item": {
-    "ytech:primitive_smelter": {
-      "key": "block.ytech.primitive_smelter",
-      "name": "Pottery Kiln"
+    "another_furniture:furniture_hammer": {
+      "key": "item.another_furniture.furniture_hammer",
+      "name": "Carpenter's Hammer"
+    },
+    "farmersdelight:golden_knife": {
+      "key": "item.farmersdelight.golden_knife",
+      "name": "Bronze Knife"
+    },
+    "shieldexp:golden_shield": {
+      "key": "item.shieldexp.golden_shield",
+      "name": "Bronze Shield"
+    },
+    "yo_hooks:gold_grappling_hook": {
+      "key": "item.yo_hooks.gold_grappling_hook",
+      "name": "Bronze Grappling Hook"
+    },
+    "yo_hooks:gold_hook_head": {
+      "key": "item.yo_hooks.gold_hook_head",
+      "name": "Bronze Hook"
+    },
+    "totemic:iron_bells": {
+      "key": "item.totemic.iron_bells",
+      "name": "Copper Bells"
+    }
+  },
+  "block": {
+    "mekanism:block_salt": {
+      "key": "block.mekanism.block_salt",
+      "name": "Salt Cube :3"
     }
   }
 }

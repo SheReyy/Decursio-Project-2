@@ -12,7 +12,6 @@
     "plate",
     "rod",
     "gear",
-    "fluid",
     "dirty_dust",
     "clump",
     "shard",
@@ -24,7 +23,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "708ca5",
-    "fluidColor": "708ca5"
+    "materialColor": "708ca5"
   }
 }

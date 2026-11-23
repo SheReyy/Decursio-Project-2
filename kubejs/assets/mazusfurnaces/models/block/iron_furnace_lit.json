@@ -1,0 +1,6 @@
+{
+  "parent": "mazusfurnaces:block/iron_furnace",
+  "textures": {
+    "inner": "mazusfurnaces:block/bloomery_inner_lit"
+  }
+}

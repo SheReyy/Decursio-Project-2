@@ -1,6 +1,5 @@
 {
   "values": [
-    "emendatusenigmatica:adamant_gear",
     "emendatusenigmatica:tin_gear",
     "emendatusenigmatica:invar_gear",
     "emendatusenigmatica:wood_gear",
@@ -11,10 +10,8 @@
     "emendatusenigmatica:titanium_gear",
     "emendatusenigmatica:aluminum_gear",
     "emendatusenigmatica:gold_gear",
-    "emendatusenigmatica:biosteel_gear",
     "emendatusenigmatica:copper_gear",
     "emendatusenigmatica:osmium_gear",
-    "emendatusenigmatica:diamond_gear",
     "emendatusenigmatica:iron_gear"
   ]
 }

@@ -1,0 +1,89 @@
+["分析扳手 Analytical Wrench"]
+	#分析扳手边框与文本的淡出时长（刻），移开视线后淡出到消失所用的时间
+	#Fade duration (in ticks) for the Analytical Wrench outline and text after looking away
+	# Default: 15
+	# Range: 1 ~ 120
+	analytical_wrench_fade_ticks = 15
+	#分析扳手默认边框颜色（RGB 十六进制，不带 alpha 字节）
+	#Default outline color of the Analytical Wrench (RGB hex, without alpha byte)
+	# Default: 10615784
+	# Range: 0 ~ 16777215
+	analytical_wrench_outline_color = 10615784
+	#分析扳手文本显示大小（相对于标准名称标签大小 0.025 的比例）
+	#Text display scale of the Analytical Wrench (relative to the standard nametag scale of 0.025)
+	# Default: 0.02
+	# Range: 0.005 ~ 0.05
+	analytical_wrench_text_scale = 0.02
+
+["提示信息配置 Tooltip Configurations"]
+	#表示元质数值时是否使用四位分节法（万W，亿Y，兆Z，京J）
+	#若不启用，则采用三位分节法（千K，百万M，十亿G，万亿T，千兆P，百京E）
+	#Whether to use four-digit grouping for Elemenix values (W for ten-thousand, Y for hundred-million, Z for trillion, J for ten-trillion)
+	#If disabled, use three-digit grouping (K for thousand, M for million, G for billion, T for trillion, P for quadrillion, E for quintillion)
+	digit_grouping_by_fours = true
+	#是否显示物品元质成分
+	#Whether to display item elemenix constituents
+	show_constituent_tooltips = true
+	#不可解析物品是否显示不可解析信息，仅在'显示元质成分'开启时生效
+	#Whether unanalysable items show unanalysable information, only effective when 'Show Constituents' is enabled
+	show_unanalysable_tooltips = true
+	#是否只在按住Shift键时显示物品元质成分信息
+	#Whether to display item elemenix constituents only when holding Shift key
+	show_constituent_tooltips_when_shift = true
+	#是否显示元质记忆盘记忆物品个数
+	#Whether to display the number of memorized items in elemenix memorizer
+	show_memory_tooltips = true
+	#涂蜡元质记忆盘是否显示只读信息
+	#Whether waxed elemenix memorizers show read-only information
+	show_readonly_tooltips = true
+	#元质记忆盘是否显示样式信息
+	#Whether elemenix memorizers show style information
+	show_style_tooltips = true
+	#是否显示元质解析仪储存元质量
+	#Whether to display the amount of stored elemenix in elemenix analyzer
+	show_storage_tooltips = true
+	#是否显示元质解析仪UUID，仅用于调试
+	#Whether to display elemenix analyzer UUID. For debugging purposes only
+	show_analyzer_uuid_tooltips = false
+	#是否为未绑定的远程储存器显示绑定操作提示
+	#Whether to display the binding instruction prompt for unbound Remote Storage items
+	show_remote_binding_prompt = true
+	#是否显示远程储存器绑定的坐标
+	#Whether to display the bound coordinates of Remote Storage
+	show_remote_coordinates = true
+	#是否显示远程储存器连接有效性和绑定的元质储量
+	#Whether to display the connection validity status and the Elemenix storage amount at the bound location of Remote Storage
+	show_remote_connection_status = true
+
+["打印机 Printer"]
+	#实物打印机和巫术打印机内渲染物品的旋转速度（度/刻）
+	#Rotation speed (degrees per tick) of the item rendered inside the Substance Printer and Witchcraft Printer
+	# Default: 3.0
+	# Range: 0.0 ~ 30.0
+	printer_item_rotation_speed = 3.0
+	#是否显示实物打印机和巫术打印机内正在打印的物品预览
+	#Whether to render the preview of the item being printed inside the Substance Printer and Witchcraft Printer
+	show_printer_item_preview = true
+
+["采录器 Registrar"]
+	#是否显示未采录物品的图标（关闭后以问号代替）
+	#Whether to show the icon of uncollected items (replaced by a question mark when disabled)
+	show_uncollected_icon = false
+	#是否显示未采录物品的名称（开启后显示“物品名称（未采录）”而非“？？？”）
+	#Whether to show the name of uncollected items (shows "Item Name (Uncollected)" instead of "???" when enabled)
+	show_uncollected_name = false
+	#记忆采录器内渲染物品的旋转速度（度/刻）
+	#Rotation speed (degrees per tick) of the item rendered inside the Memory Registrar
+	# Default: 3.0
+	# Range: 0.0 ~ 30.0
+	registrar_item_rotation_speed = 3.0
+	#是否显示物品采录进度的吐司提示（每采录满100个物品时）
+	#Whether to show the registration progress toast (every 100 registered items)
+	show_registration_stage_toast = true
+
+["复刻机 Replicator"]
+	#记忆碟复刻机内渲染物品的旋转速度（度/刻）
+	#Rotation speed (degrees per tick) of the item rendered inside the Memorizer Replicator
+	# Default: 3.0
+	# Range: 0.0 ~ 30.0
+	replicator_item_rotation_speed = 3.0

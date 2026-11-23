@@ -7,8 +7,962 @@
 		id: "immersiveengineering:light_bulb"
 	}
 	id: "19886871E019AD14"
-	images: [ ]
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5032FFA375563C40"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 30.88d
+			y: 10.35d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "496E8278ADC4DE03"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 30.88d
+			y: 8.6d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "78FDA454269B5482"
+			tasks: [{
+				id: "586EE5B302B1EFA5"
+				item: { count: 1, id: "immersiveengineering:rs_engineering" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "immersivepetroleum:seismic_survey"
+			}
+			id: "5E9F5C178532D3C9"
+			rewards: [{
+				id: "6DC6FF44D455A915"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/root"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:seismic_survey"
+				}
+				id: "4D61DFB9A83DEA92"
+				type: "advancement"
+			}]
+			x: 29.0d
+			y: 5.1d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			icon: {
+				id: "immersivepetroleum:flarestack"
+			}
+			id: "6548F439AC23EA79"
+			rewards: [{
+				id: "2EE119C2208A14A3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/flarestack"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:flarestack"
+				}
+				id: "5A772F034AF27950"
+				type: "advancement"
+			}]
+			x: 33.25d
+			y: 6.85d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			icon: {
+				id: "immersivepetroleum:derrick"
+			}
+			id: "7B40ACDF05480F06"
+			rewards: [{
+				id: "295DBCFA7C14968D"
+				type: "xp"
+				xp: 80
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_derrick"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:derrick"
+				}
+				id: "2693A14734FDB7B6"
+				type: "advancement"
+			}]
+			x: 19.25d
+			y: 6.85d
+		}
+		{
+			dependencies: ["7B40ACDF05480F06"]
+			icon: {
+				id: "immersivepetroleum:oiltank"
+			}
+			id: "11046ECEFB4BB8B6"
+			rewards: [{
+				id: "2E4A82C889327FCB"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_oiltank"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:oiltank"
+				}
+				id: "1DB81140DD50636E"
+				type: "advancement"
+			}]
+			x: 24.5d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7B40ACDF05480F06"]
+			icon: {
+				id: "immersivepetroleum:pumpjack"
+			}
+			id: "7A1DDC4EE4072B32"
+			rewards: [{
+				id: "33B738A87B48B701"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_pumpjack"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:pumpjack"
+				}
+				id: "108DF112C0EBAD50"
+				type: "advancement"
+			}]
+			x: 14.25d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7A1DDC4EE4072B32"]
+			icon: {
+				id: "immersivepetroleum:distillation_tower"
+			}
+			id: "33AC686A388D5B8E"
+			rewards: [{
+				id: "71A1C4B5A73FDF93"
+				type: "xp"
+				xp: 140
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_distillationtower"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:distillation_tower"
+				}
+				id: "42C21F76A6B2CDC0"
+				type: "advancement"
+			}]
+			x: 14.25d
+			y: 10.35d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:auto_lubricator"
+			}
+			id: "25E0275092692105"
+			rewards: [
+				{
+					id: "051301CE2305724A"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "2FBAE75DC8FCE55B"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "immersivepetroleum:main/auto_lubricator"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:auto_lubricator"
+				}
+				id: "6DC1808FE0BA46F2"
+				type: "advancement"
+			}]
+			x: 19.0d
+			y: 12.1d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:bitumen"
+			}
+			id: "634C845A38A809BE"
+			rewards: [{
+				id: "6FF29E3B1EE6CDC2"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "0DC17846E7EF2666"
+				item: { count: 1, id: "immersivepetroleum:bitumen" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 12.1d
+		}
+		{
+			dependencies: ["634C845A38A809BE"]
+			icon: {
+				id: "immersivepetroleum:coker_unit"
+			}
+			id: "4251237E505A20EF"
+			rewards: [{
+				id: "3E527A92F52C82FC"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_cokerunit"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:coker_unit"
+				}
+				id: "3D82E9E395C9C78F"
+				type: "advancement"
+			}]
+			x: 12.75d
+			y: 13.85d
+		}
+		{
+			dependencies: ["4251237E505A20EF"]
+			icon: {
+				id: "immersivepetroleum:petcoke"
+			}
+			id: "0AAC4F71225C590D"
+			rewards: [{
+				id: "753FCAED378BC718"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "5556C7B1AE079E93"
+				item: { count: 1, id: "immersivepetroleum:petcoke" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 15.6d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:gas_generator"
+			}
+			id: "6502EFDEE1F86ADA"
+			rewards: [{
+				id: "4D4EE8C95D68438D"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/gas_generator"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:gas_generator"
+				}
+				id: "113B6BA41FAE4A19"
+				type: "advancement"
+			}]
+			x: 20.75d
+			y: 12.1d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:benzol_bucket"
+			}
+			id: "18AD817FE6E4F3AF"
+			rewards: [{
+				id: "01CFF84A22F2B040"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6B832D5BCB333DD3"
+				item: { count: 1, id: "immersivepetroleum:benzol_bucket" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 12.1d
+		}
+		{
+			dependencies: ["18AD817FE6E4F3AF"]
+			icon: {
+				id: "immersivepetroleum:gasoline_bucket"
+			}
+			id: "1736AC7B25C5A5CD"
+			rewards: [{
+				id: "06A309861D8E23AF"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "2FDFA18179660F19"
+				item: { count: 1, id: "immersivepetroleum:gasoline_bucket" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 13.85d
+		}
+		{
+			dependencies: ["1736AC7B25C5A5CD"]
+			icon: {
+				id: "immersivepetroleum:napalm_bucket"
+			}
+			id: "23D5E27F5A9A3977"
+			rewards: [{
+				id: "73F50A2AF099C9FC"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "6E8B208F3608635F"
+				item: { count: 1, id: "immersivepetroleum:napalm_bucket" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 15.6d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:hydrotreater"
+			}
+			id: "1D03282759D4A40E"
+			rewards: [{
+				id: "123439B6A28F7B47"
+				type: "xp"
+				xp: 170
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_hydrotreater"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:hydrotreater"
+				}
+				id: "614AB3A35E38F17F"
+				type: "advancement"
+			}]
+			x: 17.0d
+			y: 12.1d
+		}
+		{
+			dependencies: ["1D03282759D4A40E"]
+			icon: {
+				id: "immersivepetroleum:petroleum_gas_bucket"
+			}
+			id: "7FA79BB4502FCAEF"
+			rewards: [{
+				id: "7D99A94E430C51C4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "585E1E0769DBA019"
+				item: { count: 1, id: "immersivepetroleum:petroleum_gas_bucket" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 13.85d
+		}
+		{
+			dependencies: ["7FA79BB4502FCAEF"]
+			icon: {
+				id: "immersiveengineering:duroplast"
+			}
+			id: "7DC13C84E7F72D9B"
+			rewards: [
+				{
+					id: "199A95B30140A989"
+					type: "xp"
+					xp: 345
+				}
+				{
+					id: "391C1FA2B058CD9B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4A4283DB57B57B15"
+					item: { count: 1, id: "immersivepetroleum:benzol_bucket" }
+					type: "item"
+				}
+				{
+					id: "761A0987FCBC133C"
+					item: { count: 1, id: "immersiveengineering:duroplast" }
+					type: "item"
+				}
+				{
+					id: "297E39FE7702A1C9"
+					item: { count: 1, id: "immersivepetroleum:petroleum_gas_bucket" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 15.6d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:speedboat"
+			}
+			id: "44317C95A209C0DE"
+			rewards: [{
+				id: "2AFA716C55E2C851"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/motorboat"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:speedboat"
+				}
+				id: "5CB19C44188909CA"
+				type: "advancement"
+			}]
+			x: 6.25d
+			y: 12.1d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			icon: {
+				id: "immersivepetroleum:upgrade_icebreaker"
+			}
+			id: "770C683C814A086B"
+			rewards: [{
+				id: "30560BD313BA0429"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/ice_breaker"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:upgrade_icebreaker"
+				}
+				id: "54A07F2BBDE13188"
+				type: "advancement"
+			}]
+			x: 10.75d
+			y: 13.85d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			icon: {
+				id: "immersivepetroleum:upgrade_paddles"
+			}
+			id: "6A8A63BC070585F1"
+			rewards: [{
+				id: "24744E7F94D66B88"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/paddles"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:upgrade_paddles"
+				}
+				id: "751DC6698CF53850"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 13.85d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			icon: {
+				id: "immersivepetroleum:upgrade_reinforced_hull"
+			}
+			id: "0E22E38C186A8509"
+			rewards: [{
+				id: "7A50B1509315B057"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/reinforced_hull"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:upgrade_reinforced_hull"
+				}
+				id: "3D8105DA027A0FA8"
+				type: "advancement"
+			}]
+			x: 3.25d
+			y: 13.85d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			icon: {
+				id: "immersivepetroleum:upgrade_rudders"
+			}
+			id: "0D005FEC9F803B7B"
+			rewards: [
+				{
+					id: "6BBA606A6E666F64"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "0FBBF1352891C912"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "immersivepetroleum:main/rudders"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:upgrade_rudders"
+				}
+				id: "1850329DF556F090"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 13.85d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			icon: {
+				id: "immersivepetroleum:upgrade_tank"
+			}
+			id: "0A3E855F9E80C277"
+			rewards: [{
+				id: "102BE2F177BDBC36"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/tank"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:upgrade_tank"
+				}
+				id: "62A03C279F8EDB4D"
+				type: "advancement"
+			}]
+			x: 7.25d
+			y: 13.85d
+		}
+		{
+			dependencies: ["33AC686A388D5B8E"]
+			icon: {
+				id: "immersivepetroleum:oil_can"
+			}
+			id: "72CAA58E3B3D3B1D"
+			rewards: [{
+				id: "2D38E465FDC6F014"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/oil_can"
+				criterion: ""
+				icon: {
+					id: "immersivepetroleum:oil_can"
+				}
+				id: "554EA67DDBDB8394"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 12.1d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			icon: {
+				id: "immersivepetroleum:projector"
+			}
+			id: "1862A06773B7434A"
+			rewards: [{
+				id: "177E461D4E3595F7"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "7F8CB054A3138135"
+				item: { count: 1, id: "immersivepetroleum:projector" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 6.85d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			id: "688550B9A2F133C1"
+			rewards: [{
+				id: "7B47EB8FA6868724"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "39249F8CDFA5BEF7"
+				item: { count: 1, id: "immersivepetroleum:paraffin_wax" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 8.6d
+		}
+		{
+			dependencies: ["6502EFDEE1F86ADA"]
+			id: "5312F40BF61B9A3B"
+			rewards: [{
+				id: "471E91FC45A6F1C4"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "4311A7C680DF0E89"
+				item: { count: 1, id: "immersivepetroleum:gas_generator" }
+				type: "item"
+			}]
+			x: 20.75d
+			y: 13.85d
+		}
+		{
+			dependencies: ["0A3E855F9E80C277"]
+			id: "570330D4623DC2F9"
+			rewards: [{
+				id: "57F7706D42FF745E"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "1C19DEE40F483F41"
+				item: { count: 1, id: "immersivepetroleum:upgrade_tank" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 15.6d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			id: "2E7390AF58968D37"
+			rewards: [{
+				id: "47E15FC8D61A65B3"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "760B6BEE9D40632D"
+				item: { count: 1, id: "immersivepetroleum:asphalt" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			id: "7DD86A8E199DAD3F"
+			rewards: [
+				{
+					id: "59AFFEA0A8690D1D"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 2
+					id: "524A1EAC906DF493"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "22613CCB81D4F6DE"
+				item: { count: 1, id: "immersivepetroleum:gasoline_bottle" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: 8.6d
+		}
+		{
+			dependencies: ["6A8A63BC070585F1"]
+			id: "16B961DB7822AAB6"
+			rewards: [{
+				id: "45452682AE27B3EC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5EFD1CABBE9E24E7"
+				item: { count: 1, id: "immersivepetroleum:upgrade_paddles" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 15.6d
+		}
+		{
+			dependencies: ["2E7390AF58968D37"]
+			id: "46C54D31389E2947"
+			rewards: [{
+				id: "3B0CAF872C3317E9"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6A72D1F4E990EA64"
+				item: { count: 1, id: "immersivepetroleum:asphalt_stair" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 10.35d
+		}
+		{
+			dependencies: ["25E0275092692105"]
+			id: "73A084D7D89DEDF8"
+			rewards: [{
+				id: "1F8A1310773C0CA1"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4364E919EB88F2B5"
+				item: { count: 1, id: "immersivepetroleum:auto_lubricator" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 13.85d
+		}
+		{
+			dependencies: ["44317C95A209C0DE"]
+			id: "19456A0201DBB176"
+			rewards: [{
+				id: "1004DE075B524735"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "552D34BB0C0263F2"
+				item: { count: 1, id: "immersivepetroleum:speedboat" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.85d
+		}
+		{
+			dependencies: ["6548F439AC23EA79"]
+			id: "35A4949806F56DB9"
+			rewards: [{
+				id: "02743C00A03143A3"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "73F29BD66124B57C"
+				item: { count: 1, id: "immersivepetroleum:flarestack" }
+				type: "item"
+			}]
+			x: 33.25d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7DD86A8E199DAD3F"]
+			id: "1E7B1F70B768F96B"
+			rewards: [{
+				id: "4D9ECCCA053E4E84"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "17C68D0902FAE6C5"
+				item: { count: 1, id: "immersivepetroleum:molotov" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: 10.35d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			hide_dependency_lines: true
+			id: "6FB95E303B11DFF0"
+			rewards: [{
+				id: "6F14BF949C532935"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "7C355F46B3303C9F"
+				item: { count: 1, id: "immersivepetroleum:seismic_survey" }
+				type: "item"
+			}]
+			x: 31.75d
+			y: 10.35d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			id: "21CA0F2848783B8F"
+			rewards: [{
+				id: "718B6F993D38E2B6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "633A0C1515590763"
+				item: { count: 1, id: "immersivepetroleum:petcoke_dust" }
+				type: "item"
+			}]
+			x: 38.5d
+			y: 6.85d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			hide_dependency_lines: true
+			id: "5B0B5451FDE94B43"
+			rewards: [{
+				id: "5CD2007D5A6C8242"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "73A6B470FB664F15"
+				item: { count: 1, id: "immersivepetroleum:oil_can" }
+				type: "item"
+			}]
+			x: 31.75d
+			y: 8.6d
+		}
+		{
+			dependencies: ["7E65CEE62D796CA8"]
+			id: "534C6C03CFC19085"
+			rewards: [{
+				id: "223C211E7DEC19EB"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "36681B0832AE83BA"
+				item: { count: 1, id: "immersivepetroleum:upgrade_icebreaker" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 10.35d
+		}
+		{
+			dependencies: ["0E22E38C186A8509"]
+			id: "1A6AC6C77EC1ABF3"
+			rewards: [{
+				id: "63AC0471F6BD20A1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5E8CB34FA2EBCC4A"
+				item: { count: 1, id: "immersivepetroleum:upgrade_reinforced_hull" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 15.6d
+		}
+		{
+			dependencies: ["0D005FEC9F803B7B"]
+			id: "7CBABD343E93E81D"
+			rewards: [{
+				id: "7EE55F67FB8C7721"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "29FA8F2A2B6054BC"
+				item: { count: 1, id: "immersivepetroleum:upgrade_rudders" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 15.6d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			id: "6ED0379F8AFDD8A0"
+			rewards: [{
+				id: "30404ACE503116DC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "18C4939E0ED36ECE"
+				item: { count: 1, id: "immersivepetroleum:petcoke_block" }
+				type: "item"
+			}]
+			x: 36.75d
+			y: 6.85d
+		}
+		{
+			dependencies: ["5E9F5C178532D3C9"]
+			icon: {
+				id: "immersivepetroleum:paraffin_wax"
+			}
+			id: "7E65CEE62D796CA8"
+			rewards: [{
+				id: "5A714B410A512A90"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "7B6D2B7E159B2EF2"
+				type: "checkmark"
+			}]
+			x: 27.25d
+			y: 6.85d
+		}
+	]
 }

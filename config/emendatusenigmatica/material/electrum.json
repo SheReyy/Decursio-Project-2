@@ -7,15 +7,13 @@
     "nugget",
     "storage_block",
     "dust",
-    "plate",
-    "fluid"
+    "plate"
   ],
   "properties": {
     "materialType": "alloy",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "f4c86a",
-    "fluidColor": "f4c86a"
+    "materialColor": "f4c86a"
   }
 }

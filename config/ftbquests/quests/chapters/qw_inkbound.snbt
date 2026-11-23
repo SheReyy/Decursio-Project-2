@@ -1,0 +1,644 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qw_inkbound"
+	group: "0CA5D277D00787DF"
+	icon: {
+		id: "inkbound:surveyors_quill"
+	}
+	id: "32C814C2CCEB85F2"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2DF9232886ECD7EB"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 19.38d
+			y: 5.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "0DA0031665DF7D8B"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 19.38d
+			y: 3.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "25DA0CE0B2859D5C"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.5d
+			y: 5.25d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2FA0238C2379CCCD"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "64C63B9C5888FF37"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 5.25d
+			x: 6.38d
+			y: 3.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "inkbound:field_guide"
+			}
+			id: "09853F58B1592451"
+			rewards: [
+				{
+					id: "1B6EBFEF9D4557A1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "5C3D26676725567F"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5C63A916F1CC8276"
+				item: { count: 1, id: "inkbound:field_guide" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09853F58B1592451"]
+			icon: {
+				id: "inkbound:surveyors_quill"
+			}
+			id: "518573063D7F3743"
+			rewards: [{
+				id: "0550929696D82136"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				advancement: "inkbound:researcher"
+				criterion: ""
+				icon: {
+					id: "inkbound:surveyors_quill"
+				}
+				id: "3A4F738FE26BE76E"
+				type: "advancement"
+			}]
+			x: 13.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["518573063D7F3743"]
+			icon: {
+				id: "inkbound:linking_book"
+			}
+			id: "58CE211383DBDD4F"
+			rewards: [{
+				id: "7551483ED21AA3B9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "inkbound:linker"
+				criterion: ""
+				icon: {
+					id: "inkbound:linking_book"
+				}
+				id: "71C634A4418A7DFC"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["518573063D7F3743"]
+			icon: {
+				id: "inkbound:descriptive_book"
+			}
+			id: "066D4613A9A17786"
+			rewards: [{
+				id: "6500FE83FA61F95D"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "inkbound:writer"
+				criterion: ""
+				icon: {
+					id: "inkbound:descriptive_book"
+				}
+				id: "18426BA25089CC6D"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["066D4613A9A17786"]
+			icon: {
+				id: "inkbound:descriptive_book"
+			}
+			id: "00D57CDE922CEF1E"
+			rewards: [{
+				id: "50E6C2A4575E02ED"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "inkbound:first_age"
+				criterion: ""
+				icon: {
+					id: "inkbound:descriptive_book"
+				}
+				id: "775AE4E8AB105373"
+				type: "advancement"
+			}]
+			x: 11.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["00D57CDE922CEF1E"]
+			icon: {
+				id: "inkbound:sealed_folio"
+			}
+			id: "290AEF1893FA75D8"
+			rewards: [{
+				id: "6D93180576A45581"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "inkbound:archivist"
+				criterion: ""
+				icon: {
+					id: "inkbound:sealed_folio"
+				}
+				id: "780C4F81AA433BD5"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["290AEF1893FA75D8"]
+			icon: {
+				id: "inkbound:threshold_anchor"
+			}
+			id: "0DB412359DBC8163"
+			rewards: [{
+				id: "0E13FBA5A4B5A63B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "inkbound:threshold"
+				criterion: ""
+				icon: {
+					id: "inkbound:threshold_anchor"
+				}
+				id: "65F368CF18AEF7ED"
+				type: "advancement"
+			}]
+			x: 10.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["00D57CDE922CEF1E"]
+			icon: {
+				id: "inkbound:binding_resin"
+			}
+			id: "64F71A62AFEDCE4D"
+			rewards: [
+				{
+					id: "269680524104CEA4"
+					type: "xp"
+					xp: 255
+				}
+				{
+					id: "4A37F4EDB41C4C23"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "inkbound:harmonious"
+				criterion: ""
+				icon: {
+					id: "inkbound:binding_resin"
+				}
+				id: "19FC108329297305"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			id: "6144C64E2AB56822"
+			rewards: [{
+				id: "23B4B92640A879CC"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "5B0EED6AC086FBAD"
+				item: { count: 1, id: "inkbound:ink_bottle" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["09853F58B1592451"]
+			id: "47ADB285020915BB"
+			rewards: [{
+				id: "65AA1311637252D9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5E37D4098C1FBD9D"
+				item: { count: 1, id: "inkbound:ink_mixer" }
+				type: "item"
+			}]
+			x: 21.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "350C6F8353639016"
+			rewards: [{
+				id: "7B640C175A372CEB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7559FBD7D4ED0A26"
+				item: { count: 1, id: "inkbound:archive_shelf" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "5FA82890E85E8F75"
+			rewards: [{
+				id: "0B0B5846316EACAF"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "23E1853AEEF3DB31"
+				item: { count: 1, id: "inkbound:blank_manuscript" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6144C64E2AB56822"]
+			id: "404DDD86DD224C5D"
+			rewards: [{
+				id: "2652C7D4A7419DAA"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "56B357F307AC2411"
+				item: { count: 1, id: "inkbound:surveyors_quill" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6144C64E2AB56822"]
+			id: "52F647D2485C8636"
+			rewards: [{
+				id: "1042B484F28F94A7"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2558D067143B22EE"
+				item: { count: 1, id: "inkbound:symbol_notebook" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "2D5F3C976412CF6A"
+			rewards: [{
+				id: "70C35FA9606BA6A0"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2DD9ABBD1D47E619"
+				item: { count: 1, id: "inkbound:homeward_seal" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "576B1D2DFCA52613"
+			rewards: [{
+				id: "6AEB944F390D36A6"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "172DD04A12665628"
+				item: { count: 1, id: "inkbound:writing_desk" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			id: "2547229D697A3EB6"
+			rewards: [{
+				id: "25258AC181E169E6"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "5F543B19E740A9D3"
+				item: { count: 1, id: "inkbound:binding_resin" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "7B341443DCED1082"
+			rewards: [{
+				id: "4C001C24BA865EE3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2BA1FDE916DD9101"
+				item: { count: 1, id: "inkbound:book_binder" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "20F196D7CC17B5D4"
+			rewards: [{
+				id: "6DE866A327731616"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "40D77CA50FBA4E70"
+				item: { count: 1, id: "inkbound:collation_folder" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3BCC6053816D0E35"]
+			id: "6C30A7E5B1136604"
+			rewards: [{
+				id: "281CC33406B2B71D"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "3F50A0EAC148B0F5"
+				item: { count: 1, id: "inkbound:linking_book" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			hide_dependency_lines: true
+			id: "57A0597105F3D79E"
+			rewards: [{
+				id: "7C1A822B690787A3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "33DE6B709552E606"
+				item: { count: 1, id: "inkbound:symbol_portfolio" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["11C19E67066C49D5"]
+			id: "3BCC6053816D0E35"
+			rewards: [{
+				id: "50365FFA9624BD54"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "42460E28C5F20314"
+				item: { count: 1, id: "inkbound:linking_panel" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			id: "1DE19F689315A887"
+			rewards: [{
+				id: "23AD41B33C4FB4D5"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "64C0E166748AFB3C"
+				item: { count: 1, id: "inkbound:bookstand" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7D75CBB01E0D5FC4"]
+			id: "546BE117B5598DA5"
+			rewards: [{
+				id: "4FE49C51A529C423"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6BDF6980181F2682"
+				item: { count: 1, id: "inkbound:threshold_anchor" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["11C19E67066C49D5"]
+			id: "37E8373A5E032B19"
+			rewards: [{
+				id: "375CBD6F56E25826"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "610619061D64DE28"
+				item: { count: 1, id: "inkbound:astral_folio" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["11C19E67066C49D5"]
+			id: "243020D3B9FAEE7A"
+			rewards: [{
+				id: "7040AA192393109E"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "47F547E8762C5A2D"
+				item: { count: 1, id: "inkbound:sealed_folio" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["11C19E67066C49D5"]
+			hide_dependency_lines: true
+			id: "6DCF4B315AF01D81"
+			rewards: [{
+				id: "6AF77369D40BACEE"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "737327686F21B5C3"
+				item: { count: 1, id: "inkbound:strata_folio" }
+				type: "item"
+			}]
+			x: 20.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["11C19E67066C49D5"]
+			hide_dependency_lines: true
+			id: "6155C9EF3CD30DB9"
+			rewards: [{
+				id: "10235CE1F8B18E3A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0A2943BF5B3B2153"
+				item: { count: 1, id: "inkbound:verdant_folio" }
+				type: "item"
+			}]
+			x: 20.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["09853F58B1592451"]
+			icon: {
+				id: "inkbound:ink_bottle"
+			}
+			id: "7D75CBB01E0D5FC4"
+			rewards: [{
+				id: "03767283262AEA7B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "385C6D20F7180E3E"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["09853F58B1592451"]
+			icon: {
+				id: "inkbound:linking_panel"
+			}
+			id: "11C19E67066C49D5"
+			rewards: [{
+				id: "198EC027EC2AAC7A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "61A5A47ED5E8CD90"
+				type: "checkmark"
+			}]
+			x: 16.5d
+			y: 1.75d
+		}
+	]
+}

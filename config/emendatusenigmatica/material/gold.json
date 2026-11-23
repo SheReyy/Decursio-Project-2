@@ -10,7 +10,6 @@
     "plate",
     "gear",
     "rod",
-    "fluid",
     "slurry",
     "crystal",
     "shard",
@@ -20,9 +19,6 @@
   "properties": {
     "materialType": "metal",
     "harvestLevel": 2
-  },
-  "colors": {
-    "fluidColor": "ffe650"
   },
   "disableDefaultOre": true,
   "oreDrop": {

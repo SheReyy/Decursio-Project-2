@@ -6,15 +6,13 @@
     "ingot",
     "nugget",
     "storage_block",
-    "dust",
-    "fluid"
+    "dust"
   ],
   "properties": {
     "materialType": "alloy",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "EB55F2",
-    "fluidColor": "EB55F2"
+    "materialColor": "EB55F2"
   }
 }

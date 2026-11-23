@@ -12,6 +12,16 @@ ServerEvents.recipes(e => {
             result: { id: recipe.result, count: 2 }
         }).id('decursio_companion:chopping/' + recipe.id)
     })
+
+    recipes.forEach(recipe => {
+        e.custom({
+            type: 'horsepowered:chopping',
+            ingredient: recipe.ingredient,
+            result: { id: recipe.result, count: 2 },
+            time: 1,
+            tier: 'horse_only'
+        }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
+    })
 })
 
 ServerEvents.recipes(e => {

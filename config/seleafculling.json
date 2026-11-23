@@ -1,5 +1,5 @@
 {
-  "leaf_culling_quality": "SOLID_AGGRESSIVE",
+  "leaf_culling_quality": "NONE",
   "distance_leaf_culling": true,
   "leaf_culling_distance": 50,
   "cull_adjacent_blocks": true,

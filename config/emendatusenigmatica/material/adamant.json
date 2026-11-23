@@ -8,16 +8,13 @@
     "storage_block",
     "dust",
     "plate",
-    "rod",
-    "gear",
-    "fluid"
+    "rod"
   ],
   "properties": {
     "materialType": "alloy",
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "69A9C7",
-    "fluidColor": "69A9C7"
+    "materialColor": "69A9C7"
   }
 }

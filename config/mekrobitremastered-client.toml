@@ -1,0 +1,12 @@
+#Draw Robits with the new model. When off, every Robit keeps Mekanism's model.
+enabled = true
+#Turn the head toward whatever the Robit is looking at.
+head_tracking = true
+#Let the eyes blink now and then.
+blinking = true
+#Small idle movements while the Robit stands still.
+idle_actions = true
+#Settle into a resting pose on a Chargepad.
+docking_pose = true
+#Greet its owner, get sleepy on the Chargepad at night and watch dropped items before collecting them.
+expressions = true

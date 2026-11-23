@@ -1,0 +1,2737 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lecreating_steam"
+	group: "78E9B05AD96C5D6D"
+	icon: {
+		id: "modern_industrialization:wrench"
+	}
+	id: "1052343AE7DE8F15"
+	images: [
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "7C41C75EFB906A63"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.6500000000000004d
+			y: 29.95d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "36273320C4F35CE9"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -12.649999999999999d
+			y: 31.95d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "3B1D44E495B226C5"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 15.850000000000001d
+			y: 28.2d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "7D261D70198A44ED"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -12.649999999999999d
+			y: 29.95d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5DF85D2958C848B0"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: 15.850000000000001d
+			y: 26.45d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "660B39A35354E951"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.6500000000000004d
+			y: 31.7d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "597879A4F01A6BE0"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.0d
+			x: -12.649999999999999d
+			y: 33.95d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "2DD89E318BCD2506"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 12.629999999999995d
+			y: 43.5d
+		}
+		{
+			alpha: 120
+			color: 13411235
+			height: 0.255d
+			id: "5032AB6814D5A597"
+			image: "ftbquests:textures/gui/dependency.png"
+			order: -2
+			rotation: 0.0d
+			width: 1.75d
+			x: 12.629999999999995d
+			y: 41.75d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["312F15D632B2036E"]
+			id: "1D001B9BD23FF55F"
+			shape: "square"
+			tasks: [{
+				id: "7A0CDF5F2FB4EA2D"
+				item: { count: 1, id: "modern_industrialization:bronze_boiler" }
+				type: "item"
+			}]
+			x: 59.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "integrateddynamics:cable"
+			}
+			id: "5CFF116EB93AB475"
+			rewards: [{
+				id: "784A7E6719915710"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:root"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:cable"
+				}
+				id: "30BA409CEAAC6CB7"
+				type: "advancement"
+			}]
+			x: 13.350000000000001d
+			y: 5.5249999999999995d
+		}
+		{
+			dependencies: ["5CFF116EB93AB475"]
+			icon: {
+				id: "integrateddynamics:menril_log_filled"
+			}
+			id: "27120ECC42CCE2E5"
+			rewards: [
+				{
+					id: "59BB663D8FAB37C2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "1CA442CB88FED7DD"
+					item: {
+						count: 1
+						id: "minecraft:black_dye"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "021FB8F1B1F50E30"
+				item: { count: 1, id: "integrateddynamics:menril_log" }
+				type: "item"
+			}]
+			x: 9.850000000000001d
+			y: 7.2749999999999995d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			icon: {
+				id: "integrateddynamics:squeezer"
+			}
+			id: "40A3F4ABFB2A53ED"
+			rewards: [{
+				id: "5668EDD157517ADF"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:meneglin_basics/squeezing"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:squeezer"
+				}
+				id: "28983CC14E8E2DCA"
+				type: "advancement"
+			}]
+			x: 4.6000000000000005d
+			y: 9.024999999999999d
+		}
+		{
+			dependencies: ["40A3F4ABFB2A53ED"]
+			icon: {
+				id: "integrateddynamics:drying_basin"
+			}
+			id: "0CE59E6401C245A3"
+			rewards: [{
+				id: "2B5276370A59A7CC"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:meneglin_basics/drying"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:drying_basin"
+				}
+				id: "413B5033E02E1DCB"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 10.774999999999999d
+		}
+		{
+			dependencies: ["40A3F4ABFB2A53ED"]
+			icon: {
+				id: "integrateddynamics:crystalized_menril_block"
+			}
+			id: "20B8B7C34C0881CD"
+			rewards: [
+				{
+					id: "73283BEBBD6D56AB"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "5AF1D5086D361A5E"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_menril_chunk"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "593E9AF100B8743B"
+				item: { count: 1, id: "integrateddynamics:crystalized_menril_block" }
+				type: "item"
+			}]
+			x: 0.8500000000000005d
+			y: 10.774999999999999d
+		}
+		{
+			dependencies: ["20B8B7C34C0881CD"]
+			icon: {
+				id: "integrateddynamics:cable"
+			}
+			id: "32DABD6D124FA4D2"
+			rewards: [{
+				id: "4D672029137674D1"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/cables_logic"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:cable"
+				}
+				id: "0B03D1CC288C7C94"
+				type: "advancement"
+			}]
+			x: 2.8500000000000005d
+			y: 12.524999999999999d
+		}
+		{
+			dependencies: ["32DABD6D124FA4D2"]
+			icon: {
+				id: "integrateddynamics:cable"
+			}
+			id: "0CB15F5DA1E3541F"
+			rewards: [{
+				id: "123D892B86E63F62"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/networks_logic"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:cable"
+				}
+				id: "5F43AB66DCA1654F"
+				type: "advancement"
+			}]
+			x: 2.8500000000000005d
+			y: 14.274999999999999d
+		}
+		{
+			dependencies: ["20B8B7C34C0881CD"]
+			icon: {
+				id: "integrateddynamics:wrench"
+			}
+			id: "66E57C181088C106"
+			rewards: [{
+				id: "3B450F958020DD8F"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/menril_wrenching"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:wrench"
+				}
+				id: "216016BBFC76BFF9"
+				type: "advancement"
+			}]
+			x: 4.6000000000000005d
+			y: 12.524999999999999d
+		}
+		{
+			dependencies: ["20B8B7C34C0881CD"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "07EDCEC3DFCCC932"
+			rewards: [{
+				id: "6261019946FD20F4"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/variables"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "52553592FD2A93BD"
+				type: "advancement"
+			}]
+			x: -2.8999999999999995d
+			y: 12.524999999999999d
+		}
+		{
+			dependencies: ["07EDCEC3DFCCC932"]
+			icon: {
+				id: "integrateddynamics:variable_transformer_input"
+			}
+			id: "318337D5D81B6F44"
+			rewards: [{
+				id: "1C5544227FB091B9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/variable_input"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable_transformer_input"
+				}
+				id: "5C66BDDA4BFFCA1C"
+				type: "advancement"
+			}]
+			x: -4.8999999999999995d
+			y: 14.274999999999999d
+		}
+		{
+			dependencies: ["318337D5D81B6F44"]
+			icon: {
+				id: "integrateddynamics:part_block_reader"
+			}
+			id: "5AC034D0557650E0"
+			rewards: [{
+				id: "30EC468C79CC94A0"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:basic_network_components/block_reading"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:part_block_reader"
+				}
+				id: "0C6185FC2C71C647"
+				type: "advancement"
+			}]
+			x: -7.6499999999999995d
+			y: 16.025d
+		}
+		{
+			dependencies: ["5AC034D0557650E0"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "24E28622D071D4DA"
+			rewards: [{
+				id: "6E1ADEF1E91E96B5"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:nbt/lectern_data"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "4C3DF694491A7C3F"
+				type: "advancement"
+			}]
+			x: -7.6499999999999995d
+			y: 17.775d
+		}
+		{
+			dependencies: ["24E28622D071D4DA"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "7900BBABBC825A60"
+			rewards: [{
+				id: "4B3841E37687369D"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:nbt/lectern_book"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "4E1C81314E35D53C"
+				type: "advancement"
+			}]
+			x: -7.6499999999999995d
+			y: 19.525d
+		}
+		{
+			dependencies: ["7900BBABBC825A60"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "46EE80E68A148896"
+			rewards: [{
+				id: "347DB240E5FC233D"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:nbt/lectern_book_name"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "7076B0C82068385C"
+				type: "advancement"
+			}]
+			x: -7.6499999999999995d
+			y: 21.275d
+		}
+		{
+			dependencies: ["318337D5D81B6F44"]
+			icon: {
+				id: "integrateddynamics:part_inventory_reader"
+			}
+			id: "511E7498BE46998F"
+			rewards: [{
+				id: "1D3DA34DA42D6078"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:basic_network_components/inventory_reading"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:part_inventory_reader"
+				}
+				id: "1FD2F65EAB58DF7C"
+				type: "advancement"
+			}]
+			x: -2.3999999999999995d
+			y: 16.025d
+		}
+		{
+			dependencies: ["318337D5D81B6F44"]
+			icon: {
+				id: "integrateddynamics:part_machine_reader"
+			}
+			id: "28A51BBEFEC9DB9F"
+			rewards: [{
+				id: "5900FFF574412DA6"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:basic_network_components/machine_reading"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:part_machine_reader"
+				}
+				id: "1C8381F0104997A1"
+				type: "advancement"
+			}]
+			x: -5.8999999999999995d
+			y: 16.025d
+		}
+		{
+			dependencies: ["28A51BBEFEC9DB9F"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "40207D6DD1AB204A"
+			rewards: [{
+				id: "7CECA1AE521602BD"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:recipe_handling/recipe_reading"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "7F1E127A1657D028"
+				type: "advancement"
+			}]
+			x: -5.8999999999999995d
+			y: 17.775d
+		}
+		{
+			dependencies: ["40207D6DD1AB204A"]
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "41C841E137EBF933"
+			rewards: [{
+				id: "5A88F9B499AA87E3"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:recipe_handling/recipe_creation"
+				criterion: ""
+				icon: {
+					id: "minecraft:stone"
+				}
+				id: "459D5600A6A5AF1F"
+				type: "advancement"
+			}]
+			x: -5.8999999999999995d
+			y: 19.525d
+		}
+		{
+			dependencies: ["41C841E137EBF933"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "4D134EFD8F860FA7"
+			rewards: [{
+				id: "463E6D6BB0BE05AD"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:recipe_handling/recipe_lookup"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "15BDA286538E2AAD"
+				type: "advancement"
+			}]
+			x: -5.8999999999999995d
+			y: 21.275d
+		}
+		{
+			dependencies: ["318337D5D81B6F44"]
+			icon: {
+				id: "integrateddynamics:part_redstone_reader"
+			}
+			id: "457498C2BF9EC0CD"
+			rewards: [{
+				id: "5D68A4EA0E692EE0"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:basic_network_components/redstone_reading"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:part_redstone_reader"
+				}
+				id: "1E068B6669ECFB9B"
+				type: "advancement"
+			}]
+			x: -4.1499999999999995d
+			y: 16.025d
+		}
+		{
+			dependencies: ["457498C2BF9EC0CD"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "3E09A69B264717F5"
+			rewards: [{
+				id: "6900B1CB145E6BB1"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:aspects/redstone_capturing"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "6BA9B2E926B4166D"
+				type: "advancement"
+			}]
+			x: -4.1499999999999995d
+			y: 17.775d
+		}
+		{
+			dependencies: ["3E09A69B264717F5"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "1F451D0BBA730DFB"
+			rewards: [{
+				id: "65E034D12AA53F63"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:aspects/redstone_observement"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "318F953FC15FB947"
+				type: "advancement"
+			}]
+			x: -4.1499999999999995d
+			y: 19.525d
+		}
+		{
+			dependencies: ["1F451D0BBA730DFB"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "6C4506FA1B82BEA3"
+			rewards: [{
+				id: "338286345901F23A"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:aspects/redstone_transmission"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "2A1C4F0DCF945F1F"
+				type: "advancement"
+			}]
+			x: -4.1499999999999995d
+			y: 21.275d
+		}
+		{
+			dependencies: ["07EDCEC3DFCCC932"]
+			icon: {
+				id: "integrateddynamics:variable_transformer_output"
+			}
+			id: "0BA6F83E30BDD28F"
+			rewards: [{
+				id: "01AC39D5E010EBDD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:network_foundations/variable_output"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable_transformer_output"
+				}
+				id: "327D4BD6926EB0C2"
+				type: "advancement"
+			}]
+			x: -0.6499999999999995d
+			y: 14.274999999999999d
+		}
+		{
+			dependencies: ["0BA6F83E30BDD28F"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "0AADAF61ACEEDA5F"
+			rewards: [{
+				id: "2A79ED73D6278C7F"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:basic_network_components/value_displaying"
+				criterion: ""
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "2EE5795A860D45EC"
+				type: "advancement"
+			}]
+			x: -0.6499999999999995d
+			y: 16.025d
+		}
+		{
+			dependencies: ["40A3F4ABFB2A53ED"]
+			id: "0C0549943A1515A7"
+			rewards: [
+				{
+					id: "30C743C0E76995F8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "58F412BEFEF9D2AC"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01936E6387E98479"
+				item: { count: 1, id: "integrateddynamics:squeezer" }
+				type: "item"
+			}]
+			x: 6.3500000000000005d
+			y: 10.774999999999999d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			id: "6E29A58F73373F90"
+			rewards: [
+				{
+					id: "5B6260A6F3F00DD4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "4BD4C23BF4A411E7"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "247CA66501B7ADBB"
+				item: { count: 1, id: "integrateddynamics:drying_basin" }
+				type: "item"
+			}]
+			x: 9.850000000000001d
+			y: 9.024999999999999d
+		}
+		{
+			dependencies: ["2C58D0BAEDA6FF3D"]
+			id: "4FC830938CE38420"
+			rewards: [{
+				id: "764F8CA57AE2FD19"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "5993287D283433F0"
+				item: { count: 1, id: "integrateddynamics:portable_logic_programmer" }
+				type: "item"
+			}]
+			x: 1.1000000000000005d
+			y: 14.274999999999999d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			id: "19C366F7187F11C2"
+			rewards: [{
+				id: "02CB54410D4F147B"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "648E87C7225E209D"
+				item: { count: 1, id: "integrateddynamics:menril_log_stripped" }
+				type: "item"
+			}]
+			x: 13.600000000000001d
+			y: 9.024999999999999d
+		}
+		{
+			dependencies: ["20B8B7C34C0881CD"]
+			id: "2C58D0BAEDA6FF3D"
+			rewards: [{
+				id: "18768518AD432703"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "62214FE2983558EB"
+				item: { count: 1, id: "integrateddynamics:logic_programmer" }
+				type: "item"
+			}]
+			x: 1.1000000000000005d
+			y: 12.524999999999999d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			id: "0036D37BBA4B3F74"
+			rewards: [{
+				id: "08A06196A41861FF"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "24F6FD60B370427B"
+				item: { count: 1, id: "integrateddynamics:menril_wood_stripped" }
+				type: "item"
+			}]
+			x: 15.350000000000001d
+			y: 9.024999999999999d
+		}
+		{
+			dependencies: ["5CFF116EB93AB475"]
+			id: "004C86C418F8BC39"
+			rewards: [{
+				id: "4F83F93E4F201C74"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "208D2FC860CC249F"
+				item: { count: 1, id: "integrateddynamics:part_connector_omni_directional" }
+				type: "item"
+			}]
+			x: 17.1d
+			y: 7.2749999999999995d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			id: "53EEFBD73E4E6709"
+			rewards: [{
+				id: "1E5827F53E101672"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2565EE6F90060BEE"
+				item: { count: 1, id: "integrateddynamics:menril_door" }
+				type: "item"
+			}]
+			x: 11.850000000000001d
+			y: 9.024999999999999d
+		}
+		{
+			dependencies: ["6E29A58F73373F90"]
+			icon: {
+				id: "integrateddynamics:drying_basin"
+			}
+			id: "7CC9A394B4591569"
+			rewards: [{
+				id: "6DDD348B97D6F620"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "7AF5B3D5E1D257F2"
+				type: "checkmark"
+			}]
+			x: 9.850000000000001d
+			y: 10.774999999999999d
+		}
+		{
+			dependencies: ["0C0549943A1515A7"]
+			icon: {
+				id: "integrateddynamics:squeezer"
+			}
+			id: "584CC45C2C509C6E"
+			rewards: [{
+				id: "052833893D3933FC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "065FF6975A1A22CE"
+				type: "checkmark"
+			}]
+			x: 6.3500000000000005d
+			y: 12.524999999999999d
+		}
+		{
+			dependencies: ["27120ECC42CCE2E5"]
+			icon: {
+				id: "integrateddynamics:menril_leaves"
+			}
+			id: "6BD8C36AA7535034"
+			rewards: [{
+				id: "7C1F8A4FA80825D9"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				biome: "integrateddynamics:meneglin"
+				icon: {
+					id: "integrateddynamics:menril_leaves"
+				}
+				id: "1C95070E3528400A"
+				type: "biome"
+			}]
+			x: 14.600000000000001d
+			y: 22.95d
+		}
+		{
+			dependencies: [
+				"2E5454743144516D"
+				"0C0549943A1515A7"
+			]
+			id: "2C6F92F8F385150B"
+			rewards: [{
+				id: "49B96035CD050400"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "56B66D801AB39738"
+				item: { count: 1, id: "integrateddynamics:mechanical_squeezer" }
+				type: "item"
+			}]
+			x: 7.100000000000001d
+			y: 28.2d
+		}
+		{
+			dependencies: [
+				"2E5454743144516D"
+				"6E29A58F73373F90"
+			]
+			id: "789978C93CA6C72F"
+			rewards: [{
+				id: "01ACFB2CA8AEC9C9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "53F4E320A188E1D9"
+				item: { count: 1, id: "integrateddynamics:mechanical_drying_basin" }
+				type: "item"
+			}]
+			x: 10.100000000000001d
+			y: 28.2d
+		}
+		{
+			dependencies: ["78B70B238192185C"]
+			id: "19E02CC5935B6F7F"
+			rewards: [
+				{
+					id: "65C96D3E1A667308"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "11D7FB3C442E920E"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "47CEF642CC201F62"
+				item: { count: 1, id: "integrateddynamics:variable_transformer_input" }
+				type: "item"
+			}]
+			x: -16.15d
+			y: 28.2d
+		}
+		{
+			dependencies: ["4F2DBE74313704DE"]
+			id: "50E7980C9DC37F58"
+			rewards: [{
+				id: "77B7508536C691E9"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "05D9A8473599F237"
+				item: { count: 1, id: "integrateddynamics:logic_director" }
+				type: "item"
+			}]
+			x: 6.600000000000001d
+			y: 31.7d
+		}
+		{
+			dependencies: ["78B70B238192185C"]
+			id: "2FFE0E224E96142B"
+			rewards: [
+				{
+					id: "57C63E78F42D608F"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "7A358A44E83B4A2A"
+					item: {
+						count: 1
+						id: "integrateddynamics:menril_berries"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "791A4B48707A619D"
+				item: { count: 1, id: "integrateddynamics:variable_transformer_output" }
+				type: "item"
+			}]
+			x: -7.4d
+			y: 28.2d
+		}
+		{
+			dependencies: [
+				"773723DB0D45E699"
+				"20B8B7C34C0881CD"
+			]
+			id: "2E5454743144516D"
+			rewards: [
+				{
+					id: "294CE585B58A6809"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "66D971607D3C9201"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6CE86E9DEC1B18E4"
+				item: { count: 1, id: "integrateddynamics:energy_battery" }
+				type: "item"
+			}]
+			x: 9.350000000000001d
+			y: 26.45d
+		}
+		{
+			dependencies: ["6BD8C36AA7535034"]
+			id: "773723DB0D45E699"
+			rewards: [
+				{
+					id: "1DACFBF7D8ECC9C3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 4
+					id: "18E0B37B0315F019"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "273B75B87A765FEC"
+				item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+				type: "item"
+			}]
+			x: 1.3500000000000014d
+			y: 24.7d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			id: "78B70B238192185C"
+			rewards: [
+				{
+					id: "1BDC0C239711523E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "53D9296BDF3F4786"
+					item: {
+						count: 1
+						id: "minecraft:piston"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5A8C4B4B1CFDFA04"
+				item: { count: 1, id: "integrateddynamics:variable" }
+				type: "item"
+			}]
+			x: -6.4d
+			y: 26.45d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "40E95EBC95CEBDD1"
+			rewards: [
+				{
+					id: "5ACDEBACB93A2A96"
+					type: "xp"
+					xp: 170
+				}
+				{
+					id: "58F66A80F905BB0A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6705E31722C427A4"
+				item: { count: 1, id: "integrateddynamics:part_machine_reader" }
+				type: "item"
+			}]
+			x: -9.15d
+			y: 33.95d
+		}
+		{
+			dependencies: ["2C6F92F8F385150B"]
+			id: "4F2DBE74313704DE"
+			rewards: [
+				{
+					id: "56AA8F8782F701DE"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "13880A3E2F57E989"
+					item: {
+						count: 1
+						id: "integrateddynamics:crystalized_menril_chunk"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "520FBC07D65571F0"
+				item: { count: 1, id: "integrateddynamics:crystalized_chorus_chunk" }
+				type: "item"
+			}]
+			x: 5.850000000000001d
+			y: 29.95d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			id: "5A9073832B616719"
+			rewards: [{
+				id: "32AF226121D333BD"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "256188C48DF202EA"
+				item: { count: 1, id: "integrateddynamics:part_static_light_panel" }
+				type: "item"
+			}]
+			x: -7.4d
+			y: 29.95d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			hide_dependency_lines: true
+			id: "46B288B49B3602E3"
+			rewards: [{
+				id: "39A7498F34313597"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "79BAD680508011A9"
+				item: { count: 1, id: "integrateddynamics:part_machine_writer" }
+				type: "item"
+			}]
+			x: -1.9000000000000004d
+			y: 31.7d
+		}
+		{
+			dependencies: ["2E5454743144516D"]
+			id: "5E2EA671E4EAAD02"
+			rewards: [{
+				id: "68D22D4D75AD533E"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "563C8F2E3927D9B1"
+				item: { count: 1, id: "integrateddynamics:coal_generator" }
+				type: "item"
+			}]
+			x: 11.850000000000001d
+			y: 28.2d
+		}
+		{
+			dependencies: [
+				"773723DB0D45E699"
+				"20B8B7C34C0881CD"
+			]
+			hide_dependency_lines: true
+			id: "5D1B876E5E8CD5E3"
+			rewards: [
+				{
+					id: "033DB40310C9A666"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 2
+					id: "05E1DC52F21ADB26"
+					item: {
+						count: 1
+						id: "minecraft:clock"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0DC0C3CF1187447B"
+				item: { count: 1, id: "integrateddynamics:variablestore" }
+				type: "item"
+			}]
+			x: 15.850000000000001d
+			y: 26.45d
+		}
+		{
+			dependencies: ["6BD8C36AA7535034"]
+			id: "24DF68A3335CE85D"
+			rewards: [{
+				id: "531EEE4AC747CEB3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4DA158DF723F14C2"
+				item: { count: 1, id: "integrateddynamics:menril_berries" }
+				type: "item"
+			}]
+			x: 20.6d
+			y: 24.7d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			hide_dependency_lines: true
+			id: "189ABAB4D0F36D79"
+			rewards: [{
+				id: "73F4E11AA6845E9C"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "772044AFF1D333A3"
+				item: { count: 1, id: "integrateddynamics:labeller" }
+				type: "item"
+			}]
+			x: 17.6d
+			y: 26.45d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			id: "78182412137E0377"
+			rewards: [{
+				id: "4226E6DF4480F206"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "436F9B9BEEA90B0B"
+				item: { count: 1, id: "integrateddynamics:cable" }
+				type: "item"
+			}]
+			x: 14.100000000000001d
+			y: 26.45d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			id: "2A48C769E0AE06BC"
+			rewards: [{
+				id: "780FAC170B1E370F"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "091475490F96DD3C"
+				item: { count: 1, id: "integrateddynamics:enhancement_offset" }
+				type: "item"
+			}]
+			x: -16.15d
+			y: 29.95d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			hide_dependency_lines: true
+			id: "6C358D4467368475"
+			rewards: [{
+				id: "154B45FE4F9A314A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2766422248395758"
+				item: { count: 1, id: "integrateddynamics:on_the_dynamics_of_integration" }
+				type: "item"
+			}]
+			x: 15.850000000000001d
+			y: 28.2d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			id: "76F18DDE35F309E7"
+			rewards: [{
+				id: "1A460B8BD3152F68"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4966BC3A51C85296"
+				item: { count: 1, id: "integrateddynamics:part_audio_reader" }
+				type: "item"
+			}]
+			x: -16.15d
+			y: 31.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			id: "6A0C51D31D612BBD"
+			rewards: [{
+				id: "749265ED224C07D4"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6941C88CC3247F44"
+				item: { count: 1, id: "integrateddynamics:part_block_reader" }
+				type: "item"
+			}]
+			x: -16.15d
+			y: 33.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "13E8756DF758652A"
+			rewards: [{
+				id: "7C61B18C7B05AC70"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "7F3A4E6D16DA5271"
+				item: { count: 1, id: "integrateddynamics:part_connector_mono_directional" }
+				type: "item"
+			}]
+			x: -13.899999999999999d
+			y: 29.95d
+		}
+		{
+			dependencies: ["5A9073832B616719"]
+			id: "5847A294B6CCD8D9"
+			rewards: [{
+				id: "2C9905C82F998FE4"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "0D5A077BAF8D99A2"
+				item: { count: 1, id: "integrateddynamics:part_dynamic_light_panel" }
+				type: "item"
+			}]
+			x: -7.4d
+			y: 31.7d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "39E2B29FD256C925"
+			rewards: [{
+				id: "3D7063A60AF6C2C1"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "7047005E64C1D39C"
+				item: { count: 1, id: "integrateddynamics:part_entity_reader" }
+				type: "item"
+			}]
+			x: -13.899999999999999d
+			y: 31.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "7A9A4F193BC12ED7"
+			rewards: [{
+				id: "3C36FEBD515A6F07"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2EF97CC6D5332A21"
+				item: { count: 1, id: "integrateddynamics:part_extradimensional_reader" }
+				type: "item"
+			}]
+			x: -13.899999999999999d
+			y: 33.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "3FD5D6A7823FD189"
+			rewards: [{
+				id: "745219FAE655388C"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "57907672CD0F7D40"
+				item: { count: 1, id: "integrateddynamics:part_fluid_reader" }
+				type: "item"
+			}]
+			x: -11.399999999999999d
+			y: 29.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "29A25ECC23C2FD9B"
+			rewards: [{
+				id: "4D5DD2C0A958523A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "709404064E569210"
+				item: { count: 1, id: "integrateddynamics:part_inventory_reader" }
+				type: "item"
+			}]
+			x: -11.399999999999999d
+			y: 31.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "72F48F42E0020AA3"
+			rewards: [{
+				id: "56B056A15391ACCF"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "7F1371D653F7041B"
+				item: { count: 1, id: "integrateddynamics:part_network_reader" }
+				type: "item"
+			}]
+			x: -11.399999999999999d
+			y: 33.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "6A518F3D95EFB1D0"
+			rewards: [{
+				id: "6BF83E0FC782C8BE"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "0B3B7B0443B532AE"
+				item: { count: 1, id: "integrateddynamics:part_redstone_reader" }
+				type: "item"
+			}]
+			x: -9.15d
+			y: 29.95d
+		}
+		{
+			dependencies: ["19E02CC5935B6F7F"]
+			hide_dependency_lines: true
+			id: "724399D2A1938F8A"
+			rewards: [{
+				id: "6B6C0FAF251E58D1"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "4DD36C663F566CBA"
+				item: { count: 1, id: "integrateddynamics:part_world_reader" }
+				type: "item"
+			}]
+			x: -9.15d
+			y: 31.95d
+		}
+		{
+			dependencies: ["24DF68A3335CE85D"]
+			id: "746C35050F3B4625"
+			rewards: [{
+				id: "0FD74BBE249FBB5B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "210744D37E101553"
+				item: { count: 1, id: "integrateddynamics:proto_chorus" }
+				type: "item"
+			}]
+			x: 22.35d
+			y: 26.45d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			hide_dependency_lines: true
+			id: "1FAF3F988494E723"
+			rewards: [{
+				id: "1555583F0BF65532"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "581B39E34FC8948B"
+				item: { count: 1, id: "integrateddynamics:wrench" }
+				type: "item"
+			}]
+			x: 17.6d
+			y: 28.2d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			id: "4EFE2FBC3A52806B"
+			rewards: [{
+				id: "5AB422D12EC631D1"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "2127A104567AF3A5"
+				item: { count: 1, id: "integrateddynamics:part_audio_writer" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 29.95d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			id: "72A18B571E56AEE5"
+			rewards: [{
+				id: "4A0C790B9A23F69A"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "0810E2CCDAC44114"
+				item: { count: 1, id: "integrateddynamics:part_effect_writer" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 31.7d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			hide_dependency_lines: true
+			id: "6812938872565A6D"
+			rewards: [{
+				id: "3A64948D183697F3"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "701446CDEAC8588F"
+				item: { count: 1, id: "integrateddynamics:part_entity_writer" }
+				type: "item"
+			}]
+			x: -3.6500000000000004d
+			y: 29.95d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			hide_dependency_lines: true
+			id: "3DF7078E01622BD7"
+			rewards: [{
+				id: "56531FF8526F0699"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "053E49FBB92F38F9"
+				item: { count: 1, id: "integrateddynamics:part_inventory_writer" }
+				type: "item"
+			}]
+			x: -3.6500000000000004d
+			y: 31.7d
+		}
+		{
+			dependencies: ["2FFE0E224E96142B"]
+			hide_dependency_lines: true
+			id: "56B81ECB102E4E12"
+			rewards: [{
+				id: "06FDD90D611D3D3E"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "03CAD6AD1F03E08E"
+				item: { count: 1, id: "integrateddynamics:part_redstone_writer" }
+				type: "item"
+			}]
+			x: -1.9000000000000004d
+			y: 29.95d
+		}
+		{
+			dependencies: ["78B70B238192185C"]
+			id: "482BD561057CB3D8"
+			rewards: [{
+				id: "21A6E544EA56ECC9"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "501C0D9CDB04A374"
+				item: { count: 1, id: "integrateddynamics:delay" }
+				type: "item"
+			}]
+			x: -0.40000000000000036d
+			y: 28.2d
+		}
+		{
+			dependencies: ["78B70B238192185C"]
+			id: "49AA1391B94A515A"
+			rewards: [{
+				id: "7D1776C35B1C7EF8"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "0CA1FD05A55E492F"
+				item: { count: 1, id: "integrateddynamics:materializer" }
+				type: "item"
+			}]
+			x: 1.3500000000000014d
+			y: 28.2d
+		}
+		{
+			dependencies: ["78B70B238192185C"]
+			id: "5F72D5D64CB9D697"
+			rewards: [{
+				id: "0DF7B5DC82CB7AE4"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "3C3256DC7F2AA7A0"
+				item: { count: 1, id: "integrateddynamics:proxy" }
+				type: "item"
+			}]
+			x: 3.1000000000000014d
+			y: 28.2d
+		}
+		{
+			dependencies: ["773723DB0D45E699"]
+			id: "2A125C8BAA00E8ED"
+			rewards: [{
+				id: "300D64C16BE1FAA3"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "646DAE901644A034"
+				item: { count: 1, id: "integrateddynamics:facade" }
+				type: "item"
+			}]
+			x: 14.100000000000001d
+			y: 28.2d
+		}
+		{
+			dependencies: ["24DF68A3335CE85D"]
+			id: "16D5540F180C8DED"
+			rewards: [{
+				id: "461D2A8DFE7865A4"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "769C0E216588F346"
+				item: { count: 1, id: "integrateddynamics:menril_torch" }
+				type: "item"
+			}]
+			x: 18.85d
+			y: 26.45d
+		}
+		{
+			dependencies: ["24DF68A3335CE85D"]
+			id: "5D2CC7E693597A45"
+			rewards: [{
+				id: "4867A5CC91045850"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "376A996F10BCF16C"
+				item: { count: 1, id: "integrateddynamics:menril_torch_stone" }
+				type: "item"
+			}]
+			x: 20.6d
+			y: 26.45d
+		}
+		{
+			dependencies: ["6BD8C36AA7535034"]
+			id: "78CB475D3024A371"
+			rewards: [{
+				id: "4ED30CCEAC88FFFC"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "56850B5B32D45804"
+				item: { count: 1, id: "integrateddynamics:menril_log_filled" }
+				type: "item"
+			}]
+			x: 25.85d
+			y: 24.7d
+		}
+		{
+			dependencies: ["6BD8C36AA7535034"]
+			id: "7A953DB7D672BA61"
+			rewards: [{
+				id: "4C5BE9E718BB28DA"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0B3416F6D3C2EE40"
+				item: { count: 1, id: "integrateddynamics:menril_sapling" }
+				type: "item"
+			}]
+			x: 27.6d
+			y: 24.7d
+		}
+		{
+			dependencies: ["6BD8C36AA7535034"]
+			id: "3C8C7308EDCBD8B3"
+			rewards: [{
+				id: "659C652236010801"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "056326EF79A06D1F"
+				item: { count: 1, id: "integrateddynamics:menril_leaves" }
+				type: "item"
+			}]
+			x: 24.1d
+			y: 24.7d
+		}
+		{
+			dependencies: ["4F2DBE74313704DE"]
+			id: "76F870CC9C6E78C0"
+			rewards: [{
+				id: "4764AA74512C944B"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "4DD9F8CF99A6C616"
+				item: { count: 1, id: "integrateddynamics:crystalized_chorus_brick" }
+				type: "item"
+			}]
+			x: 4.850000000000001d
+			y: 31.7d
+		}
+		{
+			dependencies: ["2C6F92F8F385150B"]
+			icon: {
+				id: "integrateddynamics:mechanical_squeezer"
+			}
+			id: "477E7865DEA3FF3B"
+			rewards: [{
+				id: "1F2AE9E6FC1F908D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "029184F8674EAAA7"
+				type: "checkmark"
+			}]
+			x: 8.350000000000001d
+			y: 29.95d
+		}
+		{
+			dependencies: ["789978C93CA6C72F"]
+			icon: {
+				id: "integrateddynamics:mechanical_drying_basin"
+			}
+			id: "5524350861FC8057"
+			rewards: [{
+				id: "541C1677B8540206"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "5CDFBA82CEA34A6F"
+				type: "checkmark"
+			}]
+			x: 10.100000000000001d
+			y: 29.95d
+		}
+		{
+			dependencies: ["07EDCEC3DFCCC932"]
+			icon: {
+				id: "integrateddynamics:logic_programmer"
+			}
+			id: "2E15622F1CCA9B5B"
+			rewards: [{
+				id: "5E838A56A837097A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:logic_operations/logic_programming"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:logic_programmer"
+				}
+				id: "3C0285FA30C22F42"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 40.0d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			icon: {
+				id: "minecraft:apple"
+			}
+			id: "4C5CEE8D10146A1C"
+			rewards: [{
+				id: "6080DCC250F1F7CD"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:advanced_operations/item_origin_identification"
+				criterion: ""
+				icon: {
+					id: "minecraft:apple"
+				}
+				id: "154D67E4AF001603"
+				type: "advancement"
+			}]
+			x: 11.75d
+			y: 41.75d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "4B45CCB8992EDE70"
+			rewards: [{
+				id: "10EB32B201ACBF58"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:advanced_operations/logical_list_building"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "5150667899685963"
+				type: "advancement"
+			}]
+			x: 11.75d
+			y: 43.5d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "3C9458D4DA728D2F"
+			rewards: [{
+				id: "71D535506A72AB6A"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:advanced_operations/what_would_i_be_looking_at"
+				criterion: ""
+				icon: {
+					id: "minecraft:stone"
+				}
+				id: "1E0A07523697A20A"
+				type: "advancement"
+			}]
+			x: 4.75d
+			y: 41.75d
+		}
+		{
+			dependencies: ["3C9458D4DA728D2F"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "2F0C0DE2854A63A4"
+			rewards: [
+				{
+					id: "0872C400E2DAF7DA"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "09B2F3E5653600BF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "integrateddynamics:challenges/creeper_taming"
+				criterion: ""
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "7054D4DC9DEB0455"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["3C9458D4DA728D2F"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "1EA20DF3EAAC76AA"
+			rewards: [
+				{
+					id: "05DF8D37BB814F5D"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "5464A57A1D30B5F4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "integrateddynamics:challenges/recursive_recursion"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "447DE72B9B0102C5"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 43.5d
+		}
+		{
+			dependencies: ["3C9458D4DA728D2F"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "4E4B582C27DF780D"
+			rewards: [
+				{
+					id: "1BA857DDA41BBC14"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "41D54783E4E5DCB3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "integrateddynamics:challenges/smart_pressure_plate"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "3FDB9FF2CFC1F606"
+				type: "advancement"
+			}]
+			x: 4.75d
+			y: 43.5d
+		}
+		{
+			dependencies: ["3C9458D4DA728D2F"]
+			icon: {
+				id: "minecraft:wet_sponge"
+			}
+			id: "6713080358C0854A"
+			rewards: [
+				{
+					id: "096198154CD71AA0"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "76C687661B1208E8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "integrateddynamics:challenges/sponge_step_sound"
+				criterion: ""
+				icon: {
+					id: "minecraft:wet_sponge"
+				}
+				id: "58645C9EE3204D9B"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 43.5d
+		}
+		{
+			dependencies: ["3C9458D4DA728D2F"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "47195F4AF635D079"
+			rewards: [
+				{
+					id: "5084219493BD74F4"
+					type: "xp"
+					xp: 390
+				}
+				{
+					id: "15764C28E36CEE44"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "integrateddynamics:challenges/tool_for_obsidian"
+				criterion: ""
+				icon: {
+					id: "minecraft:obsidian"
+				}
+				id: "282E478F6D7A50DF"
+				type: "advancement"
+			}]
+			x: 9.5d
+			y: 43.5d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "39F33C9B0F2C0D86"
+			rewards: [{
+				id: "4D279B316DAA5051"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:logic_operations/constant_definition"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "6106EB0620B39D94"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 41.75d
+		}
+		{
+			dependencies: ["39F33C9B0F2C0D86"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "7D566E4ADC5B66DB"
+			rewards: [{
+				id: "32A1D1C08CDE2091"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:logic_operations/arithmetic_addition"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "0E2FFF282198A773"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 43.5d
+		}
+		{
+			dependencies: ["7D566E4ADC5B66DB"]
+			icon: {
+				id: "integrateddynamics:materializer"
+			}
+			id: "5B7A84D0BFF7AF21"
+			rewards: [{
+				id: "60A90AE6451CA3E1"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:advanced_network_components/variable_materialization"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:materializer"
+				}
+				id: "6316FE325C4111A3"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 45.25d
+		}
+		{
+			dependencies: ["7D566E4ADC5B66DB"]
+			icon: {
+				id: "integrateddynamics:proxy"
+			}
+			id: "614025226042E9C7"
+			rewards: [{
+				id: "643AD7A50FAC2883"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:advanced_network_components/variable_proxying"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:proxy"
+				}
+				id: "2C7EE7CF5FECE258"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 45.25d
+		}
+		{
+			dependencies: ["614025226042E9C7"]
+			icon: {
+				id: "integrateddynamics:delay"
+			}
+			id: "08E334AE9508269E"
+			rewards: [{
+				id: "6D3347EBC9905467"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:saving_state/variable_delaying"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:delay"
+				}
+				id: "38779FC22F5EEE26"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 47.0d
+		}
+		{
+			dependencies: ["08E334AE9508269E"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "62E41F4A0A2F0D03"
+			rewards: [{
+				id: "43D883ED1318D2EC"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:saving_state/state_latching"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "12CEC95966527088"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 48.75d
+		}
+		{
+			dependencies: ["62E41F4A0A2F0D03"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "2D8832D6648199D9"
+			rewards: [{
+				id: "76F780570B207454"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:saving_state/state_toggling"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "5FD7D3329680A6D6"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 50.5d
+		}
+		{
+			dependencies: ["7D566E4ADC5B66DB"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "7B6F45EBFC3E4DE0"
+			rewards: [{
+				id: "10D83BCBAAB94085"
+				type: "xp"
+				xp: 145
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:expressions/expression_writing"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "1D39748FBA2A31B4"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 45.25d
+		}
+		{
+			dependencies: ["7B6F45EBFC3E4DE0"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "44EBD377EED70682"
+			rewards: [{
+				id: "1189CE10501D43AE"
+				type: "xp"
+				xp: 160
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:expressions/expression_nesting"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "3EAC209405EA5B18"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 47.0d
+		}
+		{
+			dependencies: ["44EBD377EED70682"]
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "5F6CDB7F1533071C"
+			rewards: [{
+				id: "6F7E096EC8746F31"
+				type: "xp"
+				xp: 175
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:expressions/expression_operator"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "4169DED09D1413EC"
+				type: "advancement"
+			}]
+			x: -3.75d
+			y: 48.75d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "1D9C6E8DD0748E37"
+			rewards: [{
+				id: "47ECF1328370E304"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:the_value_of_operators/dynamic_additions"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "2A9274310A850A1E"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 41.75d
+		}
+		{
+			dependencies: ["2E15622F1CCA9B5B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "integrateddynamics:variable"
+			}
+			id: "018D4A8BBE20382A"
+			rewards: [{
+				id: "2C7A08F65450B674"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				advancement: "integrateddynamics:the_value_of_operators/dynamic_list_filtering"
+				criterion: ""
+				icon: {
+					id: "integrateddynamics:variable"
+				}
+				id: "73314E84A2B55286"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 43.5d
+		}
+		{
+			icon: {
+				id: "modern_industrialization:guidebook"
+			}
+			id: "4ED616BDC3C5F3E2"
+			rewards: [
+				{
+					id: "23A51B96A776EF7A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "5C9461F38D988D82"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "modern_industrialization:guidebook"
+				criterion: ""
+				icon: {
+					id: "modern_industrialization:guidebook"
+				}
+				id: "578CBB255DAAF14F"
+				type: "advancement"
+			}]
+			x: 73.375d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "modern_industrialization:bronze_compressor"
+			}
+			id: "5CA0F4481E389AEF"
+			rewards: [{
+				id: "27BB34C74AA20CD4"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "31420E379BD974AB"
+				item: { count: 1, id: "modern_industrialization:bronze_compressor" }
+				type: "item"
+			}]
+			x: 78.625d
+			y: 3.5d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "modern_industrialization:bronze_mixer"
+			}
+			id: "583FDD0F6D63C212"
+			rewards: [{
+				id: "6A62A19CFC916B97"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "2865BA4F3D9FD0FC"
+				item: { count: 1, id: "modern_industrialization:bronze_mixer" }
+				type: "item"
+			}]
+			x: 78.625d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "modern_industrialization:coke_oven"
+			}
+			id: "442E28D9B6893119"
+			rewards: [{
+				id: "71D40670B7FF71F5"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "6730B1C46615160B"
+				item: { count: 1, id: "modern_industrialization:coke_oven" }
+				type: "item"
+			}]
+			x: 61.625d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "modern_industrialization:fire_clay_bricks"
+			}
+			id: "364D965EB410152C"
+			rewards: [{
+				id: "555B582A39B3CFAB"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "54CE3729E8A9F95B"
+				item: { count: 1, id: "modern_industrialization:fire_clay_bricks" }
+				type: "item"
+			}]
+			x: 71.375d
+			y: 3.5d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "modern_industrialization:wrench"
+			}
+			id: "48AAADA5630383A2"
+			optional: true
+			rewards: [{
+				id: "686E48D9F0E402C4"
+				type: "xp"
+				xp: 110
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				advancement: "modern_industrialization:matches_multiple_recipes"
+				criterion: ""
+				icon: {
+					id: "modern_industrialization:wrench"
+				}
+				id: "2C59B566B9384A2B"
+				type: "advancement"
+			}]
+			x: 78.625d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0FD2F83BE6225EE3"]
+			id: "2CA7B51FB4AF2D1F"
+			rewards: [{
+				id: "48E0397EF973EBDF"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "259C29732BEBBAAD"
+				item: { count: 1, id: "modern_industrialization:packer_block_template" }
+				type: "item"
+			}]
+			x: 65.375d
+			y: 5.25d
+		}
+		{
+			hide_dependency_lines: true
+			id: "1015C8C919A2B9DE"
+			rewards: [{
+				id: "2AA7759AFA1E9D5D"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "32913103AEE45B5A"
+				item: { count: 1, id: "modern_industrialization:bronze_curved_plate" }
+				type: "item"
+			}]
+			x: 76.625d
+			y: 3.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "27444BD10B93CBF6"
+			rewards: [{
+				id: "2BB2E78F97FCEC2F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "47397DF5C2EFBAFC"
+				item: { count: 1, id: "modern_industrialization:bronze_machine_casing" }
+				type: "item"
+			}]
+			x: 76.625d
+			y: 7.0d
+		}
+		{
+			id: "4148114A96A28642"
+			rewards: [{
+				id: "25341ABAC0DB7E0C"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "6EE6C354471D88A3"
+				item: { count: 1, id: "modern_industrialization:bronze_drill" }
+				type: "item"
+			}]
+			x: 63.625d
+			y: 7.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "65C6B4E397BA318D"
+			rewards: [{
+				id: "2E5FA11D85B4146D"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "35C28B56D76CB913"
+				item: { count: 1, id: "modern_industrialization:steel_ingot" }
+				type: "item"
+			}]
+			x: 74.625d
+			y: 5.25d
+		}
+		{
+			id: "0FD2F83BE6225EE3"
+			rewards: [
+				{
+					id: "519990812863DAFE"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 2
+					id: "1C3163D517D2FAD5"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "07E2DA56E2594ABB"
+				item: { count: 1, id: "modern_industrialization:steel_plate" }
+				type: "item"
+			}]
+			x: 66.125d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4ED616BDC3C5F3E2"]
+			id: "461680C477A54929"
+			rewards: [{
+				id: "11CAA0FB6461BD16"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2C86F32FB79ED696"
+				item: { count: 1, id: "modern_industrialization:aluminum_tank" }
+				type: "item"
+			}]
+			x: 80.125d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0FD2F83BE6225EE3"]
+			id: "55BC9F4371CE987C"
+			rewards: [{
+				id: "208C1729477A659B"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "11C692EECE78D532"
+				item: { count: 1, id: "modern_industrialization:steel_tank" }
+				type: "item"
+			}]
+			x: 67.125d
+			y: 5.25d
+		}
+		{
+			dependencies: ["364D965EB410152C"]
+			id: "79DA02955A922B33"
+			rewards: [{
+				id: "510F07DE2F2A7DBA"
+				type: "xp"
+				xp: 130
+			}]
+			tasks: [{
+				id: "1CA97434F70D2F83"
+				item: { count: 1, id: "modern_industrialization:bronze_boiler" }
+				type: "item"
+			}]
+			x: 72.375d
+			y: 5.25d
+		}
+		{
+			hide_dependency_lines: true
+			id: "410AA519279AE5A5"
+			rewards: [{
+				id: "18CC21552F07C8B0"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "256B37BED49C5C0B"
+				item: { count: 1, id: "modern_industrialization:bronze_tank" }
+				type: "item"
+			}]
+			x: 76.625d
+			y: 5.25d
+		}
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "modern_industrialization:forge_hammer"
+			}
+			id: "42DA54AB30B8CA95"
+			rewards: [{
+				id: "603A4418B96B7412"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "0786614E5A6A2FAA"
+				type: "checkmark"
+			}]
+			x: 74.625d
+			y: 3.5d
+		}
+		{
+			dependencies: ["442E28D9B6893119"]
+			icon: {
+				id: "modern_industrialization:coke_oven"
+			}
+			id: "0526687A701CC19C"
+			rewards: [{
+				id: "012F86DE832B55B5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "2A6B60CA4DB73E76"
+				type: "checkmark"
+			}]
+			x: 61.625d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "modern_industrialization:steam_blast_furnace"
+			}
+			id: "79AA489E7AD30D6E"
+			rewards: [{
+				id: "1029A35A738EF83A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "rsquare"
+			size: 0.85d
+			tasks: [{
+				id: "0E9552DE0EEA3828"
+				type: "checkmark"
+			}]
+			x: 70.625d
+			y: 7.0d
+		}
+	]
+}

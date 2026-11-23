@@ -7,16 +7,14 @@
     "ingot",
     "nugget",
     "storage_block",
-    "gear",
-    "fluid"
+    "gear"
   ],
   "properties": {
     "materialType": "gem",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "FFC603",
-    "fluidColor": "FFC603"
+    "materialColor": "FFC603"
   },
   "oreDrop": {
     "drop": "forcecraft:force_gem",

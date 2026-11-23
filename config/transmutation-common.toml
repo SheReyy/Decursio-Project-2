@@ -1,0 +1,73 @@
+# Transmutation Ore - common config
+#
+# HOW IT WORKS
+# The Transmutation Table turns a material into the next one of the chain
+# (Coal Ingot -> Copper -> Iron -> Gold -> Diamond -> Emerald), using a Nether catalyst in the bottom slot.
+# Every step needs a catalyst of a minimum tier:
+#   Tier I    Netherrack Dust
+#   Tier II   Netherquartz Dust
+#   Tier III  Blazing Dust
+#   Tier IV   Philosopher's Stone (never consumed)
+# In Dissolution mode the table does the opposite: a material breaks down into the previous one, with a loss.
+#
+# RECIPES
+# Transmutations are recipes of type "transmutation:transmutation" (data/<namespace>/recipe/*.json):
+# datapacks can add, change or remove them, for any item of any mod, not only ores and metals.
+# Catalysts are the item tags transmutation:catalysts/tier_1 ... tier_4.
+# Example of a recipe:
+#   {
+#     "type": "transmutation:transmutation",
+#     "ingredient": "minecraft:iron_ingot",   (an item, or a tag like "#c:ingots/iron")
+#     "count": 2,                             (items used, default 1)
+#     "result": {"id": "minecraft:gold_ingot"},  (or {"tag": "c:ingots/silver"}, with an optional "count")
+#     "tier": 2,                              (minimum catalyst tier, 1 to 4)
+#     "time": 200,                            (ticks, default 200)
+#     "experience": 0.4,                      (default 0)
+#     "reversible": true                      (can be dissolved back, default true)
+#   }
+#
+
+#How the Transmutation Table works
+[table]
+	#Working speed of the table (2.0 = twice as fast)
+	speed = 1.0
+	#Multiplies the items consumed by every transmutation (2.0 = twice as many, rounded up)
+	cost_multiplier = 1.0
+
+#How long the catalysts last, in ticks of work (20 ticks = 1 second)
+[catalysts]
+	#Tier I catalysts (Netherrack Dust)
+	tier_1_duration = 400
+	#Tier II catalysts (Netherquartz Dust)
+	tier_2_duration = 1600
+	#Tier III catalysts (Blazing Dust)
+	tier_3_duration = 4800
+	#How many times faster the table works with the Philosopher's Stone
+	philosophers_stone_speed = 2.0
+
+#Dissolution mode: break a material down into the previous one of the chain
+[dissolution]
+	#Allow the Dissolution mode
+	enabled = true
+	#Part of the items used by the transmutation given back by the dissolution (0.5 = half, at least 1)
+	return = 0.5
+
+#Which transmutations are active
+[recipes]
+	#Transmutations into the metals of other mods (tin, lead, silver, nickel...), active only when a mod adds them
+	modded_metals = true
+	#A few example transmutations beyond ores and metals: Rotten Flesh to Leather, Gravel to Flint, Sand to Clay,
+	#Obsidian to Crying Obsidian, Amethyst Shards to Echo Shards
+	examples = true
+	#With the Philosopher's Stone, diamonds can be transmuted into Netherite Scrap
+	netherite = true
+	#When a recipe gives an item from a tag (like c:ingots/tin), items of these mods come first: ["minecraft", "othermod"]
+	preferred_mods = ["minecraft"]
+	#Recipe ids to turn off: ["transmutation:transmutation/diamond_to_emerald"]
+	disabled_recipes = []
+
+#Tools of the mod (changes need a restart)
+[tools]
+	#How many times the Mortar and Pestle can grind before breaking (it can be repaired with stone in an anvil)
+	mortar_durability = 512
+

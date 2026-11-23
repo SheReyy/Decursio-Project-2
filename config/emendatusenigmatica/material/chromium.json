@@ -7,15 +7,13 @@
     "ingot",
     "nugget",
     "dust",
-    "plate",
-    "fluid"
+    "plate"
   ],
   "properties": {
     "materialType": "metal",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "E0B1CA",
-    "fluidColor": "B56D8B"
+    "materialColor": "E0B1CA"
   }
 }

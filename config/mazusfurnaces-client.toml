@@ -1,0 +1,7 @@
+#Unidade das temperaturas mostradas nos fornos / Unit used to display kiln temperatures
+#Allowed Values: CELSIUS, FAHRENHEIT
+temperatureUnit = "CELSIUS"
+#Mostra, apagado, o que o lote vai dar nos slots de saída das fornalhas de carga / Show the batch output, faded, in the charge furnaces' output slots
+showOutputPreview = true
+#Telas dos fornos desenhadas com os materiais de cada um; desligado, a tela cinza vanilla / Kiln and furnace screens drawn in their own materials; off, the plain vanilla gray screen
+artisticScreens = false

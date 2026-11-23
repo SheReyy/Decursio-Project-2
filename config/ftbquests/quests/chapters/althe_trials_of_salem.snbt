@@ -1,0 +1,880 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "althe_trials_of_salem"
+	group: "23BDECBFB42C8164"
+	icon: {
+		id: "witchery:mutating_sprig"
+	}
+	id: "120C68F8BADC4E44"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20043ADAD03C6E1A"
+			rewards: [{
+				id: "014AF08C99731248"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3E8CC88135700655"
+				item: { count: 1, id: "witchery:copper_cauldron" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "4B48DD9D6DAF6CF0"
+			rewards: [{
+				id: "3FB2433FECF98A3D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "5B8C84136BDA2747"
+					item: { count: 1, id: "witchery:mandrake_seeds" }
+					type: "item"
+				}
+				{
+					id: "62FAB43186B00E03"
+					item: { count: 1, id: "witchery:belladonna_seeds" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4B48DD9D6DAF6CF0"]
+			id: "28745977CD28BF27"
+			rewards: [{
+				id: "162AAA474C6D87A3"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "077C7B01B74E5049"
+				item: { count: 1, id: "witchery:guidebook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4B48DD9D6DAF6CF0"]
+			id: "06BFA9AB2CCBC707"
+			rewards: [{
+				id: "52BB2D8027D2802F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "37A704419AA63E6B"
+				item: { count: 1, id: "witchery:mandrake_root" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			id: "547A539CC763C75F"
+			rewards: [{
+				id: "3ABE394A15CD21A9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5D750D8ED8E52B9F"
+				item: { count: 1, id: "witchery:clay_jar" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["547A539CC763C75F"]
+			id: "59819C05AF7E945D"
+			rewards: [{
+				id: "068FD52F5957507F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0E0489F72E19388F"
+				item: { count: 1, id: "witchery:jar" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E8D2D96F34F8E93"]
+			id: "4969A4A168E9A28A"
+			rewards: [{
+				id: "0006547BB019971E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "122006F917219602"
+				item: { count: 1, id: "witchery:copper_witches_oven" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			id: "488914EFB8D7EC07"
+			rewards: [{
+				id: "6072C421299FFAD5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0CF3E24173479149"
+				item: { count: 1, id: "witchery:wood_ash" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "08084A54C85222BF"
+			rewards: [{
+				id: "1F1C5BAA0C0C727E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "08AD7F67EC56385D"
+				item: { count: 1, id: "witchery:breath_of_the_goddess" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			id: "1B389EEB94BE4430"
+			rewards: [{
+				id: "3F14907A339766A6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "745EAF764DA1E118"
+				item: { count: 1, id: "witchery:exhale_of_the_horned_one" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			id: "1CE58A69782FC544"
+			rewards: [{
+				id: "45E6A88E8554CF45"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "63F3AC2108FFB174"
+				item: { count: 1, id: "witchery:rowan_sapling" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"08084A54C85222BF"
+				"1CE58A69782FC544"
+			]
+			id: "7F889E091296C5AB"
+			rewards: [{
+				id: "24D019DA694154D8"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6CCB3351C078DC36"
+				item: { count: 1, id: "witchery:deepslate_altar_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			id: "78EF08882A39BDE5"
+			rewards: [{
+				id: "4EC47C47E5C38E66"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "33F695D7EB8ECFAE"
+				item: { count: 1, id: "witchery:foul_fume" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1CE58A69782FC544"]
+			id: "1DCF326AD003388C"
+			rewards: [{
+				id: "19074BA3EBC4EF1F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7C1109ACFB8A1BD8"
+				item: { count: 1, id: "witchery:whiff_of_magic" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["06BFA9AB2CCBC707"]
+			id: "7B9153A80779E480"
+			rewards: [{
+				id: "058668BB04109110"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "20516E7158FF4DAA"
+				item: { count: 1, id: "witchery:mutandis" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7B9153A80779E480"]
+			id: "260F6512BF79C449"
+			optional: true
+			rewards: [{
+				id: "284CCF1D741560D6"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2DCAE160120B2277"
+				item: { count: 1, id: "witchery:hawthorn_sapling" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			id: "51851E382522AF0A"
+			optional: true
+			rewards: [{
+				id: "5FDCFF718D551557"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "64889A2E271B5AB3"
+				item: { count: 1, id: "witchery:copper_witches_oven_fume_extension" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			id: "48EB0F76A9540D79"
+			rewards: [{
+				id: "7E2CB3820A4919B4"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1F654208A2B1E8A6"
+				item: { count: 1, id: "witchery:attuned_stone" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["48EB0F76A9540D79"]
+			id: "6DEC8A74B325AAA8"
+			rewards: [{
+				id: "54F4A5BE19765CD1"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "32C223430BDF6B9F"
+				item: { count: 1, id: "witchery:distillery" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6DEC8A74B325AAA8"
+				"78EF08882A39BDE5"
+			]
+			id: "4053D1516EDEA349"
+			rewards: [{
+				id: "154C9E0CFEF7436C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "61A96F94A4A44F6A"
+				item: { count: 1, id: "witchery:oil_of_vitriol" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -6.0d
+		}
+		{
+			id: "3964EF8DF3761AE0"
+			rewards: [{
+				id: "332752B89CE2DE4D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0D1705BB51226E46"
+				item: { count: 1, id: "witchery:gypsum" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"6DEC8A74B325AAA8"
+				"08084A54C85222BF"
+			]
+			id: "727DDCC4A7CE7AA1"
+			rewards: [{
+				id: "54F4D4AF04E1C7EA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1FBD7F5C7A5DB5F1"
+				item: { count: 1, id: "witchery:tear_of_the_goddess" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			id: "31EC3E4E3E2A7909"
+			rewards: [{
+				id: "10BA68C50EC2F99B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "604EB250541EA82C"
+				item: { count: 1, id: "witchery:ritual_chalk" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"31EC3E4E3E2A7909"
+				"06BFA9AB2CCBC707"
+			]
+			id: "0D58695A6EF51999"
+			rewards: [{
+				id: "19A74130D2BBA642"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "12D41EFDCFF7FAF5"
+				item: { count: 1, id: "witchery:golden_ritual_chalk" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["31EC3E4E3E2A7909"]
+			id: "0D213339FE4F26A4"
+			rewards: [{
+				id: "7A8F38D11EC762DC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "45833C57D1075B78"
+				item: { count: 1, id: "witchery:infernal_chalk" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6DEC8A74B325AAA8"]
+			id: "2A271BA6A8A96ED8"
+			rewards: [{
+				id: "74BCA0F55A6EED59"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "66BF65555F39BB5D"
+				item: { count: 1, id: "witchery:phantom_vapor" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6DEC8A74B325AAA8"]
+			id: "4934879E1E0FC202"
+			rewards: [{
+				id: "3A32B36176F0E42D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4B9AC95936DF4CE9"
+				item: { count: 1, id: "witchery:refined_evil" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1CE58A69782FC544"]
+			id: "016E875FCB6A2470"
+			optional: true
+			rewards: [{
+				id: "4BE9D2932B2C2569"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "36B6AD0B9172FA83"
+				item: { count: 1, id: "witchery:coven_contract" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -9.0d
+		}
+		{
+			id: "34D576F8235E5858"
+			optional: true
+			rewards: [{
+				id: "5DA5B263B0A73898"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "10B8DFA8B8EF3416"
+				item: { count: 1, id: "witchery:bone_needle" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["34D576F8235E5858"]
+			id: "43165B5DB3066B2D"
+			optional: true
+			rewards: [{
+				id: "5278809E11CEF87D"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1B0995F3EB32DE36"
+				item: { count: 1, id: "witchery:taglock" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["34D576F8235E5858"]
+			id: "515265B4AE51F863"
+			optional: true
+			rewards: [{
+				id: "6158677BA13656BA"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4A060894798103EE"
+				item: { count: 1, id: "witchery:poppet" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"515265B4AE51F863"
+				"43165B5DB3066B2D"
+			]
+			id: "2FF69D77D57143E6"
+			optional: true
+			rewards: [{
+				id: "5883AA9427DA5CE9"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "21713C25DA0FA573"
+				item: { count: 1, id: "witchery:death_protection_poppet" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -4.5d
+		}
+		{
+			id: "2C5352873EEC1519"
+			optional: true
+			rewards: [{
+				id: "451DE037EB25F344"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "523D6C1714DBA252"
+				item: { count: 1, id: "witchery:spinning_wheel" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2C5352873EEC1519"]
+			id: "4ADF87B6CF7D0789"
+			optional: true
+			rewards: [{
+				id: "543E6E9F3E155029"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "797DBFE5D64BBAFE"
+				item: { count: 1, id: "witchery:tormented_twine" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4ADF87B6CF7D0789"]
+			id: "3029E354D8262673"
+			optional: true
+			rewards: [{
+				id: "72C231DF23FBE52E"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2D2D6C24ABB3A0AA"
+				item: { count: 1, id: "witchery:dream_weaver" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -2.5d
+		}
+		{
+			id: "6D41B772B4F577CA"
+			optional: true
+			rewards: [{
+				id: "233B05B6623D6B34"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7049D53B617974C5"
+				item: { count: 1, id: "witchery:arthana" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["28745977CD28BF27"]
+			id: "4543AE58ABCE0B39"
+			optional: true
+			rewards: [{
+				id: "0EAA5B7352D5C986"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "54DD504ECAEC6732"
+				item: { count: 1, id: "witchery:coffin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			id: "4A8DBA5D5E8D3FB0"
+			optional: true
+			rewards: [{
+				id: "509C37DDCD78C3E1"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:vampire/1"
+				criterion: ""
+				icon: {
+					id: "witchery:coffin"
+				}
+				id: "5B08B052BC04F5B4"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			id: "068A926368FC8B78"
+			optional: true
+			rewards: [{
+				id: "28402DD5598E284C"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:vampire/3"
+				criterion: ""
+				icon: {
+					id: "witchery:coffin"
+				}
+				id: "7295422389D54B17"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			id: "5D190F7525623623"
+			optional: true
+			rewards: [{
+				id: "7C9A388FA9125F21"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:vampire/6"
+				criterion: ""
+				icon: {
+					id: "witchery:coffin"
+				}
+				id: "5590009DCAE1E384"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			id: "2C0109889538A6D4"
+			optional: true
+			rewards: [{
+				id: "02C1A36FDA38B06C"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:vampire/9"
+				criterion: ""
+				icon: {
+					id: "witchery:coffin"
+				}
+				id: "3496E54DDA5AD221"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["28745977CD28BF27"]
+			id: "4BDAC3FBA8C76520"
+			optional: true
+			rewards: [{
+				id: "6E18CC5F2CA4D8CA"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3B5DB7E5D7F09600"
+				item: { count: 1, id: "witchery:werewolf_altar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "379C86642354219E"
+			optional: true
+			rewards: [{
+				id: "43EE4E72794D0C62"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:werewolf/1"
+				criterion: ""
+				icon: {
+					id: "witchery:werewolf_altar"
+				}
+				id: "411DD0CC770C1915"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			id: "1FA6A6D0E9E914EA"
+			optional: true
+			rewards: [{
+				id: "7E7A25D39C351608"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:werewolf/3"
+				criterion: ""
+				icon: {
+					id: "witchery:werewolf_altar"
+				}
+				id: "2F71EDACAB62A166"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1FA6A6D0E9E914EA"]
+			id: "5970B7C0D8B8C644"
+			optional: true
+			rewards: [{
+				id: "014AF481B1AD2B85"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:werewolf/6"
+				criterion: ""
+				icon: {
+					id: "witchery:werewolf_altar"
+				}
+				id: "6BBCD11CF2CC65EE"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "6997A279514D827D"
+			optional: true
+			rewards: [{
+				id: "7C2BDEFADA41CA76"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "witchery:werewolf/9"
+				criterion: ""
+				icon: {
+					id: "witchery:werewolf_altar"
+				}
+				id: "414FFB22A58664F0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0D58695A6EF51999"
+				"0D213339FE4F26A4"
+				"4934879E1E0FC202"
+			]
+			id: "0393E6A899F26193"
+			rewards: [{
+				id: "76CC280E0B99F199"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [
+				{
+					id: "15FF7047F02F4958"
+					item: { count: 1, id: "witchery:demon_heart" }
+					type: "item"
+				}
+				{
+					entity: "witchery:demon"
+					id: "5FFD35A0296EC84B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: -0.5d
+		}
+	]
+}

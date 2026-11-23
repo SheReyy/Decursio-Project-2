@@ -1,6 +1,0 @@
-{
-  "parent": "neoforge:item/bucket_drip",
-  "apply_tint": true,
-  "fluid": "emendatusenigmatica:biosteel",
-  "loader": "neoforge:fluid_container"
-}

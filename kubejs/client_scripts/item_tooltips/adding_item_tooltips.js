@@ -21,31 +21,45 @@ NativeEvents.onEvent(TooltipPriority.LOWEST, 'net.neoforged.neoforge.event.entit
   // armor tooltips
   let armor = [
     // skeletal armor
-    'decursio:skeletal_helmet',
-    'decursio:skeletal_chestplate',
-    'decursio:skeletal_leggings',
-    'decursio:skeletal_boots'
+    'decursio_companion:skeletal_helmet',
+    'decursio_companion:skeletal_chestplate',
+    'decursio_companion:skeletal_leggings',
+    'decursio_companion:skeletal_boots'
   ]
 
   if (armor.includes(itemId)) {
     text.add(1, Text.of('Part of the Skeletal set').aqua())
 
-    if (!TooltipScreen.hasShiftDown() && !TooltipScreen.hasControlDown()) {
-      text.add(2, Text.of('Hold SHIFT+CTRL for more details').gray())
-    } else {
+    let shiftKeyPressed = TooltipScreen.hasShiftDown()
+
+    if (!shiftKeyPressed) {
+      text.add(2, Text.of('Hold SHIFT for more details').gray())
+    } else if (shiftKeyPressed) {
       text.add(2, Text.of('Full set bonus:').gray())
       text.add(3, Text.of("Skeletons will not target you unless they're provoked").gray())
     }
   }
 
   // adding qol tooltips
-  let qolTooltips = [
-    'immersiveengineering:seed'
-  ]
+  let qolTooltips = {
+    'immersiveengineering:seed': [
+      '1% chance to drop from grass'
+    ],
+    'firstworks:bellows': [
+      'Needs to be placed in the upgrade slot of a Kiln',
+      'Can also be used for decoration'
+    ],
+    'overgeared:stone_pickaxe_head': [
+      'Can only be used to make a pickaxe tool cast'
+    ],
+    'overgeared:unfired_tool_cast': [
+      'Needs to be crafted with a tool head to set the type'
+    ]
+  }
 
-  if (qolTooltips.includes(itemId)) {
-    if (qolTooltips.includes('immersiveengineering:seed')) {
-      text.add(1, Text.of('1% chance to drop from grass').gray())
-    }
+  if (qolTooltips[itemId]) {
+    qolTooltips[itemId].forEach((line, index) => {
+      text.add(index + 1, Text.of(line).gray())
+    })
   }
 })

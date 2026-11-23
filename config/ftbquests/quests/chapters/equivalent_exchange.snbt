@@ -1,0 +1,22 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "equivalent_exchange"
+	group: "5644AB8B1E234C77"
+	icon: {
+		id: "elemenix:elemenic_analyzer"
+	}
+	id: "126A0BC6FBCE9CBE"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "653699C5BB34D2D2"
+		tasks: [{
+			id: "68897198CB4964D2"
+			type: "checkmark"
+		}]
+		x: 7.0d
+		y: 5.5d
+	}]
+}

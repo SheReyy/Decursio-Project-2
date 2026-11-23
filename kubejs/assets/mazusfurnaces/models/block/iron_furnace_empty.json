@@ -1,0 +1,6 @@
+{
+  "__comment": "Partes 1..7 da Iron Furnace: não desenham nada (a parte mestre desenha a estrutura toda).",
+  "textures": {
+    "particle": "mazusfurnaces:block/iron_furnace_stone"
+  }
+}

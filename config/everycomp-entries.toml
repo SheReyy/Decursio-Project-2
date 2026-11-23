@@ -28,7 +28,6 @@
 			pine = true
 			chorus = true
 			corrupt_chorus = true
-			marsh = true
 
 		[types.wood_type.integrateddynamics]
 			menril = true
@@ -103,7 +102,6 @@
 			pine = true
 			chorus = true
 			chorus_blossom = true
-			marsh = true
 
 		[types.leaves_type.integrateddynamics]
 			menril = true

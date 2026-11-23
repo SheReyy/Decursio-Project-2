@@ -9,15 +9,13 @@
     "nugget",
     "raw",
     "dust",
-    "plate",
-    "fluid"
+    "plate"
   ],
   "properties": {
     "materialType": "metal",
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "95ABCF",
-    "fluidColor": "95ABCF"
+    "materialColor": "55607D"
   }
 }

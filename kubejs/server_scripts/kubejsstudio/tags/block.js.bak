@@ -15,4 +15,5 @@ ServerEvents.tags('block', event => {
     event.removeAll('ytech:require_valid_tool')
     event.add('framedblocks:frameable', 'goety:shade_glass')
     event.add('minecraft:mineable/hoe', 'farmersdelight:straw_bale_stairs', 'farmersdelight:straw_bale_slab')
+    event.remove('artifacts:mineable/digging_claws', 'embers:raw_caminite_block')
 })

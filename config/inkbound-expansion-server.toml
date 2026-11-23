@@ -16,7 +16,7 @@ defaultMaterialComplexity = 8
 # Range: 0 ~ 100
 repeatComplexity = 2
 #Rare star fissures in newly generated Overworld land. Falling through one leads to its own unwritten age.
-overworldStarFissures = true
+overworldStarFissures = false
 #Maximum extra growth attempts per player per second in Accelerated Growth ages.
 # Default: 8
 # Range: 0 ~ 64

@@ -1,0 +1,17 @@
+#Remove a receita da fornalha vanilla (os fornos do mod passam a ser o caminho) e troca as fornalhas
+#que nascem em estruturas (vilas etc.) por fornos de argila. Receitas vanilla que usavam a fornalha
+#(o defumador) passam a usar o forno de argila; o alto-forno e o carrinho com fornalha deixam de existir.
+#Remove the vanilla furnace recipe (the mod's kilns become the way forward) and turn furnaces generated
+#in structures (villages etc.) into clay kilns. The smoker uses the clay kiln instead; the blast
+#furnace (crafting and blasting) and the furnace minecart are removed.
+#Precisa reiniciar o mundo / needs a world restart.
+removeVanillaFurnace = false
+#Remove a receita de bancada do lingote de netherite (passa a ser feito na forja do Nether).
+#Remove the crafting-table netherite ingot recipe (it is made in the Nether Forge instead).
+#Precisa reiniciar o mundo / needs a world restart.
+removeVanillaNetheriteIngot = true
+#Gera receitas dos fornos a partir das receitas de fornalha e alto-forno de outros mods (e das comidas),
+#para os itens deles terem onde cozinhar sem patch de compatibilidade. Receitas que o mod já tem não mudam.
+#Generates kiln and furnace recipes from other mods' furnace and blast furnace recipes (and from foods),
+#so their items can be cooked without a compatibility patch. The mod's own recipes are not changed.
+generateRecipes = false

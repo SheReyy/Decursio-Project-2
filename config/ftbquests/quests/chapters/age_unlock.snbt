@@ -1,14 +1,212 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "square"
 	filename: "age_unlock"
 	group: ""
 	icon: {
-		id: "minecraft:clock"
+		components: {
+			"ftbquests:icon": "goety:item/void_key"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "79B49A3AAF61A3D2"
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: ["2A6E79D946499B5E"]
+			icon: {
+				id: "minecraft:flint"
+			}
+			id: "2EDBC2051CC36A6E"
+			tasks: [{
+				id: "4E6DAF10FE720434"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"5F22D43AB84DAE8C"
+				"5AABD2A0F244CAF4"
+			]
+			icon: {
+				id: "witchery:koboldite_pentacle"
+			}
+			id: "5E8D2D96F34F8E93"
+			tasks: [{
+				id: "6DFA4245B6C9C40E"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"022B5B1A9D7EB571"
+			]
+			icon: {
+				id: "embers:focal_lens"
+			}
+			id: "394D37E5E85017D8"
+			tasks: [{
+				id: "73DD17ECE96D43E9"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"394D37E5E85017D8"
+				"5E8D2D96F34F8E93"
+			]
+			icon: {
+				id: "thaumaturge:primal_charm"
+			}
+			id: "4858C88A111C28A9"
+			tasks: [{
+				id: "77B43C8FAA1B44FC"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4858C88A111C28A9"]
+			icon: {
+				id: "astralsorcery:raw_starmetal"
+			}
+			id: "0DACB83CC0CC7742"
+			tasks: [{
+				id: "79A87821AF1DBE6F"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			id: "068DE4358EB24B11"
+			tasks: [{
+				id: "3FA07B77B8F33B1F"
+				item: { count: 1, id: "modern_industrialization:op_amp" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			id: "64BC4CFE669F38AA"
+			tasks: [{
+				id: "5DD0765E3A4A6490"
+				item: { count: 1, id: "immersiveengineering:toolbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"068DE4358EB24B11"
+			]
+			id: "6D7CF225620A203B"
+			tasks: [
+				{
+					id: "47614CBDF8B43648"
+					item: { count: 1, id: "mekanism:elite_control_circuit" }
+					type: "item"
+				}
+				{
+					id: "1CB644AAF7D1D406"
+					item: { components: { "enderio:conduit": "enderio:item" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0DACB83CC0CC7742"]
+			id: "0B19F081C1D7D570"
+			tasks: [{
+				id: "56D0A228DF64E3F8"
+				item: { count: 1, id: "ad_astra:space_helmet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6D7CF225620A203B"
+				"0B19F081C1D7D570"
+			]
+			id: "35E70DAAE0EDF913"
+			shape: "gear"
+			tasks: [{
+				id: "24181F1498D8928F"
+				item: { count: 1, id: "ae2:logic_processor_press" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"6D7CF225620A203B"
+				"0B19F081C1D7D570"
+			]
+			id: "7D67EC5BB3103F85"
+			tasks: [{
+				id: "3FC2706164CE899E"
+				item: { count: 1, id: "oritech:fertilizer_block" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7D67EC5BB3103F85"]
+			id: "296676F9FC254CBA"
+			tasks: [{
+				id: "0799FD53B97B0777"
+				item: { count: 1, id: "draconicevolution:awakened_core" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["296676F9FC254CBA"]
+			id: "611328B8B086288C"
+			tasks: [{
+				id: "14FE9EC4A7536FF3"
+				item: { count: 1, id: "modern_industrialization:singularity" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "prettypipes:tag_filter_modifier"
+			}
+			id: "5297D7915448D533"
+			shape: "gear"
+			tasks: [{
+				id: "0D0D3F723C770E3C"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+	]
 }
