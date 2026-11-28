@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lfores__mineralsr"
+	group: ""
+	icon: {
+		id: "irons_jewelry:onyx"
+	}
+	id: "11A8BF6218D68523"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [ ]
+}

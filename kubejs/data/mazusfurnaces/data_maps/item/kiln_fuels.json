@@ -28,7 +28,7 @@
     },
     "minecraft:coal": {
       "burn_time": 1600,
-      "max_temperature": 1290,
+      "max_temperature": 1200,
       "heat_rate": 1.25
     },
     "embers:ember_grit": {

@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-15T22:15:40.7121377	Emendatus Enigmatica: Recipes
+// 1.21.1	2026-11-23T21:50:47.5805632	Emendatus Enigmatica: Recipes
 67ad3d3d022498688fc54c224a9777fbe658182a data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/amber.json
 1a95e18e2fc19cb7b3e614d46002518f408347c2 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/coke.json
 b5025f467f4d0101b0800451e5ef7460d4c22e82 data/emendatusenigmatica/advancement/recipes/building_blocks/block/from_gem/fluorite.json
@@ -56,10 +56,7 @@ ebf3a3f6b5b4518e90788d7d15f1f392c102450e data/emendatusenigmatica/advancement/re
 5884656b328c33c30a6a7d18578696cd23b2591d data/emendatusenigmatica/advancement/recipes/misc/dust/from_raw/copper.json
 9ba1a547b65b9bad745f1f4494750ba3ee002e3d data/emendatusenigmatica/advancement/recipes/misc/dust/from_raw/gold.json
 efc7537871abea23d7e9664688a050754016a737 data/emendatusenigmatica/advancement/recipes/misc/dust/from_raw/iron.json
-86a3fd5c989a05ce755295056703051a15df87ec data/emendatusenigmatica/advancement/recipes/misc/gear/from_gem/diamond.json
-b3743eaff291a760a456e981a6feefc63cc8f560 data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/adamant.json
 48959e27d61e78f5c84a1aa44efc843281fd88cf data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/aluminum.json
-38b652e56404a68608e3e55457447491f388d610 data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/biosteel.json
 d8a43ef3329a815d17d8494961b3d552b1b2447b data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/bronze.json
 395385c8d11ff0d27c85dbdce12a1481e81af923 data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/copper.json
 5ed9e6b612ad52e2f37318839344c3b1df76597e data/emendatusenigmatica/advancement/recipes/misc/gear/from_ingot/force.json
@@ -366,7 +363,6 @@ ba4ba1f16842d82e4a0887ddd3cc79f486a392c7 data/emendatusenigmatica/advancement/re
 6a90c6a0ab3031b9941b915c2495719874222042 data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/annealed_copper.json
 b05983a81e8fee48993d64d6a9020ed78388ef7e data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/battery_alloy.json
 4b583e8ff0b773ebb959d79b38c1c588b09f3014 data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/beryllium.json
-9e67987baa141cecd0a2733550d2421d179d1f7c data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/biosteel.json
 b138d4a8ab731dd839f4e1cbb753ab8b368ba11a data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/blastproof_alloy.json
 747f86ea9b45819c730396744c78fa5481812d3c data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/brass.json
 22fa6a7ae6532069e218cb4250f5ff4b1401a6bc data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/bronze.json
@@ -404,7 +400,6 @@ cd703c02e5319b5f39f7647a60e2328c6b5025cf data/emendatusenigmatica/advancement/re
 56ff9ec3deafda48b2f2793e4d1b23cb61097a57 data/emendatusenigmatica/advancement/recipes/misc/plate/from_ingot/void_metal.json
 64c4bc7dc658722d64b5e24891045298f2e49c3e data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/adamant.json
 50b67c33d1c54cc5013b297d120a96129faf8a56 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/aluminum.json
-4be893c72a30d5c63cc6d02f14ddb4c182b5b344 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/biosteel.json
 e0e8d4161b4ba542e4e9708ac6848c5b4667beab data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/bronze.json
 bfdbb923810101a39d096d20fadb1804ac131588 data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/cadmium.json
 58adc0df7120a275a6c92cff6ccc14cc90d474af data/emendatusenigmatica/advancement/recipes/misc/rod/from_ingot/copper.json
@@ -478,10 +473,7 @@ d16a969ccdfac9786c52e3f8c1afaa35979376b8 data/emendatusenigmatica/recipe/dust/fr
 de7f72bd08c7159af10817cdd0d860083c25df02 data/emendatusenigmatica/recipe/dust/from_raw/gold.json
 cd372a6ddc1da198a9ffe5e6aa6f29e3dc8a00c2 data/emendatusenigmatica/recipe/dust/from_raw/iron.json
 ca6d2a7318d91e9130b3831997d793e85dfcc256 data/emendatusenigmatica/recipe/enigmatic_hammer.json
-f9c29ebbcfb3f1fa2734f0b2f87ecef18e6474d7 data/emendatusenigmatica/recipe/gear/from_gem/diamond.json
-ebf97f18e86c8f499b5e9cba7d92b22217220f9d data/emendatusenigmatica/recipe/gear/from_ingot/adamant.json
 92647663eb71104cdd59fecabb9c5efdaa5af0b3 data/emendatusenigmatica/recipe/gear/from_ingot/aluminum.json
-2a93260f1dc2cd8cb32b5d7a7a81f5934158f38c data/emendatusenigmatica/recipe/gear/from_ingot/biosteel.json
 678a4ca6704d615ce34b07df23de80951f47c95f data/emendatusenigmatica/recipe/gear/from_ingot/bronze.json
 351123def3cd4582b0db015982916d80aa9353e4 data/emendatusenigmatica/recipe/gear/from_ingot/copper.json
 1717bf690d5245413191968eedd869130a77821e data/emendatusenigmatica/recipe/gear/from_ingot/force.json
@@ -788,7 +780,6 @@ a2e3770b3d3e0bd41b8137e816a8bfe52b125110 data/emendatusenigmatica/recipe/plate/f
 10735b9e4edaee3bdab9b7eada7355e99645254d data/emendatusenigmatica/recipe/plate/from_ingot/annealed_copper.json
 71583bf5f4ab4953bc50b1193584517f75917f7a data/emendatusenigmatica/recipe/plate/from_ingot/battery_alloy.json
 ddfec183fe9c2165a151a1a26ffe5151e69e5231 data/emendatusenigmatica/recipe/plate/from_ingot/beryllium.json
-5914ba58f49ae238ef1e0f430c97c528c49f483f data/emendatusenigmatica/recipe/plate/from_ingot/biosteel.json
 7f0e1e7cd2d6e941300de172b5ee2cda4f30e3d5 data/emendatusenigmatica/recipe/plate/from_ingot/blastproof_alloy.json
 7b83197dc8353ace91892cf500040d83eb6efead data/emendatusenigmatica/recipe/plate/from_ingot/brass.json
 55f776bf723f22dfca1f740ee57956792cff29d8 data/emendatusenigmatica/recipe/plate/from_ingot/bronze.json
@@ -826,7 +817,6 @@ d374c96881fc5996cd3c6b5ca40569f6f2f38faf data/emendatusenigmatica/recipe/plate/f
 c07ab8d1286b64282d770bc1e82588a07e56088d data/emendatusenigmatica/recipe/plate/from_ingot/void_metal.json
 91c9a6f1eabfeb1580f5929fe3860c06556ae0fa data/emendatusenigmatica/recipe/rod/from_ingot/adamant.json
 4d0f4713d2a79886f3a45d5ba099adf32bb3ba02 data/emendatusenigmatica/recipe/rod/from_ingot/aluminum.json
-002b690f824dd5a87d4fce7b66c16640bc11d9ac data/emendatusenigmatica/recipe/rod/from_ingot/biosteel.json
 f34ebf0ceea01a246b8f91ac1570a9b19c1ba3d1 data/emendatusenigmatica/recipe/rod/from_ingot/bronze.json
 2b08d92b14f2f7ab6282d6f918cb965a25f52bf0 data/emendatusenigmatica/recipe/rod/from_ingot/cadmium.json
 625bc42086d697e442d44ec650b9cc2b72c05b18 data/emendatusenigmatica/recipe/rod/from_ingot/copper.json

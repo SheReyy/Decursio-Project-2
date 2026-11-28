@@ -4,7 +4,6 @@
   "localizedName": "Copper",
   "processedTypes": [
     "ore",
-    "storage_block",
     "nugget",
     "dust",
     "plate",

@@ -1,0 +1,29 @@
+# Default: 256
+# Range: 1 ~ 1024
+maximumPortalArea = 256
+# Default: 128
+# Range: 1 ~ 4096
+maximumAges = 128
+entityPortalTravel = true
+surveyBlockMaterials = true
+surveyFluidMaterials = true
+#Complexity per surveyed material page; each point adds 3 instability.
+# Default: 8
+# Range: 0 ~ 100
+defaultMaterialComplexity = 8
+#Extra complexity for each additional occurrence of a repeatable feature or celestial body.
+# Default: 2
+# Range: 0 ~ 100
+repeatComplexity = 2
+#Rare star fissures in newly generated Overworld land. Falling through one leads to its own unwritten age.
+overworldStarFissures = false
+#Maximum extra growth attempts per player per second in Accelerated Growth ages.
+# Default: 8
+# Range: 0 ~ 64
+growthAttempts = 8
+#Registry block IDs that cannot be surveyed or newly bound. Tile entities and unbreakable blocks are always excluded.
+blockedMaterials = ["minecraft:diamond_block", "minecraft:netherite_block", "minecraft:emerald_block"]
+#Per-block complexity, registry_id=integer. Applies to new bindings only.
+materialComplexity = ["minecraft:gold_block=24", "minecraft:iron_block=16"]
+#Symbol IDs prohibited in new manuscripts; existing ages are preserved.
+disabledSymbols = []

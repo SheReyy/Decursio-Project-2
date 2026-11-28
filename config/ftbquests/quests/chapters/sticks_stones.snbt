@@ -4,7 +4,7 @@
 	filename: "sticks_stones"
 	group: "720511F3FD5CEB2B"
 	icon: {
-		id: "totemic:totemic_staff"
+		id: "horsepowered:flint_and_tinder"
 	}
 	id: "57ADB18A85534D3B"
 	images: [ ]
@@ -20,7 +20,7 @@
 				item: { count: 1, id: "farmersdelight:flint_knife" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 6.5d
 			y: 0.5d
 		}
 		{
@@ -40,7 +40,7 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
+			x: 5.0d
 			y: 0.5d
 		}
 		{
@@ -71,7 +71,7 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
+			x: 7.5d
 			y: 0.5d
 		}
 		{
@@ -89,19 +89,21 @@
 		{
 			dependencies: ["218D57FBE58A90D7"]
 			id: "6EB676E658C0E81D"
-			shape: "square"
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "49D6E895C7EC0AD3"
 				item: { count: 1, id: "overgeared:stone_smithing_anvil" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 3.0d
+			x: 17.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"665BA9C032B0CB62"
 				"496086BE04B3FD57"
+				"4BE165B06F6969E1"
+				"4A6900D9193123D9"
 			]
 			id: "53B4A01D8B2FF3CC"
 			shape: "square"
@@ -110,7 +112,7 @@
 				item: { count: 1, id: "mazusfurnaces:clay_kiln" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: 1.0d
 		}
 		{
@@ -122,7 +124,7 @@
 				item: { count: 1, id: "embers:caminite_blend" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 14.0d
 			y: -0.5d
 		}
 		{
@@ -130,7 +132,6 @@
 				"7EB532981A7D6EB8"
 				"53B4A01D8B2FF3CC"
 				"70E8365356CB906E"
-				"4A6900D9193123D9"
 			]
 			id: "4D6048CCAFC79075"
 			size: 1.0d
@@ -139,8 +140,8 @@
 				item: { count: 1, id: "embers:caminite_brick" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 2.0d
+			x: 14.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5074F174040E6829"]
@@ -179,7 +180,7 @@
 				item: { count: 1, id: "minecraft:brick" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: -0.5d
 		}
 		{
@@ -222,7 +223,7 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(decursio_companion:starting_nuggets)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: 4.5d
 		}
 		{
@@ -234,8 +235,8 @@
 				item: { count: 1, id: "firstworks:bellows" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.0d
+			x: 15.5d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -264,7 +265,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["248BEFA7889F5180"]
@@ -276,7 +277,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2EDBC2051CC36A6E"]
@@ -291,28 +292,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["10C4B3629A06555D"]
-			icon: {
-				id: "horsepowered:press"
-			}
-			id: "665BA9C032B0CB62"
-			shape: "square"
-			tasks: [
-				{
-					id: "74AB8B48E07D538F"
-					item: { count: 1, id: "horsepowered:press" }
-					type: "item"
-				}
-				{
-					id: "0654B6AB60BA1012"
-					item: { count: 1, id: "minecraft:lead" }
-					type: "item"
-				}
-			]
-			x: 10.5d
-			y: 1.0d
-		}
-		{
 			dependencies: ["2EDBC2051CC36A6E"]
 			hide_dependency_lines: true
 			id: "5F090EC49051907F"
@@ -322,7 +301,7 @@
 				item: { count: 1, id: "minecraft:leather" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 15.5d
 			y: 3.0d
 		}
 		{
@@ -335,7 +314,7 @@
 				item: { count: 1, id: "mazusfurnaces:earth_lining" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 12.5d
 			y: -2.0d
 		}
 		{
@@ -343,12 +322,14 @@
 			id: "4A6900D9193123D9"
 			shape: "square"
 			tasks: [{
-				id: "640A24A2E5119E29"
-				item: { count: 1, id: "minecraft:charcoal" }
-				type: "item"
+				icon: {
+					id: "minecraft:charcoal"
+				}
+				id: "05848EADB9006F29"
+				type: "custom"
 			}]
-			x: 14.0d
-			y: 1.0d
+			x: 12.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["2EDBC2051CC36A6E"]
@@ -359,8 +340,8 @@
 				item: { count: 1, id: "horsepowered:flint_and_tinder" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: -0.5d
+			x: 12.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["59592019FDDF0CC0"]
@@ -372,7 +353,7 @@
 				item: { count: 1, id: "overgeared:knappable_rock" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 5.0d
 			y: 3.0d
 		}
 		{
@@ -395,11 +376,6 @@
 					item: { count: 1, id: "minecraft:stone_shovel" }
 					type: "item"
 				}
-				{
-					id: "5F2344168C9DB461"
-					item: { count: 1, id: "minecraft:stone_hoe" }
-					type: "item"
-				}
 			]
 			x: 6.5d
 			y: 3.0d
@@ -414,7 +390,7 @@
 				type: "item"
 			}]
 			x: 14.0d
-			y: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["377A6E87676E6B5C"]
@@ -426,7 +402,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 4.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["00DA3FC83D05EDFF"]
@@ -453,209 +429,28 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["49C6B197953AE85F"]
-			icon: {
-				id: "born_in_chaos_v1:bone_heart"
-			}
-			id: "00C2C7B14AC99514"
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{
-				entity: "totemic:baykok"
-				icon: {
-					id: "born_in_chaos_v1:shattered_skull"
-				}
-				id: "6A25B6ABE4D5E5A7"
-				type: "kill"
-				value: 1L
-			}]
-			x: 26.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["6EB676E658C0E81D"]
-			id: "5285C57CDD503C33"
+			dependencies: ["218D57FBE58A90D7"]
+			id: "108415105DAEBFB0"
 			shape: "square"
 			tasks: [{
-				id: "4F0A9F0F1455B248"
-				item: { count: 1, id: "totemic:iron_bells" }
+				id: "6DD7AE74E0197D6D"
+				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["6EB676E658C0E81D"]
-			id: "569522114E01410D"
-			rewards: [{
-				id: "6E7C9BBB22D911FA"
-				item: {
-					components: {
-						"patchouli:book": "totemic:totempedia"
-					}
-					count: 1
-					id: "patchouli:guide_book"
-				}
-				type: "item"
-			}]
-			shape: "square"
-			tasks: [{
-				id: "6DE3B2F90A7E4565"
-				item: { count: 1, id: "totemic:totem_whittling_knife" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["569522114E01410D"]
-			id: "3BB7F767D9FF6695"
-			shape: "square"
-			tasks: [
-				{
-					icon: {
-						id: "totemic:totem_base"
-					}
-					id: "2B5D367CE27C10EA"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "totemic:totem_base"
-					type: "observation"
-				}
-				{
-					icon: {
-						id: "totemic:totem_pole"
-					}
-					id: "723ACD541AD17B1E"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "totemic:totem_pole"
-					type: "observation"
-				}
-			]
-			x: 18.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["4E5FC0CCB24278BF"]
-			id: "1D405418BA164B44"
-			shape: "square"
-			tasks: [{
-				id: "6983027B01DBAB67"
-				item: { count: 1, id: "totemic:drum" }
-				type: "item"
-			}]
-			x: 23.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["5285C57CDD503C33"]
-			id: "7CEE3ED8020AE066"
-			shape: "square"
-			tasks: [{
-				id: "28B5CD0CFE9124FA"
-				item: { count: 1, id: "totemic:jingle_dress" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["58D9FCB1255B97C7"]
-			id: "287AC40CCEA3BA0E"
-			shape: "square"
-			tasks: [{
-				id: "6846446D266C6B14"
-				item: { count: 1, id: "totemic:infused_flute" }
-				type: "item"
-			}]
-			x: 19.5d
+			x: 15.5d
 			y: 6.0d
 		}
 		{
-			dependencies: ["3BB7F767D9FF6695"]
-			id: "5F03E1378DE0A4D9"
-			shape: "square"
-			tasks: [{
-				id: "1C5A47750925AA71"
-				item: { count: 1, id: "totemic:cedar_log" }
-				type: "item"
-			}]
-			x: 19.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["5F03E1378DE0A4D9"]
-			id: "3D6275B350D15167"
-			shape: "square"
-			tasks: [{
-				id: "2536BA8CB0BFA390"
-				item: { count: 1, id: "totemic:wind_chime" }
-				type: "item"
-			}]
-			x: 20.5d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"484FC422BA8974A5"
-				"34857319994B11EC"
-			]
-			dependency_requirement: "one_completed"
-			icon: {
-				id: "totemic:eagle_feather"
-			}
-			id: "5ECC0260B111EB7A"
-			shape: "square"
-			tasks: [{
-				id: "3D6E16F5431B63C1"
-				observation_type: "entity_type"
-				observe_type: 5
-				timer: 0L
-				to_observe: "totemic:bald_eagle"
-				type: "observation"
-			}]
-			x: 23.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["5ECC0260B111EB7A"]
-			id: "49C6B197953AE85F"
-			shape: "square"
-			tasks: [{
-				id: "59D7AA1119267614"
-				item: { count: 1, id: "totemic:eagle_bone_whistle" }
-				type: "item"
-			}]
-			x: 24.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7D6FFA87ED0DD0FC"]
-			id: "4E5FC0CCB24278BF"
-			shape: "square"
-			tasks: [{
-				id: "1036FB2E972AF008"
-				item: { count: 1, id: "totemic:buffalo_hide" }
-				type: "item"
-			}]
-			x: 21.5d
-			y: 3.0d
-		}
-		{
 			dependencies: ["0C26C9C5B8D1CD95"]
-			id: "484FC422BA8974A5"
-			optional: true
+			id: "6F41CC41B41DD824"
 			shape: "gear"
 			tasks: [{
-				id: "2A59DC006CB2AA24"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:parrot_eggs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				id: "5AD6498D5C6C4DBD"
+				item: { components: { "minecraft:item_name": "{\"translate\":\"item.antique_atlas.atlas\"}", "minecraft:lore": [ "{\"color\":\"gray\",\"italic\":false,\"translate\":\"item.antique_atlas.atlas.lore\"}", "{\"color\":\"gray\",\"italic\":false,\"translate\":\"item.antique_atlas.atlas.hint\",\"with\":[{\"translate\":\"item.antique_atlas.atlas\"}]}" ] }, count: 1, id: "minecraft:book" }
 				type: "item"
 			}]
-			x: 23.5d
-			y: 1.0d
+			x: 17.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2EDBC2051CC36A6E"]
@@ -673,243 +468,104 @@
 				to_interact: "minecraft:villager"
 				type: "interaction"
 			}]
-			x: 24.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["3D6275B350D15167"]
-			icon: {
-				id: "totemic:buffalo_tooth"
-			}
-			id: "7D6FFA87ED0DD0FC"
-			rewards: [{
-				id: "5AFD12DD84BCF559"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			tasks: [
-				{
-					icon: {
-						id: "totemic:buffalo_spawn_egg"
-					}
-					id: "64174066360D359E"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "totemic:buffalo"
-					type: "observation"
-				}
-				{
-					entity: "totemic:buffalo"
-					icon: {
-						id: "totemic:buffalo_tooth"
-					}
-					id: "01A151F4693CABC8"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 21.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["2BD34CA57C90C729"]
-			id: "3A9067BD49DF860E"
-			rewards: [{
-				id: "471E52ED2EF1E7DC"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "69213A838EC1FDFE"
-				item: { count: 1, id: "totemic:totemic_staff" }
-				type: "item"
-			}]
-			x: 20.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["5F03E1378DE0A4D9"]
-			id: "43FE84EE5D874FBB"
-			rewards: [{
-				id: "154225D7DD2BF514"
-				type: "xp"
-				xp: 40
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "28CE48A700859544"
-				item: { count: 1, id: "totemic:totem_torch" }
-				type: "item"
-			}]
-			x: 19.5d
+			x: 17.0d
 			y: 1.0d
 		}
 		{
-			dependencies: ["3BB7F767D9FF6695"]
-			id: "2BD34CA57C90C729"
-			rewards: [
-				{
-					id: "146294802C660B0C"
-					type: "xp"
-					xp: 10
-				}
-				{
-					count: 2
-					id: "61F8D9225A0FED15"
-					item: {
-						count: 1
-						id: "minecraft:leather"
-					}
-					type: "item"
-				}
-			]
-			shape: "square"
-			tasks: [{
-				id: "4DFBEE06B6F00D0A"
-				item: { count: 1, id: "totemic:cedar_leaves" }
-				type: "item"
-			}]
-			x: 19.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["2BD34CA57C90C729"]
-			id: "58D9FCB1255B97C7"
-			rewards: [{
-				id: "7750683CB5703AC2"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			tasks: [{
-				id: "189A68819184B9A8"
-				item: { count: 1, id: "totemic:flute" }
-				type: "item"
-			}]
-			x: 19.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["7D6FFA87ED0DD0FC"]
-			id: "34857319994B11EC"
-			rewards: [{
-				id: "2A644E62D39AFBF2"
-				type: "xp"
-				xp: 25
-			}]
-			shape: "square"
-			tasks: [{
-				id: "2D642956E6C35141"
-				item: { count: 1, id: "totemic:rattle" }
-				type: "item"
-			}]
-			x: 22.5d
-			y: 2.0d
-		}
-		{
-			dependencies: ["4E5FC0CCB24278BF"]
-			id: "1F07BE0AE6192B9C"
+			dependencies: ["6EB676E658C0E81D"]
+			id: "073B97BDB839C4F6"
 			shape: "gear"
 			tasks: [{
-				id: "0E44DEBF8CB736C9"
-				item: { count: 1, id: "totemic:tipi" }
+				id: "13EDA01428F60507"
+				item: { count: 1, id: "ytech:copper_mesh" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["0C26C9C5B8D1CD95"]
-			id: "5AABD2A0F244CAF4"
-			shape: "diamond"
-			size: 1.5d
-			tasks: [
-				{
-					id: "74BB719281AFA6A1"
-					item: { count: 1, id: "witchery:mandrake_seeds" }
-					type: "item"
-				}
-				{
-					id: "0158EF579951AA55"
-					item: { count: 1, id: "witchery:snowbell_seeds" }
-					type: "item"
-				}
-				{
-					id: "62C0EB1E2D2CE43D"
-					item: { count: 1, id: "witchery:belladonna_seeds" }
-					type: "item"
-				}
-				{
-					id: "3761155B5FB63242"
-					item: { count: 1, id: "witchery:water_artichoke_seeds" }
-					type: "item"
-				}
-				{
-					id: "47CB61801381BF57"
-					item: { count: 1, id: "witchery:wolfsbane_seeds" }
-					type: "item"
-				}
-				{
-					id: "2467E2B388AA4230"
-					item: { count: 1, id: "witchery:garlic" }
-					type: "item"
-				}
-			]
-			x: 24.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["5F22D43AB84DAE8C"]
-			id: "108415105DAEBFB0"
-			shape: "square"
-			tasks: [{
-				id: "6DD7AE74E0197D6D"
-				item: { count: 1, id: "minecraft:crafting_table" }
-				type: "item"
-			}]
-			x: 15.5d
+			x: 17.0d
 			y: 6.0d
 		}
 		{
-			dependencies: ["4E5FC0CCB24278BF"]
-			id: "0D8A0FA7991C30D5"
-			shape: "gear"
-			size: 1.0d
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "35BED6754B7201EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CFBB339A19C8F16"
+				table_id: 5994968638758720389L
+				type: "all_table"
+			}]
 			tasks: [{
-				id: "6BE7500CDEF42FD7"
-				item: { count: 1, id: "totemic:medicine_bag" }
+				id: "21059B23C580FB6E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(ytech:aqueducts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 21.0d
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["10C4B3629A06555D"]
+			icon: {
+				id: "firstworks:mortar"
+			}
+			id: "4BE165B06F6969E1"
+			tasks: [
+				{
+					id: "763989B068E3A27D"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(firstworks:barrels)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "479CF7EC145ADC40"
+					item: { count: 1, id: "firstworks:mortar" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07F98E3332801B94"]
+			id: "0ECBBD8B1E823766"
+			tasks: [{
+				id: "0045E4E061781DBB"
+				item: { count: 1, id: "minecraft:stone_hoe" }
+				type: "item"
+			}]
+			x: 5.0d
 			y: 4.5d
 		}
 		{
-			dependencies: ["00C2C7B14AC99514"]
-			id: "022B5B1A9D7EB571"
-			shape: "diamond"
-			size: 2.0d
-			tasks: [{
-				id: "54F217772569867C"
-				item: { count: 1, id: "embers:ancient_motive_core" }
-				type: "item"
-			}]
-			x: 28.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["0C26C9C5B8D1CD95"]
-			id: "6F41CC41B41DD824"
+			dependencies: ["5DDF86F081860E9E"]
+			id: "66DBDA6EC8A2C5E5"
 			shape: "gear"
 			tasks: [{
-				id: "5AD6498D5C6C4DBD"
-				item: { components: { "minecraft:item_name": "{\"translate\":\"item.antique_atlas.atlas\"}", "minecraft:lore": [ "{\"color\":\"gray\",\"italic\":false,\"translate\":\"item.antique_atlas.atlas.lore\"}", "{\"color\":\"gray\",\"italic\":false,\"translate\":\"item.antique_atlas.atlas.hint\",\"with\":[{\"translate\":\"item.antique_atlas.atlas\"}]}" ] }, count: 1, id: "minecraft:book" }
+				id: "0C3241F83354F5B7"
+				item: { count: 1, id: "firstworks:standing_torch" }
 				type: "item"
 			}]
-			x: 24.5d
-			y: 1.0d
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["10C4B3629A06555D"]
+			icon: {
+				id: "ytech:wooden_box"
+			}
+			id: "412652D1417851E2"
+			shape: "gear"
+			tasks: [
+				{
+					id: "728B07316D325F43"
+					item: { count: 1, id: "ytech:wooden_box" }
+					type: "item"
+				}
+				{
+					id: "0366FCA8ADDF25AA"
+					item: { count: 1, id: "ytech:tool_rack" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -1.0d
 		}
 	]
 }

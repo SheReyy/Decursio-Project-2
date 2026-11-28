@@ -1,0 +1,27 @@
+{
+	icon: {
+		id: "born_in_chaos_v1:creepy_gift"
+	}
+	id: "53326836D8D21385"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 63
+			id: "2F97B51CFF904059"
+			item: {
+				count: 1
+				id: "minecraft:terracotta"
+			}
+		}
+		{ id: "65D26B0E47D537B2", item: { count: 1, id: "ytech:aqueduct_valve" } }
+		{
+			count: 2
+			id: "071AD87374615962"
+			item: {
+				count: 1
+				id: "ytech:aqueduct_hydrator"
+			}
+		}
+	]
+}

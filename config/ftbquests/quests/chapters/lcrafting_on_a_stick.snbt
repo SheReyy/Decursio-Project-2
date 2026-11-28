@@ -1,0 +1,131 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "lcrafting_on_a_stick"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "crafting_on_a_stick:crafting_table"
+	}
+	id: "656C33CC0E7EAF2C"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5CBFD6C9DFE9AFEE"
+			rewards: [{
+				id: "7232E8104C83DA85"
+				type: "xp"
+				xp: 55
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "399DA480B7161F0C"
+				item: { count: 1, id: "crafting_on_a_stick:grindstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "0BAA1DE6F2950049"
+			rewards: [{
+				id: "7DDEECE2B48A7E3C"
+				type: "xp"
+				xp: 55
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "635A4352E48BBBCC"
+				item: { count: 1, id: "crafting_on_a_stick:loom" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "2C8A5C3F7DC32213"
+			rewards: [{
+				id: "55F24BB5FA87D1CD"
+				type: "xp"
+				xp: 55
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "6A32CCCDEB3B16A9"
+				item: { count: 1, id: "crafting_on_a_stick:stonecutter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "6E13FA2C6C5A2E36"
+			rewards: [{
+				id: "54F417DE949D440D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "692B49BA2A9EF7DC"
+				item: { count: 1, id: "crafting_on_a_stick:anvil" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "0725865FE68DC22C"
+			rewards: [{
+				id: "1ED7352E07486065"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "388CA444D4FC50BC"
+				item: { count: 1, id: "crafting_on_a_stick:cartography_table" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "25A44659DE865127"
+			rewards: [{
+				id: "30187F00E1F0B533"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4D3370D2ABF5B7F3"
+				item: { count: 1, id: "crafting_on_a_stick:crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "172B8864324611A8"
+			rewards: [{
+				id: "6CCABB7AD049FCE7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "1CE53CD85599E722"
+				item: { count: 1, id: "crafting_on_a_stick:smithing_table" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+}

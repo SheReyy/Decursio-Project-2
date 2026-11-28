@@ -1016,5 +1016,105 @@
 			x: 43.0d
 			y: 13.0d
 		}
+		{
+			dependencies: ["037D89B1E205E9E0"]
+			id: "1AE1665074EFA4FA"
+			rewards: [{
+				id: "507AE2B49EC6DE40"
+				type: "xp"
+				xp: 85
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5F1700D19C2B5DC5"
+				item: { count: 1, id: "embers:ashen_amulet" }
+				type: "item"
+			}]
+			x: 50.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "600E71AD5D6B8D61"
+			rewards: [{
+				id: "649F612017CDF62F"
+				type: "xp"
+				xp: 145
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4B288B3C9E7CB090"
+				item: { count: 1, id: "embers:explosion_charm" }
+				type: "item"
+			}]
+			x: 49.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "164EBD2F075C3DB1"
+			rewards: [{
+				id: "10C718D2AA5B2F55"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5EBAB0D564299F31"
+				item: { count: 1, id: "embers:ember_ring" }
+				type: "item"
+			}]
+			x: 49.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "618F23CC7AD6C6EC"
+			rewards: [{
+				id: "71689C02DCD7BB7F"
+				type: "xp"
+				xp: 55
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "133BB2D1480E3FF4"
+				item: { count: 1, id: "embers:ember_amulet" }
+				type: "item"
+			}]
+			x: 50.0d
+			y: 5.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "0E4DB0FEEB5777F8"
+			rewards: [{
+				id: "6E36254287F84AD2"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "38E7C94C0FA1D43F"
+				item: { count: 1, id: "embers:ember_belt" }
+				type: "item"
+			}]
+			x: 51.0d
+			y: 5.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "5814EC6DBE5D210E"
+			rewards: [{
+				id: "51C02BD794B7CF25"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "7657140BBDC38616"
+				item: { count: 1, id: "embers:dawnstone_mail" }
+				type: "item"
+			}]
+			x: 51.0d
+			y: 4.5d
+		}
 	]
 }

@@ -19,7 +19,7 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: 0.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["00C2C7B14AC99514"]
@@ -68,7 +68,112 @@
 				type: "item"
 			}]
 			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			id: "5BAEBA5CC0EA49C6"
+			rewards: [{
+				id: "254C0954361842C7"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "18C033D641D3CC80"
+					item: { count: 1, id: "embers:clockwork_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "18E154E59EDCE830"
+					item: { count: 1, id: "embers:grandhammer" }
+					type: "item"
+				}
+				{
+					id: "79378B8B41954B94"
+					item: { count: 1, id: "embers:clockwork_axe" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "embers:ashen_cloak"
+			}
+			id: "1825D39D9D6FD382"
+			rewards: [
+				{
+					id: "677919D0DCC911A1"
+					type: "xp"
+					xp: 230
+				}
+				{
+					id: "4DF43A0A6A032846"
+					item: {
+						components: {
+							"minecraft:custom_data": { }
+						}
+						count: 1
+						id: "embers:inflictor_gem"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "11E9F23A071F4431"
+					item: { count: 1, id: "embers:ashen_goggles" }
+					type: "item"
+				}
+				{
+					id: "008376A75848D749"
+					item: { count: 1, id: "embers:ashen_cloak" }
+					type: "item"
+				}
+				{
+					id: "315441E92A2FE70B"
+					item: { count: 1, id: "embers:ashen_leggings" }
+					type: "item"
+				}
+				{
+					id: "7E9B35C07641BADC"
+					item: { count: 1, id: "embers:ashen_boots" }
+					type: "item"
+				}
+			]
+			x: 0.5d
 			y: 0.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			id: "03427FDD67682D1B"
+			rewards: [{
+				id: "4B7F9D65B8F02BF0"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "2599299A030EC82B"
+				item: { count: 1, id: "embers:cinder_staff" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			id: "59D55C846BD0C741"
+			tasks: [{
+				id: "587303677D7C4868"
+				item: { count: 1, id: "embers:blazing_ray" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.5d
 		}
 	]
 }

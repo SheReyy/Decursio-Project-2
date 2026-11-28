@@ -18,8 +18,7 @@
     "natures_spirit:snowy_fir_forest",
     "natures_spirit:snowy_redwood_forest",
     "natures_spirit:sleeted_slopes",
-    "natures_spirit:snowcapped_red_peaks",
-    "yungscavebiomes:frosted_caves"
+    "natures_spirit:snowcapped_red_peaks"
   ],
   "features": "emendatusenigmatica:decursio_overworld_moonstone_geode",
   "step": "underground_ores"

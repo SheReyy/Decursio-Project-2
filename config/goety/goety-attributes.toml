@@ -1479,8 +1479,8 @@
 			# Default: 0.0
 			# Range: 0.0 ~ 1.7976931348623157E308
 			redstoneMonstrosityArmor = 0.0
-			#How much damage Redstone Monstrosities deals, Default: 21.0
-			# Default: 21.0
+			#How much damage Redstone Monstrosities deals, Default: 25.0
+			# Default: 25.0
 			# Range: 1.0 ~ 1.7976931348623157E308
 			redstoneMonstrosityDamage = 21.0
 			#How much following/detection range Redstone Monstrosities have, Default: 32.0
@@ -1515,6 +1515,150 @@
 			# Default: 16.0
 			# Range: 1.0 ~ 2048.0
 			redstoneCubeFollowRange = 16.0
+
+		[Attributes."Summoned Mobs"."Imperial Guard Servant"]
+			#How much Max Health Imperial Guard Servants have, Default: 40.0
+			# Default: 40.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			imperialGuardServantHealth = 40.0
+			#How much natural Armor Imperial Guard Servants have, Default: 8.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantArmor = 8.0
+			#How much natural armor toughness points Imperial Guard Servants have, Default: 2.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantToughness = 2.0
+			#How much damage Imperial Guard Servants range attack deals, Default: 8.0
+			# Default: 8.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			imperialGuardServantRangeDamage = 8.0
+			#Initially, how many hits until Shield is broken, Default: 1
+			# Default: 1
+			# Range: > 1
+			imperialGuardServantShield = 1
+
+		[Attributes."Summoned Mobs"."Enchanter Servant"]
+			#How much Max Health Enchanter Servants have, Default: 20.0
+			# Default: 20.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantHealth = 20.0
+			#How much natural Armor Enchanter Servants have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantArmor = 0.0
+			#How much following/detection range Enchanter Servants have, Default: 12.0
+			# Default: 12.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			enchanterServantFollowRange = 12.0
+			#How much damage Enchanter Servants deals, Default: 5.0
+			# Default: 5.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			enchanterServantDamage = 5.0
+			#How long the Enchanter can maintain enchantment in seconds, set to -1 to make it last forever, Default: 300
+			# Default: 300
+			# Range: > -1
+			enchanterServantEnchantTime = 300
+
+		[Attributes."Summoned Mobs"."Breeze Servant"]
+			#How much Max Health Breeze Servants have, Default: 30.0
+			# Default: 30.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			breezeServantHealth = 30.0
+			#How much natural Armor Breeze Servants have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			breezeServantArmor = 0.0
+			#How much damage a direct hit from a Breeze Servant's wind charge deals, Default: 3.0
+			# Default: 3.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			breezeServantRangeDamage = 3.0
+
+		[Attributes."Summoned Mobs".Hurricane]
+			#How much Max Health Hurricanes have, Default: 110.0
+			# Default: 110.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricaneHealth = 110.0
+			#How much natural Armor Hurricanes have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			hurricaneArmor = 0.0
+			#How much damage the Hurricane's Zoom-Punch deals, Default: 15.0
+			# Default: 15.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricanePunchDamage = 15.0
+			#How much damage the Hurricane's landing smash deals, Default: 8.0
+			# Default: 8.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			hurricaneSmashDamage = 8.0
+			#How much damage the Hurricane's cyclone deals each time it strikes, Default: 2.0
+			# Default: 2.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			hurricaneCycloneDamage = 2.0
+
+		[Attributes."Summoned Mobs"."Flame Construct"]
+			#How much Max Health Flame Constructs have, Default: 35.0
+			# Default: 35.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructHealth = 35.0
+			#How much natural armor points Flame Constructs have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			flameConstructArmor = 0.0
+			#How much damage Flame Constructs deals, Default: 5.0
+			# Default: 5.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			flameConstructDamage = 5.0
+			#How much following/detection range Flame Constructs have, Default: 10.0
+			# Default: 10.0
+			# Range: 1.0 ~ 2048.0
+			flameConstructFollowRange = 10.0
+
+		[Attributes."Summoned Mobs"."Grave Monstrosity"]
+			#How much Max Health Grave Monstrosities have, Default: 480.0
+			# Default: 480.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityHealth = 480.0
+			#How much natural armor points Grave Monstrosities have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			graveMonstrosityArmor = 0.0
+			#How much damage Grave Monstrosities deals, Default: 16.0
+			# Default: 16.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityDamage = 16.0
+			#How much following/detection range Grave Monstrosities have, Default: 50.0
+			# Default: 50.0
+			# Range: 1.0 ~ 2048.0
+			graveMonstrosityFollowRange = 50.0
+			#Grave Monstrosities attack HP percent damage, Default: 0.05
+			# Default: 0.05
+			# Range: 0.0 ~ 1.0
+			graveMonstrosityHPPercentDamage = 0.05
+			#How many blocks or distance away an attack can be from Grave Monstrosities to damage them, Default: 20.0
+			# Default: 20.0
+			# Range: 6.0 ~ 1.7976931348623157E308
+			graveMonstrosityHurtRange = 20.0
+			#The maximum amount of damage an Grave Monstrosities can attain per hit, Default: 25.0
+			# Default: 25.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			graveMonstrosityDamageCap = 25.0
+			#How much Max Health Grave Cubes have, Default: 10.0
+			# Default: 10.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			graveCubeHealth = 10.0
+			#How much natural armor points Grave Cubes have, Default: 0.0
+			# Default: 0.0
+			# Range: 0.0 ~ 1.7976931348623157E308
+			graveCubeArmor = 0.0
+			#How much damage Grave Cubes deals, Default: 4.0
+			# Default: 4.0
+			# Range: 1.0 ~ 1.7976931348623157E308
+			graveCubeDamage = 4.0
+			#How much following/detection range Grave Cubes have, Default: 16.0
+			# Default: 16.0
+			# Range: 1.0 ~ 2048.0
+			graveCubeFollowRange = 16.0
 
 		[Attributes.Mini-Bosses.Crone]
 			#How much Max Health Crones have, Default: 130.0

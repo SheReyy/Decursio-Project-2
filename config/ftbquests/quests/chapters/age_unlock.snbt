@@ -25,13 +25,12 @@
 				type: "checkmark"
 			}]
 			x: 1.0d
-			y: 1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
-				"2EDBC2051CC36A6E"
-				"5F22D43AB84DAE8C"
 				"5AABD2A0F244CAF4"
+				"394D37E5E85017D8"
 			]
 			icon: {
 				id: "witchery:koboldite_pentacle"
@@ -41,13 +40,13 @@
 				id: "6DFA4245B6C9C40E"
 				type: "checkmark"
 			}]
-			x: 1.5d
-			y: 2.5d
+			x: 1.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
-				"2EDBC2051CC36A6E"
 				"022B5B1A9D7EB571"
+				"66FDCFDA9F0A5D6E"
 			]
 			icon: {
 				id: "embers:focal_lens"
@@ -57,14 +56,11 @@
 				id: "73DD17ECE96D43E9"
 				type: "checkmark"
 			}]
-			x: 0.5d
-			y: 2.5d
+			x: 1.0d
+			y: 1.0d
 		}
 		{
-			dependencies: [
-				"394D37E5E85017D8"
-				"5E8D2D96F34F8E93"
-			]
+			dependencies: ["54684723B0BE4B4C"]
 			icon: {
 				id: "thaumaturge:primal_charm"
 			}
@@ -90,7 +86,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: ["54684723B0BE4B4C"]
 			id: "068DE4358EB24B11"
 			tasks: [{
 				id: "3FA07B77B8F33B1F"
@@ -205,8 +201,40 @@
 				id: "0D0D3F723C770E3C"
 				type: "checkmark"
 			}]
-			x: -0.5d
-			y: 2.5d
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"6EB676E658C0E81D"
+			]
+			icon: {
+				id: "totemic:totemic_staff"
+			}
+			id: "66FDCFDA9F0A5D6E"
+			tasks: [{
+				id: "04C544D57FEAA2B7"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E8D2D96F34F8E93"]
+			icon: {
+				components: {
+					"ftbquests:icon": "goety:item/mid_totem"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "54684723B0BE4B4C"
+			tasks: [{
+				id: "4B2B2DC1F9D01E5C"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 3.0d
 		}
 	]
 }

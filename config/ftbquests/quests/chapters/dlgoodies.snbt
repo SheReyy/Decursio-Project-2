@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "gear"
 	filename: "dlgoodies"
-	group: "5FD07F638631F465"
+	group: "0E539F282522AFEA"
 	icon: {
-		id: "embers:winding_gears"
+		id: "icys-better-horses:horse_hooves_gear"
 	}
 	id: "7AC6749E208BA5F2"
 	images: [ ]
-	order_index: 3
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -21,7 +21,7 @@
 				item: { count: 1, id: "horsepowered:grindstone" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -1.0d
 			y: -1.0d
 		}
 		{
@@ -52,7 +52,7 @@
 				item: { count: 1, id: "horsepowered:animal_trap" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -4.0d
 			y: -1.0d
 		}
 		{
@@ -82,19 +82,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["6EB676E658C0E81D"]
-			hide_dependency_lines: true
-			id: "073B97BDB839C4F6"
-			shape: "gear"
-			tasks: [{
-				id: "13EDA01428F60507"
-				item: { count: 1, id: "ytech:copper_mesh" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: -1.0d
-		}
-		{
 			dependencies: ["53B4A01D8B2FF3CC"]
 			hide_dependency_lines: true
 			id: "0954C55E11ECAE64"
@@ -108,296 +95,26 @@
 			y: -1.0d
 		}
 		{
-			id: "4528BADBDE1CB4AB"
-			rewards: [{
-				id: "34C5324E0269D64E"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "1C17C0FE3088F47B"
-				item: { count: 1, id: "nomowanderer:no_mo_wanderer_totem" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 4.0d
-		}
-		{
-			id: "3AEA723143595885"
-			rewards: [{
-				id: "7A8B06F388EDABE8"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "04DBF4A8F038DD82"
-				item: { count: 1, id: "nomowanderer:trader_cloth_piece" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["3AEA723143595885"]
-			id: "706120DE08D3A942"
-			rewards: [{
-				id: "3458CE37942DA7D0"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "5FC92403DD56A928"
-				item: { count: 1, id: "nomowanderer:trader_rug" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 4.0d
-		}
-		{
-			id: "68B93DB9EB75CDED"
-			rewards: [{
-				id: "12CF620783CAD63F"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "2A624702B0C4B91C"
-				item: { count: 1, id: "nomowanderer:no_soliciting_sign" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 2.0d
-		}
-		{
-			id: "451A395738FF27B5"
-			rewards: [{
-				id: "26E2A1DDD39FFB93"
-				type: "xp"
-				xp: 55
-			}]
-			tasks: [{
-				id: "650E3337C3F13855"
-				item: { count: 1, id: "buildinggadgets2:gadget_cut_paste" }
-				type: "item"
-			}]
-			x: 2.75d
-			y: 7.0d
-		}
-		{
-			id: "4DA443025CD94F5B"
-			rewards: [{
-				id: "3B9B81DABC012656"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "06F8861A464A0D9C"
-				item: { count: 1, id: "buildinggadgets2:gadget_building" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: 7.0d
-		}
-		{
-			id: "5972168DD56330A7"
-			rewards: [{
-				id: "2756A15E8030F01F"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "6B7A960737EC4485"
-				item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
-				type: "item"
-			}]
-			x: -2.75d
-			y: 7.0d
-		}
-		{
-			id: "7887593BA97F5989"
-			rewards: [{
-				id: "2FEFA7E544B897CE"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "5B53EA2776AB3730"
-				item: { count: 1, id: "buildinggadgets2:gadget_destruction" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 7.0d
-		}
-		{
-			id: "4CB1CDAC4400B640"
-			rewards: [{
-				id: "3459285572A5E4EC"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "107AB014C9D85572"
-				item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }
-				type: "item"
-			}]
-			x: 4.25d
-			y: 7.0d
-		}
-		{
-			id: "61711C136790F4BE"
-			rewards: [{
-				id: "0C7851C75D9DC7DE"
-				type: "xp"
-				xp: 40
-			}]
-			tasks: [{
-				id: "72F3DE840AD0983D"
-				item: { count: 1, id: "buildinggadgets2:template_manager" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 7.0d
-		}
-		{
-			id: "5CBFD6C9DFE9AFEE"
-			rewards: [{
-				id: "7232E8104C83DA85"
-				type: "xp"
-				xp: 55
-			}]
-			tasks: [{
-				id: "399DA480B7161F0C"
-				item: { count: 1, id: "crafting_on_a_stick:grindstone" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 12.5d
-		}
-		{
-			hide_dependency_lines: true
-			id: "0BAA1DE6F2950049"
-			rewards: [{
-				id: "7DDEECE2B48A7E3C"
-				type: "xp"
-				xp: 55
-			}]
-			tasks: [{
-				id: "635A4352E48BBBCC"
-				item: { count: 1, id: "crafting_on_a_stick:loom" }
-				type: "item"
-			}]
+			dependencies: ["6EB676E658C0E81D"]
+			icon: {
+				id: "horsepowered:press"
+			}
+			id: "665BA9C032B0CB62"
+			shape: "gear"
+			tasks: [
+				{
+					id: "74AB8B48E07D538F"
+					item: { count: 1, id: "horsepowered:press" }
+					type: "item"
+				}
+				{
+					id: "0654B6AB60BA1012"
+					item: { count: 1, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
 			x: 0.0d
-			y: 12.5d
-		}
-		{
-			hide_dependency_lines: true
-			id: "2C8A5C3F7DC32213"
-			rewards: [{
-				id: "55F24BB5FA87D1CD"
-				type: "xp"
-				xp: 55
-			}]
-			tasks: [{
-				id: "6A32CCCDEB3B16A9"
-				item: { count: 1, id: "crafting_on_a_stick:stonecutter" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 12.5d
-		}
-		{
-			id: "6E13FA2C6C5A2E36"
-			rewards: [{
-				id: "54F417DE949D440D"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "692B49BA2A9EF7DC"
-				item: { count: 1, id: "crafting_on_a_stick:anvil" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 9.5d
-		}
-		{
-			hide_dependency_lines: true
-			id: "0725865FE68DC22C"
-			rewards: [{
-				id: "1ED7352E07486065"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "388CA444D4FC50BC"
-				item: { count: 1, id: "crafting_on_a_stick:cartography_table" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 9.5d
-		}
-		{
-			hide_dependency_lines: true
-			id: "6E0A000192D27F54"
-			rewards: [{
-				id: "2A05532E75B9A67A"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "12ECC0FA5E0FFB62"
-				item: { count: 1, id: "crafting_on_a_stick:chipped_anvil" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 9.5d
-		}
-		{
-			id: "25A44659DE865127"
-			rewards: [{
-				id: "30187F00E1F0B533"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "4D3370D2ABF5B7F3"
-				item: { count: 1, id: "crafting_on_a_stick:crafting_table" }
-				type: "item"
-			}]
-			x: -1.5d
-			y: 11.0d
-		}
-		{
-			hide_dependency_lines: true
-			id: "74798669BE485EA4"
-			rewards: [{
-				id: "752431B8ECCFC828"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "4D6BA4DDFF0A31D0"
-				item: { count: 1, id: "crafting_on_a_stick:damaged_anvil" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 11.0d
-		}
-		{
-			hide_dependency_lines: true
-			id: "172B8864324611A8"
-			rewards: [{
-				id: "6CCABB7AD049FCE7"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [{
-				id: "1CE53CD85599E722"
-				item: { count: 1, id: "crafting_on_a_stick:smithing_table" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 11.0d
+			y: -1.0d
 		}
 	]
 }

@@ -273,5 +273,9 @@
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"transmutation:coal_ingot"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"transmutation:charcoal_ingot"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"transmutation:mortar_and_pestle"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"mazusfurnaces:nether_forge"},"type":"item_stack"}}
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"mazusfurnaces:nether_forge"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"embers:ember_energy_converter"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"embers:iron_aspectus"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"farmersdelight:wooden_basket"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"farmersdelight:bamboo_basket"},"type":"item_stack"}}
 ]

@@ -1,0 +1,52 @@
+{
+	icon: {
+		id: "born_in_chaos_v1:creepy_gift"
+	}
+	id: "4BF99BCF1EE536B4"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 16
+			id: "4A87A7031EFF4A73"
+			item: {
+				count: 1
+				id: "embers:item_pipe"
+			}
+		}
+		{
+			count: 16
+			id: "2098140A60F81C16"
+			item: {
+				count: 1
+				id: "embers:fluid_pipe"
+			}
+		}
+		{
+			count: 8
+			id: "75C429D325E0777E"
+			item: {
+				count: 1
+				id: "embers:caminite_lever"
+			}
+		}
+		{ id: "1566F082F1E462FA", item: { count: 1, id: "embers:fluid_transfer" } }
+		{ id: "6D16AEBAB8EB66FE", item: { count: 1, id: "embers:item_transfer" } }
+		{
+			count: 4
+			id: "13D704F050FC49CB"
+			item: {
+				count: 1
+				id: "embers:item_extractor"
+			}
+		}
+		{
+			count: 4
+			id: "075CE73A3B5C4148"
+			item: {
+				count: 1
+				id: "embers:fluid_extractor"
+			}
+		}
+	]
+}

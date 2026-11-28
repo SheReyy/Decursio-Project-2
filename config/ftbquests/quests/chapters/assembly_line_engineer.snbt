@@ -4,7 +4,7 @@
 	filename: "assembly_line_engineer"
 	group: "33D45DF7371F2BA3"
 	icon: {
-		id: "enderio:weather_crystal"
+		id: "enderio:octadic_capacitor"
 	}
 	id: "41DD901118C5BD3F"
 	images: [

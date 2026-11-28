@@ -27,3 +27,7 @@ blockedMaterials = ["minecraft:diamond_block", "minecraft:netherite_block", "min
 materialComplexity = ["minecraft:gold_block=24", "minecraft:iron_block=16"]
 #Symbol IDs prohibited in new manuscripts; existing ages are preserved.
 disabledSymbols = []
+#Maximum active ages written by each player. -1 disables the personal limit; 0 disables new player-written ages.
+# Default: -1
+# Range: -1 ~ 4096
+maximumAgesPerPlayer = -1

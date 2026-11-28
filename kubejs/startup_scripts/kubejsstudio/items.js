@@ -15,4 +15,7 @@ StartupEvents.registry('item', event => {
     event.create('overgeared:heated_lead_ingot').displayName('Heated Lead Ingot').texture('overgeared:item/heated_copper_ingot').tag('overgeared:heated_metals')
     event.create('decursio_companion:gps').displayName('GPS').texture('decursio_companion:item/gps').maxStackSize(1).rarity('uncommon').fireResistant(true).tooltip('Used to unlock the FTB Chunks Map')
     event.create('decursio_companion:portable_dioptra').displayName('Portable Dioptra').texture('decursio_companion:item/portable_dioptra').maxStackSize(1).rarity('uncommon').fireResistant(true).tooltip('Used to unlock the FTB Chunks Map')
+    event.create('undergarden:unfired_clay_jug').displayName('Unfired Clay Jug').texture('decursio_companion:item/unfired_clay_jug').maxStackSize(16)
+    event.create('embers:tin_aspectus').displayName('Tin Aspectus').texture('embers:item/aspectus_tin').tag('embers:aspectus/iron')
+    event.create('overgeared:heated_gold_ingot').displayName('Heated Gold Ingot').texture('overgeared:item/heated_gold_ingot').tag('overgeared:heated_metals')
 })

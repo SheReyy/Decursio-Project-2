@@ -136,16 +136,6 @@ ServerEvents.generateData('after_mods', event => {
     }
   })
 })
-// kubejsstudio custom: firstworks:weave_canvas_from_straw
-ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/weave_canvas_from_straw', {
-    type: 'firstworks:loom_weaving',
-    ingredient: { tag: 'c:straws' },
-    result: { id: 'farmersdelight:canvas' },
-    input_count: 4,
-    strokes: 8
-  })
-})
 // kubejsstudio custom: firstworks:brew_tannin_solution
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/brew_tannin_solution', {
@@ -470,15 +460,15 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: decursio_companion:charcoal_block_horse_press
 ServerEvents.generateData('after_mods', event => {
-    event.json(
-      'decursio_companion:recipe/charcoal_block_horse_press',
-      {
-        "type": "horsepowered:pressing",
-        "ingredient": {"item":"minecraft:charcoal"},
-        "inputCount": 9,
-        "result": {"count":1,"id":"emendatusenigmatica:charcoal_block"}
-      }
-    )
+  event.json(
+    'decursio_companion:recipe/charcoal_block_horse_press',
+    {
+      "type": "horsepowered:pressing",
+      "ingredient": { "item": "minecraft:charcoal" },
+      "inputCount": 9,
+      "result": { "count": 1, "id": "emendatusenigmatica:charcoal_block" }
+    }
+  )
 })
 // kubejsstudio custom: kubejsstudio:bulk/type_ytech_drying_f37d064b
 ServerEvents.recipes(event => {
@@ -520,7 +510,7 @@ ServerEvents.generateData('after_mods', event => {
     type: 'firstworks:spinning',
     ingredient: { item: 'immersiveengineering:hemp_fiber' },
     result: { id: 'minecraft:string' },
-    input_count: 4,
+    input_count: 8,
     duration: 60
   })
 })
@@ -532,16 +522,6 @@ ServerEvents.generateData('after_mods', event => {
     result: { id: 'minecraft:string', count: 4 },
     input_count: 1,
     duration: 60
-  })
-})
-// kubejsstudio custom: decursio_companion:weave_wool_from_string
-ServerEvents.generateData('after_mods', event => {
-  event.json('decursio:recipe/weave_wool_from_string', {
-    type: 'firstworks:loom_weaving',
-    ingredient: { tag: 'c:strings' },
-    result: { id: 'minecraft:white_wool' },
-    input_count: 16,
-    strokes: 6
   })
 })
 // kubejsstudio custom: decursio_companion:red_bed
@@ -754,20 +734,23 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: decursio_companion:hand_spindle
 ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/hand_spindle', {
-    type: 'kubejs:shaped',
-    result: { id: 'firstworks:hand_spindle', count: 1 },
-    pattern: [' B ', 'CAC', ' B '],
-    key: {
-      A: { tag: 'minecraft:stone_slabs' },
-      B: { tag: 'c:rods/wooden' },
-      C: { tag: 'c:string' }
-    },
-    _kubejs_changed_marker: {
-      source: 'server_scripts:kubejsstudio/kubejsstudio.js',
-      line: 1127
+  event.json(
+    'decursio_companion:recipe/hand_spindle',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "firstworks:hand_spindle", "count": 1 },
+      "pattern": [" B ", "CAC", " B "],
+      "key": {
+        "A": { "tag": "minecraft:slabs" },
+        "B": { "tag": "c:rods/wooden" },
+        "C": { "tag": "c:string" }
+      },
+      "_kubejs_changed_marker": {
+        "source": "server_scripts:kubejsstudio/kubejsstudio.js",
+        "line": 1127
+      }
     }
-  })
+  )
 })
 // kubejsstudio custom: decursio_companion:iron_pickaxe
 ServerEvents.generateData('after_mods', event => {
@@ -871,13 +854,474 @@ ServerEvents.recipes(event => {
     not: { mod: 'decursio_companion' }
   })
 })
+// kubejsstudio custom: decursio_companion:pressing/stone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/stone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:stone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:stone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/deepslate_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/deepslate_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:deepslate' },
+    inputCount: 9,
+    result: { id: 'omnicomp:deepslate_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/cobbled_deepslate_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/cobbled_deepslate_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:cobbled_deepslate' },
+    inputCount: 9,
+    result: { id: 'omnicomp:cobbled_deepslate_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/cobblestone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/cobblestone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:cobblestone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:cobblestone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/mossy_cobblestone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/mossy_cobblestone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:mossy_cobblestone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:mossy_cobblestone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/andesite_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/andesite_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:andesite' },
+    inputCount: 9,
+    result: { id: 'omnicomp:andesite_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/diorite_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/diorite_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:diorite' },
+    inputCount: 9,
+    result: { id: 'omnicomp:diorite_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/granite_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/granite_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:granite' },
+    inputCount: 9,
+    result: { id: 'omnicomp:granite_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/calcite_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/calcite_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:calcite' },
+    inputCount: 9,
+    result: { id: 'omnicomp:calcite_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/tuff_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/tuff_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:tuff' },
+    inputCount: 9,
+    result: { id: 'omnicomp:tuff_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/dripstone_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/dripstone_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:dripstone_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:dripstone_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/dirt_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/dirt_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:dirt' },
+    inputCount: 9,
+    result: { id: 'omnicomp:dirt_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/coarse_dirt_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/coarse_dirt_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:coarse_dirt' },
+    inputCount: 9,
+    result: { id: 'omnicomp:coarse_dirt_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/gravel_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/gravel_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:gravel' },
+    inputCount: 9,
+    result: { id: 'omnicomp:gravel_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/sand_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/sand_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:sand' },
+    inputCount: 9,
+    result: { id: 'omnicomp:sand_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/red_sand_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/red_sand_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:red_sand' },
+    inputCount: 9,
+    result: { id: 'omnicomp:red_sand_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/sandstone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/sandstone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:sandstone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:sandstone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/red_sandstone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/red_sandstone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:red_sandstone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:red_sandstone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/clay_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/clay_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:clay' },
+    inputCount: 9,
+    result: { id: 'omnicomp:clay_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/mud_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/mud_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:mud' },
+    inputCount: 9,
+    result: { id: 'omnicomp:mud_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/obsidian_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/obsidian_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:obsidian' },
+    inputCount: 9,
+    result: { id: 'omnicomp:obsidian_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/glowstone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/glowstone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:glowstone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:glowstone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/netherrack_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/netherrack_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:netherrack' },
+    inputCount: 9,
+    result: { id: 'omnicomp:netherrack_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/soul_sand_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/soul_sand_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:soul_sand' },
+    inputCount: 9,
+    result: { id: 'omnicomp:soul_sand_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/soul_soil_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/soul_soil_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:soul_soil' },
+    inputCount: 9,
+    result: { id: 'omnicomp:soul_soil_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/blackstone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/blackstone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:blackstone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:blackstone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/basalt_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/basalt_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:basalt' },
+    inputCount: 9,
+    result: { id: 'omnicomp:basalt_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/end_stone_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/end_stone_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:end_stone' },
+    inputCount: 9,
+    result: { id: 'omnicomp:end_stone_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/coal_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/coal_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:coal_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:coal_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/copper_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/copper_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:copper_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:copper_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/iron_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/iron_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:iron_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:iron_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/gold_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/gold_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:gold_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:gold_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/redstone_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/redstone_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:redstone_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:redstone_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/lapis_lazuli_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/lapis_lazuli_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:lapis_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:lapis_lazuli_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/emerald_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/emerald_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:emerald_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:emerald_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/diamond_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/diamond_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:diamond_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:diamond_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/netherite_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/netherite_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:netherite_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:netherite_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/quartz_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/quartz_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:quartz_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:quartz_block_1x', count: 1 }
+  })
+})
+
+// kubejsstudio custom: decursio_companion:pressing/amethyst_block_1x
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/pressing/amethyst_block_1x', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:amethyst_block' },
+    inputCount: 9,
+    result: { id: 'omnicomp:amethyst_block_1x', count: 1 }
+  })
+})
+// kubejsstudio custom: decursio_companion:mud_from_pressing
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/mud_from_pressing', {
+    type: 'horsepowered:pressing',
+    ingredient: { item: 'minecraft:clay' },
+    inputCount: 1,
+    result: { id: 'minecraft:mud', count: 1 }
+  })
+})
 // kubejsstudio custom: decursio_companion:copper_block_horse_press
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/copper_block_horse_press', {
     type: 'horsepowered:pressing',
     ingredient: { tag: 'c:ingots/copper' },
     inputCount: 9,
-    result: { count: 1, id: 'emendatusenigmatica:copper_block' }
+    result: { count: 1, id: 'minecraft:copper_block' }
+  })
+})
+// kubejsstudio custom: decursio_companion:gold_block_horse_press
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/gold_block_horse_press', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/gold' },
+    inputCount: 9,
+    result: { count: 1, id: 'minecraft:gold_block' }
+  })
+})
+// kubejsstudio custom: decursio_companion:lead_block_horse_press
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/lead_block_horse_press', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/lead' },
+    inputCount: 9,
+    result: { count: 1, id: 'emendatusenigmatica:lead_block' }
+  })
+})
+// kubejsstudio custom: decursio_companion:silver_block_horse_press
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/silver_block_horse_press', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/silver' },
+    inputCount: 9,
+    result: { count: 1, id: 'emendatusenigmatica:silver_block' }
+  })
+})
+// kubejsstudio custom: decursio_companion:copper_plate_from_pressing
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/copper_plate_from_pressing', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/copper' },
+    inputCount: 3,
+    result: { id: 'emendatusenigmatica:copper_plate', count: 1 }
+  })
+})
+// kubejsstudio custom: decursio_companion:silver_plate_from_pressing
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/silver_plate_from_pressing', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/silver' },
+    inputCount: 3,
+    result: { id: 'emendatusenigmatica:silver_plate', count: 1 }
+  })
+})
+// kubejsstudio custom: decursio_companion:lead_plate_from_pressing
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/lead_plate_from_pressing', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/lead' },
+    inputCount: 3,
+    result: { id: 'emendatusenigmatica:lead_plate', count: 1 }
+  })
+})
+// kubejsstudio custom: decursio_companion:gold_plate_from_pressing
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/gold_plate_from_pressing', {
+    type: 'horsepowered:pressing',
+    ingredient: { tag: 'c:ingots/gold' },
+    inputCount: 3,
+    result: { id: 'emendatusenigmatica:gold_plate', count: 1 }
   })
 })
 // kubejsstudio custom: emendatusenigmatica:gear/from_wood/wood
@@ -1013,7 +1457,7 @@ ServerEvents.generateData('after_mods', event => {
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/wheel_unfired_bucket', {
     type: 'firstworks:workshop_processing',
-    result: { id: 'firstworks:unfired_clay_bucket' },
+    result: { id: 'undergarden:unfired_clay_jug' },
     ingredient: { item: 'minecraft:clay' },
     station: 'pottery_wheel',
     input_count: 1,
@@ -1025,25 +1469,28 @@ ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/fire_clay_bucket_from_smelting', {
     type: 'minecraft:smelting',
     category: 'misc',
-    ingredient: { item: 'firstworks:unfired_clay_bucket' },
-    result: { id: 'firstworks:clay_bucket' },
+    ingredient: { item: 'undergarden:unfired_clay_jug' },
+    result: { id: 'undergarden:cloggrum_bucket' },
     experience: 0.1,
     cookingtime: 200
   })
 })
 // kubejsstudio custom: decursio_companion:horsepowered_press
 ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/horsepowered_press', {
-    type: 'kubejs:shaped',
-    result: { id: 'horsepowered:press', count: 1 },
-    pattern: ['###', 'ABA', 'CCC'],
-    key: {
-      A: { item: 'emendatusenigmatica:wood_gear' },
-      B: { tag: 'minecraft:logs' },
-      '#': { tag: 'c:fences/wooden' },
-      C: { tag: 'minecraft:planks' }
+  event.json(
+    'decursio_companion:recipe/horsepowered_press',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "horsepowered:press", "count": 1 },
+      "pattern": ["###", "ABA", "CCC"],
+      "key": {
+        "A": { "tag": "c:gears/copper" },
+        "B": { "tag": "minecraft:logs" },
+        "#": { "tag": "c:fences/wooden" },
+        "C": { "tag": "minecraft:planks" }
+      }
     }
-  })
+  )
 })
 // kubejsstudio custom: decursio_companion:wooden_hopper_from_box
 ServerEvents.generateData('after_mods', event => {
@@ -1071,19 +1518,7 @@ ServerEvents.generateData('after_mods', event => {
     result: { id: 'horsepowered:wooden_hopper', count: 1 }
   })
 })
-// kubejsstudio custom: decursio:mixing/molten_dawnstone
-ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/mixing/molten_dawnstone', {
-    type: 'embers:mixing',
-    inputs: [
-      { amount: 2, tag: 'c:molten_copper' },
-      { amount: 2, tag: 'c:molten_gold' },
-      { amount: 2, tag: 'c:molten_tin' }
-    ],
-    output: { amount: 6, tag: 'c:molten_dawnstone' }
-  })
-})
-// kubejsstudio custom: decursio:kiln/brick
+// kubejsstudio custom: decursio_companion:kiln/brick
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/kiln/brick', {
     type: 'mazusfurnaces:kiln',
@@ -1095,7 +1530,7 @@ ServerEvents.generateData('after_mods', event => {
     min_temperature: 600
   })
 })
-// kubejsstudio custom: decursio:weave_wool_from_string
+// kubejsstudio custom: decursio_companion:weave_wool_from_string
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/weave_wool_from_string', {
     type: 'firstworks:loom_weaving',
@@ -1103,6 +1538,16 @@ ServerEvents.generateData('after_mods', event => {
     result: { id: 'minecraft:white_wool' },
     input_count: 16,
     strokes: 6
+  })
+})
+// kubejsstudio custom: decursio_companion:weave_cloth_from_canvas
+ServerEvents.generateData('after_mods', event => {
+  event.json('decursio_companion:recipe/weave_cloth_from_canvas', {
+    type: 'firstworks:loom_weaving',
+    ingredient: { item: 'farmersdelight:canvas' },
+    result: { id: 'firstworks:cloth' },
+    input_count: 4,
+    strokes: 12
   })
 })
 // kubejsstudio custom: decursio_companion:kiln/caminite_brick
@@ -1115,22 +1560,6 @@ ServerEvents.generateData('after_mods', event => {
     experience: 0.3,
     cookingtime: 300,
     min_temperature: 1050
-  })
-})
-// kubejsstudio custom: decursio_companion:bronze_sword_primitive
-ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/bronze_sword_primitive', {
-    type: 'kubejs:shaped',
-    result: { id: 'minecraft:golden_sword', count: 1 },
-    pattern: ['B', 'A'],
-    key: {
-      A: { tag: 'c:rods/wooden' },
-      B: { item: 'overgeared:golden_sword_blade' }
-    },
-    _kubejs_changed_marker: {
-      source: 'server_scripts:kubejsstudio/recipes.js',
-      line: 582
-    }
   })
 })
 // kubejsstudio custom: kubejsstudio:bulk/type_mazusfurnaces_nether_forge_add3f8a4
@@ -1147,10 +1576,6 @@ ServerEvents.generateData('after_mods', event => {
       A: { item: 'firstworks:crucible' },
       B: { item: 'embers:caminite_bricks' },
       '#': { item: 'minecraft:mud_bricks' }
-    },
-    _kubejs_changed_marker: {
-      source: 'server_scripts:kubejsstudio/recipes.js',
-      line: 564
     }
   })
 })
@@ -1163,10 +1588,6 @@ ServerEvents.generateData('after_mods', event => {
     key: {
       A: { tag: 'c:leathers' },
       '#': { tag: 'minecraft:planks' }
-    },
-    _kubejs_changed_marker: {
-      source: 'server_scripts:kubejsstudio/recipes.js',
-      line: 638
     }
   })
 })
@@ -1547,20 +1968,23 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: decursio_companion:totem_whittling_knife
 ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/totem_whittling_knife', {
-    type: 'kubejs:shaped',
-    result: { id: 'totemic:totem_whittling_knife', count: 1 },
-    pattern: ['  #', ' AB', 'A  '],
-    key: {
-      A: { tag: 'c:rods/wooden' },
-      B: { item: 'minecraft:flint' },
-      '#': { tag: 'c:ingots/copper' }
-    },
-    _kubejs_changed_marker: {
-      source: 'server_scripts:kubejsstudio/recipes.js',
-      line: 739
+  event.json(
+    'decursio_companion:recipe/totem_whittling_knife',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "totemic:totem_whittling_knife", "count": 1 },
+      "pattern": ["  #", " AB", "A  "],
+      "key": {
+        "A": { "tag": "c:rods/wooden" },
+        "B": { "item": "minecraft:flint" },
+        "#": { "tag": "c:plates/copper" }
+      },
+      "_kubejs_changed_marker": {
+        "source": "server_scripts:kubejsstudio/recipes.js",
+        "line": 739
+      }
     }
-  })
+  )
 })
 // kubejsstudio custom: kubejsstudio:bulk/type_horsepowered_chopping_output_minecraft_._pl_2b0fdd3c
 ServerEvents.recipes(event => {
@@ -1634,7 +2058,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:cactus' },
     input_count: 1,
-    result: { id: 'minecraft:green_dye', count: 1 },
+    result: { id: 'minecraft:green_dye', count: 4 },
     work: 40
   })
 })
@@ -1644,7 +2068,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:wither_rose' },
     input_count: 1,
-    result: { id: 'minecraft:black_dye', count: 1 },
+    result: { id: 'minecraft:black_dye', count: 4 },
     work: 40
   })
 })
@@ -1655,7 +2079,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:cornflower' },
     input_count: 1,
-    result: { id: 'minecraft:blue_dye', count: 1 },
+    result: { id: 'minecraft:blue_dye', count: 4 },
     work: 40
   })
 })
@@ -1666,7 +2090,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:pitcher_plant' },
     input_count: 1,
-    result: { id: 'minecraft:cyan_dye', count: 2 },
+    result: { id: 'minecraft:cyan_dye', count: 4 },
     work: 40
   })
 })
@@ -1677,7 +2101,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:blue_orchid' },
     input_count: 1,
-    result: { id: 'minecraft:light_blue_dye', count: 1 },
+    result: { id: 'minecraft:light_blue_dye', count: 4 },
     work: 40
   })
 })
@@ -1688,7 +2112,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:azure_bluet' },
     input_count: 1,
-    result: { id: 'minecraft:light_gray_dye', count: 1 },
+    result: { id: 'minecraft:light_gray_dye', count: 4 },
     work: 40
   })
 })
@@ -1699,7 +2123,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:oxeye_daisy' },
     input_count: 1,
-    result: { id: 'minecraft:light_gray_dye', count: 1 },
+    result: { id: 'minecraft:light_gray_dye', count: 4 },
     work: 40
   })
 })
@@ -1710,7 +2134,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:white_tulip' },
     input_count: 1,
-    result: { id: 'minecraft:light_gray_dye', count: 1 },
+    result: { id: 'minecraft:light_gray_dye', count: 4 },
     work: 40
   })
 })
@@ -1721,7 +2145,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:allium' },
     input_count: 1,
-    result: { id: 'minecraft:magenta_dye', count: 1 },
+    result: { id: 'minecraft:magenta_dye', count: 4 },
     work: 40
   })
 })
@@ -1732,7 +2156,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:lilac' },
     input_count: 1,
-    result: { id: 'minecraft:magenta_dye', count: 2 },
+    result: { id: 'minecraft:magenta_dye', count: 4 },
     work: 40
   })
 })
@@ -1743,7 +2167,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:orange_tulip' },
     input_count: 1,
-    result: { id: 'minecraft:orange_dye', count: 1 },
+    result: { id: 'minecraft:orange_dye', count: 4 },
     work: 40
   })
 })
@@ -1754,7 +2178,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:torchflower' },
     input_count: 1,
-    result: { id: 'minecraft:orange_dye', count: 1 },
+    result: { id: 'minecraft:orange_dye', count: 4 },
     work: 40
   })
 })
@@ -1765,7 +2189,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:peony' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 2 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -1776,7 +2200,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:pink_petals' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -1787,7 +2211,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:pink_tulip' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -1798,7 +2222,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:poppy' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 1 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -1809,7 +2233,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:rose_bush' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 2 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -1820,7 +2244,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:red_tulip' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 1 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -1831,7 +2255,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:lily_of_the_valley' },
     input_count: 1,
-    result: { id: 'minecraft:white_dye', count: 1 },
+    result: { id: 'minecraft:white_dye', count: 4 },
     work: 40
   })
 })
@@ -1842,7 +2266,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:dandelion' },
     input_count: 1,
-    result: { id: 'minecraft:yellow_dye', count: 1 },
+    result: { id: 'minecraft:yellow_dye', count: 4 },
     work: 40
   })
 })
@@ -1853,7 +2277,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'minecraft:sunflower' },
     input_count: 1,
-    result: { id: 'minecraft:yellow_dye', count: 2 },
+    result: { id: 'minecraft:yellow_dye', count: 4 },
     work: 40
   })
 })
@@ -1865,7 +2289,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:blue_crystalfleur' },
       input_count: 1,
-      result: { id: 'minecraft:blue_dye', count: 1 },
+      result: { id: 'minecraft:blue_dye', count: 4 },
       work: 40
     }
   )
@@ -1878,7 +2302,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:starlight_flower' },
       input_count: 1,
-      result: { id: 'minecraft:blue_dye', count: 1 },
+      result: { id: 'minecraft:blue_dye', count: 4 },
       work: 40
     }
   )
@@ -1889,7 +2313,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'eternal_starlight:conebloom' },
     input_count: 1,
-    result: { id: 'minecraft:brown_dye', count: 1 },
+    result: { id: 'minecraft:brown_dye', count: 4 },
     work: 40
   })
 })
@@ -1899,7 +2323,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'eternal_starlight:swamp_rose' },
     input_count: 1,
-    result: { id: 'minecraft:green_dye', count: 1 },
+    result: { id: 'minecraft:green_dye', count: 4 },
     work: 40
   })
 })
@@ -1911,7 +2335,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:orange_scarlet_bud' },
       input_count: 1,
-      result: { id: 'minecraft:orange_dye', count: 1 },
+      result: { id: 'minecraft:orange_dye', count: 4 },
       work: 40
     }
   )
@@ -1924,7 +2348,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:sunset_thornbloom' },
       input_count: 1,
-      result: { id: 'minecraft:orange_dye', count: 1 },
+      result: { id: 'minecraft:orange_dye', count: 4 },
       work: 40
     }
   )
@@ -1937,7 +2361,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:withered_starlight_flower' },
       input_count: 1,
-      result: { id: 'minecraft:orange_dye', count: 1 },
+      result: { id: 'minecraft:orange_dye', count: 4 },
       work: 40
     }
   )
@@ -1948,7 +2372,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'eternal_starlight:pink_rose' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -1960,7 +2384,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:pink_rose_bush' },
       input_count: 1,
-      result: { id: 'minecraft:pink_dye', count: 1 },
+      result: { id: 'minecraft:pink_dye', count: 4 },
       work: 40
     }
   )
@@ -1973,7 +2397,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:whisperbloom' },
       input_count: 1,
-      result: { id: 'minecraft:pink_dye', count: 1 },
+      result: { id: 'minecraft:pink_dye', count: 4 },
       work: 40
     }
   )
@@ -1986,7 +2410,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:desert_amethysia' },
       input_count: 1,
-      result: { id: 'minecraft:purple_dye', count: 1 },
+      result: { id: 'minecraft:purple_dye', count: 4 },
       work: 40
     }
   )
@@ -1999,7 +2423,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:purple_scarlet_bud' },
       input_count: 1,
-      result: { id: 'minecraft:purple_dye', count: 1 },
+      result: { id: 'minecraft:purple_dye', count: 4 },
       work: 40
     }
   )
@@ -2012,7 +2436,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:withered_desert_amethysia' },
       input_count: 1,
-      result: { id: 'minecraft:purple_dye', count: 1 },
+      result: { id: 'minecraft:purple_dye', count: 4 },
       work: 40
     }
   )
@@ -2023,7 +2447,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'eternal_starlight:fire_orchid' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 1 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -2035,7 +2459,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:red_crystalfleur' },
       input_count: 1,
-      result: { id: 'minecraft:red_dye', count: 1 },
+      result: { id: 'minecraft:red_dye', count: 4 },
       work: 40
     }
   )
@@ -2048,7 +2472,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:red_scarlet_bud' },
       input_count: 1,
-      result: { id: 'minecraft:red_dye', count: 1 },
+      result: { id: 'minecraft:red_dye', count: 4 },
       work: 40
     }
   )
@@ -2061,7 +2485,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:red_velvetumoss_flower' },
       input_count: 1,
-      result: { id: 'minecraft:red_dye', count: 1 },
+      result: { id: 'minecraft:red_dye', count: 4 },
       work: 40
     }
   )
@@ -2074,7 +2498,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:aureate_flower' },
       input_count: 1,
-      result: { id: 'minecraft:yellow_dye', count: 1 },
+      result: { id: 'minecraft:yellow_dye', count: 4 },
       work: 40
     }
   )
@@ -2087,7 +2511,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:sacred_starlight_flower' },
       input_count: 1,
-      result: { id: 'minecraft:yellow_dye', count: 1 },
+      result: { id: 'minecraft:yellow_dye', count: 4 },
       work: 40
     }
   )
@@ -2100,7 +2524,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'eternal_starlight:starlight_torchflower' },
       input_count: 1,
-      result: { id: 'minecraft:yellow_dye', count: 1 },
+      result: { id: 'minecraft:yellow_dye', count: 4 },
       work: 40
     }
   )
@@ -2111,7 +2535,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'goety:corpse_blossom' },
     input_count: 1,
-    result: { id: 'minecraft:magenta_dye', count: 2 },
+    result: { id: 'minecraft:magenta_dye', count: 4 },
     work: 40
   })
 })
@@ -2121,7 +2545,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:dwarf_blossoms' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -2133,7 +2557,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'natures_spirit:yellow_wildflower' },
       input_count: 1,
-      result: { id: 'minecraft:yellow_dye', count: 2 },
+      result: { id: 'minecraft:yellow_dye', count: 4 },
       work: 40
     }
   )
@@ -2144,7 +2568,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:red_heather' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 2 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -2154,7 +2578,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:snapdragon' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 2 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -2174,7 +2598,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:anemone' },
     input_count: 1,
-    result: { id: 'minecraft:magenta_dye', count: 1 },
+    result: { id: 'minecraft:magenta_dye', count: 4 },
     work: 40
   })
 })
@@ -2184,7 +2608,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:gardenia' },
     input_count: 1,
-    result: { id: 'minecraft:white_dye', count: 2 },
+    result: { id: 'minecraft:white_dye', count: 4 },
     work: 40
   })
 })
@@ -2194,7 +2618,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:bluebell' },
     input_count: 1,
-    result: { id: 'minecraft:blue_dye', count: 2 },
+    result: { id: 'minecraft:blue_dye', count: 4 },
     work: 40
   })
 })
@@ -2204,7 +2628,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:foxglove' },
     input_count: 1,
-    result: { id: 'minecraft:purple_dye', count: 2 },
+    result: { id: 'minecraft:purple_dye', count: 4 },
     work: 40
   })
 })
@@ -2214,7 +2638,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:tiger_lily' },
     input_count: 1,
-    result: { id: 'minecraft:orange_dye', count: 2 },
+    result: { id: 'minecraft:orange_dye', count: 4 },
     work: 40
   })
 })
@@ -2224,7 +2648,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:blue_iris' },
     input_count: 1,
-    result: { id: 'minecraft:light_blue_dye', count: 1 },
+    result: { id: 'minecraft:light_blue_dye', count: 4 },
     work: 40
   })
 })
@@ -2234,7 +2658,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:marigold' },
     input_count: 1,
-    result: { id: 'minecraft:orange_dye', count: 2 },
+    result: { id: 'minecraft:orange_dye', count: 4 },
     work: 40
   })
 })
@@ -2244,7 +2668,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:purple_heather' },
     input_count: 1,
-    result: { id: 'minecraft:purple_dye', count: 2 },
+    result: { id: 'minecraft:purple_dye', count: 4 },
     work: 40
   })
 })
@@ -2254,7 +2678,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:bleeding_heart' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 4 },
+    result: { id: 'minecraft:pink_dye', count: 8 },
     work: 40
   })
 })
@@ -2264,7 +2688,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:hibiscus' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 1 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -2274,7 +2698,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:helvola_flower' },
     input_count: 1,
-    result: { id: 'minecraft:white_dye', count: 1 },
+    result: { id: 'minecraft:white_dye', count: 4 },
     work: 40
   })
 })
@@ -2294,7 +2718,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:ruby_blossoms' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 2 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -2306,7 +2730,7 @@ ServerEvents.generateData('after_mods', e => {
       type: 'firstworks:quern_grinding',
       ingredient: { item: 'natures_spirit:purple_wildflower' },
       input_count: 1,
-      result: { id: 'minecraft:purple_dye', count: 2 },
+      result: { id: 'minecraft:purple_dye', count: 4 },
       work: 40
     }
   )
@@ -2317,7 +2741,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:carnation' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 4 },
+    result: { id: 'minecraft:red_dye', count: 8 },
     work: 40
   })
 })
@@ -2327,7 +2751,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:black_iris' },
     input_count: 1,
-    result: { id: 'minecraft:black_dye', count: 1 },
+    result: { id: 'minecraft:black_dye', count: 4 },
     work: 40
   })
 })
@@ -2337,7 +2761,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:protea' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -2347,7 +2771,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:begonia' },
     input_count: 1,
-    result: { id: 'minecraft:orange_dye', count: 2 },
+    result: { id: 'minecraft:orange_dye', count: 4 },
     work: 40
   })
 })
@@ -2357,7 +2781,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:white_heather' },
     input_count: 1,
-    result: { id: 'minecraft:white_dye', count: 2 },
+    result: { id: 'minecraft:white_dye', count: 4 },
     work: 40
   })
 })
@@ -2367,7 +2791,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'natures_spirit:lotus_flower' },
     input_count: 1,
-    result: { id: 'minecraft:pink_dye', count: 1 },
+    result: { id: 'minecraft:pink_dye', count: 4 },
     work: 40
   })
 })
@@ -2387,7 +2811,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'undergarden:miserabell' },
     input_count: 1,
-    result: { id: 'minecraft:light_blue_dye', count: 1 },
+    result: { id: 'minecraft:light_blue_dye', count: 4 },
     work: 40
   })
 })
@@ -2397,7 +2821,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'undergarden:butterbunch' },
     input_count: 1,
-    result: { id: 'minecraft:yellow_dye', count: 1 },
+    result: { id: 'minecraft:yellow_dye', count: 4 },
     work: 40
   })
 })
@@ -2407,7 +2831,7 @@ ServerEvents.generateData('after_mods', e => {
     type: 'firstworks:quern_grinding',
     ingredient: { item: 'twilightforest:thorn_rose' },
     input_count: 1,
-    result: { id: 'minecraft:red_dye', count: 1 },
+    result: { id: 'minecraft:red_dye', count: 4 },
     work: 40
   })
 })
@@ -2438,7 +2862,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 4 }
       ],
-      result: { id: 'minecraft:copper_ingot', count: 1 },
+      result: { id: 'overgeared:heated_copper_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2454,7 +2878,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 2 }
       ],
-      result: { id: 'minecraft:copper_ingot', count: 1 },
+      result: { id: 'overgeared:heated_copper_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2470,7 +2894,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/copper' }], count: 36 }
       ],
-      result: { id: 'minecraft:copper_ingot', count: 1 },
+      result: { id: 'overgeared:heated_copper_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2486,7 +2910,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/copper' }], count: 18 }
       ],
-      result: { id: 'minecraft:copper_ingot', count: 1 },
+      result: { id: 'overgeared:heated_copper_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2502,7 +2926,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/lead' }], count: 4 }
       ],
-      result: { id: 'emendatusenigmatica:lead_ingot', count: 1 },
+      result: { id: 'overgeared:heated_lead_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2518,7 +2942,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/lead' }], count: 2 }
       ],
-      result: { id: 'emendatusenigmatica:lead_ingot', count: 1 },
+      result: { id: 'overgeared:heated_lead_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2534,7 +2958,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/lead' }], count: 36 }
       ],
-      result: { id: 'minecraft:lead_ingot', count: 1 },
+      result: { id: 'overgeared:heated_lead_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2550,7 +2974,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/lead' }], count: 18 }
       ],
-      result: { id: 'emendatusenigmatica:lead_ingot', count: 1 },
+      result: { id: 'overgeared:heated_lead_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2566,7 +2990,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/silver' }], count: 4 }
       ],
-      result: { id: 'emendatusenigmatica:silver_ingot', count: 1 },
+      result: { id: 'overgeared:heated_silver_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2582,7 +3006,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/silver' }], count: 2 }
       ],
-      result: { id: 'emendatusenigmatica:silver_ingot', count: 1 },
+      result: { id: 'overgeared:heated_silver_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2598,7 +3022,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/silver' }], count: 36 }
       ],
-      result: { id: 'emendatusenigmatica:silver_ingot', count: 1 },
+      result: { id: 'overgeared:heated_silver_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2614,7 +3038,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/silver' }], count: 18 }
       ],
-      result: { id: 'emendatusenigmatica:silver_ingot', count: 1 },
+      result: { id: 'overgeared:heated_silver_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2630,7 +3054,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/gold' }], count: 4 }
       ],
-      result: { id: 'minecraft:gold_ingot', count: 1 },
+      result: { id: 'overgeared:heated_gold_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2646,7 +3070,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:raw_materials/gold' }], count: 2 }
       ],
-      result: { id: 'minecraft:gold_ingot', count: 1 },
+      result: { id: 'overgeared:heated_gold_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2663,7 +3087,7 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/gold' }], count: 36 }
       ],
-      result: { id: 'minecraft:gold_ingot', count: 1 },
+      result: { id: 'overgeared:heated_gold_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2679,10 +3103,124 @@ ServerEvents.generateData('after_mods', event => {
       ingredients: [
         { ingredient: [{ tag: 'c:nuggets/gold' }], count: 18 }
       ],
-      result: { id: 'minecraft:gold_ingot', count: 1 },
+      result: { id: 'overgeared:heated_gold_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:caminite_kiln/bronze_ingot_from_nuggets
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/caminite_kiln/bronze_ingot_from_nuggets',
+    {
+      type: 'mazusfurnaces:bloomery',
+      ingredients: [
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/tin' }], count: 9 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 80,
+      min_temperature: 1250
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:caminite_kiln/bronze_ingot_from_ingots
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/caminite_kiln/bronze_ingot_from_ingots',
+    {
+      type: 'mazusfurnaces:bloomery',
+      ingredients: [
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/tin' }], count: 1 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 200,
+      min_temperature: 1250
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:caminite_kiln/bronze_ingot_from_raw
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/caminite_kiln/bronze_ingot_from_raw',
+    {
+      type: 'mazusfurnaces:bloomery',
+      ingredients: [
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/tin' }], count: 1 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 200,
+      min_temperature: 1250
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:dwarven_bloomery/bronze_ingot_from_nuggets
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/dwarven_bloomery/bronze_ingot_from_nuggets',
+    {
+      type: 'mazusfurnaces:iron_furnace',
+      ingredients: [
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/copper' }], count: 9 },
+        { ingredient: [{ tag: 'c:nuggets/tin' }], count: 9 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 40,
+      min_temperature: 1200
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:dwarven_bloomery/bronze_ingot_from_ingots
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/dwarven_bloomery/bronze_ingot_from_ingots',
+    {
+      type: 'mazusfurnaces:iron_furnace',
+      ingredients: [
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:ingots/tin' }], count: 1 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 100,
+      min_temperature: 1200
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:dwarven_bloomery/bronze_ingot_from_raw
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/dwarven_bloomery/bronze_ingot_from_raw',
+    {
+      type: 'mazusfurnaces:iron_furnace',
+      ingredients: [
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/copper' }], count: 1 },
+        { ingredient: [{ tag: 'c:raw_materials/tin' }], count: 1 }
+      ],
+      result: { id: 'overgeared:heated_bronze_ingot', count: 4 },
+      experience: 0.7,
+      cookingtime: 100,
+      min_temperature: 1200
     }
   )
 })
@@ -2693,7 +3231,7 @@ ServerEvents.generateData('after_mods', event => {
     {
       type: 'mazusfurnaces:iron_furnace',
       ingredients: [{ ingredient: [{ tag: 'c:dusts/gold' }], count: 1 }],
-      result: { id: 'minecraft:gold_ingot', count: 1 },
+      result: { id: 'overgeared:heated_gold_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2707,7 +3245,7 @@ ServerEvents.generateData('after_mods', event => {
     {
       type: 'mazusfurnaces:iron_furnace',
       ingredients: [{ ingredient: [{ tag: 'c:dusts/copper' }], count: 1 }],
-      result: { id: 'minecraft:copper_ingot', count: 1 },
+      result: { id: 'overgeared:heated_copper_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2721,7 +3259,7 @@ ServerEvents.generateData('after_mods', event => {
     {
       type: 'mazusfurnaces:iron_furnace',
       ingredients: [{ ingredient: [{ tag: 'c:dusts/lead' }], count: 1 }],
-      result: { id: 'emendatusenigmatica:lead_ingot', count: 1 },
+      result: { id: 'overgeared:heated_lead_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -2735,7 +3273,7 @@ ServerEvents.generateData('after_mods', event => {
     {
       type: 'mazusfurnaces:iron_furnace',
       ingredients: [{ ingredient: [{ tag: 'c:dusts/silver' }], count: 1 }],
-      result: { id: 'emendatusenigmatica:silver_ingot', count: 1 },
+      result: { id: 'overgeared:heated_silver_ingot', count: 1 },
       experience: 0.7,
       cookingtime: 200,
       min_temperature: 1085
@@ -4929,7 +5467,7 @@ ServerEvents.generateData('after_mods', event => {
     hammering: 3,
     has_polishing: false,
     need_quenching: false,
-    key: { '#': { tag: 'c:ingots/gold' } },
+    key: { '#': { item: 'overgeared:heated_gold_ingot' } },
     pattern: ['###', '# #'],
     result: { id: 'minecraft:golden_helmet', count: 1 },
     show_notification: false,
@@ -4945,7 +5483,7 @@ ServerEvents.generateData('after_mods', event => {
     hammering: 5,
     has_polishing: false,
     need_quenching: false,
-    key: { '#': { tag: 'c:ingots/gold' } },
+    key: { '#': { item: 'overgeared:heated_gold_ingot' } },
     pattern: ['# #', '###', '###'],
     result: { id: 'minecraft:golden_chestplate', count: 1 },
     show_notification: false,
@@ -4961,7 +5499,7 @@ ServerEvents.generateData('after_mods', event => {
     hammering: 4,
     has_polishing: false,
     need_quenching: false,
-    key: { '#': { tag: 'c:ingots/gold' } },
+    key: { '#': { item: 'overgeared:heated_gold_ingot' } },
     pattern: ['###', '# #', '# #'],
     result: { id: 'minecraft:golden_leggings', count: 1 },
     show_notification: false,
@@ -4977,7 +5515,7 @@ ServerEvents.generateData('after_mods', event => {
     hammering: 3,
     has_polishing: false,
     need_quenching: false,
-    key: { '#': { tag: 'c:ingots/gold' } },
+    key: { '#': { item: 'overgeared:heated_gold_ingot' } },
     pattern: ['# #', '# #'],
     result: { id: 'minecraft:golden_boots', count: 1 },
     show_notification: false,
@@ -5047,8 +5585,8 @@ ServerEvents.generateData('after_mods', event => {
     {
       "type": "mazusfurnaces:kiln",
       "category": "misc",
-      "ingredient": { "item": "firstworks:unfired_clay_bucket" },
-      "result": { "id": "firstworks:clay_bucket" },
+      "ingredient": { "item": 'undergarden:unfired_clay_jug' },
+      "result": { "id": 'undergarden:cloggrum_bucket' },
       "experience": 0.35,
       "cookingtime": 450,
       "min_temperature": 700
@@ -6248,53 +6786,690 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: decursio_companion:materials/charcoal/packer/block
 ServerEvents.generateData('after_mods', event => {
-    event.json(
-      'decursio_companion:recipe/materials/charcoal/packer/block',
-      {
-        "type": "modern_industrialization:packer",
-        "duration": 100,
-        "eu": 2,
-        "item_inputs": [
-          {"amount":9,"item":"minecraft:charcoal"},
-          {
-            "amount": 1,
-            "item": "modern_industrialization:packer_block_template",
-            "probability": 0.0
-          }
-        ],
-        "item_outputs": [{"amount":1,"item":"emendatusenigmatica:charcoal_block"}]
-      }
-    )
+  event.json(
+    'decursio_companion:recipe/materials/charcoal/packer/block',
+    {
+      "type": "modern_industrialization:packer",
+      "duration": 100,
+      "eu": 2,
+      "item_inputs": [
+        { "amount": 9, "item": "minecraft:charcoal" },
+        {
+          "amount": 1,
+          "item": "modern_industrialization:packer_block_template",
+          "probability": 0.0
+        }
+      ],
+      "item_outputs": [{ "amount": 1, "item": "emendatusenigmatica:charcoal_block" }]
+    }
+  )
 })
 // kubejsstudio custom: decursio_companion:coal_block_horse_press
 ServerEvents.generateData('after_mods', event => {
-    event.json(
-      'decursio_companion:recipe/coal_block_horse_press',
-      {
-        "type": "horsepowered:pressing",
-        "ingredient": {"item":"minecraft:coal"},
-        "inputCount": 9,
-        "result": {"count":1,"id":"emendatusenigmatica:coal_block"}
-      }
-    )
+  event.json(
+    'decursio_companion:recipe/coal_block_horse_press',
+    {
+      "type": "horsepowered:pressing",
+      "ingredient": { "item": "minecraft:coal" },
+      "inputCount": 9,
+      "result": { "count": 1, "id": "emendatusenigmatica:coal_block" }
+    }
+  )
 })
 // kubejsstudio custom: decursio_companion:flint_and_tinder
 ServerEvents.generateData('after_mods', event => {
-    event.json(
-      'decursio_companion:recipe/flint_and_tinder',
-      {
-        "type": "kubejs:shaped",
-        "result": {"id":"horsepowered:flint_and_tinder","count":1},
-        "pattern": ["#B","A "],
-        "key": {
-          "A": {"item":"minecraft:flint"},
-          "B": {"item":"overgeared:knappable_rock"},
-          "#": {"item":"farmersdelight:straw"}
-        },
-        "_kubejs_changed_marker": {
-          "source": "server_scripts:kubejsstudio/recipes.js",
-          "line": 1531
-        }
+  event.json(
+    'decursio_companion:recipe/flint_and_tinder',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "horsepowered:flint_and_tinder", "count": 1 },
+      "pattern": ["#B", "A "],
+      "key": {
+        "A": { "item": "minecraft:flint" },
+        "B": { "item": "overgeared:knappable_rock" },
+        "#": { "item": "farmersdelight:straw" }
+      },
+      "_kubejs_changed_marker": {
+        "source": "server_scripts:kubejsstudio/recipes.js",
+        "line": 1531
       }
-    )
+    }
+  )
+})
+// kubejsstudio custom: embers:fluid_pipe
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/fluid_pipe',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#A#"],
+      "key": { "#": { "tag": "c:ingots/iron" }, "A": { "tag": "c:plates/silver" } },
+      "result": { "id": "embers:fluid_pipe", "count": 16 }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:fluid_pipe
+ServerEvents.recipes(event => {
+  event.shaped(
+    Item.of('embers:fluid_pipe', 8),
+    ['#A#'],
+    { '#': '#c:ingots/silver', 'A': '#c:plates/silver' }
+  ).id('decursio_companion:fluid_pipe')
+})
+// kubejsstudio custom: decursio_companion:item_pipe
+ServerEvents.recipes(event => {
+  event.shaped(
+    Item.of('embers:item_pipe', 16),
+    ['#A#'],
+    { '#': '#c:ingots/iron', 'A': '#c:plates/lead' }
+  ).id('decursio_companion:item_pipe')
+})
+// kubejsstudio custom: decursio_companion:stone_aqueduct
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/mudbrick_aqueduct',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "ytech:stone_aqueduct", "count": 3 },
+      "pattern": ["B B", "B B", "BAB"],
+      "key": {
+        "A": { "item": "minecraft:stone_brick_slab" },
+        "B": { "item": "minecraft:stone_bricks" }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:mudbrick_aqueduct
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/mudbrick_aqueduct',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "ytech:mudbrick_aqueduct", "count": 3 },
+      "pattern": ["B B", "B B", "BAB"],
+      "key": {
+        "A": { "item": "minecraft:mud_brick_slab" },
+        "B": { "item": "minecraft:mud_bricks" }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:terracota_aqueduct
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/terracota_aqueduct',
+    {
+      "type": "kubejs:shaped",
+      "result": { "id": "ytech:terracotta_aqueduct", "count": 3 },
+      "pattern": ["B B", "B B", "BAB"],
+      "key": {
+        "A": { "item": "ytech:terracotta_brick_slab" },
+        "B": { "item": "ytech:terracotta_bricks" }
+      }
+    }
+  )
+})
+// kubejsstudio custom: immersiveengineering:crafting/torch
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'immersiveengineering:recipe/crafting/torch',
+    {
+      "type": "immersiveengineering:shaped_fluid",
+      "category": "misc",
+      "key": {
+        "c": {
+          "type": "immersiveengineering:fluid_stack",
+          "amount": 1000,
+          "tag": "c:creosote"
+        },
+        "s": { "tag": "c:rods/wooden" },
+        "w": { "tag": "minecraft:wool" }
+      },
+      "pattern": ["wc ", "sss"],
+      "result": { "count": 64, "id": "minecraft:torch" }
+    }
+  )
+})
+// kubejsstudio custom: embers:char_instiller
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/char_instiller',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["###", "A A", "###"],
+      "key": {
+        "#": { "item": "embers:sealed_planks" },
+        "A": { "tag": "c:plates/bronze" }
+      },
+      "result": { "id": "embers:char_instiller", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:fluid_vessel
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/fluid_vessel',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["# #", "A A", "#B#"],
+      "key": {
+        "#": { "item": "embers:caminite_brick" },
+        "A": { "tag": "c:plates/silver" },
+        "B": { "tag": "c:ingots/silver" }
+      },
+      "result": { "id": "embers:fluid_vessel", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:pressure_refinery
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/pressure_refinery',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["###", "ABA", "ACA"],
+      "key": {
+        "#": { "tag": "c:ingots/copper" },
+        "A": { "tag": "c:ingots/bronze" },
+        "B": { "tag": "c:ingots/dawnstone" },
+        "C": { "tag": "c:storage_blocks/copper" }
+      },
+      "result": { "id": "embers:pressure_refinery", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:mechanical_pump
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/mechanical_pump',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#A#", "AAA", "BCB"],
+      "key": {
+        "#": { "item": "embers:fluid_pipe" },
+        "A": { "tag": "c:plates/silver" },
+        "B": { "item": "embers:caminite_brick" },
+        "C": { "item": "embers:fluid_extractor" }
+      },
+      "result": { "id": "embers:mechanical_pump", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:mini_boiler
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/mini_boiler',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["###", "A #", "###"],
+      "key": { "#": { "tag": "c:plates/bronze" }, "A": { "tag": "c:ingots/copper" } },
+      "result": { "id": "embers:mini_boiler", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:copper_charger
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/copper_charger',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [" # ", "ABA", "CDC"],
+      "key": {
+        "#": { "tag": "c:plates/bronze" },
+        "A": { "tag": "c:ingots/dawnstone" },
+        "B": { "tag": "c:ingots/copper" },
+        "C": { "tag": "c:ingots/bronze" },
+        "D": { "tag": "c:plates/copper" }
+      },
+      "result": { "id": "embers:copper_charger", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:copper_cell
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/copper_cell',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#A#", "ABA", "#A#"],
+      "key": {
+        "#": { "item": "embers:caminite_bricks" },
+        "A": { "tag": "c:ingots/silver" },
+        "B": { "tag": "c:storage_blocks/copper" }
+      },
+      "result": { "id": "embers:copper_cell", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:ember_ejector
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/ember_ejector',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#", "A", "B"],
+      "key": {
+        "#": { "tag": "c:plates/dawnstone" },
+        "A": { "item": "embers:ember_emitter" },
+        "B": { "tag": "c:ingots/bronze" }
+      },
+      "result": { "id": "embers:ember_ejector", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:beam_splitter
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/beam_splitter',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [" # ", "ABA", " C "],
+      "key": {
+        "#": { "tag": "c:ingots/dawnstone" },
+        "A": { "tag": "c:ingots/copper" },
+        "B": { "tag": "c:plates/bronze" },
+        "C": { "tag": "c:ingots/bronze" }
+      },
+      "result": { "id": "embers:beam_splitter", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:ember_jar
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/ember_jar',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "equipment",
+      "pattern": [" # ", "ABA", " C "],
+      "key": {
+        "#": { "tag": "c:ingots/copper" },
+        "A": { "tag": "c:ingots/bronze" },
+        "B": { "item": "embers:ember_shard" },
+        "C": { "tag": "c:glass/silica" }
+      },
+      "result": { "id": "embers:ember_jar", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:ember_cartridge
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/ember_cartridge',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "equipment",
+      "pattern": ["#A#", "BCB", " B "],
+      "key": {
+        "#": { "tag": "c:ingots/bronze" },
+        "A": { "tag": "c:ingots/copper" },
+        "B": { "tag": "c:glass/silica" },
+        "C": { "item": "embers:ember_crystal" }
+      },
+      "result": { "id": "embers:ember_cartridge", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:tinker_lens
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/tinker_lens',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "equipment",
+      "pattern": ["#A ", "BCA", "#A "],
+      "key": {
+        "#": { "tag": "c:ingots/lead" },
+        "A": { "tag": "c:nuggets/lead" },
+        "B": { "tag": "c:plates/lead" },
+        "C": { "tag": "c:glass/silica" }
+      },
+      "result": { "id": "embers:tinker_lens", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:atmospheric_gauge
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/atmospheric_gauge',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "equipment",
+      "pattern": [" # ", "ABA", "A#A"],
+      "key": {
+        "#": { "tag": "c:ingots/bronze" },
+        "A": { "tag": "c:ingots/copper" },
+        "B": { "tag": "c:dusts/redstone" }
+      },
+      "result": { "id": "embers:atmospheric_gauge", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:blazing_ray
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/blazing_ray',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "equipment",
+      "pattern": [" #A", "#AB", "CD "],
+      "key": {
+        "#": { "tag": "c:ingots/dawnstone" },
+        "A": { "tag": "c:plates/dawnstone" },
+        "B": { "tag": "c:ingots/silver" },
+        "C": { "item": "embers:ember_shard" },
+        "D": { "tag": "c:rods/wooden" }
+      },
+      "result": { "id": "embers:blazing_ray", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:glimmer_lamp
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/glimmer_lamp',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [" # ", "ABA", " # "],
+      "key": {
+        "#": { "tag": "c:plates/silver" },
+        "A": { "tag": "c:ingots/silver" },
+        "B": { "item": "embers:glimmer_crystal" }
+      },
+      "result": { "id": "embers:glimmer_lamp", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:fluid_dial
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/fluid_dial',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#", "A"],
+      "key": { "#": { "item": "minecraft:paper" }, "A": { "tag": "c:plates/silver" } },
+      "result": { "id": "embers:fluid_dial", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:fluid_transfer
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/fluid_transfer',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#A#", "BAB", "B B"],
+      "key": {
+        "#": { "tag": "c:plates/silver" },
+        "A": { "item": "embers:fluid_pipe" },
+        "B": { "tag": "c:ingots/silver" }
+      },
+      "result": { "id": "embers:fluid_transfer", "count": 3 }
+    }
+  )
+})
+// kubejsstudio custom: embers:automatic_hammer
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/automatic_hammer',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["## ", "ABC", "## "],
+      "key": {
+        "#": { "item": "embers:caminite_bricks" },
+        "A": { "tag": "c:storage_blocks/copper" },
+        "B": { "tag": "c:ingots/lead" },
+        "C": { "tag": "c:storage_blocks/lead" }
+      },
+      "result": { "id": "embers:automatic_hammer", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:inferno_forge
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/inferno_forge',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#A#", "BCB", "DED"],
+      "key": {
+        "#": { "tag": "c:storage_blocks/dawnstone" },
+        "A": { "tag": "c:plates/silver" },
+        "B": { "tag": "c:ingots/dawnstone" },
+        "C": { "tag": "c:storage_blocks/copper" },
+        "D": { "item": "embers:caminite_bricks" },
+        "E": { "item": "embers:wildfire_core" }
+      },
+      "result": { "id": "embers:inferno_forge", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:excavation_buckets
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/excavation_buckets',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["###", "AB#", "###"],
+      "key": {
+        "#": { "tag": "c:plates/lead" },
+        "A": { "tag": "c:storage_blocks/lead" },
+        "B": { "tag": "c:ingots/silver" }
+      },
+      "result": { "id": "embers:excavation_buckets", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:cinder_jet
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/cinder_jet',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["## ", "ABC", "## "],
+      "key": {
+        "#": { "tag": "c:plates/dawnstone" },
+        "A": { "tag": "c:ingots/silver" },
+        "B": { "item": "embers:ember_shard" },
+        "C": { "tag": "c:ingots/dawnstone" }
+      },
+      "result": { "id": "embers:cinder_jet", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:diffraction_barrel
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/diffraction_barrel',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#AB"],
+      "key": {
+        "#": { "tag": "c:ingots/silver" },
+        "A": { "tag": "c:plates/silver" },
+        "B": { "item": "embers:superheater" }
+      },
+      "result": { "id": "embers:diffraction_barrel", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:resonating_bell
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/resonating_bell',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["##A", " B#", "C #"],
+      "key": {
+        "#": { "tag": "c:ingots/lead" },
+        "A": { "tag": "c:plates/lead" },
+        "B": { "tag": "c:ingots/silver" },
+        "C": { "tag": "c:plates/silver" }
+      },
+      "result": { "id": "embers:resonating_bell", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:alchemy/blasting_core
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/alchemy/blasting_core',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/copper" },
+        { "tag": "embers:aspectus/iron" }
+      ],
+      "inputs": [
+        { "tag": "c:plates/bronze" },
+        { "tag": "c:plates/bronze" },
+        { "tag": "c:plates/bronze" },
+        { "tag": "c:ingots/copper" }
+      ],
+      "output": { "id": "embers:blasting_core" },
+      "tablet": { "tag": "c:gunpowder" }
+    }
+  )
+})
+// kubejsstudio custom: embers:alchemy/isolated_materia
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/alchemy/isolated_materia',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/copper" },
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/lead" },
+        { "tag": "embers:aspectus/silver" }
+      ],
+      "inputs": [
+        { "tag": "c:gems/quartz" },
+        { "item": "minecraft:clay_ball" },
+        { "tag": "c:gems/lapis" }
+      ],
+      "output": { "count": 4, "id": "embers:isolated_materia" },
+      "tablet": { "tag": "decursio_companion:diamond_equivalent" }
+    }
+  )
+})
+// kubejsstudio custom: totemic:medicine_bag
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'totemic:recipe/medicine_bag',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["#AB", "CDC", " C "],
+      "key": {
+        "#": { "item": "totemic:cedar_planks" },
+        "A": { "tag": "c:strings" },
+        "B": { "item": "totemic:buffalo_tooth" },
+        "C": { "item": "totemic:buffalo_hide" },
+        "D": { "tag": "decursio_companion:diamond_equivalent" }
+      },
+      "result": { "id": "totemic:medicine_bag", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: embers:alchemy/ashen_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/alchemy/ashen_fabric',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/lead" },
+        { "tag": "embers:aspectus/dawnstone" }
+      ],
+      "inputs": [
+        { "tag": "c:leathers" },
+        { "tag": "c:dusts/ash" },
+        { "tag": "c:string" },
+        { "tag": "c:string" }
+      ],
+      "output": { "id": "embers:ashen_fabric" },
+      "tablet": { "tag": "minecraft:wool" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:stamping/tin_aspectus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/stamping/tin_aspectus',
+    {
+      "type": "embers:stamping",
+      "fluid": { "amount": 90, "tag": "c:molten_tin" },
+      "input": { "item": "embers:ember_shard" },
+      "output": { "id": "embers:tin_aspectus" },
+      "stamp": { "item": "embers:ingot_stamp" }
+    }
+  )
+})
+// kubejsstudio custom: embers:alchemy/inflictor_gem
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'embers:recipe/alchemy/inflictor_gem',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/dawnstone" },
+        { "tag": "embers:aspectus/silver" },
+        { "tag": "embers:aspectus/lead" }
+      ],
+      "inputs": [
+        { "tag": "c:ingots/dawnstone" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" }
+      ],
+      "output": { "id": "embers:inflictor_gem" },
+      "tablet": { "tag": "decursio_companion:diamond_equivalent" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:glass_from_quartz
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/glass_from_quartz',
+    {
+      "type": "minecraft:smelting",
+      "category": "blocks",
+      "ingredient": { "item": "minecraft:quartz" },
+      "result": { "id": "minecraft:glass" },
+      "experience": 0.1,
+      "cookingtime": 200
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:gold_ingot_from_cooling
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/gold_ingot_from_cooling',
+    {
+      "type": "overgeared:cooling",
+      "output": { "id": "minecraft:gold_ingot" },
+      "input": { "item": "overgeared:heated_gold_ingot" }
+    }
+  )
 })

@@ -28,6 +28,7 @@
 			pine = true
 			chorus = true
 			corrupt_chorus = true
+			marsh = true
 
 		[types.wood_type.integrateddynamics]
 			menril = true
@@ -102,6 +103,7 @@
 			pine = true
 			chorus = true
 			chorus_blossom = true
+			marsh = true
 
 		[types.leaves_type.integrateddynamics]
 			menril = true
@@ -191,3 +193,8 @@
 			banister = true
 			hollow_log_climbable = false
 			hollow_log = false
+
+		[entries.wood_type.functionalstorage]
+			1 = true
+			4 = true
+			2 = true

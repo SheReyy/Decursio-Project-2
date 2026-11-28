@@ -78,4 +78,7 @@ ServerEvents.tags('item', event => {
     event.remove('overgeared:tool_casts', 'overgeared:nether_tool_cast')
     event.remove('overgeared:usable_tool_casts', 'overgeared:nether_tool_cast')
     event.add('c:foods/cooked_egg', 'naturalist:cooked_egg')
+    event.add('decursio_companion:ember_bore_outputs', 'embers:ember_grit', 'embers:ember_crystal', 'embers:ember_shard')
+    event.add('decursio_companion:diamond_equivalent', 'minecraft:diamond', 'irons_jewelry:sapphire', 'irons_jewelry:ruby', 'irons_jewelry:peridot')
+    event.remove('embers:aspectus/iron', 'embers:iron_aspectus')
 })

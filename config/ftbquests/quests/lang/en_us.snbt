@@ -1,40 +1,45 @@
 {
+	chapter.00C1285B1F43B90E.title: "&a&lBuilding Gadgets"
+	chapter.0B32A571A7788299.title: "&6&lEmbers Re-Ignited"
 	chapter.0C7A8040F932D25A.title: "&6&lQuantum Electronics"
 	chapter.1052343AE7DE8F15.title: "&l&eCreating Steam"
-	chapter.120C68F8BADC4E44.title: "&c&lThe Trials of Salem"
+	chapter.11A8BF6218D68523.title: "&l&fOres \\& Minerals&r"
+	chapter.120C68F8BADC4E44.title: "&c&lThe Witching Hour"
 	chapter.126A0BC6FBCE9CBE.title: "&l&bEquivalent Exchange"
-	chapter.143E531D898C15A4.title: "&l&3Necromancy"
+	chapter.143E531D898C15A4.title: "&l&3Beyond Death"
 	chapter.14E0448DC554A399.title: "&6&lCaminite Technology"
-	chapter.19886871E019AD14.title: "&l&fImmersive Engineering"
+	chapter.19886871E019AD14.title: "&l&#A95046Immersive Engineering"
 	chapter.1E51AE0576A0A2DE.title: "&l&bThe MC Space Program"
-	chapter.2262EE97D514FDAC.title: "&d&lThaumaturgy"
+	chapter.2262EE97D514FDAC.title: "&d&lBeyond Life"
 	chapter.27F8ECF6AE0C68FE.title: "&f&lWELCOME BACK"
 	chapter.32C814C2CCEB85F2.title: "&l&fMystical Writer"
 	chapter.36500F79A9413ADB.chapter_subtitle: ["Curios items"]
 	chapter.36500F79A9413ADB.title: "&e&lTrinkets&r &l&f[WIP]"
 	chapter.39CFDC7F786DDD91.title: "ForceCraft?"
 	chapter.3C761177C75A2377.title: "&l&dApplied&r &l&eThaumaturgy"
-	chapter.402E512B0F1B54E7.title: "&l&fThe Prettiest Pipes"
+	chapter.402E512B0F1B54E7.title: "&l&fPretty Pipes"
 	chapter.40BBCDDD6F6D08BE.title: "&l&cHV Machinery"
+	chapter.4160549480CA75B0.title: "&a&lNoMore Wanderer"
 	chapter.41DD901118C5BD3F.title: "&l&3Refined Automation"
 	chapter.48A881E4618F1161.title: "&l&9At Last, Astrology!"
 	chapter.4FC62FB2BBF29928.title: "&a&lCooking &f&l\\& &6&lFarming&r &l&f[WIP]"
-	chapter.57ADB18A85534D3B.title: "&l&aSpirits &l&fand&r &l&7Stones&r "
+	chapter.57ADB18A85534D3B.title: "&l&#9379FFSticks and Rocks&r"
+	chapter.61250142883B4C7F.title: "&a&lOf Totems and Spirits"
 	chapter.618653A9C1479494.title: "&l&bArmor&r &f&l\\& &l&cWeapons&r &l&f[WIP]"
 	chapter.6263E4FE0DA87626.title: "&l&dNeutronic Operations"
 	chapter.6480FFF1E4592256.title: "&l&dApplied&r &l&bEnergistics"
+	chapter.656C33CC0E7EAF2C.title: "&lCrafting on a Stick"
 	chapter.67ED31461A6B32F7.title: "&l&dApplied&r &l&aMekanistics"
 	chapter.6B13CD4B92504EE5.title: "&l&aAdvanced Mekanisms"
 	chapter.775EE35C35D5965B.title: "&l&cA Required Revolution"
 	chapter.79B49A3AAF61A3D2.title: "&f&lGates"
-	chapter.7AC6749E208BA5F2.chapter_subtitle: ["Machines and other useful gadgets"]
-	chapter.7AC6749E208BA5F2.title: "&d&lGoodies&r &l&f[WIP]"
-	chapter.7CF40179242698EA.title: "&6&lDwarven Magic"
+	chapter.7AC6749E208BA5F2.title: "&f&lHorsepowered&r"
 	chapter_group.0CA5D277D00787DF.title: "&l&5The Industrial Age"
-	chapter_group.23BDECBFB42C8164.title: "&5&lThe Witching Hour"
+	chapter_group.0E539F282522AFEA.title: "&d&l&5Goodies&r"
+	chapter_group.23BDECBFB42C8164.title: "&5&lThe Dark Age"
 	chapter_group.3017AFB9566F54BD.title: "&l&5The Dwarven Age"
 	chapter_group.33D45DF7371F2BA3.title: "&l&5The 21st Century"
-	chapter_group.5644AB8B1E234C77.title: "&l&5The Year 10k"
+	chapter_group.5644AB8B1E234C77.title: "&l&5The Year 100k"
 	chapter_group.5FD07F638631F465.title: "&5&lGeneral"
 	chapter_group.720511F3FD5CEB2B.title: "&l&5The Stone Age"
 	chapter_group.78E9B05AD96C5D6D.title: "&l&5The Steampunk Age"
@@ -277,6 +282,7 @@
 		"You'll need it for {block.draconicevolution.energy_transfuser}."
 		"{image:questwright:pictures/list-used_to_make-draconicevolution_energy_transfuser-8b302dcc.png width:28 height:28 align:center text:Energy%20Transfuser}"
 	]
+	quest.0201280544C74CD1.quest_subtitle: "Casts need to be shaped before they're cooked. Afterwards, they can be used in a Caminite Kiln to obtain metal tool heads"
 	quest.022784A4E7F26754.quest_desc: [
 		"{tooltip.oritech.motor}"
 		"&7&oClick it with a Motor item to upgrade the pipe to extract from all slots.&r"
@@ -1628,6 +1634,7 @@
 	]
 	quest.0EC8041C91C22833.quest_subtitle: "Secret"
 	quest.0EC8041C91C22833.title: "Sturdy"
+	quest.0ECBBD8B1E823766.title: "Modded Farming 101"
 	quest.0EEBFAA811EADD53.quest_desc: [
 		"{advancements.mekanism.fluid_tank.description}"
 		"&7&oOutput rate of Basic fluid tanks in mB. Storage size of Basic fluid tanks in mB.&r"
@@ -1941,6 +1948,7 @@
 		"&7•&r {item.minecraft.green_dye} &7— smelt {block.minecraft.cactus} in a {block.minecraft.furnace}&r"
 		"&7•&r {block.forcecraft.force_torch} &7— made from {item.forcecraft.golden_power_source}, any Wooden Rods&r"
 	]
+	quest.11BB81FFC3C7C827.title: "Infinite Durability!"
 	quest.11C19E67066C49D5.quest_desc: [
 		"Materials and treasures you find in the world rather than craft."
 		"None of these needs anything else from Inkbound, so do them in any order."
@@ -2634,6 +2642,7 @@
 		"&7•&r {item.minecraft.glass_bottle} &7— dropped by {entity.minecraft.witch}&r"
 		"&7•&r any Food Poisoning Foods"
 	]
+	quest.1825D39D9D6FD382.title: "Ashen Armor"
 	quest.18298122B87D2327.quest_desc: [
 		"{info.prettypipes.nbt_filter_modifier}"
 		""
@@ -3725,6 +3734,7 @@
 		"You'll need it for {block.ae2.spatial_anchor}."
 		"{image:questwright:pictures/list-used_to_make-ae2_spatial_anchor-90c1ef7e.png width:28 height:28 align:center text:Spatial%20Anchor}"
 	]
+	quest.20043ADAD03C6E1A.title: "Witches Cauldron"
 	quest.20469D8B3FA6F7EF.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/extendedae-ingredient_buffer-330b3543.png width:126 height:64 align:center text:ME%20Ingredient%20Buffer%20from%20Iron%20Ingot,%201k%20ME%20Storage%20Component,%20Quartz%20Glass.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:extendedae:ingredient_buffer}"
@@ -4356,6 +4366,7 @@
 		"&6Unlocks:&r {advancement.integrateddynamics.squeezing}, Visit {biome.integrateddynamics.meneglin}, {block.integrateddynamics.drying_basin}, {block.integrateddynamics.menril_log_stripped} and more."
 	]
 	quest.27120ECC42CCE2E5.title: "{advancement.integrateddynamics.meneglin_discovery}"
+	quest.27157E231749F962.title: "Infinite Slime"
 	quest.27635C0A0D4EDA12.quest_desc: [
 		"{description.mekanism.locomotive_boosting_unit}"
 		""
@@ -5079,7 +5090,7 @@
 	quest.2EAEF30B39A4D2E3.quest_subtitle: "Workstation guide"
 	quest.2EAEF30B39A4D2E3.title: "How to use: {block.mekanism.chemical_injection_chamber}"
 	quest.2EDBC2051CC36A6E.quest_subtitle: "The Start of your journey"
-	quest.2EDBC2051CC36A6E.title: "The Stone Age"
+	quest.2EDBC2051CC36A6E.title: "Humble Beginnings"
 	quest.2EDCC38ACCF4A63C.quest_desc: [
 		"&6How to get it&r"
 		"Make it in a {block.oritech.assembler_block} from:"
@@ -5724,6 +5735,7 @@
 		"&7•&r {item.ae2.purple_lumen_paint_ball} &7— made from {item.ae2.purple_paint_ball}, {item.minecraft.glowstone_dust}&r"
 		"&7•&r {item.ae2.logic_processor} &7— made from {item.ae2.printed_silicon}, {item.minecraft.redstone}, {item.ae2.printed_logic_processor} in a {block.ae2.inscriber}&r"
 	]
+	quest.3596021494988EAC.title: "Alchemy Notes - Part 2"
 	quest.35A4949806F56DB9.quest_desc: [
 		"&7&oKill a Goat with the Flarestack.&r"
 		""
@@ -5766,6 +5778,7 @@
 	]
 	quest.35B9E1C734776B07.quest_subtitle: "Tool set"
 	quest.35B9E1C734776B07.title: "Awakened Chaotic Tools"
+	quest.35BED6754B7201EA.title: "Darwest Valley"
 	quest.35CE0C199CC6090A.quest_desc: [
 		"&eOnly made with Applied Energistics 2 and Thaumaturge together:&r neither can make it on its own."
 		""
@@ -6398,7 +6411,7 @@
 	quest.3BBF9B918AB3203F.quest_subtitle: "Tool set"
 	quest.3BBF9B918AB3203F.title: "Chaotic Tools"
 	quest.3BC03F20E70E2E1F.quest_subtitle: "This change is quite equivalent"
-	quest.3BC03F20E70E2E1F.title: "Primitive Alchemy"
+	quest.3BC03F20E70E2E1F.title: "Basic Alchemy"
 	quest.3BC6A4E4078A54B6.quest_desc: ["&6Unlocks:&r {block.oritech.foundry_block}, {block.oritech.laser_arm_block}, {item.oritech.processing_unit}, {item.oritech.advanced_battery} and more."]
 	quest.3BC6A4E4078A54B6.quest_subtitle: "Resource"
 	quest.3BCC6053816D0E35.quest_desc: [
@@ -7131,6 +7144,7 @@
 		"You'll need it for {item.mekanism.dirty_dust_gold}, {item.oritech.gold_gem}, {item.oritech.small_copper_dust}."
 		"{image:questwright:pictures/list-used_to_make-mekanism_dirty_dust_gold-fb22fe20.png width:64 height:28 align:center text:Dirty%20Gold%20Dust,%20Gold%20Gem,%20Small%20Copper%20Dust}"
 	]
+	quest.412652D1417851E2.title: "Storage For The Primitive - Part 1"
 	quest.413074B2EF66C435.quest_desc: [
 		"&7&oObtain an ultimate machine core.&r"
 		""
@@ -7625,7 +7639,8 @@
 		"&7•&r {item.minecraft.emerald} &7— from {block.minecraft.emerald_ore}&r"
 		"&7•&r {item.minecraft.red_dye} &7— made from {item.minecraft.beetroot}&r"
 	]
-	quest.4543AE58ABCE0B39.quest_subtitle: "\"VAAATT??? VOO?? VOO COULD IT BEE??\""
+	quest.4543AE58ABCE0B39.quest_subtitle: "\"VAAATT???!!! VOO?? VOO COULD IT BEE??\""
+	quest.4543AE58ABCE0B39.title: "Guys, I think one of us is a Vampire!"
 	quest.455BE2035369958F.quest_desc: [
 		"&7&oNote, The recipe requires an Experience Tome with at least 100 xp. $(l)Note,$() The recipe requires an $(item)Experience Tome$() with at least 100 xp.&r"
 		""
@@ -7995,7 +8010,8 @@
 	]
 	quest.4850CDDE116643AF.quest_subtitle: "Workstation guide"
 	quest.4850CDDE116643AF.title: "How to use: {block.ae2.inscriber}"
-	quest.4858C88A111C28A9.title: "Thaumcraft 6.5?"
+	quest.4858C88A111C28A9.quest_subtitle: "Thaumcraft 6.5?"
+	quest.4858C88A111C28A9.title: "Thaumaturge"
 	quest.48603FD496FFDB17.quest_desc: [
 		"&7&oThe base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config (config/modularrouters-common.toml). For performance reasons, Stack Upgrades/$ should be preferred over Speed Upgrades where possible; use Speed Upgrades judiciously and only where absolutely required for maximum item transfer rate.&r"
 		""
@@ -8036,6 +8052,7 @@
 		"&7•&r {block.mekanismgenerators.turbine_casing} &7— made from Osmium Ingot or {item.mekanism.ingot_osmium}, any Steel Ingots&r"
 		"&7•&r {block.minecraft.iron_bars} &7— made from {item.minecraft.iron_ingot}&r"
 	]
+	quest.48CCE414296575D9.title: "Storage For The Primitive - Part 2"
 	quest.490647F736294551.quest_desc: [
 		"{description.mekanismgenerators.fission_reactor_port}"
 		""
@@ -8091,6 +8108,7 @@
 		"&7•&r {item.mekanism.hdpe_sheet} &7— made from {item.mekanism.hdpe_pellet} in a {block.mekanism.enrichment_chamber}&r"
 		"&7•&r {item.mekanism.module_base} &7— made from {item.mekanism.hdpe_sheet}, any Tin Ingots, any Bronze Nuggets&r"
 	]
+	quest.4969A4A168E9A28A.title: "Witches Oven"
 	quest.49860B9B36CA7AD7.quest_desc: ["Get one to complete this quest."]
 	quest.49860B9B36CA7AD7.quest_subtitle: "Resource"
 	quest.499EB4908833A48A.quest_desc: [
@@ -8277,6 +8295,10 @@
 		"You'll need it for {item.prettypipes.high_speed_module}."
 		"{image:questwright:pictures/list-used_to_make-prettypipes_high_speed_module-fa5c2cc.png width:28 height:28 align:center text:High%20Speed%20Increase%20Module}"
 	]
+	quest.4BDAC3FBA8C76520.quest_subtitle: "The Beast of Gévaudan"
+	quest.4BDAC3FBA8C76520.title: "La Bête"
+	quest.4BE165B06F6969E1.quest_subtitle: "Construction Paste?"
+	quest.4BE165B06F6969E1.title: "Mortar and Pes-WHAT?"
 	quest.4BEB3CC673C1F1C9.quest_desc: ["&6Unlocks:&r {block.oritech.reactor_reflector}, {item.oritech.magnetic_coil}, {block.oritech.item_pipe}, {block.oritech.reactor_energy_port} and more."]
 	quest.4BEB3CC673C1F1C9.quest_subtitle: "Resource"
 	quest.4C113133E591CF88.quest_desc: [
@@ -8538,6 +8560,7 @@
 	]
 	quest.4F863D0381D38D84.quest_subtitle: "Tiers"
 	quest.4F863D0381D38D84.title: "Induction Provider: every tier"
+	quest.4F9D7F23E4A0D442.title: "Dials"
 	quest.4FAF5BB56DDCF82D.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/oritech-packed_wheat-d7f8dfd7.png width:126 height:64 align:center text:Packed%20Wheat%20from%20Wheat.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:oritech:packed_wheat}"
@@ -9102,7 +9125,9 @@
 	]
 	quest.544ACA09D9F612D8.quest_subtitle: "Key component"
 	quest.5460D178397372B5.quest_subtitle: "Build the Dwarven Bloomery and move into the Iron Age!"
-	quest.5460D178397372B5.title: "Dwarven Blacksmith Grandmaster"
+	quest.5460D178397372B5.title: "Smithing Grandmaster"
+	quest.54684723B0BE4B4C.quest_subtitle: "Occultism, Necromancy, Witchcraft = Goety"
+	quest.54684723B0BE4B4C.title: "Goety: The Dark Arts"
 	quest.546BCE66C9F12A2C.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/mekanism-hdpe_rod-5b043433.png width:126 height:64 align:center text:HDPE%20Rod%20from%20HDPE%20Pellet.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:mekanism:hdpe_rod}"
@@ -9445,6 +9470,7 @@
 		"&6What it's for&r"
 		"You'll need it for {item.draconicevolution.reactor_prt_rotor_full}."
 	]
+	quest.58316E1ED58D281F.quest_subtitle: "A trusty dwarven tool"
 	quest.583A72C89DAD12CD.quest_desc: [
 		"&6How to get it&r"
 		"Craft it from:"
@@ -9696,6 +9722,7 @@
 		"You'll need it for Part Display Panel, Part Dynamic Light Panel."
 		"{image:questwright:pictures/list-used_to_make-integrateddynamics_part_display_panel-5d027836.png width:46 height:28 align:center text:Part%20Display%20Panel,%20Part%20Dynamic%20Light%20Panel}"
 	]
+	quest.5AABD2A0F244CAF4.quest_desc: ["Update - se vor face prin alchimie ca sa se lege progresie de embers..."]
 	quest.5AABD2A0F244CAF4.quest_subtitle: "Astea se vor lua de la un trader - The folks in the town told stories about witches, demons and other monsters. Maybe you should look more into this matter"
 	quest.5AABD2A0F244CAF4.title: "Some Witchery Required"
 	quest.5AC034D0557650E0.quest_desc: [
@@ -9781,6 +9808,7 @@
 		"You'll need it for {item.minecraft.egg}."
 		"{image:questwright:pictures/list-used_to_make-minecraft_egg-a587038c.png width:28 height:28 align:center text:Egg}"
 	]
+	quest.5BAEBA5CC0EA49C6.title: "Clockwork Tools"
 	quest.5BC7A807D97D5365.quest_desc: ["Get one to complete this quest."]
 	quest.5BC7A807D97D5365.quest_subtitle: "Resource"
 	quest.5BCB14E869AB2C98.quest_subtitle: "ASTA SE VA FACE CU UN RITUAL DIN WITCHERY - SE VA FACE CU TOATE MANCARURILE SI VA FI UN FOOD COMPLETION TOKEN"
@@ -10051,7 +10079,7 @@
 		"You'll need it for {item.appmek.chemical_storage_cell_256k}, {item.ae2.cell_component_64k}."
 		"{image:questwright:pictures/list-used_to_make-appmek_chemical_storage_cell_256k-7eec7f5e.png width:46 height:28 align:center text:256k%20ME%20Chemical%20Storage%20Cell,%2064k%20ME%20Storage%20Component}"
 	]
-	quest.5E8D2D96F34F8E93.quest_subtitle: "Of Vampires and Werewolves"
+	quest.5E8D2D96F34F8E93.quest_subtitle: "Witches, Vampires and Werewolves"
 	quest.5E8D2D96F34F8E93.title: "Witchery"
 	quest.5E8E0BBB9F5E9888.quest_desc: [
 		"{description.mekanism.charge_distribution_unit}"
@@ -10618,6 +10646,7 @@
 		"&7•&r {item.minecraft.ender_pearl} &7— dropped by {entity.minecraft.enderman}&r"
 		"&7•&r {item.thaumaturge.salis_mundus} &7— in chests in {structure.minecraft.village_desert}, {structure.minecraft.stronghold} and more&r"
 	]
+	quest.63B2165337DC9B3E.title: "The Ignem Reactor"
 	quest.63D23A73EB196592.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/forcecraft-force_brick_light_gray-d6d69b01.png width:126 height:64 align:center text:Light%20Gray%20Force%20Brick%20from%20Force%20Brick,%20Light%20Gray%20Dye.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:forcecraft:force_brick_light_gray}"
@@ -10673,6 +10702,7 @@
 		"You'll need it for {item.oritech.raw_biopolymer}."
 		"{image:questwright:pictures/list-used_to_make-oritech_raw_biopolymer-3d633100.png width:28 height:28 align:center text:Raw%20Biopolymer}"
 	]
+	quest.6436A7F5503A6468.title: "Alchemy Notes - Part 1"
 	quest.6444D911898818A7.quest_desc: [
 		"&6How to get it&r"
 		"Craft it from:"
@@ -10687,15 +10717,6 @@
 		"{image:questwright:pictures/forcecraft-force_white_torch-1de9f02c.png width:126 height:64 align:center text:White%20Force%20Torch%20from%20Force%20Torch,%20White%20Dye.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:forcecraft:force_white_torch}"
 		"&7•&r {item.minecraft.white_dye} &7— made from {block.minecraft.lily_of_the_valley}&r"
 		"&7•&r {block.forcecraft.force_torch} &7— made from {item.forcecraft.golden_power_source}, any Wooden Rods&r"
-	]
-	quest.64704DB317F4F9A4.quest_desc: [
-		"{info.prettypipes.wrench}"
-		""
-		"&6How to get it&r"
-		"{image:questwright:pictures/prettypipes-wrench-799fd3c3.png width:126 height:64 align:center text:Pipe%20Wrench%20from%20Pipe,%20Iron%20Ingot,%20Red%20Dye.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:prettypipes:wrench}"
-		"&7•&r {block.prettypipes.pipe} &7— made from {item.minecraft.redstone}, {block.minecraft.iron_bars}, any Glass Blocks, {item.minecraft.copper_ingot}&r"
-		"&7•&r {item.minecraft.iron_ingot} &7— made from Iron Block or {block.minecraft.iron_block}&r"
-		"&7•&r {item.minecraft.red_dye} &7— made from {item.minecraft.beetroot}&r"
 	]
 	quest.64704DB317F4F9A4.quest_subtitle: "Equipment"
 	quest.64969CBC1D630437.quest_desc: [
@@ -10900,6 +10921,8 @@
 		"&6What it's for&r"
 		"Also craft it into {block.forcecraft.force_brick_white_slab}, {block.forcecraft.force_brick_white_stairs}."
 	]
+	quest.66DBDA6EC8A2C5E5.quest_subtitle: "Your first light source"
+	quest.66DBDA6EC8A2C5E5.title: "There's a Light in the Dark"
 	quest.66E57C181088C106.quest_desc: [
 		"{advancement.integrateddynamics.menril_wrenching.desc}"
 		""
@@ -10908,6 +10931,8 @@
 		"&7&oShift+right-clicking a part copies it into the Wrench, and right-clicking another part pastes it.&r"
 	]
 	quest.66E57C181088C106.title: "{advancement.integrateddynamics.menril_wrenching}"
+	quest.66FDCFDA9F0A5D6E.quest_subtitle: "Totems, Ceremonies and Spirits!"
+	quest.66FDCFDA9F0A5D6E.title: "Totemic"
 	quest.66FEC5AC0E1FBC71.quest_desc: ["{advancements.mekanism.qio_exporter.description}"]
 	quest.66FEC5AC0E1FBC71.title: "{advancements.mekanism.qio_exporter.title}"
 	quest.67036BA93C31D666.quest_desc: [
@@ -11071,15 +11096,6 @@
 		"{image:questwright:pictures/list-used_to_make-immersivepetroleum_paraffin_wax_block-44a920e1.png width:136 height:28 align:center text:Block%20of%20Paraffin%20Wax,%20Ersatz%20Leather,%20Waxed%20Oxidized%20Copper,%20Waxed%20Weathered%20Copper,%20Waxed%20Exposed%20Copper,%20Waxed%20Block%20of%20Copper%20and%205%20more}"
 	]
 	quest.688550B9A2F133C1.quest_subtitle: "Resource"
-	quest.68B93DB9EB75CDED.quest_desc: [
-		"&6How to get it&r"
-		"{image:questwright:pictures/nomowanderer-no_soliciting_sign-d43e843d.png width:126 height:64 align:center text:No%20Soliciting%20Sign%20from%20Oak%20Planks,%20Green%20Dye,%20Stick,%20Red%20Dye.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:nomowanderer:no_soliciting_sign}"
-		"&7•&r any Planks"
-		"&7•&r any Wooden Rods"
-		"&7•&r {item.minecraft.green_dye} &7— smelt {block.minecraft.cactus} in a {block.minecraft.furnace}&r"
-		"&7•&r {item.minecraft.red_dye} &7— made from {item.minecraft.beetroot}&r"
-	]
-	quest.68B93DB9EB75CDED.quest_subtitle: "Building block"
 	quest.68B986D4FCBCAD17.quest_desc: [
 		"{tooltip.oritech.reactor_rod}"
 		"{tooltip.oritech.reactor_rod.1}"
@@ -11535,6 +11551,7 @@
 		"&7•&r {item.thaumaturge.goggles_revealing} &7— made from Brass Ingot or {item.thaumaturge.ingot_brass}, any Leathers, {item.thaumaturge.thaumometer}&r"
 		"&7•&r {item.thaumaturge.thaumium_helm} &7— made from Thaumium Ingot or {item.thaumaturge.ingot_thaumium}&r"
 	]
+	quest.6D3ECF597B011F41.title: "Getting an Upgrade!"
 	quest.6D41B772B4F577CA.quest_desc: ["Craft an Arthana, a ceremonial blade. Place it on an Altar as a modifier, or use it against undead to seek Spectral Dust."]
 	quest.6D41B772B4F577CA.quest_subtitle: "The Arthana"
 	quest.6D41B772B4F577CA.title: "A Ritual Blade"
@@ -11609,6 +11626,15 @@
 		"Look for it in loot chests."
 	]
 	quest.6DCF4B315AF01D81.quest_subtitle: "Resource"
+	quest.6DD887F7C5474D99.quest_desc: [
+		"The &#FF8829&lItem Pipes&r and &#A9F0FF&lFluid Pipes&r can transport items and fluids between inventories and machines."
+		""
+		"To extract anything, place an &lItem Extractor&r or a &lFluid Extractor&r next to the source and give it a &credstone signal&r."
+		""
+		"The &#FF8829&lItem Transfer&r and &#A9F0FF&lFluid Transfer&r can direct and filter what travels through the pipes. Right-click them with an item or a fluid container (such as a Bucket) to set the filter."
+	]
+	quest.6DD887F7C5474D99.quest_subtitle: "Pipes, Extractors and Filters"
+	quest.6DD887F7C5474D99.title: "Dwarven Logistics"
 	quest.6DEC8A74B325AAA8.quest_desc: ["Build a Distillery within reach of the Altar. Give it the ingredients and jars required by the recipe, then use it to separate materials into useful products."]
 	quest.6DEC8A74B325AAA8.quest_subtitle: "Build a Distillery"
 	quest.6DEC8A74B325AAA8.title: "The Art of Separation"
@@ -11622,16 +11648,6 @@
 		"&7•&r {block.minecraft.comparator} &7— made from {block.minecraft.redstone_torch}, {block.minecraft.stone}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 		""
 		"&8More in Modular Routers Manual: Regex Filter&r"
-	]
-	quest.6E0A000192D27F54.quest_desc: [
-		"&6How to get it&r"
-		"{image:questwright:pictures/crafting_on_a_stick-chipped_anvil-1f09793.png width:126 height:64 align:center text:Chipped%20Anvil%20from%20Chipped%20Anvil,%20Stick.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:crafting_on_a_stick:chipped_anvil}"
-		"&7•&r {item.minecraft.stick} &7— made from any Planks&r"
-		"&7•&r {block.minecraft.chipped_anvil} &7— found in the world&r"
-		""
-		"&6What it's for&r"
-		"You'll need it for {block.minecraft.chipped_anvil}."
-		"{image:questwright:pictures/list-used_to_make-minecraft_chipped_anvil-1019feac.png width:28 height:28 align:center text:Chipped%20Anvil}"
 	]
 	quest.6E13FA2C6C5A2E36.quest_desc: [
 		"&6How to get it&r"
@@ -11890,8 +11906,6 @@
 		"{image:questwright:pictures/nomowanderer-trader_rug-93cf9137.png width:126 height:64 align:center text:Trader%20Rug%20from%20Trader%20Cloth%20Piece.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:nomowanderer:trader_rug}"
 		"&7•&r {item.nomowanderer.trader_cloth_piece} &7— dropped by {entity.minecraft.trader_llama}, {entity.minecraft.wandering_trader}&r"
 	]
-	quest.706BB5CAF0D56DF2.quest_subtitle: "Quartz serves as a great material for alchemical processes"
-	quest.706BB5CAF0D56DF2.title: "Chemically Inert"
 	quest.706D189364900BBE.quest_desc: [
 		"{block.oritech.low_yield_nuke.tooltip}"
 		"{block.oritech.low_yield_nuke.tooltip.2}"
@@ -12062,6 +12076,8 @@
 		"You'll need it for {item.ae2.cell_component_64k}, {item.ae2.item_storage_cell_256k}."
 		"{image:questwright:pictures/list-used_to_make-ae2_cell_component_64k-5de307d.png width:46 height:28 align:center text:64k%20ME%20Storage%20Component,%20256k%20ME%20Item%20Storage%20Cell}"
 	]
+	quest.7228DCBA4F010864.quest_subtitle: "Chest-ul Vanilla"
+	quest.7228DCBA4F010864.title: "Storage For The Primitive - Part 3"
 	quest.724399D2A1938F8A.quest_desc: [
 		"{parttype.integrateddynamics.world_reader.info}"
 		""
@@ -12312,16 +12328,6 @@
 	]
 	quest.746C432ED560FD14.quest_subtitle: "Workstation guide"
 	quest.746C432ED560FD14.title: "How to use: {block.oritech.refinery_block}"
-	quest.74798669BE485EA4.quest_desc: [
-		"&6How to get it&r"
-		"{image:questwright:pictures/crafting_on_a_stick-damaged_anvil-c834f9d.png width:126 height:64 align:center text:Damaged%20Anvil%20from%20Damaged%20Anvil,%20Stick.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:crafting_on_a_stick:damaged_anvil}"
-		"&7•&r {item.minecraft.stick} &7— made from any Planks&r"
-		"&7•&r {block.minecraft.damaged_anvil} &7— found in the world&r"
-		""
-		"&6What it's for&r"
-		"You'll need it for {block.minecraft.damaged_anvil}."
-		"{image:questwright:pictures/list-used_to_make-minecraft_damaged_anvil-94c858ec.png width:28 height:28 align:center text:Damaged%20Anvil}"
-	]
 	quest.74DD6F906E74F088.quest_desc: [
 		"{tooltip.oritech.plutonium_pellet}"
 		""
@@ -12565,6 +12571,8 @@
 		"&6Unlocks:&r {block.integrateddynamics.energy_battery}, {item.integrateddynamics.variable}, {block.integrateddynamics.variablestore}, {item.integrateddynamics.labeller} and more."
 	]
 	quest.773723DB0D45E699.quest_subtitle: "Resource"
+	quest.773D9EF5CA5FB63E.quest_subtitle: "Vessels, Bins and Modular Tanks"
+	quest.773D9EF5CA5FB63E.title: "Dwarven Storage Options"
 	quest.7752944D10308F82.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/ae2-network_cells_spatial_components-9fd0eb64.png width:126 height:64 align:center text:2³%20Spatial%20Component%20from%20Glowstone%20Dust,%20Fluix%20Pearl,%20Engineering%20Processor.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:ae2:spatial_cell_component_2}"
@@ -12811,6 +12819,7 @@
 	]
 	quest.79188FD74D7FE18A.quest_subtitle: "Tool set"
 	quest.79188FD74D7FE18A.title: "Fluix Tools"
+	quest.791AEDC6E0404B24.title: "Ember Transfer"
 	quest.7920CAD416319ED8.quest_desc: [
 		"&6What it's for&r"
 		"You'll need it for {item.mekanism.alloy_reinforced}, {item.mekanism.elite_control_circuit}, {item.mekanism.jetpack_armored} and more."
@@ -13241,19 +13250,6 @@
 		"You'll need it for {block.oritech.ceiling_light_hanging}."
 		"{image:questwright:pictures/list-used_to_make-oritech_ceiling_light_hanging-b52bb02c.png width:28 height:28 align:center text:Hanging%20Light}"
 	]
-	quest.7CDBFE9668BCA80F.quest_desc: [
-		"&6How to get it&r"
-		"{image:questwright:pictures/prettypipes-pipe-b3cea62d.png width:126 height:64 align:center text:Pipe%20from%20Redstone%20Dust,%20Iron%20Bars,%20Glass,%20Copper%20Ingot.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:prettypipes:pipe}"
-		"&7•&r {item.minecraft.redstone} &7— from {block.minecraft.redstone_ore}&r"
-		"&7•&r {block.minecraft.iron_bars} &7— made from {item.minecraft.iron_ingot}&r"
-		"&7•&r any Glass Blocks"
-		"&7•&r {item.minecraft.copper_ingot} &7— made from Copper Block or {block.minecraft.copper_block}&r"
-		""
-		"&6What it's for&r"
-		"You'll need it for {item.prettypipes.blank_module}, {item.prettypipes.wrench}, {item.prettypipes.pipe_frame}, {block.ppfluids.fluid_pipe}."
-		"{image:questwright:pictures/list-used_to_make-prettypipes_blank_module-b51c6821.png width:82 height:28 align:center text:Blank%20Module,%20Pipe%20Wrench,%20Pipe%20Frame,%20Fluid%20Pipe}"
-	]
-	quest.7CDBFE9668BCA80F.quest_subtitle: "Key component"
 	quest.7CE31B6E46270E5D.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/forcecraft-force_brick_cyan-ec87bd8a.png width:126 height:64 align:center text:Cyan%20Force%20Brick%20from%20Force%20Brick,%20Cyan%20Dye.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:forcecraft:force_brick_cyan}"
@@ -13466,10 +13462,13 @@
 		"&6Unlocks:&r {item.draconicevolution.draconic_bow}."
 	]
 	quest.7E946B2D01E9C018.quest_subtitle: "Equipment"
-	quest.7EA22EFAB2D88194.quest_subtitle: "Trb sa schimb textura sa fie din caminite"
+	quest.7EA22EFAB2D88194.quest_desc: ["Update: idk... trebuie sa se faca dupa dwarven age ca sa aiba sens sa folosesti dwarven bloomery-ul o vreme"]
+	quest.7EA22EFAB2D88194.quest_subtitle: "Trb sa schimb textura sa fie din caminite. Se vor face cu plate-uri?"
 	quest.7EA22EFAB2D88194.title: "Dwarven Furnaces"
 	quest.7EA94A6ABA820B7E.quest_desc: ["Get one to complete this quest."]
 	quest.7EA94A6ABA820B7E.quest_subtitle: "Resource"
+	quest.7EB532981A7D6EB8.quest_subtitle: "Upgrade the Clay Kiln with the Bloomery to increase the maximum temperature and progress further"
+	quest.7EB532981A7D6EB8.title: "Raising the Temperature!"
 	quest.7ED5EFAE6F5DBF61.quest_desc: [
 		"&6How to get it&r"
 		"Make it in a {block.thaumaturge.infusion_matrix} from:"
@@ -13738,21 +13737,29 @@
 	quest.FE5B3D0A05097FCA.quest_desc: ["OPTIONAL: Reach stage six of lycanthropy. This branch can continue beyond the Witching Age."]
 	quest.FE5B3D0A05097FCA.quest_subtitle: "Lycanthropy VI"
 	quest.FE5B3D0A05097FCA.title: "Blood of the Wolf"
+	reward.1C2A71F3772AAA3D.title: "Dwarven Logistics Crate"
+	reward_table.4BF99BCF1EE536B4.title: "Dwarven Logistics Crate"
+	reward_table.53326836D8D21385.title: "Besic Farming Utils"
 	task.029E90231400D688.title: "Obtain 18 nuggets of Copper, Lead or Silver"
+	task.04C544D57FEAA2B7.title: "Unlock Totemic"
+	task.05848EADB9006F29.title: "Obtain Charcoal from a Charcoal Pile"
 	task.0D0D3F723C770E3C.title: "Unlock Pretty Pipes"
+	task.21059B23C580FB6E.title: "Make any Aqueducts"
 	task.2A59DC006CB2AA24.title: "Parrot Egg"
 	task.3D6E16F5431B63C1.title: "Look directly at a Bald Eagle"
 	task.3FDB3B442088534F.title: "Check out a Villager's Trades"
 	task.41A3B8651CDC17CA.title: "Make a Copper, Lead or Silver pickaxe"
 	task.4667D6110A9BA158.title: "Any #thaumaturge:vis_crystals"
+	task.4B2B2DC1F9D01E5C.title: "Unlock Goety"
 	task.4E6DAF10FE720434.title: "Start The Stone Age"
-	task.64174066360D359E.title: "Look directly at a Buffalo"
+	task.5C8A79A87BDCC42E.title: "Obtain some Ember product from the Ember Bore"
 	task.68897198CB4964D2.title: "placeholder"
 	task.6A25B6ABE4D5E5A7.title: "Totentanz"
 	task.6C2F455BFEF47701.title: "Obtain a Copper, Lead or Silver component"
 	task.6DE3B2F90A7E4565.title: "Totem Whittling Knife"
-	task.6DFA4245B6C9C40E.title: "Start The Witching Hour"
-	task.73DD17ECE96D43E9.title: "Start The Drawven Age"
+	task.6DFA4245B6C9C40E.title: "Unlock Witchery"
+	task.73DD17ECE96D43E9.title: "Unlock Embers"
+	task.763989B068E3A27D.title: "Any #firstworks:barrels"
 	task.77B43C8FAA1B44FC.title: "Unlock Thaumaturge"
 	task.79A87821AF1DBE6F.title: "Unlock Astral Sorcery"
 }

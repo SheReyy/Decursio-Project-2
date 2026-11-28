@@ -1,7 +1,8 @@
 {
   "leaf_culling_quality": "NONE",
-  "distance_leaf_culling": true,
+  "distance_leaf_culling": false,
   "leaf_culling_distance": 50,
   "cull_adjacent_blocks": true,
+  "cancel_moreculling_leaves": false,
   "excluded_leaf_blocks": []
 }

@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "gear"
 	filename: "qw_prettypipes"
-	group: "3017AFB9566F54BD"
+	group: "0E539F282522AFEA"
 	icon: {
-		id: "prettypipes:blank_module"
+		id: "prettypipes:wrench"
 	}
 	id: "402E512B0F1B54E7"
 	images: [ ]
-	order_index: 1
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{

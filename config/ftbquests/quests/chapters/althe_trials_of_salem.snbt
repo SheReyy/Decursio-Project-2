@@ -20,8 +20,8 @@
 			}]
 			shape: "square"
 			tasks: [{
-				id: "3E8CC88135700655"
-				item: { count: 1, id: "witchery:copper_cauldron" }
+				id: "2116DF4DBDCB1738"
+				item: { count: 1, id: "witchery:cauldron" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -127,8 +127,8 @@
 			}]
 			shape: "square"
 			tasks: [{
-				id: "122006F917219602"
-				item: { count: 1, id: "witchery:copper_witches_oven" }
+				id: "474D1928F7CF9DD9"
+				item: { count: 1, id: "witchery:iron_witches_oven" }
 				type: "item"
 			}]
 			x: 7.0d
@@ -875,6 +875,40 @@
 			]
 			x: 6.0d
 			y: -0.5d
+		}
+		{
+			id: "7EA22EFAB2D88194"
+			tasks: [
+				{
+					id: "1230F962D9C16B2C"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+				{
+					id: "7D4E5535674D16C0"
+					item: { count: 1, id: "minecraft:blast_furnace" }
+					type: "item"
+				}
+				{
+					id: "7CF1BC7C0F617A8B"
+					item: { count: 1, id: "minecraft:smoker" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["56B44807FFF4B38F"]
+			id: "632ED6EB9D94B5B1"
+			shape: "gear"
+			tasks: [{
+				id: "61C5ADF6B82A43F4"
+				item: { count: 1, id: "justenoughcraftingtables:crafting_station" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
 		}
 	]
 }
