@@ -94,8 +94,6 @@
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"eternal_starlight:drying_rack"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"cataclysm:purpur_wall"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:bread_dough"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:unfired_decoration_pot"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:unfired_flower_pot"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:unfired_axe_head_mold"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:unfired_hammer_head_mold"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:unfired_ingot_mold"},"type":"item_stack"}},
@@ -112,7 +110,6 @@
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:tin_mortar_and_pestle"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:bronze_mortar_and_pestle"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:stone_mortar_and_pestle"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:potters_wheel"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:sword_blade_clay_mold"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:ingot_clay_mold"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ytech:axe_head_clay_mold"},"type":"item_stack"}},
@@ -277,5 +274,6 @@
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"embers:ember_energy_converter"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"embers:iron_aspectus"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"farmersdelight:wooden_basket"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"farmersdelight:bamboo_basket"},"type":"item_stack"}}
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"farmersdelight:bamboo_basket"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"ad_astra:moon_cheese_ore"},"type":"item_stack"}}
 ]

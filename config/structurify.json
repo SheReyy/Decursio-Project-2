@@ -1,24 +1,15 @@
 {
   "config_version": "2.0.43",
-  "config_datetime": "2026-11-07_18-08-53",
-  "general": {},
+  "config_datetime": "2026-11-30_22-20-30",
+  "general": {
+    "prevent_structure_overlap": true,
+    "overlap_padding": 1
+  },
   "structure_namespaces": [],
   "structures": [
     {
-      "name": "biomancy:abandoned_lab",
-      "is_disabled": true
-    },
-    {
-      "name": "biomancy:carcass_worm",
-      "is_disabled": true
-    },
-    {
-      "name": "biomancy:keter_worm",
-      "is_disabled": true
-    },
-    {
-      "name": "biomancy:vault",
-      "is_disabled": true
+      "name": "astralsorcery:focal_point",
+      "exclude_from_overlap_prevention": true
     },
     {
       "name": "born_in_chaos_v1:clown_caravan_plains",
@@ -157,15 +148,11 @@
       "is_disabled": true
     },
     {
-      "name": "toxony:old_adventure_guild",
+      "name": "goety:black_assembly",
       "is_disabled": true
     },
     {
       "name": "witchery:small_well",
-      "is_disabled": true
-    },
-    {
-      "name": "witchery:well",
       "is_disabled": true
     }
   ],

@@ -10,9 +10,9 @@
 	#Whether infested diamonds generate
 	INFESTED_DIAMONDS_ENABLED = false
 	#Whether you get the warning effect that you get for Missioners and Nightmare Stalkers
-	WARNING_SPAWN_ENABLED = false
+	WARNING_SPAWN_ENABLED = true
 	#Whether you gain naughtiness from certain actions
-	NAUGHTINESS_ENABLED = true
+	NAUGHTINESS_ENABLED = false
 	#Forces the Chilling Horror event on outside its usual dates (Born in Chaos's seasonal events game rule still applies)
 	CHILLING_HORROR_ENABLED = false
 	#Forces the Chaotic Spring event on outside its usual dates (Born in Chaos's seasonal events game rule still applies)
@@ -809,7 +809,7 @@
 			#Whether Fallen Chaos Knight can spawn
 			FALLEN_KNIGHT_SPAWNING_ENABLED = true
 			#Whether Fallen Knights inflict cursed marks
-			FALLEN_KNIGHT_CURSE_ENABLED = true
+			FALLEN_KNIGHT_CURSE_ENABLED = false
 			#Born in Chaos default: 40
 			#-1 keeps Born in Chaos's value
 			# Default: -1.0

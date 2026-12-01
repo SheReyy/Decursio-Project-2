@@ -111,25 +111,11 @@ globalExecutorParallelism = "default"
 	# Incompatible with twilightforest@4.8.3345 (*) (defined in c2me) 
 	optimizeStructureWeightSampler = "default"
 
-	[vanillaWorldGenOptimizations.nativeAcceleration]
-		# ================================================================
-		# (Default: false) Enable the use of AVX512 for native acceleration
-		# 
-		# Currently, AVX512 implementation is generally slower than AVX2 implementations.
-		# If you ever decide to enable this, make sure you have verified that
-		# AVX512 implementations are faster on your machine.
-		# 
-		allowAVX512 = "default"
-		# ================================================================
-		# (Default: true) Enable the use of bundled native libraries to accelerate world generation
-		# 
-		enabled = "default"
-
 [chunkSystem]
 	# ================================================================
 	# (Default: true) Whether to enable async serialization
 	# 
-	asyncSerialization = "default"
+	asyncSerialization = true
 	# ================================================================
 	# (Default: false) Whether to recover from errors when loading chunks 
 	#  This will cause errored chunk to be regenerated entirely, which may cause data loss 
@@ -174,7 +160,7 @@ globalExecutorParallelism = "default"
 	# MSPT significantly. This option delays fluid post-processing to scheduled tick to hopefully
 	# mitigate this issue.
 	# 
-	fluidPostProcessingToScheduledTick = "default"
+	fluidPostProcessingToScheduledTick = true
 	# ================================================================
 	# (Default: true) Whether to filter fluid post-processing on worldgen threads
 	# 
@@ -253,7 +239,7 @@ globalExecutorParallelism = "default"
 	# 
 	# Defaults to 200, which is 200%
 	# 
-	chunkSendingSpeedMultiplierPercentage = "default"
+	chunkSendingSpeedMultiplierPercentage = 200
 
 	[clientSideConfig.modifyMaxVDConfig]
 		# ================================================================

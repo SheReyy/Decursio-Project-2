@@ -36,7 +36,6 @@ ServerEvents.registry('neoforge:biome_modifier', e => {
             /^oritech:ore_.*/,
             /^modern_industrialization:ore_.*/,
             /^modern_industrialization:deepslate_ore_.*/,
-            /^forcecraft:.*/,
             'immersiveengineering:bauxite',
             'immersiveengineering:deep_nickel',
             'immersiveengineering:lead',

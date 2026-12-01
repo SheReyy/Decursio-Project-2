@@ -18,9 +18,6 @@
 			jinglestem = true
 			cradlewood = true
 
-		[types.wood_type.forcecraft]
-			force = true
-
 		[types.wood_type.goety]
 			haunted = true
 			rotten = true
@@ -92,9 +89,6 @@
 			scarlet = true
 			torreya = true
 			cradlewood = true
-
-		[types.leaves_type.forcecraft]
-			force = true
 
 		[types.leaves_type.goety]
 			hardened = true

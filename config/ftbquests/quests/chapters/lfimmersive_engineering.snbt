@@ -48,7 +48,10 @@
 		}
 		{
 			icon: {
-				id: "immersivepetroleum:seismic_survey"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:seismic_survey"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "5E9F5C178532D3C9"
 			rewards: [{
@@ -60,7 +63,10 @@
 				advancement: "immersivepetroleum:main/root"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:seismic_survey"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:seismic_survey"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "4D61DFB9A83DEA92"
 				type: "advancement"
@@ -71,7 +77,10 @@
 		{
 			dependencies: ["5E9F5C178532D3C9"]
 			icon: {
-				id: "immersivepetroleum:flarestack"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:flarestack"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "6548F439AC23EA79"
 			rewards: [{
@@ -83,7 +92,10 @@
 				advancement: "immersivepetroleum:main/flarestack"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:flarestack"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:flarestack"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "5A772F034AF27950"
 				type: "advancement"
@@ -94,7 +106,10 @@
 		{
 			dependencies: ["5E9F5C178532D3C9"]
 			icon: {
-				id: "immersivepetroleum:derrick"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:derrick"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "7B40ACDF05480F06"
 			rewards: [{
@@ -108,7 +123,10 @@
 				advancement: "immersivepetroleum:main/mb_derrick"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:derrick"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:derrick"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "2693A14734FDB7B6"
 				type: "advancement"
@@ -119,7 +137,10 @@
 		{
 			dependencies: ["7B40ACDF05480F06"]
 			icon: {
-				id: "immersivepetroleum:oiltank"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:oiltank"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "11046ECEFB4BB8B6"
 			rewards: [{
@@ -133,7 +154,10 @@
 				advancement: "immersivepetroleum:main/mb_oiltank"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:oiltank"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:oiltank"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "1DB81140DD50636E"
 				type: "advancement"
@@ -144,7 +168,10 @@
 		{
 			dependencies: ["7B40ACDF05480F06"]
 			icon: {
-				id: "immersivepetroleum:pumpjack"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:pumpjack"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "7A1DDC4EE4072B32"
 			rewards: [{
@@ -158,7 +185,10 @@
 				advancement: "immersivepetroleum:main/mb_pumpjack"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:pumpjack"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:pumpjack"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "108DF112C0EBAD50"
 				type: "advancement"
@@ -169,7 +199,10 @@
 		{
 			dependencies: ["7A1DDC4EE4072B32"]
 			icon: {
-				id: "immersivepetroleum:distillation_tower"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:distillation_tower"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "33AC686A388D5B8E"
 			rewards: [{
@@ -183,7 +216,10 @@
 				advancement: "immersivepetroleum:main/mb_distillationtower"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:distillation_tower"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:distillation_tower"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "42C21F76A6B2CDC0"
 				type: "advancement"
@@ -194,7 +230,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:auto_lubricator"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:auto_lubricator"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "25E0275092692105"
 			rewards: [
@@ -217,7 +256,10 @@
 				advancement: "immersivepetroleum:main/auto_lubricator"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:auto_lubricator"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:auto_lubricator"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "6DC1808FE0BA46F2"
 				type: "advancement"
@@ -228,7 +270,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:bitumen"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:bitumen"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "634C845A38A809BE"
 			rewards: [{
@@ -238,7 +283,7 @@
 			}]
 			tasks: [{
 				id: "0DC17846E7EF2666"
-				item: { count: 1, id: "immersivepetroleum:bitumen" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:bitumen" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.75d
@@ -247,7 +292,10 @@
 		{
 			dependencies: ["634C845A38A809BE"]
 			icon: {
-				id: "immersivepetroleum:coker_unit"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:coker_unit"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "4251237E505A20EF"
 			rewards: [{
@@ -261,7 +309,10 @@
 				advancement: "immersivepetroleum:main/mb_cokerunit"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:coker_unit"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:coker_unit"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "3D82E9E395C9C78F"
 				type: "advancement"
@@ -272,7 +323,10 @@
 		{
 			dependencies: ["4251237E505A20EF"]
 			icon: {
-				id: "immersivepetroleum:petcoke"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:petcoke"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "0AAC4F71225C590D"
 			rewards: [{
@@ -282,7 +336,7 @@
 			}]
 			tasks: [{
 				id: "5556C7B1AE079E93"
-				item: { count: 1, id: "immersivepetroleum:petcoke" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:petcoke" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 12.75d
@@ -291,7 +345,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:gas_generator"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:gas_generator"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "6502EFDEE1F86ADA"
 			rewards: [{
@@ -303,7 +360,10 @@
 				advancement: "immersivepetroleum:main/gas_generator"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:gas_generator"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:gas_generator"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "113B6BA41FAE4A19"
 				type: "advancement"
@@ -314,7 +374,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:benzol_bucket"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:benzol_bucket"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "18AD817FE6E4F3AF"
 			rewards: [{
@@ -324,7 +387,7 @@
 			}]
 			tasks: [{
 				id: "6B832D5BCB333DD3"
-				item: { count: 1, id: "immersivepetroleum:benzol_bucket" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:benzol_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 14.75d
@@ -333,7 +396,10 @@
 		{
 			dependencies: ["18AD817FE6E4F3AF"]
 			icon: {
-				id: "immersivepetroleum:gasoline_bucket"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:gasoline_bucket"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "1736AC7B25C5A5CD"
 			rewards: [{
@@ -345,7 +411,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "2FDFA18179660F19"
-				item: { count: 1, id: "immersivepetroleum:gasoline_bucket" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:gasoline_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 14.75d
@@ -354,7 +420,10 @@
 		{
 			dependencies: ["1736AC7B25C5A5CD"]
 			icon: {
-				id: "immersivepetroleum:napalm_bucket"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:napalm_bucket"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "23D5E27F5A9A3977"
 			rewards: [{
@@ -364,7 +433,7 @@
 			}]
 			tasks: [{
 				id: "6E8B208F3608635F"
-				item: { count: 1, id: "immersivepetroleum:napalm_bucket" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:napalm_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 14.75d
@@ -373,7 +442,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:hydrotreater"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:hydrotreater"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "1D03282759D4A40E"
 			rewards: [{
@@ -387,7 +459,10 @@
 				advancement: "immersivepetroleum:main/mb_hydrotreater"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:hydrotreater"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:hydrotreater"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "614AB3A35E38F17F"
 				type: "advancement"
@@ -398,7 +473,10 @@
 		{
 			dependencies: ["1D03282759D4A40E"]
 			icon: {
-				id: "immersivepetroleum:petroleum_gas_bucket"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:petroleum_gas_bucket"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "7FA79BB4502FCAEF"
 			rewards: [{
@@ -408,7 +486,7 @@
 			}]
 			tasks: [{
 				id: "585E1E0769DBA019"
-				item: { count: 1, id: "immersivepetroleum:petroleum_gas_bucket" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:petroleum_gas_bucket" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -437,7 +515,7 @@
 			tasks: [
 				{
 					id: "4A4283DB57B57B15"
-					item: { count: 1, id: "immersivepetroleum:benzol_bucket" }
+					item: { components: { "ftbquests:missing_item": "immersivepetroleum:benzol_bucket" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
@@ -447,7 +525,7 @@
 				}
 				{
 					id: "297E39FE7702A1C9"
-					item: { count: 1, id: "immersivepetroleum:petroleum_gas_bucket" }
+					item: { components: { "ftbquests:missing_item": "immersivepetroleum:petroleum_gas_bucket" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -457,7 +535,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:speedboat"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:speedboat"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "44317C95A209C0DE"
 			rewards: [{
@@ -469,7 +550,10 @@
 				advancement: "immersivepetroleum:main/motorboat"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:speedboat"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:speedboat"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "5CB19C44188909CA"
 				type: "advancement"
@@ -480,7 +564,10 @@
 		{
 			dependencies: ["44317C95A209C0DE"]
 			icon: {
-				id: "immersivepetroleum:upgrade_icebreaker"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:upgrade_icebreaker"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "770C683C814A086B"
 			rewards: [{
@@ -492,7 +579,10 @@
 				advancement: "immersivepetroleum:main/ice_breaker"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:upgrade_icebreaker"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:upgrade_icebreaker"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "54A07F2BBDE13188"
 				type: "advancement"
@@ -503,7 +593,10 @@
 		{
 			dependencies: ["44317C95A209C0DE"]
 			icon: {
-				id: "immersivepetroleum:upgrade_paddles"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:upgrade_paddles"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "6A8A63BC070585F1"
 			rewards: [{
@@ -515,7 +608,10 @@
 				advancement: "immersivepetroleum:main/paddles"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:upgrade_paddles"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:upgrade_paddles"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "751DC6698CF53850"
 				type: "advancement"
@@ -526,7 +622,10 @@
 		{
 			dependencies: ["44317C95A209C0DE"]
 			icon: {
-				id: "immersivepetroleum:upgrade_reinforced_hull"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:upgrade_reinforced_hull"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "0E22E38C186A8509"
 			rewards: [{
@@ -538,7 +637,10 @@
 				advancement: "immersivepetroleum:main/reinforced_hull"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:upgrade_reinforced_hull"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:upgrade_reinforced_hull"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "3D8105DA027A0FA8"
 				type: "advancement"
@@ -549,7 +651,10 @@
 		{
 			dependencies: ["44317C95A209C0DE"]
 			icon: {
-				id: "immersivepetroleum:upgrade_rudders"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:upgrade_rudders"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "0D005FEC9F803B7B"
 			rewards: [
@@ -570,7 +675,10 @@
 				advancement: "immersivepetroleum:main/rudders"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:upgrade_rudders"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:upgrade_rudders"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "1850329DF556F090"
 				type: "advancement"
@@ -581,7 +689,10 @@
 		{
 			dependencies: ["44317C95A209C0DE"]
 			icon: {
-				id: "immersivepetroleum:upgrade_tank"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:upgrade_tank"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "0A3E855F9E80C277"
 			rewards: [{
@@ -593,7 +704,10 @@
 				advancement: "immersivepetroleum:main/tank"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:upgrade_tank"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:upgrade_tank"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "62A03C279F8EDB4D"
 				type: "advancement"
@@ -604,7 +718,10 @@
 		{
 			dependencies: ["33AC686A388D5B8E"]
 			icon: {
-				id: "immersivepetroleum:oil_can"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:oil_can"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "72CAA58E3B3D3B1D"
 			rewards: [{
@@ -616,7 +733,10 @@
 				advancement: "immersivepetroleum:main/oil_can"
 				criterion: ""
 				icon: {
-					id: "immersivepetroleum:oil_can"
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:oil_can"
+					}
+					id: "ftbquests:missing_item"
 				}
 				id: "554EA67DDBDB8394"
 				type: "advancement"
@@ -627,7 +747,10 @@
 		{
 			dependencies: ["5E9F5C178532D3C9"]
 			icon: {
-				id: "immersivepetroleum:projector"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:projector"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "1862A06773B7434A"
 			rewards: [{
@@ -637,7 +760,7 @@
 			}]
 			tasks: [{
 				id: "7F8CB054A3138135"
-				item: { count: 1, id: "immersivepetroleum:projector" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:projector" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 35.0d
@@ -653,7 +776,7 @@
 			}]
 			tasks: [{
 				id: "39249F8CDFA5BEF7"
-				item: { count: 1, id: "immersivepetroleum:paraffin_wax" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:paraffin_wax" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 30.0d
@@ -669,7 +792,7 @@
 			}]
 			tasks: [{
 				id: "4311A7C680DF0E89"
-				item: { count: 1, id: "immersivepetroleum:gas_generator" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:gas_generator" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 20.75d
@@ -685,7 +808,7 @@
 			}]
 			tasks: [{
 				id: "1C19DEE40F483F41"
-				item: { count: 1, id: "immersivepetroleum:upgrade_tank" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:upgrade_tank" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 7.25d
@@ -701,7 +824,7 @@
 			}]
 			tasks: [{
 				id: "760B6BEE9D40632D"
-				item: { count: 1, id: "immersivepetroleum:asphalt" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:asphalt" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 28.0d
@@ -728,7 +851,7 @@
 			]
 			tasks: [{
 				id: "22613CCB81D4F6DE"
-				item: { count: 1, id: "immersivepetroleum:gasoline_bottle" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:gasoline_bottle" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 26.25d
@@ -744,7 +867,7 @@
 			}]
 			tasks: [{
 				id: "5EFD1CABBE9E24E7"
-				item: { count: 1, id: "immersivepetroleum:upgrade_paddles" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:upgrade_paddles" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -760,7 +883,7 @@
 			}]
 			tasks: [{
 				id: "6A72D1F4E990EA64"
-				item: { count: 1, id: "immersivepetroleum:asphalt_stair" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:asphalt_stair" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 28.0d
@@ -776,7 +899,7 @@
 			}]
 			tasks: [{
 				id: "4364E919EB88F2B5"
-				item: { count: 1, id: "immersivepetroleum:auto_lubricator" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:auto_lubricator" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -792,7 +915,7 @@
 			}]
 			tasks: [{
 				id: "552D34BB0C0263F2"
-				item: { count: 1, id: "immersivepetroleum:speedboat" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:speedboat" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -808,7 +931,7 @@
 			}]
 			tasks: [{
 				id: "73F29BD66124B57C"
-				item: { count: 1, id: "immersivepetroleum:flarestack" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:flarestack" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 33.25d
@@ -824,7 +947,7 @@
 			}]
 			tasks: [{
 				id: "17C68D0902FAE6C5"
-				item: { count: 1, id: "immersivepetroleum:molotov" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:molotov" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 26.25d
@@ -841,7 +964,7 @@
 			}]
 			tasks: [{
 				id: "7C355F46B3303C9F"
-				item: { count: 1, id: "immersivepetroleum:seismic_survey" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:seismic_survey" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 31.75d
@@ -857,7 +980,7 @@
 			}]
 			tasks: [{
 				id: "633A0C1515590763"
-				item: { count: 1, id: "immersivepetroleum:petcoke_dust" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:petcoke_dust" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 38.5d
@@ -874,7 +997,7 @@
 			}]
 			tasks: [{
 				id: "73A6B470FB664F15"
-				item: { count: 1, id: "immersivepetroleum:oil_can" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:oil_can" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 31.75d
@@ -890,7 +1013,7 @@
 			}]
 			tasks: [{
 				id: "36681B0832AE83BA"
-				item: { count: 1, id: "immersivepetroleum:upgrade_icebreaker" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:upgrade_icebreaker" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 30.0d
@@ -906,7 +1029,7 @@
 			}]
 			tasks: [{
 				id: "5E8CB34FA2EBCC4A"
-				item: { count: 1, id: "immersivepetroleum:upgrade_reinforced_hull" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:upgrade_reinforced_hull" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.25d
@@ -922,7 +1045,7 @@
 			}]
 			tasks: [{
 				id: "29FA8F2A2B6054BC"
-				item: { count: 1, id: "immersivepetroleum:upgrade_rudders" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:upgrade_rudders" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.25d
@@ -938,7 +1061,7 @@
 			}]
 			tasks: [{
 				id: "18C4939E0ED36ECE"
-				item: { count: 1, id: "immersivepetroleum:petcoke_block" }
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:petcoke_block" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 36.75d
@@ -947,7 +1070,10 @@
 		{
 			dependencies: ["5E9F5C178532D3C9"]
 			icon: {
-				id: "immersivepetroleum:paraffin_wax"
+				components: {
+					"ftbquests:missing_item": "immersivepetroleum:paraffin_wax"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "7E65CEE62D796CA8"
 			rewards: [{

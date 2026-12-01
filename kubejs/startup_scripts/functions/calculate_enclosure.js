@@ -31,7 +31,7 @@ global.calculateEntityEnclosure = (player, radius) => {
     return path == null || path.getNodeCount() < 255 - player.blockPosition().above().y
 }
 
-// this one was made by ChatGPT
+// this one was made by Gemini
 global.calculateBlockEnclosure = (block, radius) => {
     let level = block.level
     let position = block.pos

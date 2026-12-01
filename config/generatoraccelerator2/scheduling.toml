@@ -1,0 +1,42 @@
+[scheduling]
+	#Run the surface step of different chunks in parallel on the worker pool instead of one at a time on the
+	#single worldgen thread. Turn off if a mod's surface rules or chunk generator are not thread-safe.
+	parallelSurface = true
+	#Run the carver step of different chunks in parallel on the worker pool instead of one at a time on the
+	#single worldgen thread. Turn off if a mod's carvers or chunk generator are not thread-safe.
+	parallelCarvers = true
+	#Decorate chunks (features and structure pieces) in parallel on the worker pool. Decorations that could touch
+	#the same chunks never run at the same time (see featuresGuardRadius). Turn off if a mod's features are not thread-safe.
+	parallelFeatures = true
+	#Run the structure start step of different chunks in parallel on the worker pool. Vanilla structures that
+	#keep global state while they are laid out (strongholds, nether fortresses, end cities) are laid out one at a time.
+	#Turn off if a mod's structures are not thread-safe.
+	parallelStructureStarts = true
+	#Run the structure reference step (which records the structures reaching a chunk) on the worker pool instead of
+	#the single worldgen thread.
+	parallelStructureReferences = true
+	#Run light initialization (finding a chunk's sky light sources) on the worker pool instead of the single worldgen
+	#thread, while no neighbour's decoration writes into the chunk. Needs parallelFeatures.
+	parallelLightInit = true
+	#Chunk radius each parallel decoration keeps to itself. 1 keeps only the chunks it writes (3x3); 2 also keeps the
+	#ring around them that big features read, so no decoration sees another one half done.
+	#Range: 1 ~ 3
+	featuresGuardRadius = 2
+	#Run each dimension's chunk task sorter, worldgen mailbox and light engine on their own threads instead of the shared
+	#worker pool, where they would wait behind the parallel steps (light then only runs once the pool runs dry). Applies to
+	#dimensions loaded after the change. Ignored while Moonrise or C2ME runs the chunk system.
+	dedicatedMailboxThreads = true
+	#Schedule light updates whenever the main thread polls for tasks. Vanilla skips them while the distance manager is
+	#busy, which during heavy generation means light only catches up after generation stops, holding finished chunks back.
+	steadyLightUpdates = true
+	#How many chunks Chunky may request at once (its chunky.maxWorkingCount, 50 by default). A chunk spends most of its
+	#time waiting between threads, so more open requests keep the CPU busy. 0 picks a count from the processors, the memory
+	#and the world's height.
+	#50 is Chunky's own default. A -Dchunky.maxWorkingCount JVM argument wins. Read at startup.
+	#Range: 0 ~ 4096
+	chunkyInFlight = 0
+	#How many chunks next to Chunky's requests stay loaded after Chunky lets them go, while Chunky will still need them.
+	#Without this they are saved, unloaded and read back from disk when Chunky reaches the next region. The world is the same
+	#either way. -1 picks a count from the memory (at most 4096). 0 turns this off.
+	#Range: -1 ~ 65536
+	chunkyKeptChunks = -1

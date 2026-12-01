@@ -1,26 +1,33 @@
+const PARROT_EGG_VARIANTS = {
+    'decursio_companion:red_parrot_egg': 0,
+    'decursio_companion:blue_parrot_egg': 1,
+    'decursio_companion:lime_parrot_egg': 2,
+    'decursio_companion:aqua_parrot_egg': 3,
+    'decursio_companion:gray_parrot_egg': 4
+}
+
+const CRATED_BABY_ENTITIES = {
+    'decursio_companion:baby_pig_crate': 'minecraft:pig',
+    'decursio_companion:baby_goat_crate': 'minecraft:goat',
+    'decursio_companion:baby_cow_crate': 'minecraft:cow',
+    'decursio_companion:baby_sheep_crate': 'minecraft:sheep'
+}
+
 global.spawnParrot = (itemstack, level, entity) => {
     if (!entity || !entity.isPlayer()) return itemstack
     if (level.isClientSide()) return itemstack
 
-    const eggToVariant = {
-        'decursio_companion:red_parrot_egg': 0,
-        'decursio_companion:blue_parrot_egg': 1,
-        'decursio_companion:lime_parrot_egg': 2,
-        'decursio_companion:aqua_parrot_egg': 3,
-        'decursio_companion:gray_parrot_egg': 4
-    }
-
-    const itemId = itemstack.id
-    const variant = eggToVariant[itemId]
+    let itemId = itemstack.id
+    let variant = PARROT_EGG_VARIANTS[itemId]
     if (variant === undefined) return itemstack
-    const vec3 = entity.getLookAngle()
-    const { x, eyeY: y, z } = entity
+    let vec3 = entity.getLookAngle()
+    let { x, eyeY: y, z } = entity
 
-    const spawnX = x + vec3.x() * 3
-    const spawnY = y + vec3.y() * 1.5 + 0.2
-    const spawnZ = z + vec3.z() * 3
+    let spawnX = x + vec3.x() * 3
+    let spawnY = y + vec3.y() * 1.5 + 0.2
+    let spawnZ = z + vec3.z() * 3
 
-    const mob = level.createEntity("minecraft:parrot")
+    let mob = level.createEntity('minecraft:parrot')
     mob.setPos(spawnX, spawnY, spawnZ)
     mob.mergeNbt({ Variant: variant })
     level.addFreshEntity(mob)
@@ -32,30 +39,22 @@ global.spawnParrot = (itemstack, level, entity) => {
     return itemstack
 }
 
-
 global.spawnCratedBabyAnimal = (itemstack, level, entity) => {
     if (!entity || !entity.isPlayer()) return itemstack
     if (level.isClientSide()) return itemstack
 
-    const crateToEntity = {
-        'decursio_companion:baby_pig_crate': 'minecraft:pig',
-        'decursio_companion:baby_goat_crate': 'minecraft:goat',
-        'decursio_companion:baby_cow_crate': 'minecraft:cow',
-        'decursio_companion:baby_sheep_crate': 'minecraft:sheep'
-    }
-
-    const itemId = itemstack.id
-    const entityId = crateToEntity[itemId]
+    let itemId = itemstack.id
+    let entityId = CRATED_BABY_ENTITIES[itemId]
 
     if (!entityId) return itemstack
 
-    const lookVec = entity.getLookAngle()
+    let lookVec = entity.getLookAngle()
 
-    const spawnX = entity.x + lookVec.x() * 1.5
-    const spawnY = entity.eyeY + lookVec.y() * 1.5
-    const spawnZ = entity.z + lookVec.z() * 1.5
+    let spawnX = entity.x + lookVec.x() * 1.5
+    let spawnY = entity.eyeY + lookVec.y() * 1.5
+    let spawnZ = entity.z + lookVec.z() * 1.5
 
-    const mob = level.createEntity(entityId)
+    let mob = level.createEntity(entityId)
 
     if (!mob) return itemstack
 

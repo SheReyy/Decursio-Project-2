@@ -1,0 +1,14 @@
+[surface]
+	#Build chunk surfaces with GA2's surface builder (rule compiler, cached biome zoom, batched block access)
+	#instead of vanilla's. Output is identical.
+	enabled = true
+	#Compile surface rules to bytecode; when off, the rule IR is interpreted.
+	compile = true
+	#Below each column's preliminary surface, evaluate only the part of the rules that can apply there
+	#(bedrock and deepslate gradients for vanilla rules).
+	deepBands = true
+	#Rewrite whole sections at once where the deep part of the rules gives one result for every block.
+	sectionBulk = true
+	#Compile, per biome met, the rules with that biome's biome conditions answered (mod packs test the biome against
+	#dozens of conditions per block).
+	biomePrograms = true

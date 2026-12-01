@@ -41,7 +41,7 @@
 	# Setting this to 0 disables long-range tracking.
 	# Default: 20
 	# Range: 0 ~ 2147483647
-	long_range_tracker_interval: 20
+	long_range_tracker_interval: 60
 	
 	# How to act if vanilla attempts to create a nether portal for a player in a chunk that's claimed by another team
 	# no_portal: allow the player to teleport but don't create a portal structure

@@ -58,4 +58,4 @@
 [crafting]
 	#Allowed Values: PLAYER_FIRST, CONNECTED_FIRST
 	fillSourceOrder = "PLAYER_FIRST"
-	repeatCraft = false
+	repeatCraft = true

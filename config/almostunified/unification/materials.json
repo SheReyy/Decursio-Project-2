@@ -73,6 +73,7 @@
     "voidstone"
   ],
   "tags": [
+    "c:{material}",
     "c:dusts/{material}",
     "c:tiny_dusts/{material}",
     "c:gears/{material}",

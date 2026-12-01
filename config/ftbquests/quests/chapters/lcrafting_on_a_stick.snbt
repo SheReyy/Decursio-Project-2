@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			id: "5CBFD6C9DFE9AFEE"
 			rewards: [{
 				id: "7232E8104C83DA85"
@@ -28,6 +29,7 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			hide_dependency_lines: true
 			id: "0BAA1DE6F2950049"
 			rewards: [{
@@ -45,6 +47,7 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			hide_dependency_lines: true
 			id: "2C8A5C3F7DC32213"
 			rewards: [{
@@ -62,6 +65,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			id: "6E13FA2C6C5A2E36"
 			rewards: [{
 				id: "54F417DE949D440D"
@@ -78,6 +82,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			hide_dependency_lines: true
 			id: "0725865FE68DC22C"
 			rewards: [{
@@ -95,6 +100,7 @@
 			y: 1.5d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			id: "25A44659DE865127"
 			rewards: [{
 				id: "30187F00E1F0B533"
@@ -111,6 +117,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["56B44807FFF4B38F"]
 			hide_dependency_lines: true
 			id: "172B8864324611A8"
 			rewards: [{
@@ -126,6 +133,18 @@
 			}]
 			x: 3.0d
 			y: 3.0d
+		}
+		{
+			dependencies: ["56B44807FFF4B38F"]
+			id: "632ED6EB9D94B5B1"
+			shape: "gear"
+			tasks: [{
+				id: "61C5ADF6B82A43F4"
+				item: { count: 1, id: "justenoughcraftingtables:crafting_station" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
 		}
 	]
 }

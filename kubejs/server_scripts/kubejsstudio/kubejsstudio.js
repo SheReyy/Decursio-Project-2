@@ -6267,20 +6267,6 @@ ServerEvents.generateData('after_mods', event => {
   })
 })
 
-// kubejsstudio custom: decursio_companion:kiln/campfire/minecraft/cooked_bacon_from_campfire_cooking
-ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/kiln/campfire/minecraft/cooked_bacon_from_campfire_cooking', {
-    type: 'mazusfurnaces:kiln',
-    kiln: 'clay_kiln',
-    category: 'food',
-    ingredient: { "item": "forcecraft:raw_bacon" },
-    result: { "count": 1, "id": "forcecraft:cooked_bacon" },
-    experience: 0.1,
-    cookingtime: 300,
-    min_temperature: 600
-  })
-})
-
 // kubejsstudio custom: decursio_companion:kiln/campfire/goety/cooked_feet_of_frog_from_campfire_cooking
 ServerEvents.generateData('after_mods', event => {
   event.json('decursio_companion:recipe/kiln/campfire/goety/cooked_feet_of_frog_from_campfire_cooking', {
@@ -7472,4 +7458,183 @@ ServerEvents.generateData('after_mods', event => {
       "input": { "item": "overgeared:heated_gold_ingot" }
     }
   )
+})
+// kubejsstudio custom: decursio_companion:alchemy/belladonna_seed
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/belladonna_seed',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/lead" }
+      ],
+      "inputs": [
+        { "item": "minecraft:lily_of_the_valley" },
+        { "item": "minecraft:purple_dye" },
+        { "item": "minecraft:fermented_spider_eye" }
+      ],
+      "output": { "id": "witchery:belladonna_seeds" },
+      "tablet": { "item": "minecraft:wheat_seeds" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/mandrake_seed
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/mandrake_seed',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/dawnstone" },
+        { "tag": "embers:aspectus/lead" }
+      ],
+      "inputs": [
+        { "item": "witchery:belladonna_flower" },
+        { "item": "minecraft:brown_dye" },
+        { "item": "minecraft:packed_mud" }
+      ],
+      "output": { "id": "witchery:mandrake_seeds" },
+      "tablet": { "item": "minecraft:poisonous_potato" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/snowbell_seed
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/snowbell_seed',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/silver" },
+        { "tag": "embers:aspectus/lead" }
+      ],
+      "inputs": [
+        { "item": "minecraft:snowball" },
+        { "item": "minecraft:white_dye" },
+        { "item": "totemic:iron_bells" }
+      ],
+      "output": { "id": "witchery:snowbell_seeds" },
+      "tablet": { "item": "farmersdelight:rice" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/water_artichoke_seed
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/water_artichoke_seed',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/copper" }
+      ],
+      "inputs": [
+        { "item": "minecraft:lily_pad" },
+        { "item": "minecraft:cyan_dye" },
+        { "item": "minecraft:seagrass" }
+      ],
+      "output": { "id": "witchery:water_artichoke_seeds" },
+      "tablet": { "item": "minecraft:kelp" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/wolfsbane_seed
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/wolfsbane_seed',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/silver" }
+      ],
+      "inputs": [
+        { "tag": "c:nuggets/silver" },
+        { "item": "minecraft:yellow_dye" },
+        { "item": "irons_jewelry:moonstone" }
+      ],
+      "output": { "id": "witchery:wolfsbane_seeds" },
+      "tablet": { "item": "farmersdelight:rice_panicle" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/garlic
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/alchemy/garlic',
+    {
+      "type": "embers:alchemy",
+      "aspects": [
+        { "tag": "embers:aspectus/iron" },
+        { "tag": "embers:aspectus/silver" },
+        { "tag": "embers:aspectus/lead" }
+      ],
+      "inputs": [
+        { "item": "minecraft:allium" },
+        { "item": "minecraft:fermented_spider_eye" },
+        { "item": "embers:ember_grit" }
+      ],
+      "output": { "id": "witchery:garlic" },
+      "tablet": { "item": "farmersdelight:onion" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:kiln/flower_pot
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/kiln/flower_pot',
+    {
+      "type": "mazusfurnaces:kiln",
+      "category": "misc",
+      "ingredient": { "item": "ytech:unfired_flower_pot" },
+      "result": { "id": "minecraft:flower_pot" },
+      "experience": 0.3,
+      "cookingtime": 300,
+      "min_temperature": 600
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:flower_pot
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/flower_pot',
+    {
+      "type": "minecraft:smelting",
+      "category": "misc",
+      "ingredient": { "item": "ytech:unfired_flower_pot" },
+      "result": { "id": "minecraft:flower_pot" },
+      "experience": 0.3,
+      "cookingtime": 200
+    }
+  )
+})
+// kubejsstudio custom: witchery:cauldron_crafting/golden_chalk
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'witchery:recipe/cauldron_crafting/golden_chalk',
+      {
+        "type": "witchery:cauldron_crafting",
+        "altarPower": 500,
+        "inputItems": [
+          {
+            "color": -10210766,
+            "itemStack": {"count":1,"id":"witchery:mandrake_root"},
+            "order": 0
+          },
+          {
+            "color": -206,
+            "itemStack": {"count":1,"id":"emendatusenigmatica:gold_nugget"},
+            "order": 1
+          },
+          {
+            "color": -1,
+            "itemStack": {"count":1,"id":"witchery:ritual_chalk"},
+            "order": 2
+          }
+        ],
+        "outputItems": [{"count":1,"id":"witchery:golden_ritual_chalk"}]
+      }
+    )
 })

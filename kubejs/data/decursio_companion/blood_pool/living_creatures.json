@@ -1,0 +1,1282 @@
+[
+  {
+    "entityType": "ad_astra:glacian_ram",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:lunarian",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:lunarian_wandering_trader",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:pygro",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:pygro_brute",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:star_crawler",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "ad_astra:sulfur_creeper",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:baby_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:baby_spider_controlled",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:bloody_gadfly",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:corpse_fish",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:corpse_fly",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:diamond_termite",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:dread_hound",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:dread_hound_not_despawn",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:glutton_fish",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:maggot",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:missionary_raider",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:missioner",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:pumpkin_bruiser",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:pumpkin_dunce",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "born_in_chaos_v1:thornshell_crab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:cindaria",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:deepling",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:deepling_angler",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:deepling_brute",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:deepling_priest",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:deepling_warlock",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:endermaptera",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:hippocamtus",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:lionfish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:symbiocto",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "cataclysm:urchinkin",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:badlands_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:bamboo_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:beach_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:birch_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:cave_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:dark_oak_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:desert_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:dripstone_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:hills_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:jungle_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:mushroom_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:ocean_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:savannah_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:snowy_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:spruce_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "creeperoverhaul:swamp_creeper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:aurora_deer",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:boarwarf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:creteor",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:crystallized_moth",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:gleech",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:luminofish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:luminaris",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:nightfall_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:ratlin",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:rookfish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:seeker",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:shadow_snail",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:shimmer_lacewing",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:starfire_bird",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:stranghoul",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:tiny_creteor",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:twilight_gaze",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "eternal_starlight:yeti",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:armored_ravager",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:black_beast",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:black_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:blastling",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:carrion_fly",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:carrion_maggot",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:crusher",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:cryologer",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:hellhound",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:heretic",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:hostile_black_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:icy_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:inquillager",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:maverick",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:neollager",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:piker",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:preacher",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:prisoner",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:ravager",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:snapper",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:snareling",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:sorcerer",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:storm_caster",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:stormhound",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:trampler",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:vampire_bat",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:warg",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:warlock",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:web_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "goety:winter_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:american_paint_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:andalusian_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:appaloosa_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:arabian_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:belgian_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:clydesdale_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:friesian_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:haflinger_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:icelandic_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:morgan_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:mustang_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:percheron_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:quarter_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:shire_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "icys-better-horses:thoroughbred_horse",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "immersiveengineering:bulwark",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "immersiveengineering:commando",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "immersiveengineering:fusilier",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "legendary_monsters:chorusling",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "legendary_monsters:lava_eater",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "legendary_monsters:spiky_bug",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:cave_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:creeper",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:enderman",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:endermite",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:silverfish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:slime",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "minecraft:spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:baby_foliaath",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:bluff",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:foliaath",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:grottol",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:umvuthana",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:umvuthana_crane",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "mowziesmobs:umvuthana_raptor",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:alligator",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:anglerfish",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:ant",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:bass",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:bear",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:bird",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:black_bear",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:boar",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:capybara",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:catfish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:crab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:deer",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:desert_scorpion",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:duck",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:elephant",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:giant_isopod",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:giraffe",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:great_white_shark",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:hedgehog",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:hippo",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:jungle_scorpion",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:komodo_dragon",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:lion",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:lizard",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:mammoth",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:mole",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:ostrich",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:piranha",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:rat",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:ray",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:rhino",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:snail",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:snake",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:starfish",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:tiger",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:tortoise",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:turkey",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:vulture",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:whale",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "naturalist:zebra",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "rottencreatures:flying_scarab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "rottencreatures:scarab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "royalvariations:royal_creeper",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "royalvariations:royal_enderman",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:birch_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:cavern_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:desert_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:ice_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:jungle_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:mushroom_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:ocean_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:savanna_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:sculk_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:swamp_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "spider_overhaul:taiga_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "takesapillage:archer",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "takesapillage:legioner",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "takesapillage:skirmisher",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:cultist_knight",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:cultist_ranger",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:cultist_ranger_captain",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:eldritch_crab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:firebat",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:mind_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "thaumaturge:pech",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "totemic:bald_eagle",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "totemic:buffalo",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:bighorn_sheep",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:boar",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:carminite_broodling",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:deer",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:dwarf_rabbit",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:fire_beetle",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:hedge_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:helmet_crab",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:hostile_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:king_spider",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:kobold",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:lower_goblin_knight",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:minotaur",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:mist_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:mosquito_swarm",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:penguin",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:pinch_beetle",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:quest_ram",
+    "bloodDrops": 4,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:raven",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:redcap",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:redcap_sapper",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:slime_beetle",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:snow_guardian",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:squirrel",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:swarm_spider",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:tiny_bird",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:towerwood_borer",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:upper_goblin_knight",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:winter_wolf",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "twilightforest:yeti",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:blisterbomb",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:boomgourd",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:brute",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:denizen",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:dweller",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:gloomper",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:greater_dweller",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:gronglet",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:gwib",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:gwibling",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:mog",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:muncher",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:nargoyle",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:rogdoric_gronglet",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:rotbeast",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:rotbelcher",
+    "bloodDrops": 3,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:scintling",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:smog_mog",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "undergarden:utheric_gronglet",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:demon",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:gulg",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:hobgoblin",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:hunter",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:imp",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:mog",
+    "bloodDrops": 2,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:owl",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  },
+  {
+    "entityType": "witchery:parasitic_louse",
+    "bloodDrops": 1,
+    "qualityBloodDrops": 1
+  }
+]

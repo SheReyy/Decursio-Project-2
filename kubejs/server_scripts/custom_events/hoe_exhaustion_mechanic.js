@@ -1,37 +1,37 @@
-BlockEvents.rightClicked(e => {
-    if (e.player.isCreative()) return
-    const player = e.player
-    const hoe = e.item
-    const block = e.block
-    const firstHoe = ['minecraft:wooden_hoe', 'minecraft:stone_hoe', 'firstworks:bone_hoe', 'firstworks:flint_hoe', 'ae2:nether_quartz_hoe', 'ae2:certus_quartz_hoe']
-    const secondtHoe = ['ytech:copper_hoe', 'embers:lead_hoe', 'embers:silver_hoe', 'minecraft:golden_hoe', 'ytech:bronze_hoe']
-    const thirdHoe = ['minecraft:iron_hoe', 'embers:dawnstone_hoe', 'immersiveengineering:hoe_steel', 'minecraft:diamond_hoe', 'minecraft:netherite_hoe']
+const HOE_EXHAUSTION_COST = {
+    'minecraft:wooden_hoe': 4,
+    'minecraft:stone_hoe': 4,
+    'firstworks:bone_hoe': 4,
+    'firstworks:flint_hoe': 4,
+    'ae2:nether_quartz_hoe': 4,
+    'ae2:certus_quartz_hoe': 4,
 
-    if (block.hasTag('minecraft:dirt')) {
-        if (firstHoe.includes(hoe.id)) {
-            if (player.foodLevel > 0) {
-                player.foodLevel -= 4
-            } else {
-                player.attack(2)
-                player.statusMessage = Text.translatable("I'm exhausted, I could really use a snack..")
-                e.cancel()
-            }
-        } else if (secondtHoe.includes(hoe.id)) {
-            if (player.foodLevel > 0) {
-                player.foodLevel -= 2
-            } else {
-                player.attack(2)
-                player.statusMessage = Text.translatable("I'm exhausted, I could really use a snack..")
-                e.cancel()
-            }
-        } else if (thirdHoe.includes(hoe.id)) {
-            if (player.foodLevel > 0) {
-                player.foodLevel -= 1
-            } else {
-                player.attack(2)
-                player.statusMessage = Text.translatable("I'm exhausted, I could really use a snack..")
-                e.cancel()
-            }
-        }
+    'ytech:copper_hoe': 2,
+    'embers:lead_hoe': 2,
+    'embers:silver_hoe': 2,
+    'minecraft:golden_hoe': 2,
+    'ytech:bronze_hoe': 2,
+
+    'minecraft:iron_hoe': 1,
+    'embers:dawnstone_hoe': 1,
+    'immersiveengineering:hoe_steel': 1,
+    'minecraft:diamond_hoe': 1,
+    'minecraft:netherite_hoe': 1
+}
+
+BlockEvents.rightClicked(e => {
+    let cost = HOE_EXHAUSTION_COST[e.item.id]
+    if (!cost) return
+
+    let player = e.player
+    if (player.isCreative()) return
+    if (!e.block.hasTag('minecraft:dirt')) return
+
+    if (player.foodLevel > 0) {
+        player.foodLevel -= cost
+    } else {
+        player.attack(2)
+        player.statusMessage = Text.translatable("I'm exhausted, I could really use a snack..")
+        e.cancel()
     }
 })

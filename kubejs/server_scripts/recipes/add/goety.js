@@ -6,7 +6,9 @@ ServerEvents.recipes(e => {
         { id: 'goety_pine_planks_from_goety_pine_logs', ingredient: { tag: 'goety:pine_logs' }, result: 'goety:pine_planks' },
         { id: 'goety_rotten_planks_from_goety_rotten_logs', ingredient: { tag: 'goety:rotten_logs' }, result: 'goety:rotten_planks' },
         { id: 'goety_steep_planks_from_goety_steep_wood', ingredient: { item: 'goety:steep_wood' }, result: 'goety:steep_planks' },
-        { id: 'goety_windswept_planks_from_goety_windswept_logs', ingredient: { tag: 'goety:windswept_logs' }, result: 'goety:windswept_planks' }
+        { id: 'goety_windswept_planks_from_goety_windswept_logs', ingredient: { tag: 'goety:windswept_logs' }, result: 'goety:windswept_planks' },
+        { id: 'goety_windswept_planks_from_goety_marsh_logs', ingredient: { tag: 'goety:marsh_logs' }, result: 'goety:marsh_planks' }
+
     ]
 
     recipes.forEach(recipe => {
@@ -41,7 +43,10 @@ ServerEvents.recipes(e => {
         { id: 'goety_rotten_slab_from_goety_rotten_planks', plank: 'goety:rotten_planks', slab: 'goety:rotten_slab' },
         { id: 'goety_sky_wood_slab_from_goety_sky_wood_planks', plank: 'goety:sky_wood_planks', slab: 'goety:sky_wood_slab' },
         { id: 'goety_steep_slab_from_goety_steep_planks', plank: 'goety:steep_planks', slab: 'goety:steep_slab' },
-        { id: 'goety_windswept_slab_from_goety_windswept_planks', plank: 'goety:windswept_planks', slab: 'goety:windswept_slab' }
+        { id: 'goety_windswept_slab_from_goety_windswept_planks', plank: 'goety:windswept_planks', slab: 'goety:windswept_slab' },
+        { id: 'goety_windswept_slab_from_goety_marsh_planks', plank: 'goety:marsh_planks', slab: 'goety:marsh_slab' },
+        { id: 'goety_weathered_oak_slab_from_planks', plank: 'goety:weathered_oak_planks', slab: 'goety:weathered_oak_slab' },
+        { id: 'goety_weathered_dark_oak_slab_from_planks', plank: 'goety:weathered_dark_oak_planks', slab: 'goety:weathered_dark_oak_slab' }
     ]
 
     slabs.forEach(recipe => {

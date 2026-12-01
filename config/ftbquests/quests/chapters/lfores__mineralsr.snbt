@@ -10,5 +10,656 @@
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			icon: {
+				id: "emendatusenigmatica:amber_ore"
+			}
+			id: "43360718CBC73D89"
+			shape: "square"
+			tasks: [{
+				id: "118C57DF11EB4388"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:antimony_ore"
+			}
+			id: "7E9EC28BAE975590"
+			shape: "square"
+			tasks: [{
+				id: "175F833A1D54E087"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:aquamarine_ore"
+			}
+			id: "55BAA46B19F8BB9A"
+			shape: "square"
+			tasks: [{
+				id: "5734AF1A2D63AD21"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:bauxite_ore"
+			}
+			id: "4F9933A4D8B28FC0"
+			shape: "square"
+			tasks: [{
+				id: "6BC2BABB22661D5F"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:calorite_ore"
+			}
+			id: "1F9585E98A99BAD8"
+			shape: "square"
+			tasks: [{
+				id: "21BAE18EB5EFC0F2"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "21D4D99A2CBD428A"
+			shape: "square"
+			tasks: [{
+				id: "03C8D65AE96B60F6"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:cinnabar_ore"
+			}
+			id: "520BF5DD198FD2C5"
+			shape: "square"
+			tasks: [{
+				id: "41379662CF065317"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:cloggrum_ore"
+			}
+			id: "29EBAF2B27BC8FDD"
+			shape: "square"
+			tasks: [{
+				id: "38C32EF6EFD4F1A4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:coal_ore"
+			}
+			id: "6D0C98807AAE3992"
+			shape: "square"
+			tasks: [{
+				id: "14D32B6D2CB54520"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:copper_ore"
+			}
+			id: "02D6D2C2E40B6B1B"
+			shape: "square"
+			tasks: [{
+				id: "6DCE7B41136F4A83"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:deepsilver_ore"
+			}
+			id: "449BCF2224A7B51A"
+			shape: "square"
+			tasks: [{
+				id: "446919FC44EAD743"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:desh_ore"
+			}
+			id: "2D9F02276D9413EA"
+			shape: "square"
+			tasks: [{
+				id: "414160B2212F5CFC"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:diamond_ore"
+			}
+			id: "195428EBBDB63780"
+			shape: "square"
+			tasks: [{
+				id: "636EFA34D25C3EF4"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:draconium_ore"
+			}
+			id: "6C2E5BE74F61730D"
+			shape: "square"
+			tasks: [{
+				id: "3874CDD4E5459594"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:emerald_ore"
+			}
+			id: "5C39D44DDCC79206"
+			shape: "square"
+			tasks: [{
+				id: "790DEA07D2CC1A3E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:fluorite_ore"
+			}
+			id: "2EA1597E00C9CC3A"
+			shape: "square"
+			tasks: [{
+				id: "46825EF82A011BFB"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:force_ore"
+			}
+			id: "78810FAC327D724F"
+			shape: "square"
+			tasks: [{
+				id: "640C07819B67B503"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:froststeel_ore"
+			}
+			id: "562A42CA999F2717"
+			shape: "square"
+			tasks: [{
+				id: "21927D7DA4069B81"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:garnet_cluster"
+			}
+			id: "169031A4402BA43F"
+			shape: "square"
+			tasks: [{
+				id: "2B9C1A7E456330B2"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:gold_ore"
+			}
+			id: "1908A42B1D85EC62"
+			shape: "square"
+			tasks: [{
+				id: "48CDF16EC5CE9B7C"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:iron_ore"
+			}
+			id: "4067E78A7B77158A"
+			shape: "square"
+			tasks: [{
+				id: "46761D2B66FEEE3E"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:jade_ore"
+			}
+			id: "517093B852A26773"
+			shape: "square"
+			tasks: [{
+				id: "419670017601AFAD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:lapis_ore"
+			}
+			id: "44ADC04B9B1345A9"
+			shape: "square"
+			tasks: [{
+				id: "58FC85E20A933275"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:lead_ore"
+			}
+			id: "1FB5E0D4E6B24B7C"
+			shape: "square"
+			tasks: [{
+				id: "0D77BF19D7289515"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:lignite_coal_ore"
+			}
+			id: "60939EF091FE0EB6"
+			shape: "square"
+			tasks: [{
+				id: "0F448EE076918A31"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:malarite_ore"
+			}
+			id: "5909B062D679E022"
+			shape: "square"
+			tasks: [{
+				id: "420809798587350C"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:moonstone_cluster"
+			}
+			id: "5645A44881BE46E7"
+			shape: "square"
+			tasks: [{
+				id: "4F81C87DD66A1FEA"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:nickel_ore"
+			}
+			id: "629BE8B913B24498"
+			shape: "square"
+			tasks: [{
+				id: "224502F35AEA7CBD"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:onyx_cluster"
+			}
+			id: "548FC05761F5F968"
+			shape: "square"
+			tasks: [{
+				id: "19E40B7839E81AE7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:osmium_ore"
+			}
+			id: "29B72C3C5A5157BA"
+			shape: "square"
+			tasks: [{
+				id: "1B2E57B26BFD65D3"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:ostrum_ore"
+			}
+			id: "79BEF7CDD6686069"
+			shape: "square"
+			tasks: [{
+				id: "2CA9C39E4753B5CC"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:peridot_ore"
+			}
+			id: "54DAB2C3258645CA"
+			shape: "square"
+			tasks: [{
+				id: "6C5A258A18297D96"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:platinum_ore"
+			}
+			id: "5BA3CE870967F2CA"
+			shape: "square"
+			tasks: [{
+				id: "6F149AB8A4F1F62B"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:quartz_ore"
+			}
+			id: "3EF6D8F40DA38D29"
+			shape: "square"
+			tasks: [{
+				id: "7F3ED2E60E5DA588"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:regalium_ore"
+			}
+			id: "30435ABB42535520"
+			shape: "square"
+			tasks: [{
+				id: "685074696A819081"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 9.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:rock_crystal_ore"
+			}
+			id: "23FAB739F8F81C09"
+			shape: "square"
+			tasks: [{
+				id: "126A823D252CD492"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:rogdorium_ore"
+			}
+			id: "58DDB22599F46203"
+			shape: "square"
+			tasks: [{
+				id: "5E49E5F1A9F0413A"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:ruby_ore"
+			}
+			id: "7D5867B44C80688F"
+			shape: "square"
+			tasks: [{
+				id: "0C2E1A3A9D8E1991"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:salt_ore"
+			}
+			id: "09C7B72FCC2103EB"
+			shape: "square"
+			tasks: [{
+				id: "1EEBF5D3FCEB57A2"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:saltpeter_ore"
+			}
+			id: "1B7DC8DF54A74293"
+			shape: "square"
+			tasks: [{
+				id: "337516F9020A5DDC"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:sapphire_ore"
+			}
+			id: "7C9C7301BEA177D4"
+			shape: "square"
+			tasks: [{
+				id: "3E6098EE034E5B30"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 10.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:silver_ore"
+			}
+			id: "3671633F2A0274F0"
+			shape: "square"
+			tasks: [{
+				id: "6735A91B8E251737"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:starcore_ore"
+			}
+			id: "5065C265F812200C"
+			shape: "square"
+			tasks: [{
+				id: "49B743B76FE3F929"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:starlit_diamond_ore"
+			}
+			id: "5B3276C6B1386AA2"
+			shape: "square"
+			tasks: [{
+				id: "24ADD8A14BF97460"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 13.5d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:tin_ore"
+			}
+			id: "19C21B156D4EE472"
+			shape: "square"
+			tasks: [{
+				id: "4D1EAAB0E4929C78"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:titanium_ore"
+			}
+			id: "411C399E6F38248A"
+			shape: "square"
+			tasks: [{
+				id: "1000C9A24DA516F4"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 13.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:topaz_cluster"
+			}
+			id: "4BB709D44FB73185"
+			shape: "square"
+			tasks: [{
+				id: "445808D236BB7C2C"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:tungsten_ore"
+			}
+			id: "7E80663FF65331E2"
+			shape: "square"
+			tasks: [{
+				id: "21FC5C23345AB3F8"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:uranium_ore"
+			}
+			id: "4867CAC265F255CF"
+			shape: "square"
+			tasks: [{
+				id: "4DD25CD6917236FF"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: 13.0d
+		}
+		{
+			icon: {
+				id: "emendatusenigmatica:utherium_ore"
+			}
+			id: "6BEBFB97837CEDAB"
+			shape: "square"
+			tasks: [{
+				id: "6164B8F9374275C8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+	]
 }

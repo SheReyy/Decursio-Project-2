@@ -19,7 +19,7 @@
   "collectDrag": true,
   "containerButtons": true,
   "search": true,
-  "animSpeed": 1.0,
+  "animSpeed": 0.4,
   "animSort": true,
   "animFly": true,
   "animScreenPop": false,
@@ -28,5 +28,6 @@
   "animCountBump": true,
   "animPlayerHop": true,
   "smoothScroll": true,
-  "blur": false
+  "blur": false,
+  "blurStrength": 0
 }

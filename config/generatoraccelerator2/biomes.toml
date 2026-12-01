@@ -1,0 +1,4 @@
+[biomes]
+	#Search the climate tree (which biome a climate point belongs to) through flat arrays, with vanilla's exact
+	#traversal and tie-breaking, instead of walking the tree objects.
+	flatClimateSearch = true

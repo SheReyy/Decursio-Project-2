@@ -23,6 +23,26 @@
     "totemic:iron_bells": {
       "key": "item.totemic.iron_bells",
       "name": "Copper Bells"
+    },
+    "immersiveengineering:hemp_fiber": {
+      "key": "item.immersiveengineering.hemp_fiber",
+      "name": "Hemp Fiber"
+    },
+    "immersiveengineering:seed": {
+      "key": "item.immersiveengineering.seed",
+      "name": "Hemp Seeds"
+    },
+    "witchery:waystone": {
+      "key": "item.witchery.waystone",
+      "name": "Witches Waystone"
+    },
+    "goety:waystone": {
+      "key": "item.goety.waystone",
+      "name": "Ominous Waystone"
+    },
+    "witchery:guidebook": {
+      "key": "item.witchery.guidebook",
+      "name": "The Book of Shadows"
     }
   },
   "block": {

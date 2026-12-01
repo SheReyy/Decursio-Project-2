@@ -13,7 +13,7 @@
 		piranha_removed = false
 		ray_removed = false
 		starfish_removed = false
-		whale_removed = true
+		whale_removed = false
 
 	[disable_mobs.land_mobs]
 		alligator_removed = false
@@ -37,7 +37,7 @@
 		mammoth_removed = false
 		mole_removed = false
 		ostrich_removed = false
-		rat_removed = false
+		rat_removed = true
 		rhino_removed = false
 		snake_removed = false
 		tiger_removed = false
@@ -51,11 +51,11 @@
 		butterfly_removed = true
 		desert_scorpion_removed = false
 		dragonfly_removed = false
-		firefly_removed = false
+		firefly_removed = true
 		jungle_scorpion_removed = false
-		snail_removed = false
+		snail_removed = true
 
 [behavior]
 	snail_crushing = false
-	bird_head_slow_falling = true
-	parrot_flight = true
+	bird_head_slow_falling = false
+	parrot_flight = false

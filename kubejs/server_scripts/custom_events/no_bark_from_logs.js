@@ -54,8 +54,8 @@ NativeEvents.onEvent(
 )
 
 EntityEvents.spawned('minecraft:item', e => {
-    if (String(e.entity.getItem().id) !== 'firstworks:tree_bark') return
     if (e.level.gameTime !== strippingTick) return
+    if (String(e.entity.getItem().id) !== 'firstworks:tree_bark') return
 
     let key = strippingKey(e.level, e.entity.blockPosition())
     if (!activeStripping[key]) return

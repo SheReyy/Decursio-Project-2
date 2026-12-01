@@ -61,10 +61,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"2631F5B3DBEE122E"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			id: "2D24220043B67582"
 			rewards: [{
 				id: "6F9891217B866AC7"
@@ -96,10 +93,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"2D24220043B67582"
-				"7407A22AB2B81D84"
-			]
+			dependencies: ["2D24220043B67582"]
 			id: "3C7E6E98B5242E3D"
 			rewards: [{
 				id: "5E614EE19A28B99D"
@@ -115,10 +109,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"3C113F9DF189F8F8"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			id: "0F4361C4C0293BE8"
 			rewards: [{
 				id: "22AB8ADE66E618CD"
@@ -150,10 +141,7 @@
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"297BDD57A8781638"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			id: "31F18BCEF7B32194"
 			rewards: [{
 				id: "29409271C10BC728"
@@ -220,10 +208,7 @@
 			y: 8.75d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"19DE8F3CB11C67B1"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			id: "1231766766E25FEC"
 			rewards: [{
 				id: "4F7DCC2E8C667CBE"
@@ -271,10 +256,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"18F2CDA199610B13"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "5D48656F0E819A63"
 			rewards: [{
@@ -291,10 +273,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"22FBB181F28A7EDC"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "41DAC7736AEB51BE"
 			rewards: [{
@@ -355,10 +334,7 @@
 			y: 10.5d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"3254AC0A1DCEDC57"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "3EE71D325EA82C08"
 			rewards: [{
@@ -375,10 +351,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"2791EC35CFC33F74"
-				"6B3AE31347840BC0"
-			]
+			dependencies: ["2791EC35CFC33F74"]
 			id: "3743D72A1AB7D7B5"
 			rewards: [{
 				id: "1776A7C1825B217E"
@@ -394,10 +367,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"1231766766E25FEC"
-				"6B62EE4D6A50976C"
-			]
+			dependencies: ["1231766766E25FEC"]
 			id: "7F75D40381523B1D"
 			rewards: [
 				{
@@ -422,10 +392,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"1EAE4E3980FAF603"
-				"751D8882B04FF02F"
-			]
+			dependencies: ["1EAE4E3980FAF603"]
 			id: "7EF9CBA356C05E89"
 			rewards: [{
 				id: "4B5DFD7651573F41"
@@ -489,10 +456,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"6A6DA49F250FE763"
-				"3254AC0A1DCEDC57"
-			]
+			dependencies: ["6A6DA49F250FE763"]
 			hide_dependency_lines: true
 			id: "3AB92663F6CFB4DB"
 			rewards: [{
@@ -525,10 +489,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"6A6DA49F250FE763"
-				"3F211B78632EAD0B"
-			]
+			dependencies: ["6A6DA49F250FE763"]
 			id: "341E23E7B3461C9F"
 			rewards: [{
 				id: "6EDE2DBEE2A8108D"
@@ -544,10 +505,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: [
-				"6A6DA49F250FE763"
-				"3F211B78632EAD0B"
-			]
+			dependencies: ["6A6DA49F250FE763"]
 			hide_dependency_lines: true
 			id: "63B1FC51A41837B3"
 			rewards: [{

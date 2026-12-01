@@ -1,1 +1,14 @@
-disabledMods = []
+disabledMods = [
+    "icys-better-horses",
+    "transmutation",
+    "royalvariations",
+    "ytech",
+    "mazusfurnaces",
+    "overgeared",
+    "vaskar_roads",
+    "integrateddynamics",
+    "omnicomp",
+    "spider_overhaul",
+    "trashcans",
+    "farmersdelight"
+]

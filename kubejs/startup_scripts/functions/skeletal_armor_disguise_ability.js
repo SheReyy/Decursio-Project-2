@@ -1,46 +1,63 @@
 // thanks to Liopyu for the help with this script <3
+const SkeletalPlayer = Java.loadClass('net.minecraft.world.entity.player.Player')
+const SkeletalNearestTargetGoal = Java.loadClass('net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal')
+const SkeletalTurtle = Java.loadClass('net.minecraft.world.entity.animal.Turtle')
+const SkeletalIronGolem = Java.loadClass('net.minecraft.world.entity.animal.IronGolem')
+const SkeletalEquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+const SkeletalBuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const SkeletalResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+
+let skeletalArmorItems = null
+
+function getSkeletalArmorItems() {
+    if (skeletalArmorItems === null) {
+        skeletalArmorItems = {
+            helmet: SkeletalBuiltInRegistries.ITEM.get(SkeletalResourceLocation.parse('decursio_companion:skeletal_helmet')),
+            chestplate: SkeletalBuiltInRegistries.ITEM.get(SkeletalResourceLocation.parse('decursio_companion:skeletal_chestplate')),
+            leggings: SkeletalBuiltInRegistries.ITEM.get(SkeletalResourceLocation.parse('decursio_companion:skeletal_leggings')),
+            boots: SkeletalBuiltInRegistries.ITEM.get(SkeletalResourceLocation.parse('decursio_companion:skeletal_boots'))
+        }
+    }
+    return skeletalArmorItems
+}
+
+function isWearingSkeletalArmor(target) {
+    if (target == null || !target.isPlayer()) return false
+    let items = getSkeletalArmorItems()
+    return (
+        target.getItemBySlot(SkeletalEquipmentSlot.HEAD).getItem() == items.helmet &&
+        target.getItemBySlot(SkeletalEquipmentSlot.CHEST).getItem() == items.chestplate &&
+        target.getItemBySlot(SkeletalEquipmentSlot.LEGS).getItem() == items.leggings &&
+        target.getItemBySlot(SkeletalEquipmentSlot.FEET).getItem() == items.boots
+    )
+}
+
 global.addSkeletonBehavior = (entityType) => {
-    const Player = Java.loadClass("net.minecraft.world.entity.player.Player")
-    const NearestAttackableTargetGoal = Java.loadClass("net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal")
-    const Turtle = Java.loadClass("net.minecraft.world.entity.animal.Turtle")
-    const IronGolem = Java.loadClass("net.minecraft.world.entity.animal.IronGolem")
-
-    let helmet = "decursio_companion:skeletal_helmet"
-    let chestplate = "decursio_companion:skeletal_chestplate"
-    let leggings = "decursio_companion:skeletal_leggings"
-    let boots = "decursio_companion:skeletal_boots"
-
     EntityJSEvents.addGoals(entityType, e => {
-        e.removeGoal(NearestAttackableTargetGoal)
-        e.arbitraryTargetGoal(2, mob => new NearestAttackableTargetGoal(mob, Player, true, target => {
-            if (target.isPlayer() &&
-                target.headArmorItem.id == helmet &&
-                target.chestArmorItem.id == chestplate &&
-                target.legsArmorItem.id == leggings &&
-                target.feetArmorItem.id == boots) {
-                return false
-            }
-            return true
-        }))
+        e.removeGoal(SkeletalNearestTargetGoal)
+        e.arbitraryTargetGoal(2, mob => new SkeletalNearestTargetGoal(mob, SkeletalPlayer, true, target => !isWearingSkeletalArmor(target)))
 
-        e.arbitraryTargetGoal(3, mob => new NearestAttackableTargetGoal(mob, IronGolem, true))
+        e.arbitraryTargetGoal(3, mob => new SkeletalNearestTargetGoal(mob, SkeletalIronGolem, true))
         // Skeles apparently like killing baby turtles >.> (vanilla feature)
-        e.arbitraryTargetGoal(3, mob => new NearestAttackableTargetGoal(mob, Turtle, 10, true, false, Turtle.BABY_ON_LAND_SELECTOR))
+        e.arbitraryTargetGoal(3, mob => new SkeletalNearestTargetGoal(mob, SkeletalTurtle, 10, true, false, SkeletalTurtle.BABY_ON_LAND_SELECTOR))
     })
 
     EntityJSEvents.addGoalSelectors(entityType, e => {
-        e.customGoal(`reset${entityType.split(':')[1]}Target`, 1, m => m.target != null, m => m.target != null, true, m => { }, m => { }, true, mob => {
-            const { target } = mob
-            if (target == null) return
-
-            if (target.isPlayer() &&
-                target.headArmorItem.id == helmet &&
-                target.chestArmorItem.id == chestplate &&
-                target.legsArmorItem.id == leggings &&
-                target.feetArmorItem.id == boots) {
-                mob.setTarget(null)
+        e.customGoal(
+            `reset${entityType.split(':')[1]}Target`,
+            1,
+            m => m.target != null && m.target.isPlayer(),
+            m => m.target != null && m.target.isPlayer(),
+            true,
+            m => {},
+            m => {},
+            false,
+            mob => {
+                if (isWearingSkeletalArmor(mob.target)) {
+                    mob.setTarget(null)
+                }
             }
-        })
+        )
     })
 }
 
