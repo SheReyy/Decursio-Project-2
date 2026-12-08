@@ -1,0 +1,194 @@
+{
+  "Restriction Data": {
+    "stage": "goety",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "immersiveengineering:cokebrick"
+      },
+      {
+        "item": "immersiveengineering:slab_cokebrick"
+      },
+      {
+        "item": "immersiveengineering:blastbrick"
+      },
+      {
+        "item": "immersiveengineering:slab_blastbrick"
+      },
+      {
+        "item": "immersiveengineering:blast_furnace"
+      },
+      {
+        "item": "immersiveengineering:coke_oven"
+      },
+      {
+        "item": "immersiveengineering:alloybrick"
+      },
+      {
+        "item": "immersiveengineering:slab_alloybrick"
+      },
+      {
+        "item": "immersiveengineering:alloy_smelter"
+      },
+      {
+        "item": "emendatusenigmatica:jade_shiverstone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_diorite_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_voidstone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_tremblecrust_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_dreadrock_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_moon_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_venus_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_packed_nightfall_mud_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_mars_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_marble_raw_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_pink_sandstone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_granite_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_sand_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_mercury_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_basalt_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_tuff_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_travertine_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_end_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_radianite_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_cryobysslate_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_blackstone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_netherrack_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_grimstone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_andesite_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_kaolin_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_loose_tremblecrust_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_calcite_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_gravel_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_glacio_stone_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_depthrock_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_red_sand_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_eternal_ice_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_white_chalk_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_haze_ice_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_chert_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_pink_sand_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_deepslate_ore"
+      },
+      {
+        "item": "emendatusenigmatica:jade_block"
+      }
+    ],
+    "tagList": [],
+    "modList": [
+      "goety"
+    ],
+    "exceptionList": [],
+    "recipeList": [
+      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_cokebrick",
+      "immersiveengineering:crafting/cokebrick",
+      "immersiveengineering:crafting/cokebrick_to_slab",
+      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_blastbrick",
+      "immersiveengineering:crafting/blastbrick",
+      "immersiveengineering:crafting/blastbrick_to_slab",
+      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_alloybrick",
+      "immersiveengineering:crafting/alloybrick",
+      "immersiveengineering:crafting/alloybrick_to_slab"
+    ],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/jade"
+      }
+    ],
+    "name": "goety"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "What's this..?",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

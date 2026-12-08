@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "l5_ender_asteroid_belt"
+	group: "2A93518553EAD753"
+	icon: {
+		components: {
+			"ftbquests:icon": "stellara:textures/sky/the_end/dark_purple_star_3.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "77D804FEC14F6792"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		id: "5371219280852555"
+		tasks: [{
+			dimension: "minecraft:the_end"
+			icon: {
+				components: {
+					"ftbquests:icon": "stellara:textures/sky/the_end/end_satellite_1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5841AA9ED4F256AF"
+			type: "dimension"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

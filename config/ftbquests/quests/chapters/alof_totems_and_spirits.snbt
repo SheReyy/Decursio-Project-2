@@ -18,7 +18,7 @@
 			}
 			id: "00C2C7B14AC99514"
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.0d
 			tasks: [{
 				entity: "totemic:baykok"
 				icon: {
@@ -350,13 +350,13 @@
 			dependencies: ["00C2C7B14AC99514"]
 			id: "022B5B1A9D7EB571"
 			shape: "diamond"
-			size: 2.0d
+			size: 1.5d
 			tasks: [{
 				id: "54F217772569867C"
 				item: { count: 1, id: "embers:ancient_motive_core" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 6.5d
 			y: -0.5d
 		}
 		{

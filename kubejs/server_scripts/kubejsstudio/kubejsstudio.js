@@ -4415,14 +4415,17 @@ ServerEvents.generateData('after_mods', e => {
 })
 // kubejsstudio custom: decursio_companion:wheel_clay_jar
 ServerEvents.generateData('after_mods', event => {
-  event.json('decursio_companion:recipe/wheel_clay_jar', {
-    type: 'firstworks:workshop_processing',
-    result: { id: 'witchery:clay_jar' },
-    ingredient: { item: 'minecraft:clay_ball' },
-    station: 'pottery_wheel',
-    input_count: 1,
-    work: 40
-  })
+  event.json(
+    'decursio_companion:recipe/wheel_clay_jar',
+    {
+      "type": "firstworks:workshop_processing",
+      "result": { "id": "witchery:clay_jar", "count": 2 },
+      "ingredient": { "item": "minecraft:clay_ball" },
+      "station": "pottery_wheel",
+      "input_count": 1,
+      "work": 40
+    }
+  )
 })
 // kubejsstudio custom: decursio_companion:wheel_unfired_crucible
 ServerEvents.generateData('after_mods', event => {
@@ -7338,25 +7341,26 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: embers:alchemy/isolated_materia
 ServerEvents.generateData('after_mods', event => {
-  event.json(
-    'embers:recipe/alchemy/isolated_materia',
-    {
-      "type": "embers:alchemy",
-      "aspects": [
-        { "tag": "embers:aspectus/copper" },
-        { "tag": "embers:aspectus/iron" },
-        { "tag": "embers:aspectus/lead" },
-        { "tag": "embers:aspectus/silver" }
-      ],
-      "inputs": [
-        { "tag": "c:gems/quartz" },
-        { "item": "minecraft:clay_ball" },
-        { "tag": "c:gems/lapis" }
-      ],
-      "output": { "count": 4, "id": "embers:isolated_materia" },
-      "tablet": { "tag": "decursio_companion:diamond_equivalent" }
-    }
-  )
+    event.json(
+      'decursio_companion:recipe/alchemy/isolated_materia_iron',
+      {
+        "type": "embers:alchemy",
+        "aspects": [
+          {"tag":"embers:aspectus/copper"},
+          {"tag":"embers:aspectus/iron"},
+          {"tag":"embers:aspectus/lead"},
+          {"tag":"embers:aspectus/silver"}
+        ],
+        "inputs": [
+          {"tag":"c:gems/quartz"},
+          {"item":"minecraft:clay_ball"},
+          {"tag":"c:gems/lapis"},
+          {"tag":"c:ingots/iron"}
+        ],
+        "output": {"count":1,"id":"embers:isolated_materia"},
+        "tablet": {"tag":"decursio_companion:diamond_equivalent"}
+      }
+    )
 })
 // kubejsstudio custom: totemic:medicine_bag
 ServerEvents.generateData('after_mods', event => {
@@ -7522,64 +7526,64 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: decursio_companion:alchemy/water_artichoke_seed
 ServerEvents.generateData('after_mods', event => {
-  event.json(
-    'decursio_companion:recipe/alchemy/water_artichoke_seed',
-    {
-      "type": "embers:alchemy",
-      "aspects": [
-        { "tag": "embers:aspectus/iron" },
-        { "tag": "embers:aspectus/copper" }
-      ],
-      "inputs": [
-        { "item": "minecraft:lily_pad" },
-        { "item": "minecraft:cyan_dye" },
-        { "item": "minecraft:seagrass" }
-      ],
-      "output": { "id": "witchery:water_artichoke_seeds" },
-      "tablet": { "item": "minecraft:kelp" }
-    }
-  )
+    event.json(
+      'decursio_companion:recipe/alchemy/water_artichoke_seed',
+      {
+        "type": "embers:alchemy",
+        "aspects": [
+          {"tag":"embers:aspectus/silver"},
+          {"tag":"embers:aspectus/copper"}
+        ],
+        "inputs": [
+          {"item":"minecraft:lily_pad"},
+          {"item":"minecraft:cyan_dye"},
+          {"item":"minecraft:seagrass"}
+        ],
+        "output": {"id":"witchery:water_artichoke_seeds"},
+        "tablet": {"item":"minecraft:kelp"}
+      }
+    )
 })
 // kubejsstudio custom: decursio_companion:alchemy/wolfsbane_seed
 ServerEvents.generateData('after_mods', event => {
-  event.json(
-    'decursio_companion:recipe/alchemy/wolfsbane_seed',
-    {
-      "type": "embers:alchemy",
-      "aspects": [
-        { "tag": "embers:aspectus/iron" },
-        { "tag": "embers:aspectus/silver" }
-      ],
-      "inputs": [
-        { "tag": "c:nuggets/silver" },
-        { "item": "minecraft:yellow_dye" },
-        { "item": "irons_jewelry:moonstone" }
-      ],
-      "output": { "id": "witchery:wolfsbane_seeds" },
-      "tablet": { "item": "farmersdelight:rice_panicle" }
-    }
-  )
+    event.json(
+      'decursio_companion:recipe/alchemy/wolfsbane_seed',
+      {
+        "type": "embers:alchemy",
+        "aspects": [
+          {"item":"embers:iron_aspectus"},
+          {"tag":"embers:aspectus/silver"}
+        ],
+        "inputs": [
+          {"tag":"c:nuggets/silver"},
+          {"item":"minecraft:yellow_dye"},
+          {"tag":"c:gems/moonstone"}
+        ],
+        "output": {"id":"witchery:wolfsbane_seeds"},
+        "tablet": {"item":"farmersdelight:rice_panicle"}
+      }
+    )
 })
 // kubejsstudio custom: decursio_companion:alchemy/garlic
 ServerEvents.generateData('after_mods', event => {
-  event.json(
-    'decursio_companion:recipe/alchemy/garlic',
-    {
-      "type": "embers:alchemy",
-      "aspects": [
-        { "tag": "embers:aspectus/iron" },
-        { "tag": "embers:aspectus/silver" },
-        { "tag": "embers:aspectus/lead" }
-      ],
-      "inputs": [
-        { "item": "minecraft:allium" },
-        { "item": "minecraft:fermented_spider_eye" },
-        { "item": "embers:ember_grit" }
-      ],
-      "output": { "id": "witchery:garlic" },
-      "tablet": { "item": "farmersdelight:onion" }
-    }
-  )
+    event.json(
+      'decursio_companion:recipe/alchemy/garlic',
+      {
+        "type": "embers:alchemy",
+        "aspects": [
+          {"item":"embers:iron_aspectus"},
+          {"tag":"embers:aspectus/silver"},
+          {"tag":"embers:aspectus/lead"}
+        ],
+        "inputs": [
+          {"item":"minecraft:allium"},
+          {"item":"minecraft:fermented_spider_eye"},
+          {"item":"embers:ember_grit"}
+        ],
+        "output": {"id":"witchery:garlic"},
+        "tablet": {"item":"farmersdelight:onion"}
+      }
+    )
 })
 // kubejsstudio custom: decursio_companion:kiln/flower_pot
 ServerEvents.generateData('after_mods', event => {
@@ -7612,29 +7616,2405 @@ ServerEvents.generateData('after_mods', event => {
 })
 // kubejsstudio custom: witchery:cauldron_crafting/golden_chalk
 ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/cauldron_crafting/golden_chalk',
+    {
+      "type": "witchery:cauldron_crafting",
+      "altarPower": 500,
+      "inputItems": [
+        {
+          "color": -10210766,
+          "itemStack": { "count": 1, "id": "witchery:mandrake_root" },
+          "order": 0
+        },
+        {
+          "color": -206,
+          "itemStack": { "count": 1, "id": "emendatusenigmatica:gold_nugget" },
+          "order": 1
+        },
+        {
+          "color": -1,
+          "itemStack": { "count": 1, "id": "witchery:ritual_chalk" },
+          "order": 2
+        }
+      ],
+      "outputItems": [{ "count": 1, "id": "witchery:golden_ritual_chalk" }]
+    }
+  )
+})
+// kubejsstudio custom: witchery:ritual/summon_spectral_pig
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/ritual/summon_spectral_pig',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 2000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "S": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "__SSS__",
+        "_S___S_",
+        "S_____S",
+        "S__G__S",
+        "S_____S",
+        "_S___S_",
+        "__SSS__"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:drop_of_luck" } },
+            { "item": { "item": "minecraft:porkchop" } },
+            { "item": { "item": "emendatusenigmatica:gold_nugget" } },
+            { "item": { "item": "witchery:arthana" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_entities",
+          "entities": ["witchery:spectral_pig"]
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: witchery:coffin
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/coffin',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": ["###", "ABA", "AAA"],
+      "key": {
+        "#": { "tag": "minecraft:wooden_slabs" },
+        "A": { "tag": "minecraft:logs" },
+        "B": { "item": "witchery:blood_stained_wool" }
+      },
+      "result": { "id": "witchery:coffin", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:brazier_summoning/wraith
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/brazier_summoning/wraith',
+    {
+      "type": "witchery:brazier_summoning",
+      "altarPower": 500,
+      "inputItems": [
+        { "count": 1, "id": "witchery:wormwood" },
+        { "count": 1, "id": "witchery:refined_evil" },
+        { "count": 1, "id": "witchery:spectral_dust" }
+      ],
+      "outputEntities": ["goety:wraith"]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/totem_of_roots
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ritual/totem_of_roots',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 10000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "M": "witchery:otherwhere_chalk",
+        "S": "witchery:ritual_chalk"
+      },
+      "celestial_conditions": ["night"],
+      "pattern": [
+        "___MMMMM___",
+        "__M_____M__",
+        "_M__SSS__M_",
+        "M__S___S__M",
+        "M_S_____S_M",
+        "M_S__G__S_M",
+        "M_S_____S_M",
+        "M__S___S__M",
+        "_M__SSS__M_",
+        "__M_____M__",
+        "___MMMMM___"
+      ],
+      "require_cat": true,
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:poppet" } },
+            { "item": { "item": "witchery:mutating_sprig" } },
+            { "item": { "item": "minecraft:lapis_lazuli" } },
+            { "item": { "item": "goety:ectoplasm" } }
+          ]
+        },
+        {
+          "type": "witchery:particle_sphere_inward",
+          "particle": { "type": "minecraft:dust", "color": [0.75, 0.9, 1.0], "scale": 1.0 },
+          "time": 120
+        },
+        {
+          "type": "witchery:play_sound",
+          "pitch": 0.5,
+          "sound": "minecraft:block.enchantment_table.use"
+        },
+        {
+          "type": "witchery:summon_item",
+          "items": [{ "count": 1, "id": "goety:totem_of_roots" }]
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:stamping/chalk_powder
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/stamping/chalk_powder',
+    {
+      "type": "embers:stamping",
+      "input": { "item": "witchery:gypsum" },
+      "output": { "count": 16, "id": "natures_spirit:chalk_powder" },
+      "stamp": { "item": "embers:flat_stamp" }
+    }
+  )
+})
+// kubejsstudio custom: witchery:cane_sword
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/cane_sword',
+    {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [" #A", "#B#", "C# "],
+      "key": {
+        "#": { "item": "witchery:woven_cruor" },
+        "A": { "tag": "c:ingots/gold" },
+        "B": { "item": "minecraft:iron_sword" },
+        "C": { "item": "minecraft:glass_bottle" }
+      },
+      "result": { "id": "witchery:cane_sword", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: goety:cursed_infuser
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/cursed_infuser',
+    {
+      "type": "minecraft:crafting_shaped",
+      "pattern": ["#A#", "BCB"],
+      "key": {
+        "#": { "tag": "c:gems/lapis" },
+        "A": { "tag": "c:storage_blocks/coal" },
+        "B": { "tag": "goety:shade_stone" },
+        "C": { "item": "minecraft:cauldron" }
+      },
+      "result": { "id": "goety:cursed_infuser", "count": 1 }
+    }
+  )
+})
+// kubejsstudio custom: witchery:ritual/mirror_pair
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/ritual/mirror_pair',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 6000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "L": "witchery:infernal_chalk"
+      },
+      "pattern": [
+        "_____LLLLL_____",
+        "___LL_____LL___",
+        "__L_________L__",
+        "_L___________L_",
+        "_L___________L_",
+        "L_____________L",
+        "L_____________L",
+        "L______G______L",
+        "L_____________L",
+        "L_____________L",
+        "_L___________L_",
+        "_L___________L_",
+        "__L_________L__",
+        "___LL_____LL___",
+        "_____LLLLL_____"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "minecraft:glass_pane" } },
+            { "item": { "item": "minecraft:glass_pane" } },
+            { "item": { "item": "witchery:whiff_of_magic" } },
+            { "item": { "item": "witchery:brew_of_the_depths" } },
+            { "item": { "item": "witchery:bear_trap" } },
+            { "item": { "item": "minecraft:paper" } }
+          ]
+        },
+        {
+          "type": "witchery:consume_sacrifice",
+          "entities": ["witchery:demon"]
+        },
+        {
+          "type": "witchery:pair_mirrors",
+          "delay": 20,
+          "items": [{ "count": 1, "id": "witchery:mirror" }]
+        },
+        {
+          "type": "witchery:run_command",
+          "command": "witchery hunter increaseChance {owner} 5",
+          "delay": 20
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/chill_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/chill_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "minecraft:blue_ice" },
+        { "count": 1, "id": "witchery:odor_of_purity" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:chill_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/dark_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/dark_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "goety:grave_dust" },
+        { "count": 1, "id": "witchery:reek_of_misfortune" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:dark_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/gale_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/gale_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "goety:jade" },
+        { "count": 1, "id": "witchery:whiff_of_magic" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:gale_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/magic_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/magic_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "emendatusenigmatica:dawnstone_ingot" },
+        { "count": 1, "id": "witchery:whiff_of_magic" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:magic_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/occult_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/occult_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "witchery:attuned_stone" },
+        { "count": 1, "id": "witchery:whiff_of_magic" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:occult_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:spinning/spirit_fabric
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/spinning/spirit_fabric',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:white_wool" },
+        { "count": 1, "id": "goety:cursed_ingot" },
+        { "count": 1, "id": "witchery:phantom_vapor" },
+        { "count": 1, "id": "goety:ectoplasm" }
+      ],
+      "output_item": { "count": 2, "id": "goety:spirit_fabric" }
+    }
+  )
+})
+// kubejsstudio custom: goety:cauldron/flying_ointment
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/cauldron/flying_ointment',
+    {
+      "type": "goety:cauldron",
+      "soulCost": 2000,
+      "color": 15002780,
+      "levelLeft": 1,
+      "take_with": { "item": "minecraft:glass_bottle" },
+      "ingredients": [
+        { "item": "goety:henbane_flower" },
+        { "item": "minecraft:poppy" },
+        { "item": "minecraft:rotten_flesh" },
+        { "tag": "c:crops/wheat" },
+        { "tag": "c:gems/jade" },
+        { "item": "goety:wind_core" },
+        { "item": "witchery:flying_ointment" }
+      ],
+      "result": { "id": "goety:flying_ointment", "count": 1 },
+      "neoforge:conditions": [
+        {
+          "type": "almostunified:conditional",
+          "conditions_met": true,
+          "original_conditions": [
+            {
+              "type": "neoforge:not",
+              "value": { "type": "neoforge:mod_loaded", "modid": "goety_revelation" }
+            }
+          ]
+        }
+      ],
+      "id": "goety:cauldron/flying_ointment"
+    }
+  )
+})
+// kubejsstudio custom: witchery:cauldron_brewing/infernal_animus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/cauldron_brewing/infernal_animus',
+    {
+      "type": "witchery:cauldron_brewing",
+      "altarPower": 4000,
+      "dimensionKey": [""],
+      "inputItems": [
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "witchery:redstone_soup" },
+          "order": 0
+        },
+        {
+          "color": -1989326,
+          "itemStack": {
+            "components": {
+              "minecraft:potion_contents": { "potion": "minecraft:strong_harming" }
+            },
+            "count": 1,
+            "id": "minecraft:potion"
+          },
+          "order": 1
+        },
+        {
+          "color": -52716,
+          "itemStack": { "count": 1, "id": "witchery:demon_heart" },
+          "order": 2
+        },
+        {
+          "color": -6580726,
+          "itemStack": { "count": 1, "id": "minecraft:fermented_spider_eye" },
+          "order": 3
+        },
+        {
+          "color": -39926,
+          "itemStack": { "count": 1, "id": "witchery:refined_evil" },
+          "order": 4
+        },
+        {
+          "color": -52726,
+          "itemStack": { "count": 1, "id": "minecraft:blaze_rod" },
+          "order": 5
+        }
+      ],
+      "outputItem": { "count": 1, "id": "witchery:infernal_animus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:pale_crystal_ball
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/pale_crystal_ball',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "witchery:seer_stone" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "goety:ectoplasm" },
+        { "tag": "goety:ominous_metal_ingot" },
+        { "item": "minecraft:ghast_tear" },
+        { "tag": "c:ender_pearls" }
+      ],
+      "result": { "id": "goety:pale_crystal_ball" }
+    }
+  )
+})
+// kubejsstudio custom: goety:summon_apostle
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/summon_apostle',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:summon",
+      "activation_item": { "tag": "c:ingots/netherite" },
+      "craftType": "sabbath",
+      "entity_to_summon": "goety:summon_apostle",
+      "soulCost": 1,
+      "duration": 30,
+      "ingredients": [
+        { "item": "goety:crone_hat" },
+        { "item": "goety:malefic_helm" },
+        { "item": "goety:withered_manuscript" },
+        { "item": "goety:infernal_tome" }
+      ],
+      "result": { "id": "goety:jei_dummy/none" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:cauldron_crafting/mutandis_extremis
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/cauldron_crafting/mutandis_extremis',
+    {
+      "type": "witchery:cauldron_crafting",
+      "altarPower": 500,
+      "inputItems": [
+        {
+          "color": -6580686,
+          "itemStack": { "count": 1, "id": "witchery:spanish_moss" },
+          "order": 0
+        },
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "thaumaturge:vishroom" },
+          "order": 1
+        },
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "undergarden:ink_mushroom" },
+          "order": 2
+        },
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "minecraft:red_mushroom" },
+          "order": 3
+        },
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "undergarden:puff_mushroom" },
+          "order": 4
+        }
+      ],
+      "outputItems": [{ "count": 5, "id": "witchery:mutandis_extremis" }]
+    }
+  )
+})
+// kubejsstudio custom: witchery:cauldron_crafting/infernal_chalk
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/cauldron_crafting/infernal_chalk',
+    {
+      "type": "witchery:cauldron_crafting",
+      "altarPower": 500,
+      "inputItems": [
+        {
+          "color": -52686,
+          "itemStack": { "count": 1, "id": "witchery:foul_fume" },
+          "order": 0
+        },
+        {
+          "color": -3291126,
+          "itemStack": { "count": 1, "id": "minecraft:blaze_powder" },
+          "order": 1
+        },
+        {
+          "color": -3618616,
+          "itemStack": { "count": 1, "id": "witchery:ritual_chalk" },
+          "order": 2
+        }
+      ],
+      "outputItems": [{ "count": 1, "id": "witchery:infernal_chalk" }]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:distilling/refined_evil_from_isignia
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/distilling/refined_evil_from_isignia',
+    {
+      "type": "witchery:distilling",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "inputs": [
+        { "item": "witchery:phantom_vapor" },
+        { "item": "embers:eldritch_insignia" }
+      ],
+      "jar_consumption": 1,
+      "outputs": [
+        { "count": 1, "id": "witchery:foul_fume" },
+        { "count": 1, "id": "witchery:refined_evil" }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/nether_demonic_pass
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ritual/nether_demonic_pass',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 1000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "R": "witchery:infernal_chalk",
+        "L": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "____LLLLL____",
+        "__LL__R__LL__",
+        "_L____R____L_",
+        "_L___R_R___L_",
+        "L_RRRRRRRRR_L",
+        "L__RR___RR__L",
+        "L___RRGRR___L",
+        "L___R_R_R___L",
+        "L__R_RRR_R__L",
+        "_L_RR___RR_L_",
+        "_L_R_____R_L_",
+        "__LL_____LL__",
+        "____LLLLL____"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:golden_thread" } },
+            { "item": { "item": "witchery:demons_blood" } },
+            { "item": { "item": "undergarden:utherium_crystal" } },
+            { "item": { "item": "witchery:brew_of_frost" } },
+            { "item": { "item": "minecraft:ender_pearl" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_item",
+          "delay": 40,
+          "items": [
+            {
+              "count": 1,
+              "id": "decursio_companion:nether_demonic_pass"
+            }
+          ]
+        },
+        {
+          "type": "witchery:run_command",
+          "command": "witchery hunter increaseChance {owner} 4",
+          "delay": 20
+        }
+      ]
+    }
+  )
+})
+
+// kubejsstudio custom: decursio_companion:ritual/nether_demonic_pass_east
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ritual/nether_demonic_pass_east',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 1000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "R": "witchery:infernal_chalk",
+        "L": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "____LLLLL____",
+        "__LL_____LL__",
+        "_L______R__L_",
+        "_LRRR__RR__L_",
+        "L__R_RRRR___L",
+        "L___R_R_RR__L",
+        "L___RRG_R_RRL",
+        "L___R_R_RR__L",
+        "L__R_RRRR___L",
+        "_LRRR__RR__L_",
+        "_L______R__L_",
+        "__LL_____LL__",
+        "____LLLLL____"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:golden_thread" } },
+            { "item": { "item": "witchery:demons_blood" } },
+            { "item": { "item": "undergarden:utherium_crystal" } },
+            { "item": { "item": "witchery:brew_of_frost" } },
+            { "item": { "item": "minecraft:ender_pearl" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_item",
+          "delay": 40,
+          "items": [
+            {
+              "count": 1,
+              "id": "decursio_companion:nether_demonic_pass"
+            }
+          ]
+        },
+        {
+          "type": "witchery:run_command",
+          "command": "witchery hunter increaseChance {owner} 4",
+          "delay": 20
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/nether_demonic_pass_south
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ritual/nether_demonic_pass_south',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 1000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "R": "witchery:infernal_chalk",
+        "L": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "____LLLLL____",
+        "__LL_____LL__",
+        "_L_R_____R_L_",
+        "_L_RR___RR_L_",
+        "L__R_RRR_R__L",
+        "L___R_R_R___L",
+        "L___RRGRR___L",
+        "L__RR___RR__L",
+        "L_RRRRRRRRR_L",
+        "_L___R_R___L_",
+        "_L____R____L_",
+        "__LL__R__LL__",
+        "____LLLLL____"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:golden_thread" } },
+            { "item": { "item": "witchery:demons_blood" } },
+            { "item": { "item": "undergarden:utherium_crystal" } },
+            { "item": { "item": "witchery:brew_of_frost" } },
+            { "item": { "item": "minecraft:ender_pearl" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_item",
+          "delay": 40,
+          "items": [
+            {
+              "count": 1,
+              "id": "decursio_companion:nether_demonic_pass"
+            }
+          ]
+        },
+        {
+          "type": "witchery:run_command",
+          "command": "witchery hunter increaseChance {owner} 4",
+          "delay": 20
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/nether_demonic_pass_west
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ritual/nether_demonic_pass_west',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 1000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "R": "witchery:infernal_chalk",
+        "L": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "____LLLLL____",
+        "__LL_____LL__",
+        "_L__R______L_",
+        "_L__RR__RRRL_",
+        "L___RRRR_R__L",
+        "L__RR_R_R___L",
+        "LRR_R_GRR___L",
+        "L__RR_R_R___L",
+        "L___RRRR_R__L",
+        "_L__RR__RRRL_",
+        "_L__R______L_",
+        "__LL_____LL__",
+        "____LLLLL____"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:golden_thread" } },
+            { "item": { "item": "witchery:demons_blood" } },
+            { "item": { "item": "undergarden:utherium_crystal" } },
+            { "item": { "item": "witchery:brew_of_frost" } },
+            { "item": { "item": "minecraft:ender_pearl" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_item",
+          "delay": 40,
+          "items": [
+            {
+              "count": 1,
+              "id": "decursio_companion:nether_demonic_pass"
+            }
+          ]
+        },
+        {
+          "type": "witchery:run_command",
+          "command": "witchery hunter increaseChance {owner} 4",
+          "delay": 20
+        }
+      ]
+    }
+  )
+})
+// kubejsstudio custom: goety:dark/dark_ingot
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/dark/dark_ingot',
+    {
+      "type": "goety:brazier",
+      "soulCost": 2000,
+      "ingredients": [
+        { "item": "minecraft:ghast_tear" },
+        { "item": "minecraft:sculk" },
+        { "tag": "c:ingots/steel" }
+      ],
+      "result": { "id": "goety:dark_ingot" }
+    }
+  )
+})
+// kubejsstudio custom: goety:dark/dark_ingot_2
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'goety:recipe/dark/dark_ingot_2',
+    {
+      "type": "goety:brazier",
+      "soulCost": 500,
+      "ingredients": [
+        { "item": "goety:shadow_essence" },
+        { "item": "minecraft:sculk" },
+        { "tag": "c:ingots/steel" }
+      ],
+      "result": { "id": "goety:dark_ingot" }
+    }
+  )
+})
+// kubejsstudio custom: witchery:spinning/golden_thread
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/spinning/golden_thread',
+    {
+      "type": "witchery:spinning_wheel",
+      "altar_power": 5,
+      "cooking_time": 100,
+      "input_items": [
+        { "count": 1, "id": "minecraft:hay_block" },
+        { "count": 1, "id": "witchery:whiff_of_magic" },
+        { "count": 1, "id": "emendatusenigmatica:dawnstone_ingot" }
+      ],
+      "output_item": { "count": 1, "id": "witchery:golden_thread" }
+    }
+  )
+})
+// kubejsstudio custom: thaumaturge:dust_trigger/cauldron_to_crucible
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'thaumaturge:recipe/dust_trigger/cauldron_to_crucible',
+    {
+      "type": "thaumaturge:dust_trigger_simple",
+      "research": { "entry": "thaumaturge:unlock_alchemy", "stage": 0 },
+      "result": { "count": 1, "id": "thaumaturge:crucible" },
+      "target": "witchery:cauldron"
+    }
+  )
+})
+// kubejsstudio custom: witchery:cauldron_crafting/mutating_sprig
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/cauldron_crafting/mutating_sprig',
+    {
+      "type": "witchery:cauldron_crafting",
+      "altarPower": 500,
+      "inputItems": [
+        {
+          "color": -51406,
+          "itemStack": { "count": 1, "id": "witchery:whiff_of_magic" },
+          "order": 0
+        },
+        {
+          "color": -39935,
+          "itemStack": { "count": 1, "id": "witchery:ent_twig" },
+          "order": 1
+        },
+        {
+          "color": -65279,
+          "itemStack": { "count": 1, "id": "witchery:mutandis_extremis" },
+          "order": 2
+        }
+      ],
+      "outputItems": [{ "count": 1, "id": "witchery:mutating_sprig" }]
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/thaumonomicon
+ServerEvents.generateData('after_mods', event => {
     event.json(
-      'witchery:recipe/cauldron_crafting/golden_chalk',
+      'decursio_companion:recipe/goety_ritual/thaumonomicon',
       {
-        "type": "witchery:cauldron_crafting",
-        "altarPower": 500,
-        "inputItems": [
+        "type": "goety:ritual",
+        "ritual_type": "goety:craft",
+        "activation_item": {"item":"goety:forbidden_scroll"},
+        "craftType": "magic",
+        "soulCost": 50,
+        "duration": 80,
+        "ingredients": [
           {
-            "color": -10210766,
-            "itemStack": {"count":1,"id":"witchery:mandrake_root"},
-            "order": 0
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {"thaumaturge:crystal_aspect":{"aspect":"thaumaturge:aer"}}
           },
           {
-            "color": -206,
-            "itemStack": {"count":1,"id":"emendatusenigmatica:gold_nugget"},
-            "order": 1
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {
+              "thaumaturge:crystal_aspect": {"aspect":"thaumaturge:terra"}
+            }
           },
           {
-            "color": -1,
-            "itemStack": {"count":1,"id":"witchery:ritual_chalk"},
-            "order": 2
-          }
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {
+              "thaumaturge:crystal_aspect": {"aspect":"thaumaturge:ignis"}
+            }
+          },
+          {
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {"thaumaturge:crystal_aspect":{"aspect":"thaumaturge:aqua"}}
+          },
+          {
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {"thaumaturge:crystal_aspect":{"aspect":"thaumaturge:ordo"}}
+          },
+          {
+            "type": "neoforge:components",
+            "items": "thaumaturge:essentia_crystal",
+            "components": {
+              "thaumaturge:crystal_aspect": {"aspect":"thaumaturge:perditio"}
+            }
+          },
+          {"item":"minecraft:book"},
+          {"item":"thaumaturge:scribing_tools"}
         ],
-        "outputItems": [{"count":1,"id":"witchery:golden_ritual_chalk"}]
+        "result": {"id":"thaumaturge:thaumonomicon"}
       }
     )
+})
+// kubejsstudio custom: decursio_companion:thaumonomicon_duplication
+ServerEvents.recipes(event => {
+  event.shapeless(
+    Item.of('thaumaturge:thaumonomicon'),
+    [
+      'thaumaturge:thaumonomicon',
+      'thaumaturge:salis_mundus',
+      'thaumaturge:scribing_tools'
+    ]
+  ).id('decursio_companion:thaumonomicon_duplication').keepIngredient('thaumaturge:thaumonomicon').damageIngredient('thaumaturge:scribing_tools', 1)
+})
+// kubejsstudio custom: decursio_companion:perditio_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/perditio_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": "goety:shadow_essence" },
+        { "item": "goety:shadow_essence" },
+        { "item": "goety:shadow_essence" },
+        { "item": "goety:shadow_essence" },
+        { "item": "embers:silver_aspectus" },
+        { "item": "embers:silver_aspectus" },
+        { "item": "embers:silver_aspectus" },
+        { "item": "embers:silver_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:perditio" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:aer_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/aer_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": 'goety:flying_ointment' },
+        { "item": 'goety:flying_ointment' },
+        { "item": 'goety:flying_ointment' },
+        { "item": 'goety:flying_ointment' },
+        { "item": "embers:copper_aspectus" },
+        { "item": "embers:copper_aspectus" },
+        { "item": "embers:copper_aspectus" },
+        { "item": "embers:copper_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:aer" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:terra_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/terra_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": 'witchery:soul_of_the_world' },
+        { "item": 'witchery:soul_of_the_world' },
+        { "item": 'witchery:soul_of_the_world' },
+        { "item": 'witchery:soul_of_the_world' },
+        { "item": "embers:dawnstone_aspectus" },
+        { "item": "embers:dawnstone_aspectus" },
+        { "item": "embers:dawnstone_aspectus" },
+        { "item": "embers:dawnstone_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:terra" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ignis_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ignis_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": 'embers:ember_crystal_cluster' },
+        { "item": 'embers:ember_crystal_cluster' },
+        { "item": 'embers:ember_crystal_cluster' },
+        { "item": 'embers:ember_crystal_cluster' },
+        { "item": "embers:tin_aspectus" },
+        { "item": "embers:tin_aspectus" },
+        { "item": "embers:tin_aspectus" },
+        { "item": "embers:tin_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:ignis" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:aqua_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/aqua_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": 'witchery:tear_of_the_goddess' },
+        { "item": 'witchery:tear_of_the_goddess' },
+        { "item": 'witchery:tear_of_the_goddess' },
+        { "item": 'witchery:tear_of_the_goddess' },
+        { "item": "embers:iron_aspectus" },
+        { "item": "embers:iron_aspectus" },
+        { "item": "embers:iron_aspectus" },
+        { "item": "embers:iron_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:aqua" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ordo_vis_crystal
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/ordo_vis_crystal',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "thaumaturge:nugget_quartz" },
+      "craftType": "magic",
+      "soulCost": 50,
+      "duration": 80,
+      "ingredients": [
+        { "item": 'embers:isolated_materia' },
+        { "item": 'embers:isolated_materia' },
+        { "item": 'embers:isolated_materia' },
+        { "item": 'embers:isolated_materia' },
+        { "item": "embers:lead_aspectus" },
+        { "item": "embers:lead_aspectus" },
+        { "item": "embers:lead_aspectus" },
+        { "item": "embers:lead_aspectus" }
+      ],
+      "result": {
+        "id": "thaumaturge:essentia_crystal",
+        "count": 1,
+        "components": {
+          "thaumaturge:crystal_aspect": { "aspect": "thaumaturge:ordo" }
+        }
+      }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:alchemy/isolated_materia_steel
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'decursio_companion:recipe/alchemy/isolated_materia_steel',
+      {
+        "type": "embers:alchemy",
+        "aspects": [
+          {"tag":"embers:aspectus/copper"},
+          {"tag":"embers:aspectus/iron"},
+          {"tag":"embers:aspectus/lead"},
+          {"tag":"embers:aspectus/silver"}
+        ],
+        "inputs": [
+          {"tag":"c:gems/quartz"},
+          {"item":"minecraft:clay_ball"},
+          {"tag":"c:gems/lapis"},
+          {"tag":"c:ingots/steel"}
+        ],
+        "output": {"count":4,"id":"embers:isolated_materia"},
+        "tablet": {"tag":"decursio_companion:diamond_equivalent"}
+      }
+    )
+})
+// kubejsstudio custom: decursio_companion:forbidden_scroll_crafting
+ServerEvents.recipes(event => {
+    event.shaped(
+      'goety:forbidden_scroll',
+      ['#AA', 'ABA', 'AAC'],
+      {
+        '#': 'thaumaturge:scribing_tools',
+        'A': 'goety:forbidden_fragment',
+        'B': 'goety:unholy_blood',
+        'C': 'farmersdelight:canvas'
+      }
+    ).id('decursio_companion:forbidden_scroll_crafting').damageIngredient('thaumaturge:scribing_tools', 4)
+})
+// kubejsstudio custom: witchery:ritual/apply_ointment
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'witchery:recipe/ritual/apply_ointment',
+      {
+        "type": "witchery:ritual",
+        "altar_power": 3000,
+        "block_mapping": {
+          "G": "witchery:golden_ritual_chalk",
+          "M": "witchery:ritual_chalk",
+          "S": "witchery:ritual_chalk"
+        },
+        "celestial_conditions": ["full_moon"],
+        "pattern": [
+          "___MMMMM___",
+          "__M_____M__",
+          "_M__SSS__M_",
+          "M__S___S__M",
+          "M_S_____S_M",
+          "M_S__G__S_M",
+          "M_S_____S_M",
+          "M__S___S__M",
+          "_M__SSS__M_",
+          "__M_____M__",
+          "___MMMMM___"
+        ],
+        "ritual_events": [
+          {
+            "type": "witchery:consume_items",
+            "items": [
+              {
+                "item": [
+                  {"item":"witchery:flying_ointment"},
+                  { "item": "goety:flying_ointment" }
+                ]
+              },
+              {"item":{"item":"witchery:broom"}}
+            ]
+          },
+          {
+            "type": "witchery:particle_sphere_inward",
+            "particle": {"type":"minecraft:dust","color":[1.0,0.9,0.5],"scale":1.0},
+            "time": 120
+          },
+          {
+            "type": "witchery:play_sound",
+            "pitch": 0.5,
+            "sound": "minecraft:block.enchantment_table.use"
+          },
+          {
+            "type": "witchery:summon_item",
+            "items": [
+              {
+                "components": {"witchery:has_ointment":true},
+                "count": 1,
+                "id": "witchery:broom"
+              }
+            ]
+          }
+        ]
+      }
+    )
+})
+// kubejsstudio custom: decursio_companion:cauldron_infusion/goety_flying_ointment_feather_falling
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'decursio_companion:recipe/cauldron_infusion/goety_flying_ointment_feather_falling',
+      {
+        "type": "witchery:cauldron_infusion",
+        "altar_power": 2500,
+        "brew_input": { "count": 1, "id": "goety:flying_ointment" },
+        "enchantment": "minecraft:feather_falling",
+        "enchantment_level": 4,
+        "infusion_item": { "tag": "minecraft:enchantable/foot_armor" }
+      }
+    )
+})
+// kubejsstudio custom: decursio_companion:alloysmelter/pale_steel
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'decursio_companion:recipe/alloysmelter/pale_steel',
+      {
+        "type": "immersiveengineering:alloy",
+        "input0": {"item":"goety:cursed_ingot"},
+        "input1": {"tag":"c:ingots/steel"},
+        "result": {
+          "basePredicate": {"item":"goety:pale_steel_ingot"},
+          "count": 2
+        }
+      }
+    )
+})
+// kubejsstudio custom: goety:witch_cauldron
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'goety:recipe/witch_cauldron',
+      {
+        "type": "minecraft:crafting_shaped",
+        "pattern": ["# #","# #","###"],
+        "key": {"#":{"item":"goety:pale_steel_ingot"}},
+        "result": {"id":"goety:witch_cauldron","count":1}
+      }
+    )
+})
+// kubejsstudio custom: decursio_companion:empty_focus_burner
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'decursio_companion:recipe/empty_focus_burner',
+      {
+        "type": "goety:cursed_infuser_recipes",
+        "ingredient": {"item":"witchery:necromantic_stone"},
+        "result": {"id":"goety:empty_focus","count":8},
+        "cookingTime": 120
+      }
+    )
+})
+// kubejsstudio custom: goety:empty_focus_burner
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'goety:recipe/empty_focus_burner',
+      {
+        "type": "goety:cursed_infuser_recipes",
+        "ingredient": {"item":"witchery:attuned_stone"},
+        "result": {"id":"goety:empty_focus","count":1},
+        "cookingTime": 60
+      }
+    )
+})
+// kubejsstudio custom: goety:focus/biting_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/biting_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" }
+      ],
+      "result": { "id": "goety:biting_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/bombardment_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/bombardment_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:fireball_focus" },
+      "craftType": "adept_nether",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:rods/blaze" },
+        { "item": "goety:wind_core" },
+        { "item": "minecraft:dispenser" },
+        { "item": "minecraft:dispenser" },
+        { "item": "minecraft:dispenser" }
+      ],
+      "result": { "id": "goety:bombardment_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/burrowing_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/burrowing_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gems/emerald" },
+        { "tag": "c:gems/emerald" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" }
+      ],
+      "result": { "id": "goety:burrowing_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/charge_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/charge_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "sky",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "minecraft:wool_carpets" },
+        { "tag": "minecraft:wool_carpets" },
+        { "tag": "minecraft:wool_carpets" },
+        { "tag": "minecraft:wool_carpets" }
+      ],
+      "result": { "id": "goety:charge_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/chilling_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/chilling_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:iron_hide_focus" },
+      "craftType": "frost",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:powder_snow_bucket" },
+        { "item": "minecraft:powder_snow_bucket" },
+        { "item": "minecraft:powder_snow_bucket" },
+        { "item": "minecraft:powder_snow_bucket" }
+      ],
+      "result": { "id": "goety:chilling_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/command_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/command_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "goety:waystone" },
+        { "item": "goety:waystone" },
+        { "item": "goety:waystone" },
+        { "item": "goety:waystone" },
+        { "item": "minecraft:note_block" },
+        { "item": "minecraft:note_block" },
+        { "item": "minecraft:note_block" },
+        { "item": "minecraft:note_block" }
+      ],
+      "result": { "id": "goety:command_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/crafting_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/crafting_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "minecraft:planks" },
+        { "tag": "minecraft:planks" },
+        { "tag": "minecraft:planks" },
+        { "tag": "minecraft:planks" }
+      ],
+      "result": { "id": "goety:crafting_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/cushion_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/cushion_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "sky",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" },
+        { "item": "minecraft:hay_block" },
+        { "item": "minecraft:hay_block" },
+        { "item": "minecraft:hay_block" },
+        { "item": "minecraft:hay_block" }
+      ],
+      "result": { "id": "goety:cushion_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/earth_punch_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/earth_punch_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gunpowder" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "minecraft:piston" }
+      ],
+      "result": { "id": "goety:earth_punch_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/electrocute_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/electrocute_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:shocking_focus" },
+      "craftType": "storm",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "minecraft:lightning_rod" },
+        { "item": "minecraft:lightning_rod" },
+        { "item": "minecraft:lightning_rod" },
+        { "item": "minecraft:lightning_rod" }
+      ],
+      "result": { "id": "goety:electrocute_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/fire_breath_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/fire_breath_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "forge",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "item": "minecraft:gunpowder" },
+        { "item": "minecraft:gunpowder" },
+        { "item": "minecraft:gunpowder" },
+        { "item": "minecraft:gunpowder" }
+      ],
+      "result": { "id": "goety:fire_breath_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/fireball_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/fireball_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:ignite_focus" },
+      "craftType": "forge",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:storage_blocks/coal" },
+        { "tag": "c:storage_blocks/coal" },
+        { "item": "minecraft:dispenser" },
+        { "item": "minecraft:dispenser" }
+      ],
+      "result": { "id": "goety:fireball_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/frost_breath_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/frost_breath_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "frost",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "minecraft:paper" },
+        { "item": "minecraft:paper" },
+        { "item": "minecraft:paper" },
+        { "item": "minecraft:paper" },
+        { "item": "minecraft:snowball" },
+        { "item": "minecraft:snowball" },
+        { "item": "minecraft:snowball" },
+        { "item": "minecraft:snowball" }
+      ],
+      "result": { "id": "goety:frost_breath_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/glow_light_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/glow_light_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:soul_light_focus" },
+      "craftType": "magic",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:dusts/glowstone" },
+        { "tag": "c:dusts/glowstone" },
+        { "tag": "c:dusts/glowstone" },
+        { "tag": "c:dusts/glowstone" },
+        { "tag": "c:netherrack" },
+        { "tag": "c:netherrack" },
+        { "tag": "c:netherrack" },
+        { "tag": "c:netherrack" }
+      ],
+      "result": { "id": "goety:glow_light_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/hunting_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/hunting_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:hunger_core" },
+      "craftType": "overgrown",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:bones" },
+        { "tag": "c:bones" },
+        { "tag": "c:bones" },
+        { "tag": "c:bones" },
+        { "tag": "goety:meat" },
+        { "tag": "goety:meat" },
+        { "tag": "goety:meat" },
+        { "tag": "goety:meat" }
+      ],
+      "result": { "id": "goety:hunting_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/ice_spike_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/ice_spike_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:frost_breath_focus" },
+      "craftType": "frost",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" },
+        { "item": "minecraft:blue_ice" }
+      ],
+      "result": { "id": "goety:ice_spike_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/ignite_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/ignite_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" },
+        { "item": "minecraft:flint" },
+        { "item": "minecraft:flint" }
+      ],
+      "result": { "id": "goety:ignite_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/illuminate_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/illuminate_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:glow_light_focus" },
+      "craftType": "magic",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:ender_pearls" },
+        { "tag": "c:ender_pearls" },
+        { "tag": "c:slimeballs" },
+        { "tag": "c:slimeballs" },
+        { "item": "minecraft:glowstone" },
+        { "item": "minecraft:glowstone" },
+        { "item": "minecraft:glowstone" },
+        { "item": "minecraft:glowstone" }
+      ],
+      "result": { "id": "goety:illuminate_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/iron_hide_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/iron_hide_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" }
+      ],
+      "result": { "id": "goety:iron_hide_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/mauling_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/mauling_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:hunting_focus" },
+      "craftType": "overgrown",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "minecraft:fishes" },
+        { "tag": "minecraft:fishes" },
+        { "tag": "minecraft:fishes" },
+        { "tag": "minecraft:fishes" },
+        { "item": "minecraft:honeycomb" },
+        { "item": "minecraft:sweet_berries" },
+        { "item": "minecraft:sweet_berries" },
+        { "item": "minecraft:sweet_berries" }
+      ],
+      "result": { "id": "goety:mauling_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/ministrous_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/ministrous_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:animation_core" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "tag": "c:storage_blocks/amethyst" },
+        { "tag": "c:storage_blocks/amethyst" },
+        { "item": "minecraft:lava_bucket" },
+        { "item": "minecraft:lava_bucket" }
+      ],
+      "result": { "id": "goety:ministrous_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/poison_dart_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/poison_dart_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:swarm_focus" },
+      "craftType": "overgrown",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "goety:venomous_fang" },
+        { "item": "goety:venomous_fang" },
+        { "item": "goety:venomous_fang" },
+        { "item": "goety:venomous_fang" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" },
+        { "item": "minecraft:arrow" }
+      ],
+      "result": { "id": "goety:poison_dart_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/prisma_beam_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/prisma_beam_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "deep",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:dusts/prismarine" },
+        { "tag": "c:dusts/prismarine" },
+        { "tag": "c:dusts/prismarine" },
+        { "tag": "c:dusts/prismarine" },
+        { "tag": "c:gems/prismarine" },
+        { "tag": "c:gems/prismarine" },
+        { "tag": "c:gems/prismarine" },
+        { "tag": "c:gems/prismarine" }
+      ],
+      "result": { "id": "goety:prisma_beam_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/pulverize_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/pulverize_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:storage_blocks/iron" },
+        { "tag": "c:storage_blocks/iron" },
+        { "tag": "c:storage_blocks/iron" },
+        { "tag": "minecraft:logs" }
+      ],
+      "result": { "id": "goety:pulverize_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/quaking_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/quaking_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" }
+      ],
+      "result": { "id": "goety:quaking_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/rotation_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/rotation_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:ingots/iron" },
+        { "tag": "c:ingots/iron" },
+        { "tag": "minecraft:planks" },
+        { "tag": "minecraft:planks" }
+      ],
+      "result": { "id": "goety:rotation_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/scatter_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/scatter_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" }
+      ],
+      "result": { "id": "goety:scatter_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/sensing_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/sensing_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:dusts/redstone" },
+        { "tag": "c:dusts/redstone" },
+        { "tag": "c:dusts/redstone" },
+        { "tag": "c:dusts/redstone" },
+        { "tag": "c:gems/amethyst" },
+        { "tag": "c:gems/amethyst" },
+        { "tag": "c:gems/amethyst" },
+        { "tag": "c:gems/amethyst" }
+      ],
+      "result": { "id": "goety:sensing_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/shocking_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/shocking_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "sky",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:gems/quartz" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" },
+        { "tag": "c:ingots/copper" }
+      ],
+      "result": { "id": "goety:shocking_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/shredding_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/shredding_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:biting_focus" },
+      "craftType": "magic",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:soul_ruby" }
+      ],
+      "result": { "id": "goety:shredding_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/smack_stone_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/smack_stone_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "geoturgy",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:gunpowder" },
+        { "tag": "c:stone" },
+        { "tag": "c:stone" },
+        { "item": "minecraft:dispenser" },
+        { "item": "minecraft:dispenser" }
+      ],
+      "result": { "id": "goety:smack_stone_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/soul_bolt_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/soul_bolt_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:soul_light_focus" },
+      "craftType": "magic",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "minecraft:arrows" },
+        { "tag": "minecraft:arrows" },
+        { "tag": "minecraft:arrows" },
+        { "item": "goety:ectoplasm" }
+      ],
+      "result": { "id": "goety:soul_bolt_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/soul_light_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/soul_light_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:rods/wooden" },
+        { "tag": "c:rods/wooden" },
+        { "tag": "c:rods/wooden" },
+        { "tag": "c:rods/wooden" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" },
+        { "tag": "minecraft:coals" }
+      ],
+      "result": { "id": "goety:soul_light_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/sprightly_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/sprightly_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:electrocute_focus" },
+      "craftType": "storm",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:glass" },
+        { "tag": "c:glass" },
+        { "item": "goety:animation_core" },
+        { "item": "goety:ectoplasm" },
+        { "item": "goety:ectoplasm" },
+        { "item": "goety:ectoplasm" },
+        { "item": "goety:ectoplasm" },
+        { "item": "goety:glow_light_focus" }
+      ],
+      "result": { "id": "goety:sprightly_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/steaming_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/steaming_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:water_jet_focus" },
+      "craftType": "deep",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "item": "goety:ectoplasm" },
+        { "item": "goety:soul_bolt_focus" },
+        { "item": "minecraft:lava_bucket" },
+        { "item": "minecraft:water_bucket" }
+      ],
+      "result": { "id": "goety:steaming_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/surging_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/surging_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:electrocute_focus" },
+      "craftType": "storm",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:rods/blaze" },
+        { "tag": "c:rods/blaze" },
+        { "item": "goety:wind_core" },
+        { "item": "minecraft:comparator" },
+        { "item": "minecraft:comparator" },
+        { "item": "minecraft:crossbow" },
+        { "item": "minecraft:dispenser" },
+        { "item": "minecraft:dispenser" }
+      ],
+      "result": { "id": "goety:surging_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/swarm_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/swarm_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "overgrown",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "goety:corpse_blossom" },
+        { "item": "goety:corpse_blossom" },
+        { "item": "goety:corpse_blossom" },
+        { "item": "goety:corpse_blossom" },
+        { "item": "minecraft:rotten_flesh" },
+        { "item": "minecraft:rotten_flesh" },
+        { "item": "minecraft:rotten_flesh" },
+        { "item": "minecraft:rotten_flesh" }
+      ],
+      "result": { "id": "goety:swarm_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/teeth_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/teeth_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:mystic_core" },
+      "craftType": "magic",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:magic_emerald" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "minecraft:bone_block" },
+        { "item": "minecraft:bone_block" },
+        { "item": "minecraft:bone_block" }
+      ],
+      "result": { "id": "goety:teeth_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/thunderbolt_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/thunderbolt_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:shocking_focus" },
+      "craftType": "storm",
+      "soulCost": 5,
+      "duration": 20,
+      "ingredients": [
+        { "tag": "c:gems/diamond" },
+        { "tag": "c:gems/diamond" },
+        { "tag": "c:gems/diamond" },
+        { "tag": "c:gems/diamond" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" },
+        { "tag": "c:storage_blocks/redstone" }
+      ],
+      "result": { "id": "goety:thunderbolt_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/updraft_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/updraft_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "sky",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "c:gems/jade" },
+        { "tag": "c:gems/jade" },
+        { "tag": "c:gems/jade" },
+        { "tag": "c:gems/jade" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" },
+        { "item": "goety:savage_tooth" }
+      ],
+      "result": { "id": "goety:updraft_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/water_jet_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/water_jet_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "deep",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "minecraft:magma_block" },
+        { "item": "minecraft:magma_block" },
+        { "item": "minecraft:soul_sand" },
+        { "item": "minecraft:soul_sand" },
+        { "item": "minecraft:water_bucket" },
+        { "item": "minecraft:water_bucket" },
+        { "item": "minecraft:water_bucket" },
+        { "item": "minecraft:water_bucket" }
+      ],
+      "result": { "id": "goety:water_jet_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/water_whip_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/water_whip_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:empty_focus" },
+      "craftType": "deep",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "item": "minecraft:glow_ink_sac" },
+        { "item": "minecraft:glow_ink_sac" },
+        { "item": "minecraft:glow_ink_sac" },
+        { "item": "minecraft:glow_ink_sac" },
+        { "item": "minecraft:ink_sac" },
+        { "item": "minecraft:ink_sac" },
+        { "item": "minecraft:ink_sac" },
+        { "item": "minecraft:ink_sac" }
+      ],
+      "result": { "id": "goety:water_whip_focus" }
+    }
+  )
+})
+// kubejsstudio custom: goety:focus/wind_blast_focus
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'decursio_companion:recipe/focus/wind_blast_focus',
+    {
+      "type": "goety:ritual",
+      "ritual_type": "goety:craft",
+      "activation_item": { "item": "goety:wind_core" },
+      "craftType": "sky",
+      "soulCost": 1,
+      "duration": 10,
+      "ingredients": [
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" },
+        { "tag": "minecraft:wool" }
+      ],
+      "result": { "id": "goety:wind_blast_focus" }
+    }
+  )
+})
+// kubejsstudio custom: decursio_companion:ritual/natures_compass
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'witchery:recipe/ritual/summon_spectral_pig',
+    {
+      "type": "witchery:ritual",
+      "altar_power": 2000,
+      "block_mapping": {
+        "G": "witchery:golden_ritual_chalk",
+        "S": "witchery:ritual_chalk"
+      },
+      "pattern": [
+        "__SSS__",
+        "_S___S_",
+        "S_____S",
+        "S__G__S",
+        "S_____S",
+        "_S___S_",
+        "__SSS__"
+      ],
+      "ritual_events": [
+        {
+          "type": "witchery:consume_items",
+          "items": [
+            { "item": { "item": "witchery:rowan_sapling" } },
+            { "item": { "item": "witchery:alder_sapling" } },
+            { "item": { "item": "witchery:hawthorn_sapling" } },
+            { "item": { "item": "witchery:biome_note" } },
+            { "item": { "item": "minecraft:compass" } }
+          ]
+        },
+        {
+          "type": "witchery:summon_item",
+          "delay": 40,
+          "items": [
+            {
+              "count": 1,
+              "id": "naturescompass:naturescompass"
+            }
+          ]
+        },
+      ]
+    }
+  )
 })

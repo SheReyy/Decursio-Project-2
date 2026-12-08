@@ -37,8 +37,12 @@ ServerEvents.generateData('after_mods', event => {
     event.json('twilightforest:recipe/wood/sorting_trapped_chest', { "type": "minecraft:crafting_shaped", "group": "trapped_chest", "category": "redstone", "pattern": ["#A"], "key": { "#": { "item": "twilightforest:sorting_chest" }, "A": { "item": "minecraft:tripwire_hook" } }, "result": { "id": "twilightforest:sorting_trapped_chest", "count": 1 } })
     event.json('witchery:recipe/iron_witches_oven_fume_extension', { "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["#A#", "#B#", "CDC"], "key": { "#": { "item": "minecraft:iron_bars" }, "A": { "item": "minecraft:lava_bucket" }, "B": { "item": "minecraft:glowstone" }, "C": { "tag": "c:storage_blocks/iron" }, "D": { "item": "minecraft:iron_trapdoor" } }, "result": { "id": "witchery:iron_witches_oven_fume_extension", "count": 1 } })
     event.json('prettypipes:recipe/crafting_terminal', { "type": "minecraft:crafting_shaped", "pattern": [" # ", "ABA", " A "], "key": { "#": { "item": "justenoughcraftingtables:crafting_station" }, "A": { "tag": "c:dusts/redstone" }, "B": { "item": "prettypipes:item_terminal" } }, "result": { "id": "prettypipes:crafting_terminal", "count": 1 } })
+    event.json('witchery:recipe/bear_trap', { "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["#A#", "BBB"], "key": { "#": { "item": "witchery:wolfsbane" }, "A": { "item": "minecraft:shears" }, "B": { "tag": "c:ingots/iron" } }, "result": { "id": "witchery:bear_trap", "count": 1 } })
+    event.json('goety:recipe/empty_soul_jar', { "type": "minecraft:crafting_shaped", "pattern": [" # ", "#A#", "###"], "key": { "#": { "item": "goety:shade_stone" }, "A": { "item": "witchery:jar" } }, "result": { "id": "goety:empty_soul_jar", "count": 1 } })
+    event.json('goety:recipe/flame_capture', {"type":"minecraft:crafting_shaped","pattern":[" # ","# #"," # "],"key":{"#":{"item":"goety:cursed_ingot"}},"result":{"id":"goety:flame_capture","count":1}})
 })
 ServerEvents.recipes(event => {
+    event.remove({ id: 'goety:empty_focus_craft' })
     event.remove({ id: 'firstworks:refractory_clay' })
     event.remove({ id: 'firstworks:flint_sword' })
     event.remove({ id: 'firstworks:flint_shovel' })
@@ -762,10 +766,10 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'farmersdelight:wooden_basket' })
     event.remove({ id: 'farmersdelight:cutting/wooden_basket' })
     event.remove({ id: 'totemic:tipi_from_wool' })
-    event.remove({ id: 'embers:stamping/iron_aspectus' })
     event.remove({ id: 'modern_industrialization:vanilla_recipes/easy_chest' })
-    event.shaped('minecraft:chest', ['#A#', 'A A', '#A#'], { '#': 'embers:sealed_planks', 'A': '#minecraft:planks' }).id('decursio_companion:harder_chest')
-    event.shaped(Item.of('minecraft:chest', 4), ['###', '# #', '###'], { '#': '#immersiveengineering:treated_wood' }).id('decursio_companion:easier_chest')
+    event.shaped('minecraft:chest', ['BAB', 'A#A', 'BAB'], { '#': '#c:nuggets/bronze', 'A': 'totemic:cedar_planks', 'B': '#totemic:cedar_logs' }).id('decursio_companion:harder_chest')
+    event.shaped(Item.of('minecraft:chest', 4), ['BAB', 'A#A', 'BAB'], { '#': '#c:nuggets/bronze', 'A': '#minecraft:planks', 'B': 'embers:sealed_planks' }).id('decursio_companion:harder_chest_2')
+    event.shaped(Item.of('minecraft:chest', 16), ['###', '# #', '###'], { '#': '#immersiveengineering:treated_wood' }).id('decursio_companion:easier_chest')
     event.shaped('twilightforest:twilight_oak_chest', ['###', '# #', '###'], { '#': 'twilightforest:twilight_oak_planks' }).group('chest').id('twilightforest:wood/twilight_oak_chest2')
     event.shaped('twilightforest:canopy_chest', ['###', '# #', '###'], { '#': 'twilightforest:canopy_planks' }).group('chest').id('twilightforest:wood/canopy_chest2')
     event.shaped('twilightforest:mangrove_chest', ['###', '# #', '###'], { '#': 'twilightforest:mangrove_planks' }).group('chest').id('twilightforest:wood/mangrove_chest2')
@@ -781,1259 +785,1331 @@ ServerEvents.recipes(event => {
     event.shaped('minecraft:crafting_table', ['##', '##'], { '#': '#minecraft:planks' }).id('decursio_companion:crafting_table_2')
     event.shaped('justenoughcraftingtables:crafting_station', ['###', 'ABA', 'ACA'], { '#': '#c:leathers', 'A': '#minecraft:planks', 'B': '#c:gears/iron', 'C': 'minecraft:observer' }).id('decursio_companion:crafting_station')
     event.shaped('minecraft:crafting_table', ['###', 'ABA', 'ACA'], { '#': 'minecraft:leather', 'A': '#minecraft:planks', 'B': '#c:gears/copper', 'C': 'primitive_crafting:primitive_table' }).id('decursio_companion:crafting_table_1')
-    event
-        .shaped('minecraft:stone_hoe', ['##', ' A', ' A'], {
-            '#': '#c:cobblestones',
-            A: '#c:rods/wooden'
-        })
-        .id('minecraft:stone_hoe')
-    event
-        .shaped('embers:raw_caminite_block', ['##', '##'], {
-            '#': 'embers:caminite_blend'
-        })
-        .id('decursio_companion:raw_caminite_block')
-    event
-        .shaped('embers:raw_caminite_plate', ['###', '###', '###'], {
-            '#': 'embers:caminite_blend'
-        })
-        .id('decursio_companion:raw_caminite_plate')
-    event
-        .shaped('ytech:tree_stump', ['###', '###', 'AAA'], {
-            '#': '#minecraft:logs',
-            A: '#c:cobblestones'
-        })
-        .id('decursio_companion:tree_stump')
-    event
-        .shaped('ytech:copper_mesh', ['###', '###', '###'], {
-            '#': '#c:rods/copper'
-        })
-        .id('decursio_companion:copper_mesh')
-    event
-        .shaped('ytech:bronze_mesh', ['###', '###', '###'], {
-            '#': '#c:rods/bronze'
-        })
-        .id('decursio_companion:bronze_mesh')
-    event
-        .shaped('minecraft:map', ['###', '###', '###'], { '#': 'minecraft:paper' })
-        .id('decursio_companion:map')
-    event
-        .shaped('farmersdelight:golden_knife', ['#', 'A'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_knife')
-    event
-        .shaped('minecraft:golden_sword', ['#', '#', 'A'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_sword')
-    event
-        .shaped('shieldexp:golden_shield', ['###', '#A#', '###'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_shield')
-    event
-        .shaped('minecraft:golden_hoe', ['##', ' A', ' A'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_hoe')
-    event
-        .shaped('overgeared:smithing_hammer', [' # ', ' A#', 'A  '], {
-            '#': '#c:ingots/bronze',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:bronze_hammer')
-    event
-        .shaped('minecraft:golden_axe', ['##', '#A', ' A'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_axe')
-    event
-        .shaped('minecraft:golden_shovel', ['#', 'A', 'A'], {
-            '#': '#c:ingots/bronze',
-            A: 'minecraft:stick'
-        })
-        .id('decursio_companion:bronze_shovel')
-    event
-        .shaped('overgeared:steel_sword', ['#', '#', 'A'], {
-            '#': '#c:ingots/steel',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:steel_sword')
-    event
-        .shaped('overgeared:steel_pickaxe', ['###', ' A ', ' A '], {
-            '#': '#c:ingots/steel',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:steel_pickaxe')
-    event
-        .shaped('overgeared:steel_axe', ['##', '#A', ' A'], {
-            '#': '#c:ingots/steel',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:steel_axe')
-    event
-        .shaped('overgeared:steel_shovel', ['#', 'A', 'A'], {
-            '#': '#c:ingots/steel',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:steel_shovel')
-    event
-        .shaped('overgeared:steel_hoe', ['##', ' A', ' A'], {
-            '#': '#c:ingots/steel',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:steel_hoe')
-    event
-        .shaped('overgeared:copper_sword', ['#', '#', 'A'], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_sword')
-    event
-        .shaped('overgeared:copper_pickaxe', ['###', ' A ', ' A '], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_pickaxe')
-    event
-        .shaped('overgeared:copper_axe', ['##', '#A', ' A'], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_axe')
-    event
-        .shaped('overgeared:copper_shovel', ['#', 'A', 'A'], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_shovel')
-    event
-        .shaped('overgeared:copper_hoe', ['##', ' A', ' A'], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_hoe')
-    event
-        .shaped('mazusfurnaces:earth_lining', ['#A#', '###'], {
-            '#': '#minecraft:dirt',
-            A: '#c:straws'
-        })
-        .id('decursio_companion:earth_lining')
-    event
-        .shaped('horsepowered:chopper', ['###', '#A#', 'BBB'], {
-            '#': '#c:fences/wooden',
-            A: ['#c:plates/copper', '#c:plates/lead', '#c:plates/silver'],
-            B: '#minecraft:logs'
-        })
-        .id('decursio_companion:crafting/chopper')
-    event
-        .shaped('horsepowered:animal_trap', ['#A#', 'A A', '#A#'], {
-            '#': '#minecraft:planks',
-            A: '#c:fences/wooden'
-        })
-        .id('decursio_companion:crafting/animal_trap')
-    event
-        .shaped('minecraft:saddle', ['###', '#A#'], {
-            '#': '#c:leathers',
-            A: 'minecraft:tripwire_hook'
-        })
-        .id('decursio_companion:saddle')
-    event
-        .shapeless('natures_spirit:whole_pizza', [
-            '#c:doughs',
-            'farmersdelight:tomato_sauce',
-            'natures_spirit:cheese_bucket'
-        ])
-        .id('decursio_companion:pizza')
-    event
-        .shaped('yo_hooks:gold_hook_head', ['##', 'A#'], {
-            '#': '#c:ingots/bronze',
-            A: '#c:nuggets/bronze'
-        })
-        .id('decursio_companion:gold_hook_head')
-    event
-        .shaped('minecraft:chain x3', ['#', 'A', '#'], {
-            '#': '#c:nuggets/copper',
-            A: '#c:ingots/copper'
-        })
-        .id('decursio_companion:chain_from_copper')
-    event
-        .shaped('decursio_companion:skeletal_helmet', ['###', '# #'], {
-            '#': 'born_in_chaos_v1:fused_bone'
-        })
-        .id('decursio_companion:skeletal_helmet')
-    event
-        .shaped('decursio_companion:skeletal_chestplate', ['# #', 'A#A', 'A#A'], {
-            '#': 'born_in_chaos_v1:fused_bone',
-            A: 'totemic:buffalo_hide'
-        })
-        .id('decursio_companion:skeletal_chestplate')
-    event
-        .shaped('decursio_companion:skeletal_leggings', ['###', 'A A', 'A A'], {
-            '#': 'born_in_chaos_v1:fused_bone',
-            A: 'totemic:buffalo_hide'
-        })
-        .id('decursio_companion:skeletal_leggings')
-    event
-        .shaped('decursio_companion:skeletal_boots', ['# #', 'A A'], {
-            '#': 'totemic:buffalo_hide',
-            A: 'born_in_chaos_v1:fused_bone'
-        })
-        .id('decursio_companion:skeletal_boots')
-    event
-        .shaped('launchers_and_arrows:long_bow', ['#AB', 'C B', '#AB'], {
-            '#': '#c:ingots/iron',
-            A: '#minecraft:planks',
-            B: 'minecraft:string',
-            C: 'minecraft:stick'
-        })
-        .id('decursio_companion:long_bow')
-    event
-        .shaped('launchers_and_arrows:rapid_bow', ['#AB', 'A B', 'CAB'], {
-            '#': '#c:ingots/gold',
-            A: 'minecraft:stick',
-            B: 'minecraft:string',
-            C: '#c:ingots/iron'
-        })
-        .id('decursio_companion:rapid_bow')
-    event
-        .shaped('launchers_and_arrows:multishot_bow', ['#AB', 'C B', 'DAB'], {
-            '#': '#c:storage_blocks/copper',
-            A: '#minecraft:planks',
-            B: 'minecraft:string',
-            C: 'minecraft:stick',
-            D: '#c:ingots/iron'
-        })
-        .id('decursio_companion:multishot_bow')
-    event
-        .shaped('embers:mechanical_core', ['#A#', ' B ', '# #'], {
-            '#': '#c:ingots/bronze',
-            A: 'embers:caminite_bricks',
-            B: '#c:plates/bronze'
-        })
-        .id('decursio_companion:mechanical_core')
-    event
-        .shaped('embers:ember_bore', ['#A#', '#B#', 'CCC'], {
-            '#': 'embers:caminite_bricks',
-            A: '#c:ingots/copper',
-            B: 'embers:mechanical_core',
-            C: '#c:ingots/bronze'
-        })
-        .id('decursio_companion:ember_bore')
-    event
-        .shaped('embers:ember_activator', ['###', '#B#', 'AAA'], {
-            '#': '#c:ingots/copper',
-            A: '#c:plates/bronze',
-            B: 'embers:ancient_motive_core'
-        })
-        .id('decursio_companion:ember_activator')
-    event
-        .shaped('ytech:copper_shears', [' # ', 'A #', 'AA '], {
-            '#': '#c:plates/copper',
-            A: '#c:ingots/copper'
-        })
-        .id('decursio_companion:copper_shears')
-    event
-        .shaped('ytech:bronze_shears', [' # ', 'A #', 'AA '], {
-            '#': '#c:plates/bronze',
-            A: 'emendatusenigmatica:bronze_ingot'
-        })
-        .id('decursio_companion:bronze_shears')
-    event
-        .shaped('ytech:copper_knife', ['#', 'A'], {
-            '#': '#c:ingots/copper',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:copper_knife')
-    event
-        .shaped('overgeared:steel_helmet', ['###', '# #'], {
-            '#': '#c:ingots/steel'
-        })
-        .id('decursio_companion:steel_helmet')
-    event
-        .shaped('overgeared:steel_chestplate', ['# #', '###', '###'], {
-            '#': '#c:ingots/steel'
-        })
-        .id('decursio_companion:steel_chestplate')
-    event
-        .shaped('overgeared:steel_leggings', ['###', '# #', '# #'], {
-            '#': '#c:ingots/steel'
-        })
-        .id('decursio_companion:steel_leggings')
-    event
-        .shaped('overgeared:steel_boots', ['# #', '# #'], {
-            '#': '#c:ingots/steel'
-        })
-        .id('decursio_companion:steel_boots')
-    event
-        .shaped('mazusfurnaces:iron_furnace', ['###', 'ABA', 'AAA'], {
-            '#': '#c:plates/dawnstone',
-            A: 'embers:caminite_bricks',
-            B: 'embers:ember_crystal_cluster'
-        })
-        .id('decursio_companion:dwarven_bloomery')
-    event
-        .shapeless('minecraft:mud', ['#minecraft:dirt', 'minecraft:clay'])
-        .id('decursio_companion:mud')
-    event
-        .shaped('firstworks:basket', ['# #', 'A A', 'BAB'], {
-            '#': '#c:rods/wooden',
-            A: 'farmersdelight:canvas',
-            B: 'totemic:cedar_leaves'
-        })
-        .id('decursio_companion:woven_basket')
-    event
-        .shaped('firstworks:pottery_wheel', ['###', 'ABA', 'C C'], {
-            '#': '#c:stones',
-            A: '#minecraft:wooden_slabs',
-            B: 'emendatusenigmatica:wood_gear',
-            C: '#minecraft:logs'
-        })
-        .id('decursio_companion:pottery_wheel')
-    event
-        .shapeless(Item.of('ytech:unfired_brick', 2), [
-            'minecraft:clay_ball',
-            'minecraft:clay_ball'
-        ])
-        .id('decursio_companion:unfired_clay_brick')
-    event
-        .shapeless(Item.of('embers:unfired_caminite_brick', 2), [
-            'embers:caminite_blend',
-            'embers:caminite_blend'
-        ])
-        .id('decursio_companion:unfired_caminite_brick')
-    event
-        .shaped('firstworks:loom', ['###', 'ABA', 'B B'], {
-            '#': '#minecraft:wooden_slabs',
-            A: 'emendatusenigmatica:wood_gear',
-            B: '#minecraft:planks'
-        })
-        .id('decursio_companion:loom')
-    event
-        .shaped('firstworks:bellows', ['###', 'AAA', '#B#'], {
-            '#': '#minecraft:planks',
-            A: '#c:leathers',
-            B: '#c:rods/copper'
-        })
-        .id('decursio_companion:bellows')
-    event
-        .shaped(
-            Item.of('farmersdelight:straw_bale_stairs', 4),
-            ['  #', ' ##', '###'],
-            { '#': 'farmersdelight:straw_bale' }
-        )
-        .id('farmersdelight:straw_stairs')
-    event
-        .shaped(Item.of('farmersdelight:straw_bale_slab', 6), ['###'], {
-            '#': 'farmersdelight:straw_bale'
-        })
-        .id('farmersdelight:straw_slabs')
-    event
-        .shaped('ytech:basket', [' # ', '# #', '###'], { '#': '#c:straws' })
-        .id('decursio_companion:basket')
-    event
-        .shaped('minecraft:copper_ingot', ['###', '###', '###'], {
-            '#': '#c:nuggets/copper'
-        })
-        .group('emendatusenigmatica')
-        .id('emendatusenigmatica:ingot/from_nugget/copper')
-    event
-        .shaped('minecraft:shears', [' # ', 'A #', 'AA '], {
-            '#': '#c:plates/iron',
-            A: '#c:ingots/iron'
-        })
-        .id('decursio_companion:iron_shears')
-    event
-        .shaped('ytech:divining_rod', ['# #', '###', ' # '], {
-            '#': '#c:rods/wooden'
-        })
-        .id('decursio_companion:divining_rod')
-    event
-        .shaped('ytech:strainer', ['# #', '#A#', '###'], {
-            '#': '#minecraft:logs',
-            A: 'ytech:wooden_box'
-        })
-        .id('decursio_companion:strainer')
-    event
-        .shaped('ytech:tool_rack', ['###', '###', '###'], {
-            '#': '#minecraft:wooden_slabs'
-        })
-        .id('decursio_companion:tool_rack')
-    event
-        .shaped('ytech:wooden_box', ['# #', '###'], {
-            '#': '#minecraft:wooden_slabs'
-        })
-        .id('decursio_companion:wooden_box')
-    event
-        .shaped('ytech:twine_mesh', ['###', '###', '###'], {
-            '#': 'farmersdelight:safety_net'
-        })
-        .id('decursio_companion:twine_mesh')
-    event
-        .shaped('ytech:flint_spear', ['  #', ' A ', 'A  '], {
-            '#': 'minecraft:flint',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:flint_spear')
-    event
-        .shapeless('minecraft:packed_mud', [
-            'minecraft:mud',
-            'farmersdelight:straw'
-        ])
-        .id('decursio_companion:packed_mud')
-    event
-        .shaped(Item.of('minecraft:bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:brick',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:bricks')
-    event
-        .shaped(Item.of('embers:caminite_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'embers:caminite_brick',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:caminite_bricks')
-    event
-        .shaped(Item.of('minecraft:stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:stone_bricks')
-    event
-        .shaped(Item.of('minecraft:deepslate_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:polished_deepslate',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:deepslate_bricks')
-    event
-        .shapeless(Item.of('minecraft:prismarine_bricks', 10), [
-            'minecraft:prismarine_shard',
-            'firstworks:mortar',
-            'minecraft:prismarine_shard',
-            'firstworks:mortar',
-            'minecraft:prismarine_shard',
-            'firstworks:mortar',
-            'minecraft:prismarine_shard',
-            'firstworks:mortar',
-            'minecraft:prismarine_shard'
-        ])
-        .id('decursio_companion:prismarine_bricks')
-    event
-        .shaped(Item.of('minecraft:mud_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:packed_mud',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:mud_bricks')
-    event
-        .shaped(Item.of('minecraft:nether_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:nether_brick',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:nether_bricks')
-    event
-        .shaped(Item.of('minecraft:red_nether_bricks', 10), ['#A#', 'ABA', '#A#'], {
-            '#': 'minecraft:nether_brick',
-            A: 'firstworks:mortar',
-            B: 'minecraft:nether_wart'
-        })
-        .id('decursio_companion:red_nether_bricks')
-    event
-        .shaped(
-            Item.of('minecraft:polished_blackstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'minecraft:polished_blackstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:polished_blackstone_bricks')
-    event
-        .shaped(Item.of('minecraft:end_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:end_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:end_stone_bricks')
-    event
-        .shaped(Item.of('minecraft:quartz_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:quartz_block',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:quartz_bricks')
-    event
-        .shaped(Item.of('ae2:quartz_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ae2:cut_quartz_block',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:decorative/certus_quartz_bricks')
-    event
-        .shaped(Item.of('ae2:sky_stone_brick', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ae2:smooth_sky_stone_block',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:decorative/sky_stone_brick')
-    event
-        .shaped(
-            Item.of('born_in_chaos_v1:black_argillite_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'born_in_chaos_v1:fired_black_argillite', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:black_argillite_brick_k')
-    event
-        .shaped(Item.of('embers:archaic_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'embers:archaic_brick',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:archaic_bricks')
-    event
-        .shaped(Item.of('embers:ashen_brick', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'embers:ashen_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:ashen_brick_2')
-    event
-        .shaped(
-            Item.of('eternal_starlight:grimstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_grimstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:grimstone_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:voidstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_voidstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:voidstone_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:eternal_ice_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:eternal_ice', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:eternal_ice_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:haze_ice_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:haze_ice', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:haze_ice_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:nebulaite_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:nebulaite', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:nebulaite_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:radianite_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_radianite', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:radianite_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:flare_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:flare_brick', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:flare_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:polished_abysslate_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_abysslate', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:polished_abysslate_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:polished_thermabysslate_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            {
-                '#': 'eternal_starlight:polished_thermabysslate',
-                A: 'firstworks:mortar'
-            }
-        )
-        .id('decursio_companion:polished_thermabysslate_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:polished_cryobysslate_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_cryobysslate', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:polished_cryobysslate_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:nightfall_mud_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:packed_nightfall_mud', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:nightfall_mud_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:springstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_springstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:springstone_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:thermal_springstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:thermal_springstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:thermal_springstone_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:flowglaze_bricks', 10),
-            ['#A#', 'ABA', 'CAC'],
-            {
-                '#': 'eternal_starlight:flowglaze',
-                A: 'firstworks:mortar',
-                B: [
-                    'eternal_starlight:flowglaze',
-                    'eternal_starlight:grimstone_bricks'
-                ],
-                C: 'eternal_starlight:grimstone_bricks'
-            }
-        )
-        .id('decursio_companion:shapeled/flowglaze_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:amaramber_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:amaramber_ingot', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:amaramber_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:toxite_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:polished_toxite', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:toxite_bricks')
-    event
-        .shaped(
-            Item.of('eternal_starlight:polished_doomeden_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'eternal_starlight:doomeden_bricks', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:polished_doomeden_bricks')
-    event
-        .shaped(Item.of('goety:end_basalt_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:end_basalt',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:end/end_basalt_bricks')
-    event
-        .shaped(Item.of('goety:end_rock_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:end_rock',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:end/end_rock_bricks')
-    event
-        .shaped(Item.of('goety:shade_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:shade_stone_polished',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:shade/shade_stone_bricks')
-    event
-        .shaped(Item.of('goety:crag_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:cragrocks',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:crag/crag_bricks')
-    event
-        .shaped(Item.of('goety:highrock_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:polished_highrock',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:highrock/highrock_bricks')
-    event
-        .shaped(Item.of('goety:siltstone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:smooth_siltstone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:silt/siltstone_bricks')
-    event
-        .shaped(Item.of('goety:ominous_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'goety:polished_ominous_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:ominous/ominous_stone_bricks')
-    event
-        .shaped(Item.of('goety:snow_bricks', 10), ['#A#', 'ABA', 'CAC'], {
-            '#': '#c:stone',
-            A: 'firstworks:mortar',
-            B: ['#c:stone', 'minecraft:snow_block'],
-            C: 'minecraft:snow_block'
-        })
-        .id('decursio_companion:snow_bricks/snow_bricks')
-    event
-        .shaped(
-            Item.of('immersiveengineering:slag_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': '#c:slag', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:crafting/slag_brick')
-    event
-        .shaped(
-            Item.of('immersiveengineering:hempcrete_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'immersiveengineering:hempcrete', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:crafting/hempcrete_brick')
-    event
-        .shaped(
-            Item.of('immersiveengineering:concrete_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'immersiveengineering:concrete_tile', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:crafting/concrete_brick')
-    event
-        .shaped(
-            Item.of('integrateddynamics:crystalized_menril_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            {
-                '#': 'integrateddynamics:crystalized_menril_block',
-                A: 'firstworks:mortar'
-            }
-        )
-        .id('decursio_companion:crafting/crystalized_menril_brick')
-    event
-        .shaped(
-            Item.of('integrateddynamics:crystalized_chorus_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            {
-                '#': 'integrateddynamics:crystalized_chorus_block',
-                A: 'firstworks:mortar'
-            }
-        )
-        .id('decursio_companion:crafting/crystalized_chorus_brick')
-    event
-        .shaped(Item.of('cataclysm:obsidian_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:obsidian',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:obsidian_bricks')
-    event
-        .shaped(
-            Item.of('cataclysm:azure_seastone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'cataclysm:polished_azure_seastone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:azure_seastone_bricks')
-    event
-        .shaped(
-            Item.of('modern_industrialization:fire_clay_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            {
-                '#': 'modern_industrialization:fire_clay_brick',
-                A: 'firstworks:mortar'
-            }
-        )
-        .id('decursio_companion:materials/fire_clay_bricks')
-    event
-        .shaped(
-            Item.of('naturalist:shellstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'naturalist:shellstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:shellstone_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:travertine_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:polished_travertine', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:travertine_bricks')
-    event
-        .shaped(Item.of('natures_spirit:chert_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'natures_spirit:polished_chert',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:chert_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:white_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:white_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:white_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:light_gray_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:light_gray_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:light_gray_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:gray_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:gray_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:gray_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:black_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:black_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:black_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:brown_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:brown_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:brown_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:red_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:red_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:red_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:orange_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:orange_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:orange_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:yellow_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:yellow_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:yellow_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:lime_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:lime_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:lime_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:green_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:green_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:green_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:cyan_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:cyan_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:cyan_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:light_blue_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:light_blue_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:light_blue_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:blue_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:blue_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:blue_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:purple_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:purple_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:purple_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:magenta_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:magenta_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:magenta_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('natures_spirit:pink_kaolin_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'natures_spirit:pink_kaolin', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:pink_kaolin_bricks')
-    event
-        .shaped(
-            Item.of('thaumaturge:stone_arcane_brick', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'thaumaturge:stone_arcane', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:stone_arcane_brick')
-    event
-        .shaped(Item.of('thaumaturge:amber_brick', 10), ['#A#', 'A#A', '#A#'], {
-            '#': '#c:storage_blocks/amber',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:amber_brick')
-    event
-        .shaped(
-            Item.of('undergarden:depthrock_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'undergarden:polished_depthrock', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:depthrock_bricks')
-    event
-        .shaped(
-            Item.of('undergarden:shiverstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'undergarden:shiverstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:shiverstone_bricks')
-    event
-        .shaped(
-            Item.of('undergarden:dreadrock_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'undergarden:dreadrock', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:dreadrock_bricks')
-    event
-        .shaped(
-            Item.of('legendary_monsters:ancient_dripstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            {
-                '#': 'legendary_monsters:ancient_dripstone_block',
-                A: 'firstworks:mortar'
-            }
-        )
-        .id('decursio_companion:ancient_dripstone_bricks')
-    event
-        .shaped(
-            Item.of('legendary_monsters:enderstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'legendary_monsters:enderstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:enderstone_bricks')
-    event
-        .shaped(Item.of('astralsorcery:marble_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'astralsorcery:marble_raw',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:marble/marble_bricks')
-    event
-        .shaped(
-            Item.of('astralsorcery:sooty_marble_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'astralsorcery:sooty_marble_raw', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:sooty_marble/sooty_marble_bricks')
-    event
-        .shaped(Item.of('ytech:terracotta_bricks', 4), ['##', '##'], {
-            '#': 'minecraft:terracotta'
-        })
-        .id('decursio_companion:terracotta_bricks')
-    event
-        .shaped(Item.of('ytech:terracotta_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'minecraft:terracotta',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:terracotta_bricks_2')
-    event
-        .shaped(Item.of('ad_astra:moon_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ad_astra:moon_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:moon_stone_bricks')
-    event
-        .shaped(Item.of('ad_astra:mars_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ad_astra:mars_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:mars_stone_bricks')
-    event
-        .shaped(
-            Item.of('ad_astra:venus_sandstone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'ad_astra:venus_sandstone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:venus_sandstone_bricks')
-    event
-        .shaped(Item.of('ad_astra:venus_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ad_astra:venus_stone',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:venus_stone_bricks')
-    event
-        .shaped(
-            Item.of('ad_astra:mercury_stone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'ad_astra:mercury_stone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:mercury_stone_bricks')
-    event
-        .shaped(
-            Item.of('ad_astra:glacio_stone_bricks', 10),
-            ['#A#', 'A#A', '#A#'],
-            { '#': 'ad_astra:glacio_stone', A: 'firstworks:mortar' }
-        )
-        .id('decursio_companion:glacio_stone_bricks')
-    event
-        .shaped(Item.of('ad_astra:permafrost_bricks', 10), ['#A#', 'A#A', '#A#'], {
-            '#': 'ad_astra:permafrost',
-            A: 'firstworks:mortar'
-        })
-        .id('decursio_companion:permafrost_bricks')
-    event
-        .shaped('minecraft:string', ['###'], {
-            '#': 'immersiveengineering:hemp_fiber'
-        })
-        .id('decursio_companion:string_from_hemp')
-    event
-        .shaped('ytech:grass_bed', ['###', 'AAA'], {
-            '#': 'firstworks:cloth',
-            A: '#c:storage_blocks/straw'
-        })
-        .id('decursio_companion:grass_bed')
-    event
-        .shaped('farmersdelight:rope', ['#', '#', '#'], {
-            '#': 'farmersdelight:straw'
-        })
-        .id('decursio_companion:rope_crafting')
-    event
-        .shaped('minecraft:white_bed', ['###', 'AAA'], {
-            '#': '#c:wools/white',
-            A: '#immersiveengineering:treated_wood'
-        })
-        .id('decursio_companion:white_bed')
-    event
-        .shaped('minecraft:black_bed', ['###', 'AAA'], {
-            '#': '#c:wools/black',
-            A: '#immersiveengineering:treated_wood'
-        })
-        .id('decursio_companion:black_bed')
-    event
-        .shaped('minecraft:blue_bed', ['###', 'AAA'], {
-            '#': '#c:wools/blue',
-            A: '#immersiveengineering:treated_wood'
-        })
-        .id('decursio_companion:blue_bed')
-    event
-        .shaped('minecraft:golden_pickaxe', ['###', ' A ', ' A '], {
-            '#': '#c:ingots/gold',
-            A: '#c:rods/wooden'
-        })
-        .id('decursio_companion:golden_pickaxe')
-    event
-        .shaped('minecraft:cobblestone', ['##', '##'], {
-            '#': 'overgeared:knappable_rock'
-        })
-        .id('decursio_companion:cobblestone_from_rocks')
-    event
-        .shaped('ytech:crafting_workspace', ['#A', 'A#'], {
-            '#': '#c:rods/wooden',
-            A: '#c:straws'
-        })
-        .id('decursio_companion:crafting_workspace')
-    event
-        .shaped('horsepowered:flint_and_tinder', ['#A', 'A '], {
-            '#': 'farmersdelight:straw',
-            A: 'minecraft:flint'
-        })
-        .id('decursio_companion:flint_and_tinder')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:golden_pickaxe_head' }
-            ],
-            result: { id: 'minecraft:golden_pickaxe', count: 1 }
-        })
-        .id('decursio_companion:bronze_pickaxe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:golden_axe_head' }
-            ],
-            result: { id: 'minecraft:golden_axe', count: 1 }
-        })
-        .id('decursio_companion:bronze_axe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:golden_shovel_head' }
-            ],
-            result: { id: 'minecraft:golden_shovel', count: 1 }
-        })
-        .id('decursio_companion:bronze_shovel_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:iron_sword_blade' }
-            ],
-            result: { id: 'minecraft:iron_sword', count: 1 }
-        })
-        .id('decursio_companion:iron_sword_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:iron_pickaxe_head' }
-            ],
-            result: { id: 'minecraft:iron_pickaxe', count: 1 }
-        })
-        .id('decursio_companion:iron_pickaxe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:iron_axe_head' }
-            ],
-            result: { id: 'minecraft:iron_axe', count: 1 }
-        })
-        .id('decursio_companion:iron_axe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:iron_shovel_head' }
-            ],
-            result: { id: 'minecraft:iron_shovel', count: 1 }
-        })
-        .id('decursio_companion:iron_shovel_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:iron_hoe_head' }
-            ],
-            result: { id: 'minecraft:iron_hoe', count: 1 }
-        })
-        .id('decursio_companion:iron_hoe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'overgeared:golden_sword_blade' }
-            ],
-            result: { id: 'minecraft:golden_sword', count: 1 }
-        })
-        .id('decursio_companion:bronze_sword_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:lead_sword_blade' }
-            ],
-            result: { id: 'embers:lead_sword', count: 1 }
-        })
-        .id('decursio_companion:lead_sword_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:lead_pickaxe_head' }
-            ],
-            result: { id: 'embers:lead_pickaxe', count: 1 }
-        })
-        .id('decursio_companion:lead_pickaxe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [{ tag: 'c:rods/wooden' }, { item: 'embers:lead_axe_head' }],
-            result: { id: 'embers:lead_axe', count: 1 }
-        })
-        .id('decursio_companion:lead_axe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:lead_shovel_head' }
-            ],
-            result: { id: 'embers:lead_shovel', count: 1 }
-        })
-        .id('decursio_companion:lead_shovel_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [{ tag: 'c:rods/wooden' }, { item: 'embers:lead_hoe_head' }],
-            result: { id: 'embers:lead_hoe', count: 1 }
-        })
-        .id('decursio_companion:lead_hoe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:silver_sword_blade' }
-            ],
-            result: { id: 'embers:silver_sword', count: 1 }
-        })
-        .id('decursio_companion:silver_sword_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:silver_pickaxe_head' }
-            ],
-            result: { id: 'embers:silver_pickaxe', count: 1 }
-        })
-        .id('decursio_companion:silver_pickaxe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:silver_axe_head' }
-            ],
-            result: { id: 'embers:silver_axe', count: 1 }
-        })
-        .id('decursio_companion:silver_axe_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:silver_shovel_head' }
-            ],
-            result: { id: 'embers:silver_shovel', count: 1 }
-        })
-        .id('decursio_companion:silver_shovel_primitive')
-    event
-        .custom({
-            type: 'overgeared:crafting_shapeless',
-            ingredients: [
-                { tag: 'c:rods/wooden' },
-                { item: 'embers:silver_hoe_head' }
-            ],
-            result: { id: 'embers:silver_hoe', count: 1 }
-        })
-        .id('decursio_companion:silver_hoe_primitive')
+    event.remove({ id: 'witchery:ritual/rite_of_sunbinding' })
+    event.remove({ id: 'goety:totem_of_roots' })
+    event.remove({ id: 'goety:haunted/haunted_sapling_craft' })
+    event.remove({ id: 'goety:magic_emerald_craft' })
+    event.remove({ id: 'goety:savage_tooth_craft' })
+    event.remove({ id: 'goety:haunted/haunted_jug' })
+    event.remove({ id: 'goety:chill_fabric' })
+    event.remove({ id: 'goety:dark_fabric' })
+    event.remove({ id: 'goety:gale_fabric' })
+    event.remove({ id: 'goety:magic_fabric' })
+    event.remove({ id: 'goety:occult_fabric' })
+    event.remove({ id: 'goety:spirit_fabric' })
+    event.remove({ id: 'goety:witch_hat' })
+    event.remove({ id: 'goety:switch/witch_hat_hedge_reverse' })
+    event.remove({ id: 'goety:switch/witch_hat_hedge' })
+    event.remove({ id: 'goety:witch_robe' })
+    event.remove({ id: 'goety:switch/witch_robe_hedge_reverse' })
+    event.remove({ id: 'goety:switch/witch_robe_hedge' })
+    event.remove({ id: 'goety:sculk_grower' })
+    event.remove({ id: 'goety:summon_apostle2' })
+    event.remove({ id: 'overgeared:steel_ingot_from_cooling' })
+    event.remove({ id: 'overgeared:crude_steel_from_cooling' })
+    event.remove({ id: 'witchery:cauldron_crafting/mutandis_extremis' })
+    event.remove({ id: 'goety:forbidden_scroll' })
+    event.remove({ id: 'thaumaturge:dust_trigger/bookshelf_to_thaumonomicon' })
+    event.remove({ id: 'legendary_monsters:iron_ingot_knights_sword_half' })
+    event.remove({ id: 'oritech:iron_dust' })
+    event.remove({ id: 'embers:alchemy/dynamic_crystal_seed' })
+    event.remove({ id: 'embers:alchemy/nickel_crystal_seed' })
+    event.remove({ id: 'embers:alchemy/iron_crystal_seed' })
+    event.remove({ id: 'embers:alchemy/isolated_materia' })
+    event.remove({ id: 'immersiveengineering:crafting/alloybrick_from_slab' })
+    event.remove({ id: 'immersiveengineering:crafting/cokebrick_from_slab' })
+    event.remove({ id: 'immersiveengineering:crafting/blastbrick_from_slab' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/electrum' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/adamant' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/coppergem' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/nickelgem' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/duratium' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/platinumgem' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/biosteel' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/goldgem' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/irongem' })
+    event.remove({ id: 'oritech:compat/immersiveengineering/alloying/energite' })
+    event.remove({ id: 'goety:pale_steel_ingot' })
+    event.remove({ id: 'goety:empty_focus_craft2' })
+    event.shaped('minecraft:trident', ['## ', '#A ', '  B'], { '#': 'goety:savage_tooth', 'A': 'minecraft:heart_of_the_sea', 'B': 'minecraft:prismarine_shard' }).id('decursio_companion:trident')
+    event.remove({ id: 'naturescompass:natures_compass' })
+    event.remove({ id: 'goety:focus/prisma_beam_focus' })
+    event.remove({ id: 'goety:focus/swarm_focus' })
+    event.remove({ id: 'goety:focus/ignite_focus' })
+    event.remove({ id: 'goety:focus/rotation_focus' })
+    event.remove({ id: 'goety:focus/shocking_focus' })
+    event.remove({ id: 'goety:focus/frost_breath_focus' })
+    event.remove({ id: 'goety:focus/earth_punch_focus' })
+    event.remove({ id: 'goety:focus/scatter_focus' })
+    event.remove({ id: 'goety:focus/sensing_focus' })
+    event.remove({ id: 'goety:focus/biting_focus' })
+    event.remove({ id: 'goety:focus/charge_focus' })
+    event.remove({ id: 'goety:focus/quaking_focus' })
+    event.remove({ id: 'goety:focus/water_whip_focus' })
+    event.remove({ id: 'goety:focus/crafting_focus' })
+    event.remove({ id: 'goety:focus/updraft_focus' })
+    event.remove({ id: 'goety:focus/pulverize_focus' })
+    event.remove({ id: 'goety:focus/cushion_focus' })
+    event.remove({ id: 'goety:focus/command_focus' })
+    event.remove({ id: 'goety:focus/water_jet_focus' })
+    event.remove({ id: 'goety:focus/burrowing_focus' })
+    event.remove({ id: 'goety:focus/iron_hide_focus' })
+    event.remove({ id: 'goety:focus/smack_stone_focus' })
+    event.remove({ id: 'goety:focus/fire_breath_focus' })
+    event.remove({ id: 'goety:focus/soul_light_focus' })
+    event
+                                        .shaped('minecraft:stone_hoe', ['##', ' A', ' A'], {
+                                            '#': '#c:cobblestones',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('minecraft:stone_hoe')
+                                    event
+                                        .shaped('embers:raw_caminite_block', ['##', '##'], {
+                                            '#': 'embers:caminite_blend'
+                                        })
+                                        .id('decursio_companion:raw_caminite_block')
+                                    event
+                                        .shaped('embers:raw_caminite_plate', ['###', '###', '###'], {
+                                            '#': 'embers:caminite_blend'
+                                        })
+                                        .id('decursio_companion:raw_caminite_plate')
+                                    event
+                                        .shaped('ytech:tree_stump', ['###', '###', 'AAA'], {
+                                            '#': '#minecraft:logs',
+                                            A: '#c:cobblestones'
+                                        })
+                                        .id('decursio_companion:tree_stump')
+                                    event
+                                        .shaped('ytech:copper_mesh', ['###', '###', '###'], {
+                                            '#': '#c:rods/copper'
+                                        })
+                                        .id('decursio_companion:copper_mesh')
+                                    event
+                                        .shaped('ytech:bronze_mesh', ['###', '###', '###'], {
+                                            '#': '#c:rods/bronze'
+                                        })
+                                        .id('decursio_companion:bronze_mesh')
+                                    event
+                                        .shaped('minecraft:map', ['###', '###', '###'], { '#': 'minecraft:paper' })
+                                        .id('decursio_companion:map')
+                                    event
+                                        .shaped('farmersdelight:golden_knife', ['#', 'A'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_knife')
+                                    event
+                                        .shaped('minecraft:golden_sword', ['#', '#', 'A'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_sword')
+                                    event
+                                        .shaped('shieldexp:golden_shield', ['###', '#A#', '###'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_shield')
+                                    event
+                                        .shaped('minecraft:golden_hoe', ['##', ' A', ' A'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_hoe')
+                                    event
+                                        .shaped('overgeared:smithing_hammer', [' # ', ' A#', 'A  '], {
+                                            '#': '#c:ingots/bronze',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:bronze_hammer')
+                                    event
+                                        .shaped('minecraft:golden_axe', ['##', '#A', ' A'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_axe')
+                                    event
+                                        .shaped('minecraft:golden_shovel', ['#', 'A', 'A'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:bronze_shovel')
+                                    event
+                                        .shaped('overgeared:steel_sword', ['#', '#', 'A'], {
+                                            '#': '#c:ingots/steel',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:steel_sword')
+                                    event
+                                        .shaped('overgeared:steel_pickaxe', ['###', ' A ', ' A '], {
+                                            '#': '#c:ingots/steel',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:steel_pickaxe')
+                                    event
+                                        .shaped('overgeared:steel_axe', ['##', '#A', ' A'], {
+                                            '#': '#c:ingots/steel',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:steel_axe')
+                                    event
+                                        .shaped('overgeared:steel_shovel', ['#', 'A', 'A'], {
+                                            '#': '#c:ingots/steel',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:steel_shovel')
+                                    event
+                                        .shaped('overgeared:steel_hoe', ['##', ' A', ' A'], {
+                                            '#': '#c:ingots/steel',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:steel_hoe')
+                                    event
+                                        .shaped('overgeared:copper_sword', ['#', '#', 'A'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_sword')
+                                    event
+                                        .shaped('overgeared:copper_pickaxe', ['###', ' A ', ' A '], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_pickaxe')
+                                    event
+                                        .shaped('overgeared:copper_axe', ['##', '#A', ' A'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_axe')
+                                    event
+                                        .shaped('overgeared:copper_shovel', ['#', 'A', 'A'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_shovel')
+                                    event
+                                        .shaped('overgeared:copper_hoe', ['##', ' A', ' A'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_hoe')
+                                    event
+                                        .shaped('mazusfurnaces:earth_lining', ['#A#', '###'], {
+                                            '#': '#minecraft:dirt',
+                                            A: '#c:straws'
+                                        })
+                                        .id('decursio_companion:earth_lining')
+                                    event
+                                        .shaped('horsepowered:chopper', ['###', '#A#', 'BBB'], {
+                                            '#': '#c:fences/wooden',
+                                            A: ['#c:plates/copper', '#c:plates/lead', '#c:plates/silver'],
+                                            B: '#minecraft:logs'
+                                        })
+                                        .id('decursio_companion:crafting/chopper')
+                                    event
+                                        .shaped('horsepowered:animal_trap', ['#A#', 'A A', '#A#'], {
+                                            '#': '#minecraft:planks',
+                                            A: '#c:fences/wooden'
+                                        })
+                                        .id('decursio_companion:crafting/animal_trap')
+                                    event
+                                        .shaped('minecraft:saddle', ['###', '#A#'], {
+                                            '#': '#c:leathers',
+                                            A: 'minecraft:tripwire_hook'
+                                        })
+                                        .id('decursio_companion:saddle')
+                                    event
+                                        .shapeless('natures_spirit:whole_pizza', [
+                                            '#c:doughs',
+                                            'farmersdelight:tomato_sauce',
+                                            'natures_spirit:cheese_bucket'
+                                        ])
+                                        .id('decursio_companion:pizza')
+                                    event
+                                        .shaped('yo_hooks:gold_hook_head', ['##', 'A#'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: '#c:nuggets/bronze'
+                                        })
+                                        .id('decursio_companion:gold_hook_head')
+                                    event
+                                        .shaped('minecraft:chain x3', ['#', 'A', '#'], {
+                                            '#': '#c:nuggets/copper',
+                                            A: '#c:ingots/copper'
+                                        })
+                                        .id('decursio_companion:chain_from_copper')
+                                    event
+                                        .shaped('decursio_companion:skeletal_helmet', ['###', '# #'], {
+                                            '#': 'born_in_chaos_v1:fused_bone'
+                                        })
+                                        .id('decursio_companion:skeletal_helmet')
+                                    event
+                                        .shaped('decursio_companion:skeletal_chestplate', ['# #', 'A#A', 'A#A'], {
+                                            '#': 'born_in_chaos_v1:fused_bone',
+                                            A: 'totemic:buffalo_hide'
+                                        })
+                                        .id('decursio_companion:skeletal_chestplate')
+                                    event
+                                        .shaped('decursio_companion:skeletal_leggings', ['###', 'A A', 'A A'], {
+                                            '#': 'born_in_chaos_v1:fused_bone',
+                                            A: 'totemic:buffalo_hide'
+                                        })
+                                        .id('decursio_companion:skeletal_leggings')
+                                    event
+                                        .shaped('decursio_companion:skeletal_boots', ['# #', 'A A'], {
+                                            '#': 'totemic:buffalo_hide',
+                                            A: 'born_in_chaos_v1:fused_bone'
+                                        })
+                                        .id('decursio_companion:skeletal_boots')
+                                    event
+                                        .shaped('launchers_and_arrows:long_bow', ['#AB', 'C B', '#AB'], {
+                                            '#': '#c:ingots/iron',
+                                            A: '#minecraft:planks',
+                                            B: 'minecraft:string',
+                                            C: 'minecraft:stick'
+                                        })
+                                        .id('decursio_companion:long_bow')
+                                    event
+                                        .shaped('launchers_and_arrows:rapid_bow', ['#AB', 'A B', 'CAB'], {
+                                            '#': '#c:ingots/gold',
+                                            A: 'minecraft:stick',
+                                            B: 'minecraft:string',
+                                            C: '#c:ingots/iron'
+                                        })
+                                        .id('decursio_companion:rapid_bow')
+                                    event
+                                        .shaped('launchers_and_arrows:multishot_bow', ['#AB', 'C B', 'DAB'], {
+                                            '#': '#c:storage_blocks/copper',
+                                            A: '#minecraft:planks',
+                                            B: 'minecraft:string',
+                                            C: 'minecraft:stick',
+                                            D: '#c:ingots/iron'
+                                        })
+                                        .id('decursio_companion:multishot_bow')
+                                    event
+                                        .shaped('embers:mechanical_core', ['#A#', ' B ', '# #'], {
+                                            '#': '#c:ingots/bronze',
+                                            A: 'embers:caminite_bricks',
+                                            B: '#c:plates/bronze'
+                                        })
+                                        .id('decursio_companion:mechanical_core')
+                                    event
+                                        .shaped('embers:ember_bore', ['#A#', '#B#', 'CCC'], {
+                                            '#': 'embers:caminite_bricks',
+                                            A: '#c:ingots/copper',
+                                            B: 'embers:mechanical_core',
+                                            C: '#c:ingots/bronze'
+                                        })
+                                        .id('decursio_companion:ember_bore')
+                                    event
+                                        .shaped('embers:ember_activator', ['###', '#B#', 'AAA'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:plates/bronze',
+                                            B: 'embers:ancient_motive_core'
+                                        })
+                                        .id('decursio_companion:ember_activator')
+                                    event
+                                        .shaped('ytech:copper_shears', [' # ', 'A #', 'AA '], {
+                                            '#': '#c:plates/copper',
+                                            A: '#c:ingots/copper'
+                                        })
+                                        .id('decursio_companion:copper_shears')
+                                    event
+                                        .shaped('ytech:bronze_shears', [' # ', 'A #', 'AA '], {
+                                            '#': '#c:plates/bronze',
+                                            A: 'emendatusenigmatica:bronze_ingot'
+                                        })
+                                        .id('decursio_companion:bronze_shears')
+                                    event
+                                        .shaped('ytech:copper_knife', ['#', 'A'], {
+                                            '#': '#c:ingots/copper',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:copper_knife')
+                                    event
+                                        .shaped('overgeared:steel_helmet', ['###', '# #'], {
+                                            '#': '#c:ingots/steel'
+                                        })
+                                        .id('decursio_companion:steel_helmet')
+                                    event
+                                        .shaped('overgeared:steel_chestplate', ['# #', '###', '###'], {
+                                            '#': '#c:ingots/steel'
+                                        })
+                                        .id('decursio_companion:steel_chestplate')
+                                    event
+                                        .shaped('overgeared:steel_leggings', ['###', '# #', '# #'], {
+                                            '#': '#c:ingots/steel'
+                                        })
+                                        .id('decursio_companion:steel_leggings')
+                                    event
+                                        .shaped('overgeared:steel_boots', ['# #', '# #'], {
+                                            '#': '#c:ingots/steel'
+                                        })
+                                        .id('decursio_companion:steel_boots')
+                                    event
+                                        .shaped('mazusfurnaces:iron_furnace', ['###', 'ABA', 'AAA'], {
+                                            '#': '#c:plates/dawnstone',
+                                            A: 'embers:caminite_bricks',
+                                            B: 'embers:wildfire_core'
+                                        })
+                                        .id('decursio_companion:dwarven_bloomery')
+                                    event
+                                        .shapeless('minecraft:mud', ['#minecraft:dirt', 'minecraft:clay'])
+                                        .id('decursio_companion:mud')
+                                    event
+                                        .shaped('firstworks:basket', ['# #', 'A A', 'BAB'], {
+                                            '#': '#c:rods/wooden',
+                                            A: 'farmersdelight:canvas',
+                                            B: 'totemic:cedar_leaves'
+                                        })
+                                        .id('decursio_companion:woven_basket')
+                                    event
+                                        .shaped('firstworks:pottery_wheel', ['###', 'ABA', 'C C'], {
+                                            '#': '#c:stones',
+                                            A: '#minecraft:wooden_slabs',
+                                            B: 'emendatusenigmatica:wood_gear',
+                                            C: '#minecraft:logs'
+                                        })
+                                        .id('decursio_companion:pottery_wheel')
+                                    event
+                                        .shapeless(Item.of('ytech:unfired_brick', 2), [
+                                            'minecraft:clay_ball',
+                                            'minecraft:clay_ball'
+                                        ])
+                                        .id('decursio_companion:unfired_clay_brick')
+                                    event
+                                        .shapeless(Item.of('embers:unfired_caminite_brick', 2), [
+                                            'embers:caminite_blend',
+                                            'embers:caminite_blend'
+                                        ])
+                                        .id('decursio_companion:unfired_caminite_brick')
+                                    event
+                                        .shaped('firstworks:loom', ['###', 'ABA', 'B B'], {
+                                            '#': '#minecraft:wooden_slabs',
+                                            A: 'emendatusenigmatica:wood_gear',
+                                            B: '#minecraft:planks'
+                                        })
+                                        .id('decursio_companion:loom')
+                                    event
+                                        .shaped('firstworks:bellows', ['###', 'AAA', '#B#'], {
+                                            '#': '#minecraft:planks',
+                                            A: '#c:leathers',
+                                            B: '#c:rods/copper'
+                                        })
+                                        .id('decursio_companion:bellows')
+                                    event
+                                        .shaped(
+                                            Item.of('farmersdelight:straw_bale_stairs', 4),
+                                            ['  #', ' ##', '###'],
+                                            { '#': 'farmersdelight:straw_bale' }
+                                        )
+                                        .id('farmersdelight:straw_stairs')
+                                    event
+                                        .shaped(Item.of('farmersdelight:straw_bale_slab', 6), ['###'], {
+                                            '#': 'farmersdelight:straw_bale'
+                                        })
+                                        .id('farmersdelight:straw_slabs')
+                                    event
+                                        .shaped('ytech:basket', [' # ', '# #', '###'], { '#': '#c:straws' })
+                                        .id('decursio_companion:basket')
+                                    event
+                                        .shaped('minecraft:copper_ingot', ['###', '###', '###'], {
+                                            '#': '#c:nuggets/copper'
+                                        })
+                                        .group('emendatusenigmatica')
+                                        .id('emendatusenigmatica:ingot/from_nugget/copper')
+                                    event
+                                        .shaped('minecraft:shears', [' # ', 'A #', 'AA '], {
+                                            '#': '#c:plates/iron',
+                                            A: '#c:ingots/iron'
+                                        })
+                                        .id('decursio_companion:iron_shears')
+                                    event
+                                        .shaped('ytech:divining_rod', ['# #', '###', ' # '], {
+                                            '#': '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:divining_rod')
+                                    event
+                                        .shaped('ytech:strainer', ['# #', '#A#', '###'], {
+                                            '#': '#minecraft:logs',
+                                            A: 'ytech:wooden_box'
+                                        })
+                                        .id('decursio_companion:strainer')
+                                    event
+                                        .shaped('ytech:tool_rack', ['###', '###', '###'], {
+                                            '#': '#minecraft:wooden_slabs'
+                                        })
+                                        .id('decursio_companion:tool_rack')
+                                    event
+                                        .shaped('ytech:wooden_box', ['# #', '###'], {
+                                            '#': '#minecraft:wooden_slabs'
+                                        })
+                                        .id('decursio_companion:wooden_box')
+                                    event
+                                        .shaped('ytech:twine_mesh', ['###', '###', '###'], {
+                                            '#': 'farmersdelight:safety_net'
+                                        })
+                                        .id('decursio_companion:twine_mesh')
+                                    event
+                                        .shaped('ytech:flint_spear', ['  #', ' A ', 'A  '], {
+                                            '#': 'minecraft:flint',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:flint_spear')
+                                    event
+                                        .shapeless('minecraft:packed_mud', [
+                                            'minecraft:mud',
+                                            'farmersdelight:straw'
+                                        ])
+                                        .id('decursio_companion:packed_mud')
+                                    event
+                                        .shaped(Item.of('minecraft:bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:brick',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:bricks')
+                                    event
+                                        .shaped(Item.of('embers:caminite_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'embers:caminite_brick',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:caminite_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:stone_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:deepslate_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:polished_deepslate',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:deepslate_bricks')
+                                    event
+                                        .shapeless(Item.of('minecraft:prismarine_bricks', 10), [
+                                            'minecraft:prismarine_shard',
+                                            'firstworks:mortar',
+                                            'minecraft:prismarine_shard',
+                                            'firstworks:mortar',
+                                            'minecraft:prismarine_shard',
+                                            'firstworks:mortar',
+                                            'minecraft:prismarine_shard',
+                                            'firstworks:mortar',
+                                            'minecraft:prismarine_shard'
+                                        ])
+                                        .id('decursio_companion:prismarine_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:mud_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:packed_mud',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:mud_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:nether_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:nether_brick',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:nether_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:red_nether_bricks', 10), ['#A#', 'ABA', '#A#'], {
+                                            '#': 'minecraft:nether_brick',
+                                            A: 'firstworks:mortar',
+                                            B: 'minecraft:nether_wart'
+                                        })
+                                        .id('decursio_companion:red_nether_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('minecraft:polished_blackstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'minecraft:polished_blackstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:polished_blackstone_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:end_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:end_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:end_stone_bricks')
+                                    event
+                                        .shaped(Item.of('minecraft:quartz_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:quartz_block',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:quartz_bricks')
+                                    event
+                                        .shaped(Item.of('ae2:quartz_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ae2:cut_quartz_block',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:decorative/certus_quartz_bricks')
+                                    event
+                                        .shaped(Item.of('ae2:sky_stone_brick', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ae2:smooth_sky_stone_block',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:decorative/sky_stone_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('born_in_chaos_v1:black_argillite_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'born_in_chaos_v1:fired_black_argillite', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:black_argillite_brick_k')
+                                    event
+                                        .shaped(Item.of('embers:archaic_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'embers:archaic_brick',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:archaic_bricks')
+                                    event
+                                        .shaped(Item.of('embers:ashen_brick', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'embers:ashen_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:ashen_brick_2')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:grimstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_grimstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:grimstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:voidstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_voidstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:voidstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:eternal_ice_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:eternal_ice', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:eternal_ice_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:haze_ice_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:haze_ice', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:haze_ice_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:nebulaite_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:nebulaite', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:nebulaite_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:radianite_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_radianite', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:radianite_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:flare_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:flare_brick', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:flare_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:polished_abysslate_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_abysslate', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:polished_abysslate_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:polished_thermabysslate_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            {
+                                                '#': 'eternal_starlight:polished_thermabysslate',
+                                                A: 'firstworks:mortar'
+                                            }
+                                        )
+                                        .id('decursio_companion:polished_thermabysslate_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:polished_cryobysslate_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_cryobysslate', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:polished_cryobysslate_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:nightfall_mud_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:packed_nightfall_mud', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:nightfall_mud_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:springstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_springstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:springstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:thermal_springstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:thermal_springstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:thermal_springstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:flowglaze_bricks', 10),
+                                            ['#A#', 'ABA', 'CAC'],
+                                            {
+                                                '#': 'eternal_starlight:flowglaze',
+                                                A: 'firstworks:mortar',
+                                                B: [
+                                                    'eternal_starlight:flowglaze',
+                                                    'eternal_starlight:grimstone_bricks'
+                                                ],
+                                                C: 'eternal_starlight:grimstone_bricks'
+                                            }
+                                        )
+                                        .id('decursio_companion:shapeled/flowglaze_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:amaramber_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:amaramber_ingot', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:amaramber_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:toxite_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:polished_toxite', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:toxite_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('eternal_starlight:polished_doomeden_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'eternal_starlight:doomeden_bricks', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:polished_doomeden_bricks')
+                                    event
+                                        .shaped(Item.of('goety:end_basalt_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:end_basalt',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:end/end_basalt_bricks')
+                                    event
+                                        .shaped(Item.of('goety:end_rock_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:end_rock',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:end/end_rock_bricks')
+                                    event
+                                        .shaped(Item.of('goety:shade_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:shade_stone_polished',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:shade/shade_stone_bricks')
+                                    event
+                                        .shaped(Item.of('goety:crag_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:cragrocks',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:crag/crag_bricks')
+                                    event
+                                        .shaped(Item.of('goety:highrock_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:polished_highrock',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:highrock/highrock_bricks')
+                                    event
+                                        .shaped(Item.of('goety:siltstone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:smooth_siltstone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:silt/siltstone_bricks')
+                                    event
+                                        .shaped(Item.of('goety:ominous_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'goety:polished_ominous_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:ominous/ominous_stone_bricks')
+                                    event
+                                        .shaped(Item.of('goety:snow_bricks', 10), ['#A#', 'ABA', 'CAC'], {
+                                            '#': '#c:stone',
+                                            A: 'firstworks:mortar',
+                                            B: ['#c:stone', 'minecraft:snow_block'],
+                                            C: 'minecraft:snow_block'
+                                        })
+                                        .id('decursio_companion:snow_bricks/snow_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('immersiveengineering:slag_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': '#c:slag', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:crafting/slag_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('immersiveengineering:hempcrete_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'immersiveengineering:hempcrete', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:crafting/hempcrete_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('immersiveengineering:concrete_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'immersiveengineering:concrete_tile', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:crafting/concrete_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('integrateddynamics:crystalized_menril_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            {
+                                                '#': 'integrateddynamics:crystalized_menril_block',
+                                                A: 'firstworks:mortar'
+                                            }
+                                        )
+                                        .id('decursio_companion:crafting/crystalized_menril_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('integrateddynamics:crystalized_chorus_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            {
+                                                '#': 'integrateddynamics:crystalized_chorus_block',
+                                                A: 'firstworks:mortar'
+                                            }
+                                        )
+                                        .id('decursio_companion:crafting/crystalized_chorus_brick')
+                                    event
+                                        .shaped(Item.of('cataclysm:obsidian_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:obsidian',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:obsidian_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('cataclysm:azure_seastone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'cataclysm:polished_azure_seastone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:azure_seastone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('modern_industrialization:fire_clay_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            {
+                                                '#': 'modern_industrialization:fire_clay_brick',
+                                                A: 'firstworks:mortar'
+                                            }
+                                        )
+                                        .id('decursio_companion:materials/fire_clay_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('naturalist:shellstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'naturalist:shellstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:shellstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:travertine_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:polished_travertine', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:travertine_bricks')
+                                    event
+                                        .shaped(Item.of('natures_spirit:chert_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'natures_spirit:polished_chert',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:chert_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:white_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:white_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:white_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:light_gray_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:light_gray_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:light_gray_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:gray_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:gray_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:gray_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:black_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:black_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:black_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:brown_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:brown_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:brown_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:red_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:red_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:red_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:orange_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:orange_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:orange_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:yellow_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:yellow_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:yellow_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:lime_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:lime_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:lime_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:green_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:green_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:green_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:cyan_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:cyan_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:cyan_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:light_blue_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:light_blue_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:light_blue_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:blue_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:blue_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:blue_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:purple_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:purple_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:purple_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:magenta_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:magenta_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:magenta_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('natures_spirit:pink_kaolin_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'natures_spirit:pink_kaolin', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:pink_kaolin_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('thaumaturge:stone_arcane_brick', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'thaumaturge:stone_arcane', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:stone_arcane_brick')
+                                    event
+                                        .shaped(Item.of('thaumaturge:amber_brick', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': '#c:storage_blocks/amber',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:amber_brick')
+                                    event
+                                        .shaped(
+                                            Item.of('undergarden:depthrock_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'undergarden:polished_depthrock', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:depthrock_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('undergarden:shiverstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'undergarden:shiverstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:shiverstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('undergarden:dreadrock_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'undergarden:dreadrock', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:dreadrock_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('legendary_monsters:ancient_dripstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            {
+                                                '#': 'legendary_monsters:ancient_dripstone_block',
+                                                A: 'firstworks:mortar'
+                                            }
+                                        )
+                                        .id('decursio_companion:ancient_dripstone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('legendary_monsters:enderstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'legendary_monsters:enderstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:enderstone_bricks')
+                                    event
+                                        .shaped(Item.of('astralsorcery:marble_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'astralsorcery:marble_raw',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:marble/marble_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('astralsorcery:sooty_marble_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'astralsorcery:sooty_marble_raw', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:sooty_marble/sooty_marble_bricks')
+                                    event
+                                        .shaped(Item.of('ytech:terracotta_bricks', 4), ['##', '##'], {
+                                            '#': 'minecraft:terracotta'
+                                        })
+                                        .id('decursio_companion:terracotta_bricks')
+                                    event
+                                        .shaped(Item.of('ytech:terracotta_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'minecraft:terracotta',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:terracotta_bricks_2')
+                                    event
+                                        .shaped(Item.of('ad_astra:moon_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ad_astra:moon_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:moon_stone_bricks')
+                                    event
+                                        .shaped(Item.of('ad_astra:mars_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ad_astra:mars_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:mars_stone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('ad_astra:venus_sandstone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'ad_astra:venus_sandstone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:venus_sandstone_bricks')
+                                    event
+                                        .shaped(Item.of('ad_astra:venus_stone_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ad_astra:venus_stone',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:venus_stone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('ad_astra:mercury_stone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'ad_astra:mercury_stone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:mercury_stone_bricks')
+                                    event
+                                        .shaped(
+                                            Item.of('ad_astra:glacio_stone_bricks', 10),
+                                            ['#A#', 'A#A', '#A#'],
+                                            { '#': 'ad_astra:glacio_stone', A: 'firstworks:mortar' }
+                                        )
+                                        .id('decursio_companion:glacio_stone_bricks')
+                                    event
+                                        .shaped(Item.of('ad_astra:permafrost_bricks', 10), ['#A#', 'A#A', '#A#'], {
+                                            '#': 'ad_astra:permafrost',
+                                            A: 'firstworks:mortar'
+                                        })
+                                        .id('decursio_companion:permafrost_bricks')
+                                    event
+                                        .shaped('minecraft:string', ['###'], {
+                                            '#': 'immersiveengineering:hemp_fiber'
+                                        })
+                                        .id('decursio_companion:string_from_hemp')
+                                    event
+                                        .shaped('ytech:grass_bed', ['###', 'AAA'], {
+                                            '#': 'firstworks:cloth',
+                                            A: '#c:storage_blocks/straw'
+                                        })
+                                        .id('decursio_companion:grass_bed')
+                                    event
+                                        .shaped('farmersdelight:rope', ['#', '#', '#'], {
+                                            '#': 'farmersdelight:straw'
+                                        })
+                                        .id('decursio_companion:rope_crafting')
+                                    event
+                                        .shaped('minecraft:white_bed', ['###', 'AAA'], {
+                                            '#': '#c:wools/white',
+                                            A: '#immersiveengineering:treated_wood'
+                                        })
+                                        .id('decursio_companion:white_bed')
+                                    event
+                                        .shaped('minecraft:black_bed', ['###', 'AAA'], {
+                                            '#': '#c:wools/black',
+                                            A: '#immersiveengineering:treated_wood'
+                                        })
+                                        .id('decursio_companion:black_bed')
+                                    event
+                                        .shaped('minecraft:blue_bed', ['###', 'AAA'], {
+                                            '#': '#c:wools/blue',
+                                            A: '#immersiveengineering:treated_wood'
+                                        })
+                                        .id('decursio_companion:blue_bed')
+                                    event
+                                        .shaped('minecraft:golden_pickaxe', ['###', ' A ', ' A '], {
+                                            '#': '#c:ingots/gold',
+                                            A: '#c:rods/wooden'
+                                        })
+                                        .id('decursio_companion:golden_pickaxe')
+                                    event
+                                        .shaped('minecraft:cobblestone', ['##', '##'], {
+                                            '#': 'overgeared:knappable_rock'
+                                        })
+                                        .id('decursio_companion:cobblestone_from_rocks')
+                                    event
+                                        .shaped('ytech:crafting_workspace', ['#A', 'A#'], {
+                                            '#': '#c:rods/wooden',
+                                            A: '#c:straws'
+                                        })
+                                        .id('decursio_companion:crafting_workspace')
+                                    event
+                                        .shaped('horsepowered:flint_and_tinder', ['#A', 'A '], {
+                                            '#': 'farmersdelight:straw',
+                                            A: 'minecraft:flint'
+                                        })
+                                        .id('decursio_companion:flint_and_tinder')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:golden_pickaxe_head' }
+                                            ],
+                                            result: { id: 'minecraft:golden_pickaxe', count: 1 }
+                                        })
+                                        .id('decursio_companion:bronze_pickaxe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:golden_axe_head' }
+                                            ],
+                                            result: { id: 'minecraft:golden_axe', count: 1 }
+                                        })
+                                        .id('decursio_companion:bronze_axe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:golden_shovel_head' }
+                                            ],
+                                            result: { id: 'minecraft:golden_shovel', count: 1 }
+                                        })
+                                        .id('decursio_companion:bronze_shovel_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:iron_sword_blade' }
+                                            ],
+                                            result: { id: 'minecraft:iron_sword', count: 1 }
+                                        })
+                                        .id('decursio_companion:iron_sword_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:iron_pickaxe_head' }
+                                            ],
+                                            result: { id: 'minecraft:iron_pickaxe', count: 1 }
+                                        })
+                                        .id('decursio_companion:iron_pickaxe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:iron_axe_head' }
+                                            ],
+                                            result: { id: 'minecraft:iron_axe', count: 1 }
+                                        })
+                                        .id('decursio_companion:iron_axe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:iron_shovel_head' }
+                                            ],
+                                            result: { id: 'minecraft:iron_shovel', count: 1 }
+                                        })
+                                        .id('decursio_companion:iron_shovel_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:iron_hoe_head' }
+                                            ],
+                                            result: { id: 'minecraft:iron_hoe', count: 1 }
+                                        })
+                                        .id('decursio_companion:iron_hoe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'overgeared:golden_sword_blade' }
+                                            ],
+                                            result: { id: 'minecraft:golden_sword', count: 1 }
+                                        })
+                                        .id('decursio_companion:bronze_sword_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:lead_sword_blade' }
+                                            ],
+                                            result: { id: 'embers:lead_sword', count: 1 }
+                                        })
+                                        .id('decursio_companion:lead_sword_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:lead_pickaxe_head' }
+                                            ],
+                                            result: { id: 'embers:lead_pickaxe', count: 1 }
+                                        })
+                                        .id('decursio_companion:lead_pickaxe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [{ tag: 'c:rods/wooden' }, { item: 'embers:lead_axe_head' }],
+                                            result: { id: 'embers:lead_axe', count: 1 }
+                                        })
+                                        .id('decursio_companion:lead_axe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:lead_shovel_head' }
+                                            ],
+                                            result: { id: 'embers:lead_shovel', count: 1 }
+                                        })
+                                        .id('decursio_companion:lead_shovel_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [{ tag: 'c:rods/wooden' }, { item: 'embers:lead_hoe_head' }],
+                                            result: { id: 'embers:lead_hoe', count: 1 }
+                                        })
+                                        .id('decursio_companion:lead_hoe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:silver_sword_blade' }
+                                            ],
+                                            result: { id: 'embers:silver_sword', count: 1 }
+                                        })
+                                        .id('decursio_companion:silver_sword_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:silver_pickaxe_head' }
+                                            ],
+                                            result: { id: 'embers:silver_pickaxe', count: 1 }
+                                        })
+                                        .id('decursio_companion:silver_pickaxe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:silver_axe_head' }
+                                            ],
+                                            result: { id: 'embers:silver_axe', count: 1 }
+                                        })
+                                        .id('decursio_companion:silver_axe_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:silver_shovel_head' }
+                                            ],
+                                            result: { id: 'embers:silver_shovel', count: 1 }
+                                        })
+                                        .id('decursio_companion:silver_shovel_primitive')
+                                    event
+                                        .custom({
+                                            type: 'overgeared:crafting_shapeless',
+                                            ingredients: [
+                                                { tag: 'c:rods/wooden' },
+                                                { item: 'embers:silver_hoe_head' }
+                                            ],
+                                            result: { id: 'embers:silver_hoe', count: 1 }
+                                        })
+                                        .id('decursio_companion:silver_hoe_primitive')
 })

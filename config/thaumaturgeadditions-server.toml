@@ -1,1 +1,28 @@
+#Everburning Urn Auto Fill
 everburning_urn_auto_fill = false
+
+[void_traveller_boots_modifier]
+	#Extra safe fall distance, vanilla is 3
+	# Default: 6.0
+	# Range: 0.0 ~ 100.0
+	safe_fall_distance_bonus = 6.0
+	#Extra step height, 0.4 is enough to walk up a full block
+	# Default: 0.8
+	# Range: 0.0 ~ 5.0
+	step_height_bonus = 0.8
+	#Extra jump strength, vanilla is 0.42
+	# Default: 0.55
+	# Range: 0.0 ~ 2.0
+	jump_strength_bonus = 0.55
+	#Extra forward acceleration on ground, 0.05 roughly doubles vanilla ground speed
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	ground_acceleration = 0.1
+	#Extra forward acceleration while swimming
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	water_acceleration = 0.05
+	#Extra air control while airborne
+	# Default: 0.06
+	# Range: 0.0 ~ 1.0
+	air_control_bonus = 0.06

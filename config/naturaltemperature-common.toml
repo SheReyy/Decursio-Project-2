@@ -2,7 +2,7 @@
 # Range: 0.0 ~ 6.0E12
 equatorial_distance = 10000.0
 looping_world = true
-#The parameter information has been removed for readability since the GUI is now available. More detailed descriptions are available on the official page of the mod. 0: LegacyZero, 1: Simplified, 2: Linear, 3: Custom Circular, 4: Circular, 5: Custom Banded, 6: Banded, 7: Custom Circular 6, 8: Circular 6, 9: Custom Square, 10: Square, 11: Custom Discrete, 12: Discrete. Custom modes from addon mods: 101-105
+#The parameter information has been removed for readability since the GUI is now available. More detailed descriptions are available on the official page of the mod. 0: LegacyZero, 1: Simplified, 2: Linear, 3: Custom Circular, 4: Circular, 5: Custom Banded, 6: Banded, 7: Custom Circular 6, 8: Circular 6, 9: Custom Square, 10: Square, 11: Custom Discrete, 12: Discrete, 13: Composite. Custom modes from addon mods: 101-105
 # Default: 12
 # Range: 0 ~ 105
 generation_mode = 12
@@ -268,3 +268,12 @@ buttonXOffset = 0
 # Default: 0
 # Range: -100000000 ~ 100000000
 buttonYOffset = 0
+# Default: -64
+# Range: -100000000 ~ 100000000
+last_bedrock_y_level = -64
+composite_temperature = [0.35, 0.35, 0.35, 0.55, 0.9, 0.82, 0.1, -0.1, -0.3, -0.75, -0.75, -0.8]
+composite_t_variability = [0.1, 0.1, 0.1, 0.25, 0.1, 0.25, 0.05, 0.1, 0.15, 0.25, 0.25, 0.3]
+composite_humidity = [0.7, 0.2, -0.55, -0.5, -0.9, 8.0, 8.0, 8.0, 8.0, 0.5, 0.0, -1.0]
+composite_u_variability = [0.35, 0.2, 0.5, 0.3, 0.1, 0.15, 1.0, 1.0, 1.0, 0.6, 0.4, 0.55]
+composite_coverage = [10.0, 8.0, 10.0, 3.0, 7.0, 9.5, 11.5, 9.0, 10.0, 9.0, 5.0, 8.0]
+composite_global_scope = false

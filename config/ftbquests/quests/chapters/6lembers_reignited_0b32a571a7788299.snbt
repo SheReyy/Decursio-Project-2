@@ -21,8 +21,8 @@
 				item: { count: 1, id: "embers:copper_charger" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: -0.5d
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["037D89B1E205E9E0"]
@@ -39,8 +39,8 @@
 				item: { count: 1, id: "embers:smoky_tinker_lens" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -0.5d
+			x: 1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["394D37E5E85017D8"]
@@ -51,7 +51,7 @@
 				item: { count: 1, id: "embers:mini_boiler" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -0.5d
 			y: 0.5d
 		}
 		{
@@ -68,7 +68,7 @@
 				item: { count: 1, id: "embers:inferno_forge" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -1.5d
 			y: 0.5d
 		}
 		{
@@ -93,7 +93,7 @@
 				item: { count: 1, id: "embers:ember_injector" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 2.5d
 			y: 0.5d
 		}
 		{
@@ -144,6 +144,7 @@
 		}
 		{
 			dependencies: ["600E71AD5D6B8D61"]
+			hide_dependency_lines: true
 			id: "6F9314EF137644DA"
 			rewards: [
 				{
@@ -164,7 +165,7 @@
 				item: { count: 1, id: "embers:explosion_pedestal" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 3.5d
 			y: 0.5d
 		}
 		{
@@ -181,7 +182,7 @@
 				item: { count: 1, id: "embers:ember_siphon" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 1.5d
 			y: 0.5d
 		}
 		{
@@ -391,39 +392,203 @@
 				item: { count: 1, id: "embers:field_chart" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 3.0d
+			x: 0.0d
+			y: -0.5d
 		}
 		{
-			dependencies: ["3BC03F20E70E2E1F"]
-			hide_dependency_lines: true
-			id: "27157E231749F962"
+			dependencies: ["037D89B1E205E9E0"]
+			id: "1AE1665074EFA4FA"
 			rewards: [{
-				id: "04076B89C0CF2F78"
+				id: "507AE2B49EC6DE40"
 				type: "xp"
-				xp: 40
+				xp: 85
 			}]
 			shape: "gear"
 			tasks: [{
-				id: "17BF5554289D34A7"
-				item: { count: 1, id: "embers:adhesive" }
+				id: "5F1700D19C2B5DC5"
+				item: { count: 1, id: "embers:ashen_amulet" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: -2.0d
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "600E71AD5D6B8D61"
+			rewards: [{
+				id: "649F612017CDF62F"
+				type: "xp"
+				xp: 145
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4B288B3C9E7CB090"
+				item: { count: 1, id: "embers:explosion_charm" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "164EBD2F075C3DB1"
+			rewards: [{
+				id: "10C718D2AA5B2F55"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5EBAB0D564299F31"
+				item: { count: 1, id: "embers:ember_ring" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3BC03F20E70E2E1F"]
+			id: "618F23CC7AD6C6EC"
+			rewards: [{
+				id: "71689C02DCD7BB7F"
+				type: "xp"
+				xp: 55
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "133BB2D1480E3FF4"
+				item: { count: 1, id: "embers:ember_amulet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3BC03F20E70E2E1F"]
 			hide_dependency_lines: true
-			id: "11BB81FFC3C7C827"
+			id: "0E4DB0FEEB5777F8"
+			rewards: [{
+				id: "6E36254287F84AD2"
+				type: "xp"
+				xp: 115
+			}]
 			shape: "gear"
 			tasks: [{
-				id: "50C57F9B0C3054CD"
-				item: { count: 1, id: "embers:isolated_materia" }
+				id: "38E7C94C0FA1D43F"
+				item: { count: 1, id: "embers:ember_belt" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			hide_dependency_lines: true
+			id: "5814EC6DBE5D210E"
+			rewards: [{
+				id: "51C02BD794B7CF25"
+				type: "xp"
+				xp: 115
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "7657140BBDC38616"
+				item: { count: 1, id: "embers:dawnstone_mail" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			id: "6FB7602E50D28360"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "1492FD6B08219C05"
+					item: { count: 1, id: "embers:ember_ejector" }
+					type: "item"
+				}
+				{
+					id: "541493BDDAB2F50D"
+					item: { count: 1, id: "embers:ember_funnel" }
+					type: "item"
+				}
+				{
+					id: "3AD375347EDD65C6"
+					item: { count: 1, id: "embers:beam_splitter" }
+					type: "item"
+				}
+			]
+			x: 0.0d
 			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4F0077DB03A0B9B8"
+				"103CAEE5D2922DC3"
+			]
+			id: "51B9F9D746883C75"
+			shape: "gear"
+			tasks: [{
+				id: "3E3F74B6B51BD11C"
+				item: { count: 1, id: "embers:pressure_refinery" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			id: "103CAEE5D2922DC3"
+			rewards: [{
+				id: "2AB555BA0A019203"
+				type: "xp"
+				xp: 85
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "29A5547DBCECFE2A"
+				item: { count: 1, id: "embers:mechanical_pump" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
+			id: "0CF3DD2D2F069B87"
+			rewards: [{
+				id: "790D7B81F7C18C5E"
+				type: "xp"
+				xp: 115
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4DB1A2EC1BFDFDCD"
+				item: { count: 1, id: "embers:crystal_cell" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["037D89B1E205E9E0"]
+			id: "1CC3A20761E56A49"
+			rewards: [{
+				id: "30521A951F4A3BBE"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "703FDF753A34F22A"
+				item: { count: 1, id: "embers:heat_insulation" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
 		}
 	]
 }

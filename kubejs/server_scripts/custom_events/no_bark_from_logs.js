@@ -1,11 +1,3 @@
-const FirstworksBarkToolEvent = Java.loadClass(
-    'net.neoforged.neoforge.event.level.BlockEvent$BlockToolModificationEvent'
-)
-
-const FirstworksBarkEventPriority = Java.loadClass(
-    'net.neoforged.bus.api.EventPriority'
-)
-
 let activeStripping = {}
 let strippingTick = -1
 
@@ -24,8 +16,8 @@ function strippingKey(level, pos) {
 }
 
 NativeEvents.onEvent(
-    FirstworksBarkEventPriority.HIGHEST,
-    FirstworksBarkToolEvent,
+    'highest',
+    'net.neoforged.neoforge.event.level.BlockEvent$BlockToolModificationEvent',
     e => {
         if (!isServerStripping(e)) return
 
@@ -43,8 +35,8 @@ NativeEvents.onEvent(
 )
 
 NativeEvents.onEvent(
-    FirstworksBarkEventPriority.LOWEST,
-    FirstworksBarkToolEvent,
+    'lowest',
+    'net.neoforged.neoforge.event.level.BlockEvent$BlockToolModificationEvent',
     e => {
         if (!isServerStripping(e)) return
 

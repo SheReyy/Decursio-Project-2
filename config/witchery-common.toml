@@ -13,7 +13,7 @@ enableCreativeTabBanners = true
 #Whether empowered Sunstone Pendants provide permanent sunlight protection to vampires while worn.
 enableEmpoweredSunstonePendantProtection = false
 #Whether empowered Mooncharm Pendants provide the Blood Scent ability while worn.
-enableEmpoweredMooncharmPendantAbility = false
+enableEmpoweredMooncharmPendantAbility = true
 #Whether walled villages generate a defensive wall around them. The special witchery buildings still generate in these villages even when this is disabled.
 enableVillageWalls = false
 #Whether village wall pieces use the terrain-conforming placement, where each piece's height is clamped to within 4 blocks of its neighbor to avoid drops into caves/holes. When disabled, each wall piece independently samples the ground height at its own position with no clamping against neighbors.
@@ -21,10 +21,73 @@ enableVillageWallTerrainConforming = false
 #Registry names of blocks that Mutandis and Mutandis Extremis will never mutate.
 #Blacklisted blocks will also not consume the item when used on them.
 #Example: "minecraft:oak_sapling"
-mutandisBlacklist = []
+mutandisBlacklist = [
+    # Goety (speciale / End)
+    "goety:haunted_sapling",
+    "goety:rotten_sapling",
+    "goety:chorus_sapling",
+    "goety:marsh_sapling",
+    "goety:deadly_nightshade",
+    "goety:henbane",
+    "twilightforest:twilight_oak_sapling",
+    "twilightforest:canopy_sapling",
+    "twilightforest:mangrove_sapling",
+    "twilightforest:darkwood_sapling",
+    "twilightforest:time_sapling",
+    "twilightforest:transformation_sapling",
+    "twilightforest:mining_sapling",
+    "twilightforest:sorting_sapling",
+    "twilightforest:hollow_oak_sapling",
+    "twilightforest:rainbow_oak_sapling",
+    "undergarden:smogstem_sapling",
+    "undergarden:wigglewood_sapling",
+    "undergarden:grongle_sapling",
+    "undergarden:gloomgourd_stem",
+    "eternal_starlight:lunar_sapling",
+    "eternal_starlight:northland_sapling",
+    "eternal_starlight:banyin_sapling",
+    "eternal_starlight:scarlet_sapling",
+    "eternal_starlight:torreya_sapling",
+    "eternal_starlight:jinglestem_sapling",
+    "eternal_starlight:cradlewood_sapling",
+    "eternal_starlight:crinoa",
+    "eternal_starlight:nocturnal_millet_panicle",
+    "eternal_starlight:nocturnal_millet_stalk",
+    "eternal_starlight:pungency_fruit_vines",
+    "eternal_starlight:starlight_flower",
+    "eternal_starlight:aureate_flower",
+    "eternal_starlight:conebloom",
+    "eternal_starlight:nightfan",
+    "eternal_starlight:pink_rose",
+    "eternal_starlight:starlight_torchflower",
+    "eternal_starlight:whisperbloom",
+    "eternal_starlight:swamp_rose",
+    "eternal_starlight:withered_starlight_flower",
+    "eternal_starlight:desert_amethysia",
+    "eternal_starlight:withered_desert_amethysia",
+    "eternal_starlight:red_crystalfleur",
+    "eternal_starlight:blue_crystalfleur",
+    "eternal_starlight:fire_orchid",
+    "eternal_starlight:red_velvetumoss_flower",
+    "eternal_starlight:sacred_starlight_flower",
+    "eternal_starlight:nightfan_bush",
+    "eternal_starlight:pink_rose_bush",
+    "oritech:wither_crop_block",
+    "totemic:cedar_sapling",
+    "thaumaturge:sapling_greatwood",
+    "thaumaturge:sapling_silverwood",
+    "integrateddynamics:menril_sapling"
+]
 #Dimension ids where vampires never burn in sunlight.
 #Example: "twilightforest:twilight_forest"
-vampireSunSafeDimensions = ["twilightforest:twilight_forest", "undergarden:undergarden", "minecraft:the_nether", "thaumaturge:outer_lands", "witchery:mirror_world", "witchery:nightmare_world"]
+vampireSunSafeDimensions = [
+    "twilightforest:twilight_forest",
+    "undergarden:undergarden",
+    "minecraft:the_nether",
+    "thaumaturge:outer_lands",
+    "witchery:mirror_world",
+    "witchery:nightmare_world",
+]
 #Whether vampires are kept at half a heart instead of dying from most damage sources.
 #Drowning and freezing always deal no damage to vampires.
 #Fire, sunlight, the void and wooden weapons can always kill them.

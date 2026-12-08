@@ -1,7 +1,0 @@
-[carvers]
-	#Carve with GA2's carver runner: vanilla cave, nether cave and canyon carvers are simulated once per start and
-	#replayed for every chunk they reach, instead of being re-simulated for each of up to 289 chunks. Output is identical.
-	enabled = true
-	#How many carver starts (with their tunnels) to keep per cache generation; two generations are kept.
-	#Range: 1024 ~ 4194304
-	pathCacheEntries = 32768

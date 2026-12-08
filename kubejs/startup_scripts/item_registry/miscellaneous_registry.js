@@ -45,40 +45,37 @@ StartupEvents.registry('item', e => {
       return global.spawnParrot(itemstack, level, entity)
     })
 
-  // baby animal crate
-  e.create('decursio_companion:baby_pig_crate')
+  // GPS, Dioptra and Nether Demonic Pass
+  e.create('decursio_companion:gps')
+    .displayName('GPS')
+    .texture('decursio_companion:item/gps')
     .maxStackSize(1)
-    .texture('decursio_companion:item/baby_animal_crates/pig')
+    .rarity('uncommon')
+    .fireResistant(true)
     .use((level, player, hand) => true)
     .useDuration(item => 1)
     .finishUsing((itemstack, level, entity) => {
-      return global.spawnCratedBabyAnimal(itemstack, level, entity)
+      return global.handleFtbMapUnlock(itemstack, level, entity)
     })
-
-  e.create('decursio_companion:baby_goat_crate')
+  e.create('decursio_companion:portable_dioptra')
+    .displayName('Portable Dioptra')
+    .texture('decursio_companion:item/portable_dioptra')
     .maxStackSize(1)
-    .texture('decursio_companion:item/baby_animal_crates/goat')
+    .rarity('uncommon')
+    .fireResistant(true)
     .use((level, player, hand) => true)
     .useDuration(item => 1)
     .finishUsing((itemstack, level, entity) => {
-      return global.spawnCratedBabyAnimal(itemstack, level, entity)
+      return global.handleFtbMapUnlock(itemstack, level, entity)
     })
-
-  e.create('decursio_companion:baby_cow_crate')
+  e.create('decursio_companion:nether_demonic_pass')
+    .displayName('Nether Demonic Pass')
+    .texture('decursio_companion:item/nether_demonic_pass')
     .maxStackSize(1)
-    .texture('decursio_companion:item/baby_animal_crates/cow')
+    .rarity('uncommon')
     .use((level, player, hand) => true)
     .useDuration(item => 1)
     .finishUsing((itemstack, level, entity) => {
-      return global.spawnCratedBabyAnimal(itemstack, level, entity)
-    })
-
-  e.create('decursio_companion:baby_sheep_crate')
-    .maxStackSize(1)
-    .texture('decursio_companion:item/baby_animal_crates/sheep')
-    .use((level, player, hand) => true)
-    .useDuration(item => 1)
-    .finishUsing((itemstack, level, entity) => {
-      return global.spawnCratedBabyAnimal(itemstack, level, entity)
+      return global.handleDemonicPass(itemstack, level, entity)
     })
 })

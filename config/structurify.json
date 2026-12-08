@@ -1,12 +1,44 @@
 {
   "config_version": "2.0.43",
-  "config_datetime": "2026-11-30_22-20-30",
+  "config_datetime": "2026-12-05_19-14-25",
   "general": {
     "prevent_structure_overlap": true,
     "overlap_padding": 1
   },
   "structure_namespaces": [],
   "structures": [
+    {
+      "name": "minecraft:ruined_portal",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_jungle",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_mountain",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_ocean",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:ruined_portal_swamp",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:stronghold",
+      "is_disabled": true
+    },
     {
       "name": "astralsorcery:focal_point",
       "exclude_from_overlap_prevention": true

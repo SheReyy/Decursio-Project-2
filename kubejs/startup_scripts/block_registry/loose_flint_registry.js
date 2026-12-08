@@ -1,12 +1,11 @@
 // Loose Flint is registered for use as camouflage; it has no natural generation.
 StartupEvents.registry('block', e => {
-    let flintMapColor = Java.loadClass('net.minecraft.world.level.material.MapColor')
     let model = global.eeSampleModel({ texture: 'minecraft:block/deepslate' })
 
     global.eeSampleCreateBlock(e, 'flint')
         .displayName('Loose Flint')
         .copyPropertiesFrom(Blocks.DIRT)
-        .mapColor(flintMapColor.STONE)
+        .mapColor('stone')
         .hardness(0.1).resistance(0.0).gravelSoundType()
         .opaque(false).fullBlock(false).notSolid().noCollision()
         .property(BlockProperties.WATERLOGGED)

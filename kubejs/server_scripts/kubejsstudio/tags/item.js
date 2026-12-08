@@ -81,4 +81,5 @@ ServerEvents.tags('item', event => {
     event.add('decursio_companion:ember_bore_outputs', 'embers:ember_grit', 'embers:ember_crystal', 'embers:ember_shard')
     event.add('decursio_companion:diamond_equivalent', 'minecraft:diamond', 'irons_jewelry:sapphire', 'irons_jewelry:ruby', 'irons_jewelry:peridot')
     event.remove('embers:aspectus/iron', 'embers:iron_aspectus')
+    event.add('witchery:starting_seeds', 'witchery:mandrake_seeds', 'witchery:snowbell_seeds', 'witchery:belladonna_seeds', 'witchery:water_artichoke_seeds', 'witchery:wolfsbane_seeds', 'witchery:garlic')
 })

@@ -33,7 +33,7 @@
 			y: 3.5d
 		}
 	]
-	order_index: 2
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -237,7 +237,7 @@
 				type: "xp"
 				xp: 10
 			}]
-			shape: "rsquare"
+			shape: "square"
 			size: 1.5d
 			tasks: [{
 				id: "172D4FCD7830CDE7"

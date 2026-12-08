@@ -1,8 +1,5 @@
 // We're doing this to avoid the ItemEvents.modifyTooltips event (which is annoying to me :P)
-const TooltipScreen = Java.loadClass('net.minecraft.client.gui.screens.Screen')
-const TooltipPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
-
-NativeEvents.onEvent(TooltipPriority.LOWEST, 'net.neoforged.neoforge.event.entity.player.ItemTooltipEvent', e => { // so this gets loaded after any mod
+NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemTooltipEvent', e => { // so this gets loaded after any mod
   let item = e.getItemStack()
   let itemId = String(item.id)
   let text = e.getToolTip()
@@ -13,7 +10,7 @@ NativeEvents.onEvent(TooltipPriority.LOWEST, 'net.neoforged.neoforge.event.entit
       let line = String(text.get(i).getString())
 
       if (line.includes('Decursio_companion')) {
-        text.set(i, Text.of('Decursio Companion Mod').blue().italic())
+        text.set(i, Text.translatable('Decursio Companion Mod').blue().italic())
       }
     }
   }
@@ -28,19 +25,44 @@ NativeEvents.onEvent(TooltipPriority.LOWEST, 'net.neoforged.neoforge.event.entit
   ]
 
   if (armor.includes(itemId)) {
-    text.add(1, Text.of('Part of the Skeletal set').aqua())
+    text.add(1, Text.translatable('Part of the Skeletal set').aqua())
 
-    let shiftKeyPressed = TooltipScreen.hasShiftDown()
+    let shiftKeyPressed = Client.isShiftDown()
 
     if (!shiftKeyPressed) {
-      text.add(2, Text.of('Hold SHIFT for more details').gray())
+      text.add(2, Text.translatable('Hold SHIFT for more details').gray())
     } else if (shiftKeyPressed) {
-      text.add(2, Text.of('Full set bonus:').gray())
-      text.add(3, Text.of("Skeletons will not target you unless they're provoked").gray())
+      text.add(2, Text.translatable('Full set bonus:').gray())
+      text.add(3, Text.translatable("Skeletons will not target you unless they're provoked").gray())
+    }
+  }
+
+  // witch armor
+  let witchArmor = [
+    'witchery:witches_hat',
+    'witchery:baba_yagas_hat',
+    'witchery:witches_robes',
+    'witchery:witches_slippers',
+    'witchery:icy_slippers'
+  ]
+
+  if (witchArmor.includes(itemId)) {
+    text.add(1, Text.translatable('Part of the Witch set').aqua())
+
+    let shiftKeyPressed = Client.isShiftDown()
+
+    if (!shiftKeyPressed) {
+      text.add(2, Text.translatable('Hold SHIFT for more details').gray())
+    } else {
+      text.add(2, Text.translatable('+30% resistance to magical damage').lightPurple())
+      text.add(3, Text.translatable('Full set bonus:').gray())
+      text.add(4, Text.translatable('50% chance of not consuming a Potion after drinking').lightPurple())
+      text.add(5, Text.translatable('Crones, Witches and Warlocks will not attack you').lightPurple())
     }
   }
 
   // adding qol tooltips
+  // GRAY color
   let qolTooltips = {
     'immersiveengineering:seed': [
       '1% chance to drop from grass'
@@ -54,6 +76,24 @@ NativeEvents.onEvent(TooltipPriority.LOWEST, 'net.neoforged.neoforge.event.entit
     ],
     'overgeared:unfired_tool_cast': [
       'Needs to be crafted with a tool head to set the type'
+    ],
+    'decursio_companion:gps': [
+      'Used to unlock the FTB Chunks map'
+    ],
+    'decursio_companion:portable_dioptra': [
+      'Used to unlock the FTB Chunks map'
+    ],
+    'decursio_companion:nether_demonic_pass': [
+      'Used to grant access to the Nether'
+    ],
+    'goety:rotten_sapling': [
+      'Obtained by converting a Haunted Sapling with Mutandis Extremis, or a Mutating Sprig'
+    ],
+    'embers:tin_aspectus': [
+      'Tin aspectul for gentle alchemy.'
+    ],
+    'goety:unholy_blood': [
+      'Dropped by the Apostle'
     ]
   }
 

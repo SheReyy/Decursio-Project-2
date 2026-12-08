@@ -21,7 +21,7 @@
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"
-		completion_style: "action_bar"
+		completion_style: "toast"
 		
 		# Default: "toast"
 		# Valid values: "toast", "chat", "action_bar", "none"

@@ -2,11 +2,8 @@
 // Right-clicking a sample performs the same player block break as left-clicking.
 if (global.decursioSurfaceCatalogJSON) {
     let catalog = JSON.parse(String(global.decursioSurfaceCatalogJSON))
-    let registry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-    let resourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
     let identityHashMap = Java.loadClass('java.util.IdentityHashMap')
     let sounds = Java.loadClass('net.minecraft.sounds.SoundEvents')
-    let soundSource = Java.loadClass('net.minecraft.sounds.SoundSource')
     let sampleBlocks = new identityHashMap()
     let sampleNames = {
         'emendatusenigmatica:decursio_flint_sample': true
@@ -18,14 +15,14 @@ if (global.decursioSurfaceCatalogJSON) {
     })
 
     Object.keys(sampleNames).forEach(id => {
-        let rl = resourceLocation.parse(id)
-        if (registry.BLOCK.containsKey(rl)) {
-            sampleBlocks.put(registry.BLOCK.get(rl), true)
+        let block = Block.getBlock(id)
+        if (block != Blocks.AIR) {
+            sampleBlocks.put(block, true)
         }
 
         BlockEvents.rightClicked(id, e => {
             let broken = e.player.gameMode.destroyBlock(e.block.pos)
-            if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, soundSource.BLOCKS, 1, 1)
+            if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, 'blocks', 1, 1)
             e.cancel()
         })
     })
@@ -36,6 +33,6 @@ if (global.decursioSurfaceCatalogJSON) {
         let aboveBlock = e.level.getBlockState(abovePos).block
         if (!sampleBlocks.containsKey(aboveBlock)) return
         let broken = e.player.gameMode.destroyBlock(abovePos)
-        if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, soundSource.BLOCKS, 1, 1)
+        if (broken) e.player.playNotifySound(sounds.GRAVEL_BREAK, 'blocks', 1, 1)
     })
 }

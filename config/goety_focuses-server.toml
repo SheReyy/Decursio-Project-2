@@ -1,0 +1,5 @@
+#How much vis one point of Goety soul energy costs when a Goety focus is cast from a Thaumaturge caster.
+#The cost is spread over the primal aspects matching the spell school and reduced by the caster's cap.
+# Default: 0.1
+# Range: 0.0 ~ 100.0
+visPerSoul = 0.1

@@ -104,6 +104,12 @@
 	restAreas = true
 	#In chunks that hold a surface structure, build only over bare land and leave what was built standing.
 	keepOutOfStructures = false
+	#Width of the bridges, as a factor of the road leading onto them (1: as wide as the road).
+	# Default: 1.0
+	# Range: 0.5 ~ 2.0
+	bridgeWidthScale = 1.0
+	#Kerbstones of another stone along the edges of the broad paved roads. Off: paved edge to edge.
+	kerbs = true
 
 #The paving of each land, as "block" or "block/slab*weight" (the slab makes the half steps).
 #Empty: the built-in mix.

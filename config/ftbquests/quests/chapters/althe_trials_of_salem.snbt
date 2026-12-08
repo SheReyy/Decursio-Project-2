@@ -4,10 +4,211 @@
 	filename: "althe_trials_of_salem"
 	group: "23BDECBFB42C8164"
 	icon: {
-		id: "witchery:mutating_sprig"
+		id: "witchery:koboldite_pentacle"
 	}
 	id: "120C68F8BADC4E44"
-	images: [ ]
+	images: [
+		{
+			click_action: "none:"
+			height: 4.134649853430614d
+			id: "28046CB47F65D0FF"
+			image: "witchery:item/koboldite_pentacle"
+			rotation: 30.0d
+			width: 4.134649853430614d
+			x: 7.310945424435246d
+			y: 2.2013172503371834d
+		}
+		{
+			click_action: "none:"
+			height: 1.3728087565950335d
+			id: "7F6B6F7705ED3171"
+			image: "witchery:item/wine_glass_blood"
+			order: 1
+			rotation: 0.0d
+			width: 1.3728087565950335d
+			x: 10.720505091831114d
+			y: -2.212889902945058d
+		}
+		{
+			click_action: "none:"
+			height: 2.117405214097479d
+			id: "595A435310CDB103"
+			image: "witchery:item/demonic_contract"
+			rotation: 10.1d
+			width: 2.117405214097479d
+			x: 15.416986613006621d
+			y: -0.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.8902648943629494d
+			id: "0AD435AFF7200F3D"
+			image: "witchery:item/coven_contract"
+			rotation: 15.6d
+			width: 1.8902648943629494d
+			x: 15.0d
+			y: -0.3974062023204681d
+		}
+		{
+			height: 4.163899972287037d
+			id: "659548C6EE7984E1"
+			image: "witchery:textures/gui/celestial/full_moon.png"
+			rotation: 30.0d
+			width: 4.163899972287037d
+			x: -0.40738615509598475d
+			y: -5.069352727421059d
+		}
+		{
+			height: 1.375d
+			id: "45A29D0B87D2B823"
+			image: "immersiveengineering:item/material_stick_netherite"
+			rotation: 36.0d
+			width: 1.125d
+			x: 0.2680274300867538d
+			y: -4.636178030991058d
+		}
+		{
+			height: 1.0d
+			id: "57DA0BD4D1E182C6"
+			image: "minecraft:item/wheat"
+			rotation: -150.0d
+			width: 1.0d
+			x: -0.6563048711688353d
+			y: -4.3947691254890096d
+		}
+		{
+			height: 1.4782397239369705d
+			id: "3F35E36C27D9E729"
+			image: "witchery:textures/gui/coven_witch.png"
+			rotation: 0.0d
+			width: 1.4782397239369705d
+			x: -0.07663175106897313d
+			y: -5.1416099243511475d
+		}
+		{
+			height: 0.5833333333333334d
+			id: "66B41EC16C1461A1"
+			image: "witchery:textures/gui/cat.png"
+			rotation: 0.0d
+			width: 0.5833333333333334d
+			x: -0.5328994947764087d
+			y: -4.764331958757989d
+		}
+		{
+			height: 0.5527600535875264d
+			id: "551B520EFE88A797"
+			image: "goety:item/focus_bag"
+			rotation: -15.5d
+			width: 0.5527600535875264d
+			x: 0.5385290766521678d
+			y: -4.585760530186565d
+		}
+		{
+			click_action: "none:"
+			color: 16491522
+			height: 0.624887551536446d
+			id: "4035EDF7A8401149"
+			image: "stellara:textures/sky/mushroom/pale_star_6.png"
+			rotation: -67.5d
+			width: 0.624887551536446d
+			x: -2.6282183698264703d
+			y: -3.5746007665035044d
+		}
+		{
+			click_action: "none:"
+			color: 16491522
+			height: 0.8336907908670117d
+			id: "49C9D17960DA89C9"
+			image: "stellara:textures/sky/mushroom/pale_star_6.png"
+			rotation: -30.0d
+			width: 0.8336907908670117d
+			x: 2.1813862195093066d
+			y: -6.764331958757992d
+		}
+		{
+			click_action: "none:"
+			color: 16491522
+			height: 0.5580835826761207d
+			id: "47DCAEBEF014B77C"
+			image: "stellara:textures/sky/forest/pale_star_7.png"
+			rotation: 4.4d
+			width: 0.5580835826761207d
+			x: 1.7432910117523832d
+			y: -6.399009848131012d
+		}
+		{
+			click_action: "none:"
+			color: 16491522
+			height: 0.9934208137051029d
+			id: "46248D4C71977476"
+			image: "stellara:textures/sky/forest/pale_star_7.png"
+			rotation: 10.3d
+			width: 0.9934208137051029d
+			x: -3.056789798397901d
+			y: -3.803172195074932d
+		}
+		{
+			height: 5.424342384010724d
+			id: "430D09B63E0FC849"
+			image: "goety:block/mandala"
+			rotation: 0.0d
+			width: 5.424342384010724d
+			x: 15.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 4.877324785315108d
+			id: "4B5A29F8B9715A32"
+			image: "witchery:item/belladonna_flower"
+			rotation: -90.0d
+			width: 4.877324785315108d
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			alpha: 200
+			click_action: "none:"
+			color: 9934743
+			height: 3.0d
+			id: "03082ADEE385459C"
+			image: "witchery:textures/gui/arcana/17.png"
+			rotation: 0.0d
+			width: 1.875d
+			x: 10.5d
+			y: -7.5d
+		}
+		{
+			alpha: 200
+			click_action: "none:"
+			color: 9803157
+			height: 3.0d
+			id: "2DC941AE4AFD56FA"
+			image: "witchery:textures/gui/arcana/14.png"
+			rotation: 0.0d
+			width: 1.875d
+			x: 8.5d
+			y: -7.5d
+		}
+		{
+			height: 1.6295097705815589d
+			id: "78838B379BAF350E"
+			image: "witchery:block/golden_ritual_chalk"
+			rotation: 45.0d
+			width: 1.6295097705815589d
+			x: 13.5d
+			y: 1.5d
+		}
+		{
+			height: 1.8924136729846226d
+			id: "0CB5BBCC08281158"
+			image: "witchery:block/chalk_1"
+			rotation: 129.4d
+			width: 1.8924136729846226d
+			x: 12.5d
+			y: -1.5d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -26,7 +227,7 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: -3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
@@ -37,13 +238,14 @@
 				xp: 10
 			}]
 			shape: "square"
+			size: 1.0d
 			tasks: [{
 				id: "5D750D8ED8E52B9F"
 				item: { count: 1, id: "witchery:clay_jar" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: -2.5d
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
@@ -63,8 +265,8 @@
 				item: { count: 1, id: "witchery:iron_witches_oven" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -2.5d
+			x: 2.0d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -85,24 +287,8 @@
 				item: { count: 1, id: "witchery:deepslate_altar_block" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: -2.5d
-		}
-		{
-			id: "78EF08882A39BDE5"
-			rewards: [{
-				id: "4EC47C47E5C38E66"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "square"
-			tasks: [{
-				id: "33F695D7EB8ECFAE"
-				item: { count: 1, id: "witchery:foul_fume" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: -7.0d
+			x: 4.0d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -122,8 +308,8 @@
 				item: { count: 1, id: "witchery:whiff_of_magic" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: -3.0d
+			x: 5.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -142,8 +328,8 @@
 				item: { count: 1, id: "witchery:mutandis" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -3.5d
+			x: 2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1DCF326AD003388C"]
@@ -160,7 +346,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["48EB0F76A9540D79"]
@@ -177,23 +363,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: -3.0d
-		}
-		{
-			id: "4053D1516EDEA349"
-			rewards: [{
-				id: "154C9E0CFEF7436C"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "square"
-			tasks: [{
-				id: "61A96F94A4A44F6A"
-				item: { count: 1, id: "witchery:oil_of_vitriol" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: -7.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6DEC8A74B325AAA8"]
@@ -209,8 +379,8 @@
 				item: { count: 1, id: "witchery:gypsum" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: -2.0d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6DEC8A74B325AAA8"]
@@ -226,8 +396,8 @@
 				item: { count: 1, id: "witchery:tear_of_the_goddess" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: -4.0d
+			x: 7.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -247,7 +417,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: -3.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
@@ -267,7 +437,7 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: -4.0d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -287,111 +457,38 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: -2.0d
+			y: -2.5d
 		}
 		{
-			id: "2A271BA6A8A96ED8"
-			rewards: [{
-				id: "74BCA0F55A6EED59"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "square"
-			tasks: [{
-				id: "66BF65555F39BB5D"
-				item: { count: 1, id: "witchery:phantom_vapor" }
-				type: "item"
-			}]
-			x: 5.5d
-			y: -7.0d
-		}
-		{
-			id: "4934879E1E0FC202"
-			rewards: [{
-				id: "3A32B36176F0E42D"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "square"
-			tasks: [{
-				id: "4B9AC95936DF4CE9"
-				item: { count: 1, id: "witchery:refined_evil" }
-				type: "item"
-			}]
-			x: 11.5d
-			y: -3.0d
-		}
-		{
+			dependencies: ["6F0EE80554779121"]
 			id: "016E875FCB6A2470"
-			optional: true
-			rewards: [{
-				id: "4BE9D2932B2C2569"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "square"
+			shape: "gear"
 			tasks: [{
 				id: "36B6AD0B9172FA83"
 				item: { count: 1, id: "witchery:coven_contract" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["5E8D2D96F34F8E93"]
-			id: "43165B5DB3066B2D"
-			optional: true
-			rewards: [{
-				id: "5278809E11CEF87D"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "1B0995F3EB32DE36"
-				item: { count: 1, id: "witchery:taglock" }
-				type: "item"
-			}]
-			x: -2.5d
-			y: -5.5d
+			x: 7.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["56727DA68C880A45"]
 			hide_dependent_lines: true
 			id: "515265B4AE51F863"
-			optional: true
 			rewards: [{
 				id: "6158677BA13656BA"
 				type: "xp"
 				xp: 15
 			}]
-			shape: "gear"
+			shape: "diamond"
+			size: 1.0d
 			tasks: [{
 				id: "4A060894798103EE"
 				item: { count: 1, id: "witchery:poppet" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "2FF69D77D57143E6"
-			optional: true
-			rewards: [{
-				id: "5883AA9427DA5CE9"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "21713C25DA0FA573"
-				item: { count: 1, id: "witchery:death_protection_poppet" }
-				type: "item"
-			}]
 			x: 3.0d
-			y: -8.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["48EB0F76A9540D79"]
@@ -402,72 +499,17 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "gear"
 			tasks: [{
 				id: "523D6C1714DBA252"
 				item: { count: 1, id: "witchery:spinning_wheel" }
 				type: "item"
 			}]
 			x: 5.0d
-			y: -2.0d
+			y: -5.5d
 		}
 		{
-			id: "4ADF87B6CF7D0789"
-			optional: true
-			rewards: [{
-				id: "543E6E9F3E155029"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "square"
-			tasks: [{
-				id: "797DBFE5D64BBAFE"
-				item: { count: 1, id: "witchery:tormented_twine" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["4ADF87B6CF7D0789"]
-			id: "3029E354D8262673"
-			optional: true
-			rewards: [{
-				id: "72C231DF23FBE52E"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "square"
-			tasks: [{
-				id: "2D2D6C24ABB3A0AA"
-				item: { count: 1, id: "witchery:dream_weaver" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 2.0d
-		}
-		{
-			id: "4543AE58ABCE0B39"
-			optional: true
-			rewards: [{
-				id: "0EAA5B7352D5C986"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "54DD504ECAEC6732"
-				item: { count: 1, id: "witchery:coffin" }
-				type: "item"
-			}]
-			x: 18.5d
-			y: -7.0d
-		}
-		{
-			dependencies: ["0393E6A899F26193"]
-			icon: {
-				id: "born_in_chaos_v1:gummy_vampire_teeth"
-			}
+			dependencies: ["6A2B7656113CA621"]
 			id: "4A8DBA5D5E8D3FB0"
 			optional: true
 			rewards: [{
@@ -475,21 +517,21 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
 				advancement: "witchery:vampire/1"
 				criterion: ""
 				icon: {
-					id: "witchery:coffin"
+					id: "born_in_chaos_v1:gummy_vampire_teeth"
 				}
 				id: "5B08B052BC04F5B4"
 				type: "advancement"
 			}]
-			x: 18.0d
-			y: -3.0d
+			x: 12.5d
+			y: -0.5d
 		}
 		{
-			dependencies: ["4A8DBA5D5E8D3FB0"]
+			dependencies: ["6D7BCEC10BC8E562"]
 			id: "068A926368FC8B78"
 			optional: true
 			rewards: [{
@@ -497,18 +539,21 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
-				advancement: "witchery:vampire/3"
+				advancement: "witchery:vampire/4"
 				criterion: ""
 				icon: {
-					id: "witchery:coffin"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/speed.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "7295422389D54B17"
 				type: "advancement"
 			}]
-			x: 19.5d
-			y: -3.0d
+			x: 12.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["068A926368FC8B78"]
@@ -519,46 +564,24 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
-				advancement: "witchery:vampire/6"
+				advancement: "witchery:vampire/7"
 				criterion: ""
 				icon: {
-					id: "witchery:coffin"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/bat_form.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "5590009DCAE1E384"
 				type: "advancement"
 			}]
-			x: 21.0d
-			y: -3.0d
+			x: 11.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["5D190F7525623623"]
-			id: "2C0109889538A6D4"
-			optional: true
-			rewards: [{
-				id: "02C1A36FDA38B06C"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "square"
-			tasks: [{
-				advancement: "witchery:vampire/9"
-				criterion: ""
-				icon: {
-					id: "witchery:coffin"
-				}
-				id: "3496E54DDA5AD221"
-				type: "advancement"
-			}]
-			x: 22.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["016E875FCB6A2470"]
-			icon: {
-				id: "witchery:werewolf_spawn_egg"
-			}
+			dependencies: ["7F5B95C958EBE0DA"]
 			id: "379C86642354219E"
 			optional: true
 			rewards: [{
@@ -566,18 +589,21 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "gear"
 			tasks: [{
 				advancement: "witchery:werewolf/1"
 				criterion: ""
 				icon: {
-					id: "witchery:werewolf_altar"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/bite.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "411DD0CC770C1915"
 				type: "advancement"
 			}]
-			x: 18.0d
-			y: -2.0d
+			x: 9.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["7654CCD7E70C567E"]
@@ -588,21 +614,24 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
 				advancement: "witchery:werewolf/3"
 				criterion: ""
 				icon: {
-					id: "witchery:werewolf_altar"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/summon_undead.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "2F71EDACAB62A166"
 				type: "advancement"
 			}]
-			x: 21.0d
-			y: -2.0d
+			x: 13.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["1FA6A6D0E9E914EA"]
+			dependencies: ["44AC252CC120236D"]
 			id: "5970B7C0D8B8C644"
 			optional: true
 			rewards: [{
@@ -610,18 +639,21 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
 				advancement: "witchery:werewolf/6"
 				criterion: ""
 				icon: {
-					id: "witchery:werewolf_altar"
+					components: {
+						"ftbquests:icon": "witchery:fortune_tool"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "6BBCD11CF2CC65EE"
 				type: "advancement"
 			}]
-			x: 22.5d
-			y: -2.0d
+			x: 13.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5970B7C0D8B8C644"]
@@ -632,52 +664,51 @@
 				type: "xp"
 				xp: 15
 			}]
-			shape: "square"
+			shape: "none"
 			tasks: [{
-				advancement: "witchery:werewolf/9"
+				advancement: "witchery:werewolf/8"
 				criterion: ""
 				icon: {
-					id: "witchery:werewolf_altar"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/wolf_form.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "414FFB22A58664F0"
 				type: "advancement"
 			}]
-			x: 24.0d
-			y: -2.0d
+			x: 12.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"0D58695A6EF51999"
 				"0D213339FE4F26A4"
-				"4934879E1E0FC202"
 			]
+			icon: {
+				id: "witchery:demon_heart"
+			}
 			id: "0393E6A899F26193"
 			rewards: [{
 				id: "76CC280E0B99F199"
 				type: "xp"
 				xp: 100
 			}]
-			shape: "diamond"
+			shape: "hexagon"
 			size: 1.0d
-			tasks: [
-				{
-					id: "15FF7047F02F4958"
-					item: { count: 1, id: "witchery:demon_heart" }
-					type: "item"
-				}
-				{
-					entity: "witchery:demon"
-					id: "5FFD35A0296EC84B"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 10.0d
-			y: -3.0d
+			tasks: [{
+				entity: "witchery:demon"
+				id: "5FFD35A0296EC84B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
 			id: "7EA22EFAB2D88194"
+			size: 1.5625d
 			tasks: [
 				{
 					id: "1230F962D9C16B2C"
@@ -697,22 +728,23 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -3.5d
+			x: 0.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["4969A4A168E9A28A"]
 			id: "063CC47FCE70285A"
 			optional: true
 			shape: "gear"
+			size: 2.4375d
 			tasks: [{
 				count: 2L
 				id: "1F771DCE26229D46"
 				item: { count: 1, id: "witchery:iron_witches_oven_fume_extension" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -1.5d
+			x: 2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -727,8 +759,8 @@
 				item: { count: 1, id: "witchery:jar" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: -3.0d
+			x: 0.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
@@ -765,8 +797,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -3.5d
+			x: -1.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
@@ -808,8 +840,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -2.5d
+			x: -2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -839,8 +871,8 @@
 					type: "item"
 				}
 			]
-			x: 0.5d
-			y: -3.0d
+			x: 2.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["7B9153A80779E480"]
@@ -862,8 +894,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -3.5d
+			x: 4.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7F889E091296C5AB"]
@@ -873,31 +905,47 @@
 			id: "525A683E03B53307"
 			optional: true
 			shape: "gear"
-			tasks: [{
-				id: "4AFA4ABFB8390A38"
-				type: "checkmark"
-			}]
-			x: 2.5d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"002294A744EEB60A"
-				"26AB5792574CD449"
+			size: 2.0625d
+			tasks: [
+				{
+					id: "19E8C8E817DE1922"
+					item: { count: 1, id: "witchery:arthana" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "14C8A10E659D561A"
+					item: { components: { "witchery:has_soup": 1b }, count: 1, id: "witchery:chalice" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "40C292E69AC5F8FF"
+					item: { count: 1, id: "witchery:pentacle" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "275C09F0AEF85F52"
+					item: { count: 1, id: "witchery:koboldite_pentacle" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F533C3CA71BBBF1"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					optional_task: true
+					type: "item"
+				}
 			]
-			id: "6BCF2E081C1AE178"
-			shape: "gear"
-			tasks: [{
-				id: "0E07738F481B528F"
-				item: { count: 1, id: "witchery:broom" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: -4.5d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5E8D2D96F34F8E93"]
 			id: "4B74A86C95F048F6"
+			optional: true
+			shape: "gear"
 			tasks: [{
 				icon: {
 					id: "witchery:gravestone"
@@ -909,108 +957,518 @@
 				to_observe: "witchery:suspicious_graveyard_dirt"
 				type: "observation"
 			}]
-			x: -2.5d
-			y: 0.0d
+			x: 6.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["4B74A86C95F048F6"]
 			id: "62726EDB86A7717D"
+			optional: true
+			shape: "gear"
 			tasks: [{
 				id: "0E433FEA77A5DB4C"
 				item: { count: 1, id: "witchery:torn_page" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 0.0d
+			x: 7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7B9153A80779E480"]
-			hide_dependent_lines: true
 			id: "56727DA68C880A45"
-			shape: "gear"
 			tasks: [{
 				id: "27BFD51CD4879B7F"
 				item: { count: 1, id: "witchery:spanish_moss" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "584284464CDA36A0"
-			shape: "gear"
-			tasks: [{
-				id: "478963AD425D1F82"
-				item: { count: 1, id: "witchery:armor_protection_poppet" }
-				type: "item"
-			}]
 			x: 2.0d
-			y: -7.0d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "2FDB2D73105F841D"
-			shape: "gear"
-			tasks: [{
-				id: "09D5A8E3FA0CFF22"
-				item: { count: 1, id: "witchery:hunger_protection_poppet" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: -7.0d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "0EA555FECF735EE7"
-			shape: "gear"
-			tasks: [{
-				id: "01B7FFBC10D27C86"
-				item: { count: 1, id: "witchery:vampiric_poppet" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "59B5B475566D2506"
-			shape: "gear"
-			tasks: [{
-				id: "2AA09E3595FD9BD4"
-				item: { count: 1, id: "witchery:voodoo_poppet" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -8.0d
-		}
-		{
-			dependencies: ["515265B4AE51F863"]
-			id: "4BD850E1AE2DFCAF"
-			shape: "gear"
-			tasks: [{
-				id: "74A978EDE6F4ADF9"
-				item: { count: 1, id: "witchery:voodoo_protection_poppet" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: -7.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["379C86642354219E"]
 			id: "7654CCD7E70C567E"
 			optional: true
+			shape: "gear"
 			tasks: [{
 				advancement: "witchery:werewolf/2"
 				criterion: ""
 				icon: {
-					id: "witchery:werewolf_altar"
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/werewolf_form.png"
+					}
+					id: "ftbquests:custom_icon"
 				}
 				id: "6020DDA41A86BE22"
 				type: "advancement"
 			}]
-			x: 19.5d
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["016E875FCB6A2470"]
+			id: "7F5B95C958EBE0DA"
+			shape: "gear"
+			tasks: [{
+				icon: {
+					id: "goety:crone_hat"
+				}
+				id: "322C9BBDA33F712A"
+				type: "custom"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4A8DBA5D5E8D3FB0"]
+			id: "6D7BCEC10BC8E562"
+			optional: true
+			shape: "none"
+			tasks: [{
+				advancement: "witchery:vampire/2"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/affliction_abilities/transfix.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "42A496BECE5B17E2"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["63F0E3EDB6430039"]
+			id: "6A2B7656113CA621"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "7137AB02F52C9D33"
+				item: { components: { "witchery:blood": [I; 1613529132, -1787540095, -1235476688, -551427605 ], "witchery:vampire_blood": 1b }, count: 1, id: "witchery:bottle_of_blood" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"7654CCD7E70C567E"
+				"41B82D01D8F9DDA6"
+			]
+			id: "381DB54AAD0B1A3E"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "7092F464203766C4"
+				item: { count: 1, id: "witchery:moon_charm" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"379C86642354219E"
+				"23B6F0A97B9CA66A"
+			]
+			dependency_requirement: "one_completed"
+			id: "41B82D01D8F9DDA6"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "63917DDF9C40AACE"
+				item: { count: 1, id: "witchery:werewolf_altar" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6942D3BB5E27DA7C"]
+			id: "63F0E3EDB6430039"
+			shape: "hexagon"
+			tasks: [{
+				entity: "witchery:lilith"
+				id: "43B65EF6D7E3F682"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4C39379C0D5CCB90"]
+			id: "0073D47257D4E3E1"
+			shape: "gear"
+			tasks: [{
+				id: "44410997DCC00EDB"
+				item: { count: 1, id: "witchery:crystal_ball" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0073D47257D4E3E1"]
+			hide_dependent_lines: true
+			id: "35DE5E2B705E55B2"
+			shape: "gear"
+			tasks: [{
+				id: "35B39A7709BE2CD8"
+				item: { count: 1, id: "witchery:tarot_deck" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["35DE5E2B705E55B2"]
+			id: "0CE4913CC952A096"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				entity: "witchery:baba_yaga"
+				id: "19AF86898F927B2C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["35DE5E2B705E55B2"]
+			id: "0A20FF3990F20CEA"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				entity: "witchery:death"
+				id: "1A4900F7A2CE60E5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"0D213339FE4F26A4"
+				"62726EDB86A7717D"
+			]
+			id: "6942D3BB5E27DA7C"
+			shape: "gear"
+			tasks: [{
+				icon: {
+					id: "witchery:elle_spawn_egg"
+				}
+				id: "036EF68CA74D75D5"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "witchery:elle"
+				type: "observation"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1FA6A6D0E9E914EA"]
+			id: "44AC252CC120236D"
+			optional: true
+			shape: "none"
+			tasks: [{
+				advancement: "witchery:werewolf/4"
+				criterion: ""
+				icon: {
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/celestial/full_moon.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5F8893D8AA0F331B"
+				type: "advancement"
+			}]
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E8D2D96F34F8E93"]
+			id: "71DA43640CF0CD5E"
+			tasks: [
+				{
+					id: "73D209566C836A14"
+					item: { count: 1, id: "witchery:wool_of_bat" }
+					type: "item"
+				}
+				{
+					id: "23B6F0A97B9CA66A"
+					item: { count: 1, id: "witchery:tongue_of_dog" }
+					type: "item"
+				}
+				{
+					id: "4CE8D523B477C3E2"
+					item: { count: 1, id: "witchery:toe_of_frog" }
+					type: "item"
+				}
+				{
+					id: "0660E7D856C07E6F"
+					item: { count: 1, id: "witchery:owlets_wing" }
+					type: "item"
+				}
+			]
+			x: -1.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["32C1B6B78BAAFC85"]
+			id: "581ECFC9C2A2662C"
+			tasks: [{
+				id: "4E8B73DFE14619EE"
+				item: { count: 1, id: "witchery:necromantic_stone" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4C39379C0D5CCB90"]
+			id: "646A8AB6B204CAA5"
+			tasks: [{
+				entity: "witchery:spectral_pig"
+				id: "3428D3B4AD7781A4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6DEC8A74B325AAA8"]
+			id: "4C39379C0D5CCB90"
+			tasks: [{
+				id: "5EA83A539A4F1386"
+				item: { count: 1, id: "witchery:drop_of_luck" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"480DCF6E93C543D3"
+				"1439CC96314AD6D4"
+				"4A060894798103EE"
+				"4314AEA9487874DE"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "goety:item/lesser_totem"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6F8AD7E50D52B380"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				id: "42166BCA1F345389"
+				item: { components: { "minecraft:custom_data": { "Max Souls": 100, Souls: 0 } }, count: 1, id: "goety:totem_of_roots" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0393E6A899F26193"]
+			id: "47662AE929E868E4"
+			tasks: [{
+				id: "7617B61D72F71616"
+				item: { count: 1, id: "witchery:demons_blood" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"48E007517A380989"
+				"67C45D8DEABE2F4C"
+			]
+			id: "480DCF6E93C543D3"
+			tasks: [{
+				entity: "goety:wraith"
+				icon: {
+					id: "goety:ectoplasm"
+				}
+				id: "0E44706DBC3C4978"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["646A8AB6B204CAA5"]
+			id: "32C1B6B78BAAFC85"
+			tasks: [{
+				id: "715D9246FB122E7F"
+				item: { count: 1, id: "witchery:spectral_dust" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["581ECFC9C2A2662C"]
+			id: "48E007517A380989"
+			tasks: [{
+				id: "4D484499E949DDB0"
+				item: { count: 1, id: "witchery:brazier" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["47662AE929E868E4"]
+			id: "1439CC96314AD6D4"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "witchery:textures/gui/cat.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "27AABBBA5E3D9F66"
+				type: "custom"
+			}]
+			x: 12.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["002294A744EEB60A"]
+			id: "709BD26D69AE4079"
+			tasks: [{
+				entity: "witchery:ent"
+				id: "4031E6505BDAF984"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["709BD26D69AE4079"]
+			id: "110F348250D274A8"
+			tasks: [{
+				id: "542A9E3B02C32315"
+				item: { count: 1, id: "witchery:ent_twig" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"110F348250D274A8"
+				"0ED55717CE6071E6"
+				"043722B48E33AE79"
+			]
+			hide_dependent_lines: true
+			id: "2921C374D9550EB0"
+			shape: "diamond"
+			size: 1.0625d
+			tasks: [{
+				id: "4314AEA9487874DE"
+				item: { count: 1, id: "witchery:mutating_sprig" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"47662AE929E868E4"
+				"67FA71F5FB3FD84B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "decursio_companion:nether_demonic_pass"
+			}
+			id: "43C345DD6BBE82A5"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "2408736F38B4B3D9"
+				item: { count: 1, id: "decursio_companion:nether_demonic_pass" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0136019A04F10526"
+				"56727DA68C880A45"
+			]
+			id: "043722B48E33AE79"
+			tasks: [{
+				id: "61E35E3D0657D5E9"
+				item: { count: 1, id: "witchery:mutandis_extremis" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["043722B48E33AE79"]
+			id: "019BA5871C59F1D7"
+			shape: "diamond"
+			tasks: [{
+				id: "67C45D8DEABE2F4C"
+				item: { count: 1, id: "witchery:wormwood" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"5D4D702483C55B1E"
+				"12D41EFDCFF7FAF5"
+			]
+			id: "5FD00CB094C6A85D"
+			shape: "gear"
+			tasks: [{
+				id: "403EF68BDF3EA2C6"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["043722B48E33AE79"]
+			id: "21C9C6E3DB4D14C1"
+			shape: "gear"
+			tasks: [{
+				id: "5C31960330873B72"
+				item: { count: 1, id: "minecraft:pitcher_pod" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["21C9C6E3DB4D14C1"]
+			id: "5D4D702483C55B1E"
+			shape: "gear"
+			tasks: [{
+				id: "6CAB2F7B20C7AF12"
+				item: { count: 1, id: "witchery:biome_note" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
 		}
 	]
 }

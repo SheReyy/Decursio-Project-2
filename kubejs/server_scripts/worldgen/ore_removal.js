@@ -1,3 +1,4 @@
+// Apparently, this is done on serverside -_-
 ServerEvents.registry('neoforge:biome_modifier', e => {
     e.create('remove_ores', 'remove_features')
         .biomes(/.*/)

@@ -28,7 +28,7 @@
   "item.totemic.totempedia": "Totempedia",
   "item.totemic.medicine_bag": "Medicine Bag (%s)",
   "item.totemic.medicine_bag.name": "Medicine Bag",
-  "item.totemic_medicine_bag": "Creative Medicine Bag (%s)",
+  "item.totemic.creative_medicine_bag": "Creative Medicine Bag (%s)",
   "totemic.medicineBag.notPortable": "The effect %s cannot be carried in a Medicine Bag",
   "totemic.medicineBag.blacklisted": "The effect %s has been disabled for Medicine Bags in the configuration",
   "totemic.medicineBag.tooltip": "Sneak+Right Click on a Totem Pole to set the effect",

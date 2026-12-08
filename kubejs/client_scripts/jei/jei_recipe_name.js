@@ -1,7 +1,6 @@
-const JeiTooltipPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const JeiTooltipEither = Java.loadClass('com.mojang.datafixers.util.Either')
 
-NativeEvents.onEvent(JeiTooltipPriority.LOWEST, 'net.neoforged.neoforge.client.event.RenderTooltipEvent$GatherComponents', e => {
+NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.client.event.RenderTooltipEvent$GatherComponents', e => {
     let lines = e.getTooltipElements()
 
     for (let i = 0; i < lines.size(); i++) {

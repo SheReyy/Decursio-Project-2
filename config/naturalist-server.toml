@@ -50,7 +50,7 @@
 		ant_removed = false
 		butterfly_removed = true
 		desert_scorpion_removed = false
-		dragonfly_removed = false
+		dragonfly_removed = true
 		firefly_removed = true
 		jungle_scorpion_removed = false
 		snail_removed = true

@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "gear"
 	filename: "armor__weapons"
-	group: "5FD07F638631F465"
+	group: ""
 	icon: {
 		id: "witchery:dress_coat"
 	}
 	id: "618653A9C1479494"
 	images: [ ]
-	order_index: 0
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -71,33 +71,72 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["4F0077DB03A0B9B8"]
-			id: "5BAEBA5CC0EA49C6"
-			rewards: [{
-				id: "254C0954361842C7"
-				type: "xp"
-				xp: 40
-			}]
+			dependencies: ["2C5352873EEC1519"]
+			id: "7F4BB4FF87352329"
+			optional: true
 			shape: "gear"
 			tasks: [
 				{
-					id: "18C033D641D3CC80"
-					item: { count: 1, id: "embers:clockwork_pickaxe" }
+					id: "5CEE9FB951680BF7"
+					item: { count: 1, id: "witchery:witches_hat" }
 					type: "item"
 				}
 				{
-					id: "18E154E59EDCE830"
-					item: { count: 1, id: "embers:grandhammer" }
+					id: "732AB3BA1F81A784"
+					item: { count: 1, id: "witchery:witches_robes" }
 					type: "item"
 				}
 				{
-					id: "79378B8B41954B94"
-					item: { count: 1, id: "embers:clockwork_axe" }
+					id: "3D9D8994D17C2953"
+					item: { count: 1, id: "witchery:witches_slippers" }
 					type: "item"
 				}
 			]
-			x: -1.0d
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4A8DBA5D5E8D3FB0"]
+			id: "732DD920044CF351"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "54A6D687F2F14AD5"
+				item: { count: 1, id: "witchery:cane_sword" }
+				type: "item"
+			}]
+			x: 2.5d
 			y: 1.5d
+		}
+		{
+			dependencies: ["4A8DBA5D5E8D3FB0"]
+			id: "3E9A2580AE090EDC"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "7D3436B7C15D9E48"
+					item: { count: 1, id: "witchery:top_hat" }
+					type: "item"
+				}
+				{
+					id: "0BFF63A09F74BBC8"
+					item: { count: 1, id: "witchery:dress_coat" }
+					type: "item"
+				}
+				{
+					id: "7EA0E960A63FE08A"
+					item: { count: 1, id: "witchery:trousers" }
+					type: "item"
+				}
+				{
+					id: "1841081CD1C2505E"
+					item: { count: 1, id: "witchery:oxford_boots" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["037D89B1E205E9E0"]
@@ -151,12 +190,42 @@
 		}
 		{
 			dependencies: ["4F0077DB03A0B9B8"]
+			id: "5BAEBA5CC0EA49C6"
+			rewards: [{
+				id: "254C0954361842C7"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "18C033D641D3CC80"
+					item: { count: 1, id: "embers:clockwork_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "18E154E59EDCE830"
+					item: { count: 1, id: "embers:grandhammer" }
+					type: "item"
+				}
+				{
+					id: "79378B8B41954B94"
+					item: { count: 1, id: "embers:clockwork_axe" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4F0077DB03A0B9B8"]
 			id: "03427FDD67682D1B"
 			rewards: [{
 				id: "4B7F9D65B8F02BF0"
 				type: "xp"
 				xp: 70
 			}]
+			shape: "gear"
 			tasks: [{
 				id: "2599299A030EC82B"
 				item: { count: 1, id: "embers:cinder_staff" }
@@ -168,6 +237,7 @@
 		{
 			dependencies: ["4F0077DB03A0B9B8"]
 			id: "59D55C846BD0C741"
+			shape: "gear"
 			tasks: [{
 				id: "587303677D7C4868"
 				item: { count: 1, id: "embers:blazing_ray" }
@@ -175,30 +245,6 @@
 			}]
 			x: 0.0d
 			y: 1.5d
-		}
-		{
-			dependencies: ["2C5352873EEC1519"]
-			id: "7F4BB4FF87352329"
-			shape: "gear"
-			tasks: [
-				{
-					id: "5CEE9FB951680BF7"
-					item: { count: 1, id: "witchery:witches_hat" }
-					type: "item"
-				}
-				{
-					id: "732AB3BA1F81A784"
-					item: { count: 1, id: "witchery:witches_robes" }
-					type: "item"
-				}
-				{
-					id: "3D9D8994D17C2953"
-					item: { count: 1, id: "witchery:witches_slippers" }
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: -0.5d
 		}
 	]
 }

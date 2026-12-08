@@ -1,0 +1,10 @@
+#How fast enchantments level up from use.
+#Modpacks can ship a default in defaultconfigs/penchant/gameplay.toml.
+#The value is saved with the world and synced to clients, so editing it changes existing worlds.
+[progression]
+	#Multiplies how much use an enchantment needs before it levels up.
+	#1 keeps the default speed. 2 makes leveling twice as slow. 0.5 makes it twice as fast.
+	#Stacks with an enchantment's datapack progress_cost_factor and any per-item cost factor.
+	# Default: 1.0
+	# Range: 0.05 ~ 1000.0
+	multiplier = 1.0

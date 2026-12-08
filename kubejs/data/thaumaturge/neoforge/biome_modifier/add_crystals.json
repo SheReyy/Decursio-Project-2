@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "thaumaturge:magical_forest_caves",
+  "features": "thaumaturge:crystals",
+  "step": "underground_ores"
+}

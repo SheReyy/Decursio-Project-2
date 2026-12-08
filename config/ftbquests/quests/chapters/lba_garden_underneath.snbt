@@ -1,0 +1,104 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "lba_garden_underneath"
+	group: "2A93518553EAD753"
+	icon: {
+		id: "undergarden:utherium_crystal"
+	}
+	id: "62057952C3478971"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7B3492CBE97B05AC"]
+			id: "67FA71F5FB3FD84B"
+			shape: "diamond"
+			tasks: [{
+				id: "0AF8AE11A2F3C016"
+				item: { count: 1, id: "undergarden:utherium_crystal" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"45E4E9DD18EAC666"
+				"64E8CF39F1F2301C"
+			]
+			id: "7B3492CBE97B05AC"
+			tasks: [{
+				id: "2436ED6204953768"
+				item: { count: 1, id: "undergarden:infuser" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72B0579DA087E21C"]
+			id: "45E4E9DD18EAC666"
+			tasks: [{
+				id: "0C9948E452025402"
+				item: { count: 1, id: "undergarden:rogdorium" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["72B0579DA087E21C"]
+			id: "64E8CF39F1F2301C"
+			tasks: [{
+				id: "34287627B30F4A34"
+				item: { count: 1, id: "undergarden:utheric_cluster" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			id: "72B0579DA087E21C"
+			tasks: [{
+				id: "6478A5F809AA19A4"
+				item: { count: 1, id: "undergarden:forgotten_pickaxe" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4C07F12A53883393"
+				"76DD4475E6C3561D"
+			]
+			dependency_requirement: "one_completed"
+			id: "0ED55717CE6071E6"
+			tasks: [{
+				dimension: "undergarden:undergarden"
+				icon: {
+					id: "undergarden:catalyst"
+				}
+				id: "304962A25F93370D"
+				type: "dimension"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72B0579DA087E21C"]
+			id: "0136019A04F10526"
+			shape: "diamond"
+			tasks: [{
+				id: "575B54DCD1F1B53F"
+				item: { count: 1, id: "undergarden:puff_mushroom" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+	]
+}

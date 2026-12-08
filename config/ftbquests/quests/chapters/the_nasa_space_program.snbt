@@ -13,14 +13,5 @@
 	images: [ ]
 	order_index: 5
 	quest_links: [ ]
-	quests: [{
-		id: "273C0DCBFE2827C3"
-		tasks: [{
-			id: "78CFD81B822A3FCA"
-			item: { components: { "ad_astra:fluids": [{ amount: 3000L, id: "ad_astra:fuel" }] }, count: 1, id: "ad_astra:tier_1_rocket" }
-			type: "item"
-		}]
-		x: -1.0d
-		y: 0.0d
-	}]
+	quests: [ ]
 }

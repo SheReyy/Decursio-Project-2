@@ -4,7 +4,7 @@
 	#If crops need watered farmland for growing
 	cropsNeedWateredFarmland = true
 	#If hydrating farmland causes removing water source
-	farmlandConsumesWater = true
+	farmlandConsumesWater = false
 
 [dryingRack]
 	#If Drying Rack should stop working during rain

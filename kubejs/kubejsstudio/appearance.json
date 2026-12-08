@@ -43,6 +43,22 @@
     "witchery:guidebook": {
       "key": "item.witchery.guidebook",
       "name": "The Book of Shadows"
+    },
+    "goety:empty_focus": {
+      "key": "item.goety.empty_focus",
+      "name": "Inert Stone"
+    },
+    "goety:repair_putty": {
+      "key": "item.goety.repair_putty",
+      "name": "Construct Repair Putty"
+    },
+    "goety:resilience_lotion": {
+      "key": "item.goety.resilience_lotion",
+      "name": "Tidal Lotion"
+    },
+    "goety:aging_cream": {
+      "key": "item.goety.aging_cream",
+      "name": "Elder Cream"
     }
   },
   "block": {

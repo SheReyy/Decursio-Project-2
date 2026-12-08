@@ -450,7 +450,7 @@
 				id: "inkbound:page_villages"
 			}
 			id: "0C26C9C5B8D1CD95"
-			shape: "square"
+			shape: "gear"
 			tasks: [{
 				icon: {
 					id: "artifacts:villager_hat"
@@ -460,8 +460,8 @@
 				to_interact: "minecraft:villager"
 				type: "interaction"
 			}]
-			x: 17.0d
-			y: 1.0d
+			x: 15.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["6EB676E658C0E81D"]
