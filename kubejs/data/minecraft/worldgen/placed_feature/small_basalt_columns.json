@@ -1,0 +1,23 @@
+{
+  "feature": "minecraft:small_basalt_columns",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 4
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "permitted_range": {
+          "min_inclusive": 0,
+          "max_inclusive": 116
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

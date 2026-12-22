@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_nugget/void_metal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "void_metal_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/void_metal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "void_metal_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_nugget/void_metal"
+    ]
+  }
+}

@@ -207,5 +207,6 @@
       "key": "ali:gameplay_loot",
       "icon": "minecraft:compass"
     }
-  ]
+  ],
+  "disableTooltipScrolling": false
 }

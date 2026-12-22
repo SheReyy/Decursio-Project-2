@@ -3,10 +3,7 @@
   "source": "modded",
   "localizedName": "Silicon",
   "processedTypes": [
-    "ingot",
-    "nugget",
     "storage_block",
-    "dust",
     "plate"
   ],
   "properties": {
@@ -14,6 +11,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "222229"
+    "materialColor": "363F4C"
   }
 }

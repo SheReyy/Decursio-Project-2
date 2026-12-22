@@ -1,39 +1,43 @@
 {
 	chapter.00C1285B1F43B90E.title: "&a&lBuilding Gadgets"
+	chapter.00D64538F5C990A2.title: "&l&9Astral Sorcery"
 	chapter.04964BE5963CF49B.title: "&c&lWitchery"
 	chapter.0B32A571A7788299.title: "&6&lEmbers Re-Ignited"
 	chapter.0C07E84471B9E74A.title: "&l&4Into The Nether"
 	chapter.0C7A8040F932D25A.title: "&6&lQuantum Electronics"
-	chapter.1052343AE7DE8F15.title: "&l&eCreating Steam"
+	chapter.1052343AE7DE8F15.title: "&e&lSteam &f&l\\& &l&#A95046Engineering"
 	chapter.11A8BF6218D68523.title: "&l&fOres \\& Minerals&r"
 	chapter.120C68F8BADC4E44.title: "&c&lThe Witching Hour"
 	chapter.143E531D898C15A4.title: "&l&3Beyond Death"
 	chapter.14E0448DC554A399.title: "&6&lCaminite Technology"
-	chapter.19886871E019AD14.title: "&l&#A95046Advanced Engineering"
 	chapter.1E51AE0576A0A2DE.title: "&l&bThe MC Space Program"
 	chapter.2262EE97D514FDAC.title: "&d&lBeyond Life"
 	chapter.27F8ECF6AE0C68FE.title: "&f&lWELCOME BACK"
-	chapter.32C814C2CCEB85F2.title: "&l&fMystical Writings"
-	chapter.36500F79A9413ADB.title: "&d&lArtifacts&r"
+	chapter.2A38285E1790399F.title: "&l&#A95046Immersive Engineering"
+	chapter.32C814C2CCEB85F2.title: "&l&fInkbound"
+	chapter.36500F79A9413ADB.title: "&f&lArtifacts&r"
+	chapter.3A1EA02B4B6D1571.title: "&l&dApplied&r &l&bEnergistics"
 	chapter.3C761177C75A2377.title: "&l&dApplied&r &l&eThaumaturgy"
 	chapter.3DF43E171B681CD7.title: "&l&eGoety: The Dark Arts"
 	chapter.402E512B0F1B54E7.title: "&l&fPretty Pipes"
-	chapter.40BBCDDD6F6D08BE.title: "&l&cHV Machinery"
+	chapter.40BBCDDD6F6D08BE.title: "&#96C3FF&lIndustrial&r &#D40012&lCrafting"
 	chapter.4160549480CA75B0.title: "&a&lNoMore Wanderer"
-	chapter.41DD901118C5BD3F.title: "&l&3Refined Automation"
-	chapter.48A881E4618F1161.title: "&l&9At Last, Astrology!"
+	chapter.41DD901118C5BD3F.title: "&l&3IO Interfaces"
+	chapter.48A881E4618F1161.title: "&l&9At Last,&r &l&fAstrology!"
+	chapter.4F4766C6A04D9CBB.title: "&l&dThaumaturge"
 	chapter.4FC62FB2BBF29928.title: "&a&lCooking &f&l\\& &6&lFarming&r &l&f[WIP]"
 	chapter.57ADB18A85534D3B.title: "&l&#9379FFSticks and Rocks&r"
+	chapter.58B9EA17B4E2177F.title: "&l&eRailCraft"
 	chapter.61250142883B4C7F.title: "&a&lOf Totems and Spirits"
 	chapter.618653A9C1479494.title: "&l&bArmor&r &f&l\\& &l&cWeapons&r &l&f[WIP]"
 	chapter.62057952C3478971.title: "&l&2A Garden Underneath"
-	chapter.6263E4FE0DA87626.title: "&l&dNeutronic Operations"
-	chapter.6480FFF1E4592256.title: "&l&dApplied&r &l&bEnergistics"
+	chapter.6480FFF1E4592256.title: "&l&dAlien Computation&r"
 	chapter.67ED31461A6B32F7.title: "&l&dApplied&r &l&aMekanistics"
-	chapter.6B13CD4B92504EE5.title: "&l&aAdvanced Mekanisms"
+	chapter.6B13CD4B92504EE5.title: "&l&7Advanced&r &l&aMekanisms"
 	chapter.775EE35C35D5965B.title: "&l&cA Required Revolution"
 	chapter.77D804FEC14F6792.title: "&l&5 Ender Asteroid Belt"
 	chapter.79B49A3AAF61A3D2.title: "&f&lGates"
+	chapter.7A44562EBBC2D971.title: "&#96C3FF&lTech Reborn"
 	chapter.7AC6749E208BA5F2.title: "&f&lHorses&r"
 	chapter.7B70741E101509A1.title: "&l&bDynamics Integrated"
 	chapter_group.0CA5D277D00787DF.title: "&l&5The Industrial Age"
@@ -41,7 +45,7 @@
 	chapter_group.23BDECBFB42C8164.title: "&5&lThe Dark Age"
 	chapter_group.2A93518553EAD753.title: "&l&bDimensions"
 	chapter_group.3017AFB9566F54BD.title: "&l&5The Dwarven Age"
-	chapter_group.33D45DF7371F2BA3.title: "&l&5The 21st Century"
+	chapter_group.33D45DF7371F2BA3.title: "&l&5The 26th Century"
 	chapter_group.5644AB8B1E234C77.title: "&l&5The Year 100k"
 	chapter_group.720511F3FD5CEB2B.title: "&l&5The Stone Age"
 	chapter_group.78E9B05AD96C5D6D.title: "&l&5The Steampunk Age"
@@ -60,6 +64,9 @@
 	quest.000F7053F25ECD20.quest_subtitle: "Key component"
 	quest.002294A744EEB60A.quest_subtitle: "Ancient trees for the Witch's Groove"
 	quest.002294A744EEB60A.title: "Occult Arborogy - Part 2"
+	quest.002E7F5547C58C81.quest_desc: [""]
+	quest.002E7F5547C58C81.quest_subtitle: "Almost a Pure Daisy"
+	quest.002E7F5547C58C81.title: "Almost a Pure Daisy"
 	quest.0036D37BBA4B3F74.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/integrateddynamics-crafting_menril_wood_stripped-729e1236.png width:126 height:64 align:center text:Stripped%20Menril%20Wood%20from%20Stripped%20Menril%20Log.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:integrateddynamics:menril_wood_stripped}"
@@ -81,9 +88,9 @@
 		"&6Unlocks:&r Voices in the Ruins, A World in Balance."
 	]
 	quest.00D57CDE922CEF1E.title: "Across the Margin"
-	quest.0136019A04F10526.title: "Shrooms From Beneath"
-	quest.015DC4CCC333EDC6.quest_subtitle: "A DEMONIC TELEPORTATION DEVICE muhahahahaha!!!"
-	quest.015DC4CCC333EDC6.title: "DTD - A Licenced Product"
+	quest.0136019A04F10526.title: "Shrooms From The Beneath"
+	quest.015DC4CCC333EDC6.quest_subtitle: "a DEMONIC TELEPORTATION DEVICE muhahahahaha!!!"
+	quest.015DC4CCC333EDC6.title: "DTD™ - A Licenced Product"
 	quest.018D4A8BBE20382A.quest_desc: [
 		"{advancement.integrateddynamics.dynamic_list_filtering.desc}"
 		""
@@ -92,6 +99,7 @@
 		"&7&oReference to the variable card with this ID. You can for example store the addition and2Operatorand0 in a variable card.&r"
 	]
 	quest.018D4A8BBE20382A.title: "{advancement.integrateddynamics.dynamic_list_filtering}"
+	quest.019BA5871C59F1D7.quest_subtitle: "Obtain Wormwood by using Mutandis Extremis on a crop. There's a random chance to obtain the Wormwood crop, so be ready for the RNG (some other way of obtaining this crop might be added in the modpack in a future update)"
 	quest.01DF9C6A12211C19.quest_desc: ["Wearing a Dark Robe halves the Soul Energy cost of your spells and protects against Soul damage."]
 	quest.01DF9C6A12211C19.quest_subtitle: "Craft a Dark Robe"
 	quest.01DF9C6A12211C19.title: "Dark Attire"
@@ -117,6 +125,7 @@
 	quest.04A0B8ED4753FAFE.quest_desc: ["Insert a Focus into your Dark Wand to cast spells using Soul Energy. Press your wand focus keybind to swap focuses on the fly."]
 	quest.04A0B8ED4753FAFE.quest_subtitle: "Craft a Dark Wand"
 	quest.04A0B8ED4753FAFE.title: "Channeling the Dark"
+	quest.04FFFD548B83F75D.title: "Highly Refined Plates"
 	quest.063CC47FCE70285A.quest_subtitle: "Fume Extensions"
 	quest.063CC47FCE70285A.title: "Efficient Distillation"
 	quest.066D4613A9A17786.quest_desc: [
@@ -128,7 +137,7 @@
 	quest.066D4613A9A17786.title: "The First Sentence"
 	quest.068A926368FC8B78.quest_subtitle: "Unlock the Speed ability"
 	quest.068A926368FC8B78.title: "Vampirism - Time Distortion?"
-	quest.068DE4358EB24B11.title: "Modern Industrialization"
+	quest.068DE4358EB24B11.title: "Tech Reborn"
 	quest.06EA8A644A0F966A.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/appmek-portable_chemical_cell_4k-e72021fc.png width:126 height:64 align:center text:4k%20Portable%20Chemical%20Cell%20from%20ME%20Chest,%204k%20ME%20Storage%20Component,%20Energy%20Cell,%20ME%20Chemical%20Cell%20Housing.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:appmek:portable_chemical_cell_4k}"
@@ -142,6 +151,10 @@
 		"{image:questwright:pictures/list-used_to_make-appmek_portable_chemical_cell_16k-3dd1665b.png width:82 height:28 align:center text:16k%20Portable%20Chemical%20Cell,%2064k%20Portable%20Chemical%20Cell,%20256k%20Portable%20Chemical%20Cell,%204k%20ME%20Storage%20Component}"
 	]
 	quest.06EA8A644A0F966A.quest_subtitle: "Key component"
+	quest.076F531FD8C08ED4.quest_subtitle: "Sprinkle Salis Mundus on a Crafting Table"
+	quest.076F531FD8C08ED4.title: "A Table with Extra Sparkles"
+	quest.0788C9F5613489D0.quest_subtitle: "You have successfully created a polymer that accounts for 5% of the global greenhouse gas emissions. Shame on you!"
+	quest.0788C9F5613489D0.title: "Plastic!"
 	quest.07DB9E98B7EC1C57.quest_desc: ["Amplify your fire and Nether spells while gaining immunity to the heat of the underworld."]
 	quest.07DB9E98B7EC1C57.quest_subtitle: "Craft the Nether Robe and Nether Staff"
 	quest.07DB9E98B7EC1C57.title: "Nether Arcana"
@@ -156,6 +169,7 @@
 	]
 	quest.07EDCEC3DFCCC932.title: "{advancement.integrateddynamics.variables}"
 	quest.07F98E3332801B94.title: "The Stone Age"
+	quest.08DEF458AF4F5378.title: "Power of the Wind: Part 1"
 	quest.08E334AE9508269E.quest_desc: [
 		"{advancement.integrateddynamics.variable_delaying.desc}"
 		""
@@ -168,6 +182,7 @@
 	quest.08E6A002A2FA9F95.quest_desc: ["Craft Forbidden Pieces via Necroturgy Ritual, combine them into Fragments and a Forbidden Scroll, and read it alongside the Apostle's Unholy Blood to unlock the path to Lichdom."]
 	quest.08E6A002A2FA9F95.quest_subtitle: "Assemble the Forbidden Scroll and Unholy Blood"
 	quest.08E6A002A2FA9F95.title: "Forbidden Knowledge"
+	quest.094D1D075D21DDEB.title: "Auxiliary Processing"
 	quest.0954C55E11ECAE64.quest_subtitle: "Stone se va face cu pottery kilnu"
 	quest.0971DDCFB918145B.quest_desc: ["Channel the Warden's piercing shockwave through your wand using the Ruby of Souls."]
 	quest.0971DDCFB918145B.quest_subtitle: "Craft the Sonic Boom Focus"
@@ -328,8 +343,10 @@
 		"{image:questwright:pictures/list-used_to_make-appliedthaumaturge_essentia_terminal-2a547441.png width:64 height:28 align:center text:ME%20Essentia%20Terminal,%20ME%20Essentia%20Import%20Bus,%20ME%20Essentia%20Level%20Emitter}"
 	]
 	quest.0F4361C4C0293BE8.quest_subtitle: "Key component"
+	quest.0F805C79730EA94A.title: "Elemental Tools"
 	quest.0FA42B98DA9564C2.quest_subtitle: "Finish the circle, summon Elle, and bring her to The Nether"
 	quest.0FA42B98DA9564C2.title: "Creatures of the Night"
+	quest.1020BF0A0134B7E7.title: "Power of the Stream: Part 1"
 	quest.1040B993C2EF8616.quest_desc: [
 		"&6How to get it&r"
 		"Craft it from:"
@@ -391,9 +408,12 @@
 		"&7•&r {item.prettypipes.medium_filter_module} &7— made from {item.minecraft.iron_ingot}, {item.prettypipes.low_filter_module}, {block.minecraft.iron_bars}&r"
 		"&7•&r {block.minecraft.iron_bars} &7— made from {item.minecraft.iron_ingot}&r"
 	]
+	quest.1275B6241929B260.quest_subtitle: "Pure... but very fragile"
 	quest.1279B8ED8EEC4299.quest_desc: ["Upgrade your Dark Wand with an Ominous Orb in a Magic Ritual to boost spell potency and reach."]
 	quest.1279B8ED8EEC4299.quest_subtitle: "Craft an Ominous Staff"
 	quest.1279B8ED8EEC4299.title: "Ominous Channeling"
+	quest.1333EED4EA27FE88.quest_desc: ["Multiblock grinder that uses &6Water&r, &6Mercury&r, or &6Sodium Persulfate&r for bonus ore dusts."]
+	quest.1333EED4EA27FE88.quest_subtitle: "Wet ore processing"
 	quest.135CAE0420D75BB5.quest_subtitle: "Tin is required for stronger Alloys"
 	quest.135CAE0420D75BB5.title: "Staniu for the WIN"
 	quest.13E8756DF758652A.quest_desc: [
@@ -405,8 +425,11 @@
 		"&7•&r {item.integrateddynamics.variable_transformer_output} &7— made from {item.integrateddynamics.variable}, {item.integrateddynamics.crystalized_menril_chunk}, {block.minecraft.piston}&r"
 		"&7•&r {block.integrateddynamics.cable} &7— made from {item.integrateddynamics.crystalized_menril_chunk}, {item.minecraft.stick}, {item.minecraft.redstone}&r"
 	]
+	quest.13F26BFD0F34DBE9.quest_subtitle: "The only place where you can find naturally generating Vis Crystals"
+	quest.13F26BFD0F34DBE9.title: "A Magical Cave"
 	quest.1439CC96314AD6D4.quest_subtitle: "Saleeem!! Pspspsps!!! Where are youu?!"
 	quest.1439CC96314AD6D4.title: "A Witch's Best Friend"
+	quest.144AA29FC4FA1BB3.quest_subtitle: "Mini Tree Farm? More like big Tree Farm"
 	quest.146AF99E31028552.quest_subtitle: "Wait... where's the pickaxe..?"
 	quest.146AF99E31028552.title: "Cavemen Utilities"
 	quest.14807CFB611AB354.quest_desc: [
@@ -417,6 +440,8 @@
 		"&7•&r {block.minecraft.lapis_block} &7(or Lapis Block)&r"
 		"&7•&r {item.ppfluids.medium_fluid_retrieval_module} &7— made from {item.minecraft.iron_ingot}, {item.minecraft.lapis_lazuli}, {item.ppfluids.low_fluid_retrieval_module}&r"
 	]
+	quest.149701337EB6E5EF.quest_subtitle: "The Mech Trowel is a versatile tool. By default, it can help with random patterns while building. But if upgraded, it can go beyond its initial capabilities"
+	quest.149701337EB6E5EF.title: "Just Like A Building Wand!"
 	quest.151674054B07B11F.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/appmek-chemical_storage_cell_4k-1e62e4e4.png width:126 height:64 align:center text:4k%20ME%20Chemical%20Storage%20Cell%20from%20ME%20Chemical%20Cell%20Housing,%204k%20ME%20Storage%20Component.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:appmek:chemical_storage_cell_4k}"
@@ -431,15 +456,20 @@
 	quest.157889B2A5A50DF1.quest_desc: ["Feed items or Totems into a Soul Absorber to automatically pump Soul Energy directly into your Arca."]
 	quest.157889B2A5A50DF1.quest_subtitle: "Craft a Soul Absorber"
 	quest.157889B2A5A50DF1.title: "Soul Absorption"
+	quest.15883C5865AE04DE.quest_subtitle: "Scan everything. Yes, even yourself"
+	quest.15883C5865AE04DE.title: "A Magnifying Pane?"
 	quest.16A0848DF5B4526C.quest_desc: ["As a Lich, daylight is your enemy. Use the Heart of the Night to summon darkness whenever the sun dares to rise."]
 	quest.16A0848DF5B4526C.quest_subtitle: "Craft the Heart of the Night"
 	quest.16A0848DF5B4526C.title: "Heart of the Night"
+	quest.16ACAC3E919475C0.title: "Liquid Heating For Steam"
 	quest.16D5540F180C8DED.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/integrateddynamics-crafting_menril_torch-87fbf89d.png width:126 height:64 align:center text:Menril%20Torch%20from%20Stick,%20Menril%20Berries.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:integrateddynamics:menril_torch}"
 		"&7•&r {item.minecraft.stick} &7— made from any Planks&r"
 		"&7•&r {item.integrateddynamics.menril_berries} &7— from {block.integrateddynamics.menril_leaves}&r"
 	]
+	quest.170F26EC47E71D9C.quest_subtitle: "By using Lumen Crystals, you can temporarily imbue your items with special properties"
+	quest.170F26EC47E71D9C.title: "Lumen Crystals"
 	quest.1796B971AA688E82.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/appmek-portable_chemical_cell_256k-66c590fb.png width:126 height:64 align:center text:256k%20Portable%20Chemical%20Cell%20from%20ME%20Chest,%20256k%20ME%20Storage%20Component,%20Energy%20Cell,%20ME%20Chemical%20Cell%20Housing.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:appmek:portable_chemical_cell_256k}"
@@ -448,6 +478,7 @@
 		"&7•&r {block.ae2.energy_cell} &7— made from {item.ae2.certus_quartz_crystal} or {item.ae2.charged_certus_quartz_crystal}, {item.ae2.fluix_dust}, {block.ae2.quartz_glass}&r"
 		"&7•&r {item.appmek.chemical_cell_housing} &7— made from Osmium Ingot or {item.mekanism.ingot_osmium}, {block.ae2.quartz_glass}, {item.minecraft.redstone}&r"
 	]
+	quest.17C1B463E9AF338B.quest_desc: ["Crafted with a Tech Reborn &6Matter Fabricator&r. Insert a &664k ME Storage Component&r, set the output to &6Singularity&r, and pump in 256,000 items or buckets of water."]
 	quest.1825D39D9D6FD382.title: "Ashen Armor"
 	quest.18298122B87D2327.quest_desc: [
 		"{info.prettypipes.nbt_filter_modifier}"
@@ -469,37 +500,9 @@
 		"&7•&r {item.integrateddynamics.crystalized_menril_chunk} &7— from {block.integrateddynamics.menril_log_filled}&r"
 		"&7•&r {item.minecraft.writable_book} &7— made from {item.minecraft.book}, {item.minecraft.ink_sac}, {item.minecraft.feather}&r"
 	]
-	quest.1908A42B1D85EC62.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -48 to 80&r"
-		"&8  Some deposits are biome-specific.&r"
-		"&eMars&r &7- Y -16 to 112&r"
-		"&8  Biomes: Martian Wastelands, Martian Canyon Creek, Martian Polar Caps.&r"
-		"&eGlacio&r &7- Y -48 to 80&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.1908A42B1D85EC62.title: "&lGold&r"
-	quest.19C21B156D4EE472.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 80&r"
-		"&eMoon&r &7- Y -16 to 112&r"
-		"&8  Biomes: Lunar Wastelands.&r"
-		"&eMars&r &7- Y -32 to 80&r"
-		"&8  Biomes: Martian Wastelands, Martian Canyon Creek, Martian Polar Caps.&r"
-		"&eGlacio&r &7- Y -32 to 80&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.19C21B156D4EE472.title: "&lTin&r"
+	quest.196366194A236276.title: "Steel Armor"
+	quest.1987D759417B337B.quest_subtitle: "Obtain Salis Mundus and start your magical endeavors"
+	quest.1987D759417B337B.title: "Magic Glitter for the guuurls <3"
 	quest.19C366F7187F11C2.quest_desc: [
 		"&eOnly made with Farmer's Delight and IntegratedDynamics together:&r neither can make it on its own."
 		""
@@ -537,6 +540,7 @@
 		"&7•&r {item.minecraft.lapis_lazuli} &7— from {block.minecraft.lapis_ore}&r"
 		"&7•&r {item.prettypipes.blank_module} &7— made from {item.minecraft.redstone}, {block.prettypipes.pipe}, {block.minecraft.stone_slab}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 	]
+	quest.1A5140E98E117D34.title: "Power of the Steam: Part 1"
 	quest.1B0A0E7D7B0519EB.quest_desc: [
 		"{info.prettypipes.retrieval_module}"
 		""
@@ -554,21 +558,11 @@
 	quest.1B30A0C15AA9CC59.quest_desc: ["A tour of everything Applied Thaumaturge adds, from the first things you can find and make to its late-game gear."]
 	quest.1B30A0C15AA9CC59.quest_subtitle: "Start here"
 	quest.1B30A0C15AA9CC59.title: "Applied Thaumaturge"
-	quest.1B7DC8DF54A74293.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe Nether&r &7- Y 0 to 255&r"
-		"&8  Biomes: Basalt Deltas, Crimson Forest, Nether Wastes, Soul Sand Valley, Warped Forest.&r"
-		"&eEternal Starlight&r &7- Y -64 to 319&r"
-		"&8  Restricted to specific biomes.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.1B7DC8DF54A74293.title: "&lSaltpeter&r"
+	quest.1B34DD34A75FB990.quest_subtitle: "Find a Rubber Tree in the world. It will be a great idea to obtain as many Saplings from it as you can"
+	quest.1B34DD34A75FB990.title: "Nostalgic, isn't it?!"
 	quest.1B8134BA99234917.quest_subtitle: "How was it again? Living Rock? Oh- Dying Rock* right"
 	quest.1B8134BA99234917.title: "Shade Stone For Shady Activities"
+	quest.1BC799ED60465EFE.title: "Observations in the Sky"
 	quest.1BD7773C4F2B71EC.quest_desc: [
 		"{info.prettypipes.speed_module}"
 		""
@@ -584,6 +578,7 @@
 	]
 	quest.1C4CD3067D4B0DC5.quest_subtitle: "Trees for the Witch's Groove"
 	quest.1C4CD3067D4B0DC5.title: "Occult Arborogy - Part 1"
+	quest.1CA6D63F942ADCB0.title: "Sturdy Casing"
 	quest.1D4E3F9EEA8E7D7E.quest_desc: [
 		"&6How to get it&r"
 		"{image:questwright:pictures/appmek-portable_chemical_cell_16k-656ff28d.png width:126 height:64 align:center text:16k%20Portable%20Chemical%20Cell%20from%20ME%20Chest,%2016k%20ME%20Storage%20Component,%20Energy%20Cell,%20ME%20Chemical%20Cell%20Housing.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:appmek:portable_chemical_cell_16k}"
@@ -626,6 +621,7 @@
 		"&7•&r any Wooden Rods"
 		"&7•&r any Planks"
 	]
+	quest.1E70ED976A1151B5.title: "The Industrial Squeezer"
 	quest.1E87EEB064545368.quest_desc: [
 		"{info.prettypipes.damage_filter_modifier}"
 		""
@@ -680,17 +676,6 @@
 		"&6Unlocks:&r {advancement.integrateddynamics.redstone_transmission}."
 	]
 	quest.1F451D0BBA730DFB.title: "{advancement.integrateddynamics.redstone_observement}"
-	quest.1F9585E98A99BAD8.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eVenus&r &7- Y -64 to 80&r"
-		"&8  Biomes: Venus Wastelands, Infernal Venus Barrens.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.1F9585E98A99BAD8.title: "&lCalorite&r"
 	quest.1FA6A6D0E9E914EA.quest_subtitle: "Dig Dirt, no tools"
 	quest.1FA6A6D0E9E914EA.title: "Lycanthropy - Bony Claws"
 	quest.1FAF3F988494E723.quest_desc: [
@@ -706,20 +691,6 @@
 		"&7•&r {item.minecraft.redstone} &7— from {block.minecraft.redstone_ore}&r"
 	]
 	quest.1FAF3F988494E723.quest_subtitle: "Equipment"
-	quest.1FB5E0D4E6B24B7C.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 62&r"
-		"&eMars&r &7- Y -32 to 80&r"
-		"&8  Biomes: Martian Wastelands, Martian Canyon Creek, Martian Polar Caps.&r"
-		"&eGlacio&r &7- Y -32 to 80&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.1FB5E0D4E6B24B7C.title: "&lLead&r"
 	quest.20043ADAD03C6E1A.title: "Witches Cauldron"
 	quest.200DFA73520C1E00.quest_desc: ["Explore Ominous Blacksmiths to uncover the Warred Scroll, revealing the blueprints for mighty Golems."]
 	quest.200DFA73520C1E00.quest_subtitle: "Find and read a Warred Scroll"
@@ -765,6 +736,7 @@
 	quest.210EB378472FE8B3.quest_desc: ["Take to the skies on a Haunted Broom fueled by Soul Energy - no Full Moon required."]
 	quest.210EB378472FE8B3.quest_subtitle: "Craft a Haunted Broom via Sky Ritual"
 	quest.210EB378472FE8B3.title: "Haunted Flight"
+	quest.2130E50C3D1556FD.title: "Increase The Production Rate"
 	quest.217F8A0A39E0315A.quest_subtitle: "Mining Ember"
 	quest.217F8A0A39E0315A.title: "A Mining Contraption (of meny)"
 	quest.218D57FBE58A90D7.quest_subtitle: "Make a Copper Hammer and start smithing rods, plates and gears"
@@ -772,28 +744,11 @@
 	quest.21BC2EFB34F22CC8.quest_subtitle: "Find a Deep Dark Biome"
 	quest.21BC2EFB34F22CC8.title: "Deeper and Deeper"
 	quest.21C3437D11736928.quest_subtitle: "O sa fac doua iteme noi - tower si death si cu ele se vor spawna yaga/death"
-	quest.21D4D99A2CBD428A.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eMoon&r &7- Y -42 to 48&r"
-		"&8  Found in geodes.&r"
-		"&8  Biomes: Lunar Wastelands.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.21D4D99A2CBD428A.title: "&lCertus Quartz&r"
-	quest.23FAB739F8F81C09.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -60 to -57&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.23FAB739F8F81C09.title: "&lRock Crystal&r"
+	quest.21F2C864C4006D6F.title: "Magic Grapling Hook"
+	quest.229C8D57DBFC7A25.title: "It's Treated"
+	quest.2314A07A1549DAFD.quest_subtitle: "The Railcraft Boiler can produce up to "
+	quest.2314A07A1549DAFD.title: "A Macro Boiler"
+	quest.23F439243D85E76F.quest_desc: ["Use the Slice'N'Splice with an &6Enderman Head&r, &6Soularium&r, Silicon, and &6Vibrant Alloy&r to assemble an &6Ender Resonator&r."]
 	quest.2400B734D582459E.quest_subtitle: "Plate Crafter"
 	quest.242243644C4E5A04.quest_desc: [
 		"&eOnly made with Thaumaturge and Applied Thaumaturge together:&r neither can make it on its own."
@@ -818,6 +773,8 @@
 	]
 	quest.243020D3B9FAEE7A.quest_subtitle: "Resource"
 	quest.243F8740715AC699.quest_subtitle: "ASTA TREBUIE SA SE POATA OBTINE SI DE LA UN SATEAN"
+	quest.2498B35B2C8DF93F.quest_subtitle: "It Came From The Outer Space"
+	quest.2498B35B2C8DF93F.title: "The Alien Mineral"
 	quest.24DF68A3335CE85D.quest_desc: [
 		"{item.integrateddynamics.menril_berries.info}"
 		""
@@ -859,12 +816,15 @@
 	]
 	quest.258609D77F9574DF.quest_subtitle: "Discover them in any order"
 	quest.258609D77F9574DF.title: "Crafting"
+	quest.25AF41B09E7542C1.quest_desc: ["Compressed from 256,000 items or water inside the &6Matter Condenser&r. Fuse it with a &6Void Seed&r in the &6Fusion Reactor&r to create &bGrains of Infinity&r."]
 	quest.26497CEF33EEA635.quest_desc: [
 		"&6How to get it&r"
 		"From a Storage Cell Upgrade recipe:"
 		"&7•&r {item.appmek.chemical_storage_cell_64k} &7— made from {item.appmek.chemical_cell_housing}, {item.ae2.cell_component_64k}&r"
 		"&7•&r {item.ae2.cell_component_256k} &7— made from {item.ae2.sky_dust}, {item.ae2.calculation_processor}, {item.ae2.cell_component_64k}, {block.ae2.quartz_glass}&r"
 	]
+	quest.26630C84AFE018D0.title: "Forbidden Knowledge"
+	quest.26744AD391D6047C.title: "Aura Caretaker - Part 2"
 	quest.26E2F818ED4EAF06.title: "The Tower"
 	quest.27120ECC42CCE2E5.quest_desc: [
 		"{advancement.integrateddynamics.meneglin_discovery.desc}"
@@ -903,6 +863,7 @@
 	quest.2921C374D9550EB0.quest_subtitle: "Obtain Mutandins Extremis by using mushrooms collected from the Magic Forest and the Undergarden, then use it to make the Mutating Sprig"
 	quest.2921C374D9550EB0.title: "The Clay Generator 3000!"
 	quest.296676F9FC254CBA.title: "Draconic Evolution!"
+	quest.299F24CE78594FA2.title: "The Crumbler 3000™"
 	quest.29A25ECC23C2FD9B.quest_desc: [
 		"{parttype.integrateddynamics.inventory_reader.info}"
 		""
@@ -911,18 +872,7 @@
 		"&7•&r {item.integrateddynamics.variable_transformer_input} &7— made from {item.integrateddynamics.variable}, {item.integrateddynamics.crystalized_menril_chunk}, {block.minecraft.sticky_piston}&r"
 		"&7•&r any Wooden Chests"
 	]
-	quest.29B72C3C5A5157BA.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 56&r"
-		"&eGlacio&r &7- Y -32 to 56&r"
-		"&8  Biomes: Glacio Ice Peaks, Glacio Snowy Barrens.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.29B72C3C5A5157BA.title: "&lOsmium&r"
+	quest.2A005F9858B70D30.title: "Welcome to The Outer Lands"
 	quest.2A125C8BAA00E8ED.quest_desc: [
 		"{item.integrateddynamics.facade.info}"
 		""
@@ -957,6 +907,7 @@
 	quest.2A6E79D946499B5E.title: "Decursio Project 2"
 	quest.2BAC60B30280E65E.quest_subtitle: "Obtain the first fumes available in Witchery"
 	quest.2BAC60B30280E65E.title: "Common Byproducts"
+	quest.2C0D1A284A823D36.title: "Rifts!"
 	quest.2C1C6A0F9F213E28.quest_desc: [
 		"The &#FF8829&lCopper Pickaxe&r is a well rounded tool. It has decent durability and speed."
 		""
@@ -1040,6 +991,7 @@
 		"{image:questwright:pictures/list-used_to_make-appliedthaumaturge_essentia_cell_1k-6b7538c4.png width:136 height:28 align:center text:1k%20ME%20Essentia%20Storage%20Cell,%201k%20Portable%20Essentia%20Cell,%204k%20ME%20Essentia%20Storage%20Cell,%204k%20Portable%20Essentia%20Cell,%2016k%20ME%20Essentia%20Storage%20Cell,%2016k%20Portable%20Essentia%20Cell%20and%202%20more}"
 	]
 	quest.2D24220043B67582.quest_subtitle: "Key component"
+	quest.2D52531E2DF5D180.title: "The 65% Efficiency Alternator"
 	quest.2D5F3C976412CF6A.quest_desc: [
 		"&7&oMasters offer rare pages and Homeward Seals. Use shards to make [Binding Resin](entry://inkbound:field_guide/writing/resin) or a [Homeward Seal](entry://inkbound:field_guide/travel/seal).&r"
 		""
@@ -1056,6 +1008,7 @@
 		"&7&oReference to the variable card with this ID. You can for example store the addition and2Operatorand0 in a variable card.&r"
 	]
 	quest.2D8832D6648199D9.title: "{advancement.integrateddynamics.state_toggling}"
+	quest.2DF88A96BBEC027E.title: "The Meteorite"
 	quest.2E15622F1CCA9B5B.quest_desc: [
 		"{advancement.integrateddynamics.logic_programming.desc}"
 		""
@@ -1087,6 +1040,7 @@
 	quest.2EDC419FAC3E2BF2.title: "Soul Containment"
 	quest.2F0C0DE2854A63A4.quest_desc: ["{advancement.integrateddynamics.creeper_taming.desc}"]
 	quest.2F0C0DE2854A63A4.title: "{advancement.integrateddynamics.creeper_taming}"
+	quest.2F1DE54DEE30FE3F.quest_desc: ["The &6Slice'N'Splice&r combines mob heads, alloys, and Silicon into bio-mechanical processors."]
 	quest.2F31F6009A529E5F.quest_subtitle: "A Pitkiln?"
 	quest.2FF69D77D57143E6.quest_subtitle: "Makeshift Totem of Undying"
 	quest.2FFE0E224E96142B.quest_desc: [
@@ -1103,17 +1057,8 @@
 		"&6Unlocks:&r {item.integrateddynamics.enhancement_offset}, Part Connector Mono Directional, Part Audio Writer, Part Effect Writer and more."
 	]
 	quest.2FFE0E224E96142B.quest_subtitle: "Key component"
-	quest.30435ABB42535520.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe Undergarden&r &7- Y 0 to 12&r"
-		"&8  Restricted to specific biomes.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.30435ABB42535520.title: "&lRegalium&r"
+	quest.308CED50901E3A4C.quest_desc: ["Craft your first &6Basic Capacitor&r using &6Grains of Infinity&r, Copper, and Gold Nuggets. Every Ender IO machine needs a capacitor installed to run."]
+	quest.309FE070C476E3C0.title: "Cooking with Steam!"
 	quest.312F15D632B2036E.title: "The Bronze Age"
 	quest.318337D5D81B6F44.quest_desc: [
 		"{advancement.integrateddynamics.variable_input.desc}"
@@ -1124,6 +1069,36 @@
 		"&6Unlocks:&r {advancement.integrateddynamics.block_reading}, {advancement.integrateddynamics.inventory_reading}, {advancement.integrateddynamics.machine_reading}, {advancement.integrateddynamics.redstone_reading}."
 	]
 	quest.318337D5D81B6F44.title: "{advancement.integrateddynamics.variable_input}"
+	quest.31A0000000000001.quest_desc: ["Mine and smelt &6Osmium Ingots&r, the foundational metal for nearly every Mekanism machine."]
+	quest.31A0000000000002.quest_desc: ["Craft a &6Metallurgic Infuser&r to infuse metals with Redstone, Coal, Diamond, or Obsidian."]
+	quest.31A0000000000005.quest_desc: ["The &6Enrichment Chamber&r doubles raw ores into dusts and enriches Coal, Redstone, Diamond, and Obsidian for 8x infusing efficiency."]
+	quest.31A0000000000006.quest_desc: ["The &6Crusher&r grinds ingots into dusts, turns Bio Fuel from crops, and processes clumps from ore processing."]
+	quest.31A0000000000007.quest_desc: ["Infuse Infused Alloys with Diamond to forge &6Reinforced Alloys&r and upgrade to &6Elite Control Circuits&r."]
+	quest.31A0000000000008.quest_desc: ["Use the &6Osmium Compressor&r to compress Osmium with Obsidian Dust into &6Refined Obsidian Ingots&r."]
+	quest.31A0000000000009.quest_desc: ["Infuse Reinforced Alloys with Refined Obsidian to create &6Atomic Alloys&r and &6Ultimate Control Circuits&r."]
+	quest.31A000000000000A.quest_desc: ["Run the &6Pressurized Reaction Chamber&r with Ethylene, Oxygen, and Substrate to produce &6HDPE Pellets&r."]
+	quest.31A000000000000B.quest_desc: ["Enrich Uranium into &6Yellow Cake Uranium&r, oxidize it, and combine with Hydrofluoric Acid in a &6Chemical Infuser&r."]
+	quest.31A000000000000C.quest_desc: ["Spin Uranium Hexafluoride in an &6Isotopic Centrifuge&r to refine &6Fissile Fuel&r."]
+	quest.31A000000000000D.quest_desc: ["Build a &6Fission Reactor&r multiblock to burn Fissile Fuel, generate steam, and produce Nuclear Waste."]
+	quest.31A000000000000E.quest_desc: ["Process Nuclear Waste in a &6Solar Neutron Activator&r and PRC to craft &6Polonium Pellets&r."]
+	quest.31A000000000000F.quest_desc: [""]
+	quest.31A0000000000010.quest_desc: ["Condense Antimatter gas into &6Antimatter Pellets&r, the pinnacle of Mekanism's matter manipulation."]
+	quest.31A0000000000011.quest_desc: ["Build a &6Heat Generator&r as a simple early RF source using lava or burnable fuel."]
+	quest.31A0000000000012.quest_desc: [""]
+	quest.31A0000000000015.quest_desc: ["Split Water into &6Hydrogen&r and &6Oxygen&r with an &6Electrolytic Separator&r."]
+	quest.31A0000000000016.quest_desc: ["Burn &6Ethylene&r in a &6Gas-Burning Generator&r for high, renewable mid-game RF output."]
+	quest.31A0000000000017.quest_desc: ["Build an &6Industrial Turbine&r to convert Fission Reactor steam into huge amounts of power."]
+	quest.31A0000000000018.quest_desc: ["Reprocess Nuclear Waste in an Isotopic Centrifuge and PRC to produce &6Plutonium Pellets&r."]
+	quest.31A0000000000019.quest_desc: ["Construct a &6Fusion Reactor&r fueled by Deuterium and Tritium for virtually limitless energy."]
+	quest.31A000000000001A.quest_desc: ["Use the &6Antiprotonic Nucleosynthesizer&r with Antimatter to transmute items at the atomic level."]
+	quest.31A000000000001B.quest_desc: ["The &6Purification Chamber&r uses Oxygen to turn ores into clumps for 3x ore processing."]
+	quest.31A000000000001C.quest_desc: ["The &6Chemical Injection Chamber&r injects Hydrogen Chloride to achieve 4x ore processing."]
+	quest.31A000000000001D.quest_desc: ["Build &6Thermal Evaporation Plants&r to concentrate Water into Brine and Lithium."]
+	quest.31A000000000001E.quest_desc: ["Complete the 5x ore processing chain using Sulfuric Acid dissolution, washing, and crystallization."]
+	quest.31A000000000001F.quest_desc: ["Craft the &6Atomic Disassembler&r multi-tool and the &6Digital Miner&r for filtered automated mining."]
+	quest.31A0000000000020.quest_desc: ["Prepare &6Hazmat Gear&r and &6Radioactive Waste Barrels&r for safe nuclear handling, and &6Lasers&r for Fusion ignition."]
+	quest.31A0000000000021.quest_desc: [""]
+	quest.31A0000000000022.quest_desc: ["Forge the modular &6MekaSuit&r and customize it with upgrades at the &6Modification Station&r."]
 	quest.31E0300BB14ACD4D.quest_desc: ["Delve into a buried Crypt and shatter the Bone Lord and Skull Lord guarding its secrets."]
 	quest.31E0300BB14ACD4D.quest_subtitle: "Defeat the Skull Lord"
 	quest.31E0300BB14ACD4D.title: "Lord of the Crypt"
@@ -1147,6 +1122,38 @@
 		"You'll need it for {item.appliedthaumaturge.essentia_terminal}, {item.appliedthaumaturge.essentia_export_bus}."
 		"{image:questwright:pictures/list-used_to_make-appliedthaumaturge_essentia_terminal-921705be.png width:46 height:28 align:center text:ME%20Essentia%20Terminal,%20ME%20Essentia%20Export%20Bus}"
 	]
+	quest.327BEF8F7E6833B8.title: "The Nano Armor"
+	quest.32A0000000000002.quest_desc: [
+		"Gather &6Aquamarine&r from sand/shale in a &bDeep Ocean&r biome."
+		""
+		"Then, the &6Astral Tome&r will guide your journey into starlight."
+	]
+	quest.32A0000000000002.title: "Under The Sea"
+	quest.32A0000000000003.quest_desc: ["Craft an &6Astrolabe&r to locate &6Focal Points&r in the world where starlight concentrates."]
+	quest.32A0000000000006.quest_desc: ["Craft a &6Lightwell&r and place Aquamarine or Rock Crystals inside to distill &6Liquid Starlight&r."]
+	quest.32A0000000000007.quest_desc: ["Collect &6Liquid Starlight&r in a bucket; it powers higher altars and crystal growth."]
+	quest.32A0000000000008.quest_desc: ["Transmute Iron Ore into &6Starmetal&r using starlight beams, then smelt or crush it into &6Stardust&r."]
+	quest.32A0000000000009.quest_desc: ["Craft &6Focus Relays&r to route starlight into altars and expand your crafting capacity."]
+	quest.32A000000000000A.quest_desc: [""]
+	quest.32A000000000000B.quest_desc: ["Build the &6Starlight Infuser&r over a Liquid Starlight pool to infuse items with concentrated starlight."]
+	quest.32A000000000000C.quest_desc: ["Infuse Aquamarine in the Starlight Infuser to create &6Resonating Gems&r."]
+	quest.32A000000000000E.quest_desc: [""]
+	quest.32A0000000000010.quest_desc: [""]
+	quest.32A0000000000011.quest_desc: ["Forge a &6Stellar Filament&r on the Radiance Altar, mastering Astral Sorcery's highest starlight craft."]
+	quest.32A0000000000012.quest_desc: ["Craft the &6Constellation Papers&r and study the night sky to discover constellations."]
+	quest.32A0000000000012.quest_subtitle: "By using 4 different Celestial Notes, you can obtain drawings of certain Constellations you believe to exist out there, in the sky"
+	quest.32A0000000000013.quest_desc: ["Drop a Rock Crystal and Stardust into Liquid Starlight to grow a &6Celestial Crystal&r."]
+	quest.32A0000000000014.quest_desc: ["Construct the &6Attunement Altar&r to attune yourself or crystals to discovered constellations."]
+	quest.32A0000000000015.quest_desc: ["Use a &6Shifting Star&r to reset your constellation attunement and &6Perk Seals&r to customize perks."]
+	quest.32A0000000000015.title: "Perk Controllers"
+	quest.32A0000000000016.quest_desc: ["Socket &6Dynamism Gems&r into your perk tree for powerful passive bonuses."]
+	quest.32A0000000000017.quest_desc: ["Craft a &6Linking Tool&r, &6Lenses&r, and &6Prisms&r to split and direct starlight beams across your base."]
+	quest.32A0000000000018.quest_desc: ["Forge &6Crystal Tools&r whose stats scale with the purity and size of the crystal used."]
+	quest.32A000000000001A.quest_desc: ["Build &6Celestial Gateways&r for starlit teleportation."]
+	quest.32A000000000001A.title: "Teleportation!"
+	quest.32A000000000001B.quest_desc: ["Crystallize elemental &6Lumen&r using the &6Lumen Crystallizer&r and &6Lumen Filaments&r."]
+	quest.32A000000000001C.quest_desc: [""]
+	quest.32C3B1C01237F13C.quest_desc: ["Light up dark caves automatically with &6Illumination Powder&r and the &6Cave Illuminator&r."]
 	quest.32DABD6D124FA4D2.quest_desc: [
 		"{advancement.integrateddynamics.cables_logic.desc}"
 		""
@@ -1170,6 +1177,7 @@
 		"{image:questwright:pictures/list-used_to_make-appliedthaumaturge_essentia_cell_16k-e5b0f82f.png width:100 height:28 align:center text:16k%20ME%20Essentia%20Storage%20Cell,%2016k%20Portable%20Essentia%20Cell,%2064k%20ME%20Essentia%20Storage%20Component,%204k%20ME%20Essentia%20Storage%20Component,%201k%20ME%20Essentia%20Storage%20Component}"
 	]
 	quest.3354683F495852E6.quest_subtitle: "Key component"
+	quest.3357B8404BA48D04.title: "An Exchanging Wand"
 	quest.3364E5BC21EBA21E.quest_subtitle: "Beyond Life"
 	quest.3364E5BC21EBA21E.title: "A Crystal You'll Never Forget"
 	quest.338BEC246ECB4A8B.quest_desc: [
@@ -1185,6 +1193,36 @@
 		"You'll need it for {item.prettypipes.medium_high_priority_module}."
 		"{image:questwright:pictures/list-used_to_make-prettypipes_medium_high_priority_module-49e76c.png width:28 height:28 align:center text:Higher%20Priority%20Module}"
 	]
+	quest.33A0000000000001.quest_desc: ["Mine &6Nickel&r and craft &6Magnetic Coils&r to begin Oritech's industrial progression."]
+	quest.33A0000000000002.quest_desc: ["Build a &6Basic Generator&r to burn solid fuels into RF for your first machines."]
+	quest.33A0000000000003.quest_desc: ["The &6Pulverizer&r crushes ores and materials into dusts for early ore doubling and alloys."]
+	quest.33A0000000000004.quest_desc: [""]
+	quest.33A0000000000005.quest_desc: ["The &6Fragment Forge&r breaks ores into clumps and small clumps with valuable byproduct yields."]
+	quest.33A0000000000006.quest_desc: ["The &6Assembler&r automates &6Motors&r, &6Batteries&r, and complex machine components."]
+	quest.33A0000000000007.quest_desc: ["Build a &6Centrifuge&r to process ore clumps into dusts and spin &6Carbon Fibre Strands&r."]
+	quest.33A0000000000008.quest_desc: ["Smelt &6Adamant&r and &6Biosteel&r in the Foundry to unlock laser and mid-tier machinery."]
+	quest.33A0000000000009.quest_desc: ["Craft an &6Enderic Laser&r and &6Target Designator&r to fire high-energy beams at targets."]
+	quest.33A000000000000A.quest_desc: ["Aim your Enderic Laser at budding Amethyst clusters to crystallize &6Fluxite&r."]
+	quest.33A000000000000B.quest_desc: ["Build the &6Atomic Forge&r, powered by Enderic Lasers, to synthesize high-tech components."]
+	quest.33A000000000000C.quest_desc: ["Forge &6Duratium&r and assemble &6Processing Units&r for quantum-grade electronics."]
+	quest.33A000000000000D.quest_desc: ["Synthesize &6Advanced Computing Engines&r and &6Heisenberg Compensators&r in the Atomic Forge."]
+	quest.33A000000000000E.quest_desc: ["Construct a &6Particle Accelerator&r ring to collide high-speed particles into exotic matter."]
+	quest.33A000000000000F.quest_desc: ["Collide particles to produce &6Overcharged Crystals&r and &6Prometheum Ingots&r."]
+	quest.33A0000000000010.quest_desc: ["Synthesize the &6Super AI Chip&r in the Atomic Forge."]
+	quest.33A0000000000011.quest_desc: ["Craft an &6Unstable Container&r to harness singularity-level quantum electronics."]
+	quest.33A0000000000012.quest_desc: ["Expand early power generation with &6Bio Generators&r and &6Lava Generators&r."]
+	quest.33A0000000000013.quest_desc: ["Attach a &6Steam Boiler Addon&r to generators and feed steam into a &6Steam Engine&r for extra RF."]
+	quest.33A0000000000014.quest_desc: ["Refine crude oil in a &6Refinery&r and process it into &6Plastic Sheets&r."]
+	quest.33A0000000000015.quest_desc: ["Burn refined fuels in a &6Fuel Generator&r or deploy &6Big Solar Panels&r."]
+	quest.33A0000000000016.quest_desc: ["Build an Oritech &6Nuclear Reactor&r multiblock with Fuel Ports and Reactor Rods."]
+	quest.33A0000000000017.quest_desc: ["Manufacture &6Uranium Pellets&r and breed &6Plutonium Pellets&r for massive reactor output."]
+	quest.33A0000000000018.quest_desc: ["Craft &6Superconductors&r and &6Large Energy Storage&r blocks to handle end-game power."]
+	quest.33A0000000000019.quest_desc: ["Attach &6Speed&r, &6Efficiency&r, and &6Extender&r addons around Oritech machines to boost throughput."]
+	quest.33A000000000001A.quest_desc: ["Add &6Fluid&r and &6Yield&r addons to unlock fluid recipes and extra byproducts."]
+	quest.33A000000000001B.quest_desc: ["Deploy a &6Deep Drill&r over bedrock resource nodes and automate logistics with &6Drone Ports&r."]
+	quest.33A000000000001C.quest_desc: ["Use the &6Arcane Enchanter&r and &6Enchantment Catalyst&r to apply high-level enchantments with RF."]
+	quest.33A000000000001D.quest_desc: ["Install cybernetic &6Augmentations&r onto yourself using the &6Augment Applicator&r."]
+	quest.33A000000000001E.quest_desc: ["Forge the full &6Exo Armor&r set for powered protection, speed, and flight."]
 	quest.33CDF633EBAC2451.quest_desc: ["Animation Cores breathe artificial life into stone, redstone, and bone constructs."]
 	quest.33CDF633EBAC2451.quest_subtitle: "Craft an Animation Core via Animation Ritual"
 	quest.33CDF633EBAC2451.title: "Golemancy - Spark of Animation"
@@ -1207,6 +1245,31 @@
 		"&7•&r {item.ae2.advanced_card} &7— made from {item.minecraft.diamond}, {item.minecraft.iron_ingot}, {item.minecraft.redstone}, {item.ae2.calculation_processor}&r"
 		"&7•&r {block.thaumaturge.arcane_workbench_charger} &7— made from {item.minecraft.iron_ingot}, {block.thaumaturge.plank_greatwood}, {item.thaumaturge.vis_resonator}&r"
 	]
+	quest.34A0000000000001.quest_desc: ["Build a &6Coal Generator&r to supply your first Ad Astra machines with energy."]
+	quest.34A0000000000002.quest_desc: ["Craft a &6Compressor&r to press Iron and Steel ingots into plates for space hardware."]
+	quest.34A0000000000003.quest_desc: ["Use the &6Etrionic Blast Furnace&r to smelt &6Steel Ingots&r for rockets and machines."]
+	quest.34A0000000000004.quest_desc: ["Craft the &6NASA Workbench&r to assemble rockets and a &6Launch Pad&r to launch them."]
+	quest.34A0000000000005.quest_desc: ["Build a &6Fuel Refinery&r to refine Crude Oil into &6Rocket Fuel&r."]
+	quest.34A0000000000006.quest_desc: ["Craft a full &6Space Suit&r and fill it with oxygen using an &6Oxygen Loader&r before leaving Earth."]
+	quest.34A0000000000007.quest_desc: ["Assemble a &6Tier 1 Rocket&r at the NASA Workbench, place it on the Launch Pad, and fuel it up."]
+	quest.34A0000000000008.quest_desc: ["Launch into orbit and land on the &6Moon&r."]
+	quest.34A0000000000009.quest_desc: ["Mine &6Desh&r on the Moon to unlock Tier 2 rocketry and planetary machines."]
+	quest.34A000000000000A.quest_desc: ["Upgrade to a &6Tier 2 Rocket&r using Desh components to reach Mars."]
+	quest.34A000000000000B.quest_desc: ["Fly your Tier 2 Rocket to &6Mars&r."]
+	quest.34A000000000000C.quest_desc: ["Mine &6Ostrum&r on Mars for Tier 3 rocketry and extreme-environment gear."]
+	quest.34A000000000000D.quest_desc: ["Upgrade to the &6Netherite Space Suit&r to survive the extreme heat of Venus and Mercury."]
+	quest.34A000000000000E.quest_desc: ["Assemble a &6Tier 3 Rocket&r using Ostrum to reach Venus and Mercury."]
+	quest.34A000000000000F.quest_desc: ["Land on &6Venus&r and brave its acid rain and scorching atmosphere."]
+	quest.34A0000000000010.quest_desc: ["Mine &6Calorite&r on Venus to craft the final rocket tier."]
+	quest.34A0000000000011.quest_desc: ["Assemble the &6Tier 4 Rocket&r using Calorite to travel beyond the solar system."]
+	quest.34A0000000000012.quest_desc: ["Reach &6Glacio&r in the Proxima Centauri system, the final frontier of Ad Astra."]
+	quest.34A0000000000013.quest_desc: ["Power a lunar or Martian base with &6Solar Panels&r and create breathable rooms with an &6Oxygen Distributor&r."]
+	quest.34A0000000000014.quest_desc: ["Install a &6Gravity Normalizer&r inside your sealed space base to restore Earth-like gravity."]
+	quest.34A0000000000015.quest_desc: ["Visit &6Mercury&r with your Tier 3 Rocket and heat-proof Netherite Space Suit."]
+	quest.34A0000000000016.quest_desc: ["Drive across planetary surfaces in a &6Tier 1 Rover&r and tune in with a &6Radio&r."]
+	quest.34A0000000000017.quest_desc: ["Build an &6Energizer&r to store and charge high-capacity Ad Astra tools and suits."]
+	quest.34A0000000000018.quest_desc: ["Freeze Ice Shards in a &6Cryo Freezer&r to produce high-efficiency &6Cryo Fuel&r."]
+	quest.34A0000000000019.quest_desc: ["Forge the &6Jet Suit&r using Calorite for powered flight and top-tier space protection."]
 	quest.350C6F8353639016.quest_desc: [
 		"&7&oCraft a vanilla bookshelf with one amethyst shard to make an Archive Bookshelf. Each Archive Bookshelf holds six books: vanilla books and Inkbound books, folios, notebooks and portfolios.&r"
 		""
@@ -1217,6 +1280,30 @@
 	]
 	quest.35810BB7EF3A86AB.title: "The Blast Furnace"
 	quest.3596021494988EAC.title: "Alchemy Notes - Part 2"
+	quest.35A0000000000001.quest_desc: ["Mine and smelt &6Draconium Ingots&r, the foundation of Draconic Evolution."]
+	quest.35A0000000000002.quest_desc: ["Craft &6Draconium Cores&r from Draconium, Gold, and Diamonds."]
+	quest.35A0000000000003.quest_desc: ["Set up a &6Fusion Crafting Core&r surrounded by &6Basic Fusion Crafting Injectors&r."]
+	quest.35A0000000000004.quest_desc: ["Craft &6Wyvern Cores&r and &6Wyvern Energy Cores&r using Nether Stars and Draconium."]
+	quest.35A0000000000005.quest_desc: ["Upgrade your Basic Injectors to &6Wyvern Fusion Crafting Injectors&r to unlock Wyvern-tier fusion."]
+	quest.35A0000000000006.quest_desc: ["Slay the Ender Dragon to obtain a &6Dragon Heart&r."]
+	quest.35A0000000000007.quest_desc: ["Fuse Draconium Blocks with a Dragon Heart and Draconium Cores to awaken &6Awakened Draconium&r."]
+	quest.35A0000000000008.quest_desc: ["Craft &6Awakened Cores&r and &6Draconic Energy Cores&r via Wyvern-tier Fusion Crafting."]
+	quest.35A0000000000009.quest_desc: [""]
+	quest.35A000000000000A.quest_desc: ["Travel far out in the End to defeat the &6Chaos Guardian&r and harvest &6Chaos Shards&r."]
+	quest.35A000000000000B.quest_desc: ["Fuse Chaos Fragments with Awakened Cores to craft &6Chaotic Cores&r and &6Chaotic Energy Cores&r."]
+	quest.35A000000000000C.quest_desc: ["Upgrade to &6Chaotic Fusion Crafting Injectors&r to unlock the highest fusion tier."]
+	quest.35A000000000000D.quest_desc: ["Forge the &6Chaotic Staff of Power&r, the ultimate tool and weapon in Draconic Evolution."]
+	quest.35A000000000000E.quest_desc: ["Use &6Energy Crystals&r and a &6Crystal Binder&r for wireless, lossless RF transfer."]
+	quest.35A000000000000F.quest_desc: ["Build the &6Draconic Energy Core&r multiblock for near-infinite RF storage."]
+	quest.35A0000000000010.quest_desc: ["Regulate massive RF throughput with &6Flux Gates&r and &6Draconic I/O Crystals&r."]
+	quest.35A0000000000011.quest_desc: ["Construct the &6Draconic Reactor&r for extreme power generation. &7&oHandle with extreme care!&r"]
+	quest.35A0000000000012.quest_desc: ["Extract enchantments with the &6Disenchanter&r and teleport to saved spots with a &6Dislocator&r."]
+	quest.35A0000000000013.quest_desc: ["Automate mob farming with the &6Mob Grinder&r and smelt/store items in a &6Draconium Chest&r."]
+	quest.35A0000000000014.quest_desc: ["Craft the &6Wyvern Chestpiece&r and &6Wyvern Flux Capacitor&r for modular energy shielding."]
+	quest.35A0000000000015.quest_desc: ["Store multiple teleport waypoints in an &6Advanced Dislocator&r and control time/weather with the &6Celestial Manipulator&r."]
+	quest.35A0000000000016.quest_desc: ["Upgrade to the &6Draconic Chestpiece&r and &6Draconic Flux Capacitor&r."]
+	quest.35A0000000000017.quest_desc: ["Combine Draconic tools into the &6Draconic Staff of Power&r."]
+	quest.35A0000000000018.quest_desc: ["Ascend to the &6Chaotic Chestpiece&r and &6Chaotic Flux Capacitor&r."]
 	quest.35BED6754B7201EA.title: "Darwest Valley"
 	quest.35DE5E2B705E55B2.quest_subtitle: "Obtain the Tarot Deck from a Fortune Teller Villager"
 	quest.35E70DAAE0EDF913.title: "Applied Energistics 2"
@@ -1224,6 +1311,7 @@
 	quest.36A15A20129B29D2.quest_desc: ["A tour of everything Applied Mekanistics adds, from the first things you can find and make to its late-game gear."]
 	quest.36A15A20129B29D2.quest_subtitle: "Start here"
 	quest.36A15A20129B29D2.title: "Applied Mekanistics"
+	quest.36C2E6B0F5B0E027.quest_desc: ["Recrystallize &6Certus Quartz Dust&r with &6Salt&r inside the Tech Reborn &6Chemical Reactor&r to synthesize pure &bCertus Quartz Crystals&r."]
 	quest.3710808FF305037E.quest_desc: ["Conduct an Adept Nether Ritual in the Nether to craft the Infernal Tome - one of the forbidden relics required to call forth an Apostle."]
 	quest.3710808FF305037E.quest_subtitle: "Craft an Infernal Tome via Adept Nether Ritual"
 	quest.3710808FF305037E.title: "Infernal Studies"
@@ -1239,6 +1327,9 @@
 	quest.377F2D818DE62085.quest_desc: ["Bind Waystones for teleportation rituals, and use a Crystal Ball in Divination Rituals to locate structures like Crypts and Dark Manors."]
 	quest.377F2D818DE62085.quest_subtitle: "Craft a Waystone and Crystal Ball"
 	quest.377F2D818DE62085.title: "Waystones and Scrying"
+	quest.3784F3124320D329.quest_desc: ["Build the 3x3x3 Infusion Altar with Arcane Stone, Arcane Pedestals, and the Runic Matrix floating above, then click with Salis Mundus. Keep candles/skulls symmetrical!"]
+	quest.3784F3124320D329.quest_subtitle: "Teleport items/Essentia \\& boost crops/mobs"
+	quest.3784F3124320D329.title: "Mirrors"
 	quest.379C86642354219E.quest_subtitle: "Literally"
 	quest.379C86642354219E.title: "Lycanthropy - A Wolf Among Us"
 	quest.37E8373A5E032B19.quest_desc: [
@@ -1249,6 +1340,9 @@
 	]
 	quest.37E8373A5E032B19.quest_subtitle: "Resource"
 	quest.381DB54AAD0B1A3E.quest_subtitle: "Obtain the Moon Charm and gain control over your transformations"
+	quest.384302C3168E83C7.quest_subtitle: "Cu asta se vor face roduri de steel - problema e ca ai nevoie de steel scaffolding ca sa o faci - steel scaffolding necesita steel rods :/"
+	quest.384302C3168E83C7.title: "A Glorified Industrial Press"
+	quest.38C1E17CF5C5B6A8.title: "Coked Products"
 	quest.38C3939D79CB9859.quest_desc: ["Heat the Witch's Cauldron over fire and feed it Soul Energy to craft custom multi-effect Witch's Brews."]
 	quest.38C3939D79CB9859.quest_subtitle: "Craft the Soul Crucible and upgrade your brewing capabilities"
 	quest.38C3939D79CB9859.title: "Candle Lit Alchemy"
@@ -1307,6 +1401,7 @@
 		"You'll need it for {item.prettypipes.medium_extraction_module}."
 		"{image:questwright:pictures/list-used_to_make-prettypipes_medium_extraction_module-9bb5856c.png width:28 height:28 align:center text:Medium%20Extraction%20Module}"
 	]
+	quest.3B4079C3A82E535F.title: "Power of the Stream: Part 2"
 	quest.3BB7F767D9FF6695.title: "Totemic Power"
 	quest.3BC03F20E70E2E1F.quest_subtitle: "This change is quite equivalent"
 	quest.3BC03F20E70E2E1F.title: "Basic Alchemy"
@@ -1318,9 +1413,14 @@
 		"{image:questwright:pictures/list-used_to_make-inkbound_linking_book-280dfa4c.png width:28 height:28 align:center text:Linking%20Book}"
 	]
 	quest.3BCC6053816D0E35.quest_subtitle: "Resource"
+	quest.3C223CC4E084D9A2.quest_desc: ["Fuse a &6Void Seed&r with &6Iridium Dust&r inside the &6Fusion Reactor&r (requires &690,000,000 E&r to ignite) to synthesize &bGrains of Infinity&r."]
+	quest.3C223CC4E084D9A2.quest_subtitle: "90.000.000RF? Yup. No problem"
+	quest.3C223CC4E084D9A2.title: "Just A Glimpse Of The Infinity"
 	quest.3C235045A91F8F99.quest_desc: ["A Dark Anvil never breaks permanently and can be repaired with Dark Alloy Ingots while bypassing vanilla repair limits."]
 	quest.3C235045A91F8F99.quest_subtitle: "Craft a Dark Anvil"
 	quest.3C235045A91F8F99.title: "Dark Forging"
+	quest.3C504BE42D4EBDBF.quest_subtitle: "Starting to look like a factory"
+	quest.3C504BE42D4EBDBF.title: "The Bottling Machine"
 	quest.3C5BE055489D022D.title: "A Blacksmith In The Storm"
 	quest.3C7E6E98B5242E3D.quest_desc: [
 		"&eOnly made with Applied Energistics 2 and Applied Thaumaturge together:&r neither can make it on its own."
@@ -1404,8 +1504,11 @@
 		"&6Unlocks:&r {advancement.integrateddynamics.redstone_observement}."
 	]
 	quest.3E09A69B264717F5.title: "{advancement.integrateddynamics.redstone_capturing}"
+	quest.3E113F36696BD743.quest_subtitle: "By using the original Thaumonomicon you obtained, and some Salis Mundus, you can make a copy!"
+	quest.3E113F36696BD743.title: "Here's a copy!"
 	quest.3E163B60AD849530.quest_subtitle: "Using Bronze Nuggets, craft the vanilla Chest and reduce your anger by 10%"
 	quest.3E163B60AD849530.title: "FINALLY! SOME STORAGE!!!"
+	quest.3E55D165C166AF94.title: "Steel Tools"
 	quest.3EE71D325EA82C08.quest_desc: [
 		"&eOnly made with Thaumaturge and Applied Energistics 2 together:&r neither can make it on its own."
 		""
@@ -1413,6 +1516,7 @@
 		"Make it in a {block.thaumaturge.infusion_matrix} from:"
 		"&7•&r {block.ae2.interface} &7— made from {item.minecraft.iron_ingot}, any Cheap Glass Blocks, {item.ae2.annihilation_core}, {item.ae2.formation_core}&r"
 	]
+	quest.3EF625D0B0A6E9DD.title: "A Builder's Wand"
 	quest.3FD5D6A7823FD189.quest_desc: [
 		"{parttype.integrateddynamics.fluid_reader.info}"
 		""
@@ -1459,22 +1563,11 @@
 		"&7•&r {block.minecraft.crafting_table} &7— found in the world&r"
 		"&7•&r {item.minecraft.iron_ingot} &7— made from Iron Block or {block.minecraft.iron_block}&r"
 	]
-	quest.411C399E6F38248A.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 96&r"
-		"&8  Some deposits are biome-specific.&r"
-		"&eMoon&r &7- Y -64 to 80&r"
-		"&8  Biomes: Lunar Wastelands.&r"
-		"&eGlacio&r &7- Y -32 to 48&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.411C399E6F38248A.title: "&lTitanium&r"
+	quest.412643AC589280C5.quest_subtitle: "Welcome to Immersive Engineering! Your first priority is to set up an Energy Source. Every quest regardin power generation, is gonna be listed as optional. A power source is mandatory tough. You choose how you're goint to generate the energy!"
+	quest.412643AC589280C5.title: "An Immersive Experience"
 	quest.412652D1417851E2.title: "Storage For The Primitive - Part 1"
+	quest.41419EC350375DF5.quest_desc: [""]
+	quest.41419EC350375DF5.quest_subtitle: "By tossing the required ingredients in the center of a Focal Point during night time, you can obtain the Resonating Wans"
 	quest.41C841E137EBF933.quest_desc: [
 		"{advancement.integrateddynamics.recipe_creation.desc}"
 		""
@@ -1494,19 +1587,10 @@
 		"&7•&r {block.thaumaturge.arcane_workbench}"
 		"&7•&r {item.ae2.engineering_processor} &7— made from {item.ae2.printed_silicon}, {item.minecraft.redstone}, {item.ae2.printed_engineering_processor} in a {block.ae2.inscriber}&r"
 	]
+	quest.41F52D2E93EAC1B9.quest_subtitle: "Asta sa se foloseasca in Astral Sorcery?"
 	quest.41FD7E65EF905B98.quest_desc: ["A Totem of Souls holds far more Soul Energy than a Totem of Roots and can be recharged rather than breaking when depleted."]
 	quest.41FD7E65EF905B98.quest_subtitle: "Make your own"
 	quest.41FD7E65EF905B98.title: "Vessel of Souls"
-	quest.43360718CBC73D89.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 64&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.43360718CBC73D89.title: "&lAmber&r"
 	quest.434F5EEA01685F6D.quest_desc: [
 		"Allows a Werewolf to detect:"
 		"- Wither Skeletons"
@@ -1522,20 +1606,12 @@
 	quest.43C345DD6BBE82A5.title: "Next Station: The Nether"
 	quest.43C54BB515A1E406.quest_desc: ["{info.ppfluids.fluid_item.usage}"]
 	quest.43C54BB515A1E406.quest_subtitle: "Resource"
+	quest.43FAF54E9D202E23.title: "The Pressing Matter of Storage"
 	quest.44AC252CC120236D.quest_subtitle: "Unlock the Howl ability"
 	quest.44AC252CC120236D.title: "Lycanthropy - Signal in the Night"
-	quest.44ADC04B9B1345A9.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -64 to 64&r"
-		"&eGlacio&r &7- Y -64 to 64&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.44ADC04B9B1345A9.title: "&lLapis&r"
+	quest.44C9065F94DADC1F.quest_desc: ["Assemble a &6Steel Casing&r as the core frame for Mekanism's processing machines."]
+	quest.44CB360817FC5FCA.quest_subtitle: "Obtain your first piece of Refined Iron and move into The Industrial Age! - Sa nu uit sa mai adaug reteta pt refined iron si in tech reborn"
+	quest.44CB360817FC5FCA.title: "Precise Perfection!"
 	quest.44EBD377EED70682.quest_desc: [
 		"{advancement.integrateddynamics.expression_nesting.desc}"
 		""
@@ -1568,6 +1644,7 @@
 	quest.452A8D805DBB1A56.quest_desc: ["Ensure you have a linked Arca full of Soul Energy, perform the Necroturgy Ritual for the Potion of Transformation, and drink it at night to ascend as a Lich."]
 	quest.452A8D805DBB1A56.quest_subtitle: "Become a Lich"
 	quest.452A8D805DBB1A56.title: "Lichdom - The King of the Undead"
+	quest.452ADA1E215BE948.title: "Modular Spellcasting - Part 2"
 	quest.4543AE58ABCE0B39.quest_subtitle: "A place to - do vampires need to sleep?"
 	quest.4543AE58ABCE0B39.title: "The Coziest Crypt"
 	quest.457498C2BF9EC0CD.quest_desc: [
@@ -1711,6 +1788,7 @@
 		"&7•&r {item.integrateddynamics.crystalized_menril_chunk} &7— from {block.integrateddynamics.menril_log_filled}&r"
 		"&7•&r {item.minecraft.redstone} &7— from {block.minecraft.redstone_ore}&r"
 	]
+	quest.4A1B3103F52B4AE8.title: "Industrial Fermenter"
 	quest.4A6900D9193123D9.quest_subtitle: "Aici trb event custom pt cand spargi pile de charcoal"
 	quest.4A6900D9193123D9.title: "Mangal!"
 	quest.4A8DBA5D5E8D3FB0.quest_subtitle: "\"VAAATT???!!! VOO?? VOO COULD IT BEE??\""
@@ -1736,6 +1814,94 @@
 	quest.4AF385B9E9CCBB5D.quest_desc: ["Seek out a Heresiarch among Nether cultists and claim their Malefic Helm - another relic required for the Sabbath Ritual."]
 	quest.4AF385B9E9CCBB5D.quest_subtitle: "Defeat a Heresiarch"
 	quest.4AF385B9E9CCBB5D.title: "Priest of the Great Flame"
+	quest.4B10000000000001.quest_desc: ["Craft your first &6Electronic Circuit&r using Refined Iron, Redstone, and Insulated Copper Cables."]
+	quest.4B10000000000001.quest_subtitle: "The brain of every LV machine"
+	quest.4B10000000000001.title: "Basic Machine Components"
+	quest.4B10000000000003.quest_desc: ["Generates steady energy from liquid fuels like &6Diesel&r or &6Biofuel&r."]
+	quest.4B10000000000003.quest_subtitle: "Burn fuel instead of coal"
+	quest.4B10000000000003.title: "Diesel Power"
+	quest.4B10000000000005.quest_desc: ["Insert &6Overclocker Upgrades&r into Tech Reborn machines to boost processing speed at the cost of extra energy."]
+	quest.4B10000000000005.quest_subtitle: "Faster machines, more power"
+	quest.4B10000000000005.title: "Speed It Up"
+	quest.4B10000000000007.quest_desc: ["Compresses &6Mixed Metal Ingots&r into &6Advanced Alloy Plates&r and &6Carbon Mesh&r into &6Carbon Plates&r."]
+	quest.4B10000000000007.quest_subtitle: "Squish ingots into plates"
+	quest.4B10000000000007.title: "Under Pressure"
+	quest.4B10000000000009.quest_desc: ["Extracts more &6Rubber&r from Raw Rubber or Sap, and is a key ingredient for higher-tier machines."]
+	quest.4B10000000000009.quest_subtitle: "More rubber, plus empty cells"
+	quest.4B10000000000009.title: "Pure Extraction"
+	quest.4B1000000000000B.quest_desc: ["Smelts items using electricity instead of fuel. Needed later to craft the &6Industrial Blast Furnace&r."]
+	quest.4B1000000000000B.quest_subtitle: "No more coal in your furnace"
+	quest.4B1000000000000B.title: "Electric Smelting"
+	quest.4B1000000000000D.quest_desc: ["Grinds ores and ingots into dusts. Required later for the &6Industrial Grinder&r."]
+	quest.4B1000000000000D.quest_subtitle: "Double your ore yields"
+	quest.4B1000000000000D.title: "Ore Crushing"
+	quest.4B1000000000000F.quest_desc: ["Packs solid dusts (such as &6Sulfur Dust&r) into &6Empty Cells&r for use in the Chemical Reactor."]
+	quest.4B1000000000000F.quest_subtitle: "Pack dusts into cells"
+	quest.4B1000000000000F.title: "Canning It Up"
+	quest.4B10000000000017.quest_desc: ["Automated crafting for &6Heating Coils&r and metal components."]
+	quest.4B10000000000017.quest_subtitle: "Heating coils start here"
+	quest.4B10000000000017.title: "Rolling It Out"
+	quest.4B10000000000019.quest_desc: ["Combine a &6Basic Machine Frame&r with &6Advanced Alloy Plates&r and &6Carbon Plates&r."]
+	quest.4B10000000000019.quest_subtitle: "Welcome to mid-tier Tech Reborn"
+	quest.4B1000000000001B.quest_desc: ["Combines items and cells into new materials, including &6Synthetic Redstone Crystals&r and &6Sodium Persulfate&r."]
+	quest.4B1000000000001B.quest_subtitle: "Synthesize crystals and cells"
+	quest.4B1000000000001B.title: "Chemical Reactions"
+	quest.4B1000000000001D.quest_desc: [
+		"Multiblock furnace requiring &634 Machine Casings&r. The Tier of the Casings can be mixed and mached. With &629x Standard Machine Casings&r and &65x Advanced Machine Casings&r + &62x Lava Blocks&r in the hollow center, you can reach a temperature of &e2000K&r."
+		""
+		"- &e1500K&r for Silicon Plates and Titanium"
+		"- &e2000K&r for Iridium and Tungsten"
+	]
+	quest.4B1000000000001D.quest_subtitle: "Extreme heat metallurgy"
+	quest.4B1000000000001D.title: "Industrial Blast Furnace"
+	quest.4B1000000000001F.quest_desc: ["Separates dusts into rare byproducts. Centrifuge &6Platinum Dust&r for &6Iridium Nuggets&r, &6Glowstone Dust&r for &6Helium Cells&r, and &6Redstone Dust&r for &6Mercury Cells&r."]
+	quest.4B1000000000001F.quest_subtitle: "Iridium, Helium, and Mercury"
+	quest.4B1000000000001F.title: "Spinning Elements"
+	quest.4B10000000000021.quest_desc: ["Electrolyze &6Bauxite Dust&r for Aluminum and Titanium, &6Ruby Dust&r for Chromium, &6Emerald Dust&r for Beryllium, and &6Clay Dust&r for Sodium."]
+	quest.4B10000000000021.quest_subtitle: "Break dusts down to pure elements"
+	quest.4B10000000000021.title: "Electrolysis"
+	quest.4B10000000000023.quest_desc: ["Crafts high-tier circuits and crystals far more efficiently than a crafting table."]
+	quest.4B10000000000023.quest_subtitle: "Precision circuit fabrication"
+	quest.4B10000000000023.title: "Assembling Machine"
+	quest.4B10000000000025.quest_desc: ["Multiblock requiring &626 Machine Casings&r. Uses &6TNT&r (or End Crystals) to compress &6Iridium Alloy Ingots&r into &6Iridium Alloy Plates&r."]
+	quest.4B10000000000025.quest_subtitle: "Shockwave metallurgy"
+	quest.4B10000000000025.title: "Explosive Compression"
+	quest.4B10000000000027.quest_desc: ["Multiblock grinder that uses &6Water&r, &6Mercury&r, or &6Sodium Persulfate&r for bonus ore dusts."]
+	quest.4B10000000000027.quest_subtitle: "Wet ore processing"
+	quest.4B10000000000027.title: "Industrial Grinder"
+	quest.4B10000000000029.quest_desc: ["Cools &6Hot Tungstensteel Ingots&r from the Industrial Blast Furnace into usable &6Tungstensteel&r."]
+	quest.4B10000000000029.quest_subtitle: "Cool down hot ingots"
+	quest.4B10000000000029.title: "Cryo Cooling"
+	quest.4B1000000000002B.quest_desc: ["Fill &6Helium Cells&r from centrifuging Glowstone Dust, then craft a &660k Helium Coolant Cell&r with Tin."]
+	quest.4B1000000000002B.quest_subtitle: "60k coolant for superconductors"
+	quest.4B1000000000002B.title: "Helium Cooling"
+	quest.4B1000000000002D.quest_desc: ["Centrifuge &6Platinum Dust&r into &6Iridium Dust&r. Then, smelt the dust at &e2000K&r in the Industrial Blast Furnace."]
+	quest.4B1000000000002D.quest_subtitle: "The rarest metal in the line"
+	quest.4B1000000000002D.title: "Iridium"
+	quest.4B10000000000031.quest_desc: ["Assemble an &6Advanced Circuit&r with a &6Platinum Plate&r in the Assembling Machine."]
+	quest.4B10000000000031.quest_subtitle: "HV-grade processing power"
+	quest.4B10000000000031.title: "Industrial Circuits"
+	quest.4B10000000000033.quest_desc: ["React &6Redstone&r and &6Diamond&r into &6Synthetic Redstone Crystals&r, then assemble them with a &6Silicon Plate&r."]
+	quest.4B10000000000033.quest_subtitle: "High-density power storage"
+	quest.4B10000000000033.title: "Energy Crystal"
+	quest.4B10000000000037.quest_desc: ["Stores huge amounts of energy and lets you tune its output voltage."]
+	quest.4B10000000000037.quest_subtitle: "Massive endgame energy buffer"
+	quest.4B10000000000037.title: "Adjustable SU (AESU)"
+	quest.4B1000000000003B.quest_desc: ["Craft an &6Iridium Alloy Ingot&r and blast it in the &6Implosion Compressor&r with TNT."]
+	quest.4B1000000000003B.quest_subtitle: "Shock-forged armor plating"
+	quest.4B1000000000003B.title: "Iridium Alloy Plate"
+	quest.4B1000000000003D.quest_desc: ["Combine an &6Energy Crystal&r, &6Industrial Circuit&r, and &6Lazurite Plates&r."]
+	quest.4B1000000000003D.quest_subtitle: "Next-gen energy matrix"
+	quest.4B1000000000003D.title: "Lapotron Crystal"
+	quest.4B1000000000003F.quest_desc: ["Assemble a &6Lapotron Crystal&r with an &6Industrial Circuit&r."]
+	quest.4B1000000000003F.quest_subtitle: "Endgame power control"
+	quest.4B1000000000003F.title: "Energy Flow Chip"
+	quest.4B10000000000041.quest_desc: ["Generates &6UU-Matter&r from massive amounts of energy — useful for duplicating &6Iridium Ore&r and &6Mercury&r."]
+	quest.4B10000000000041.quest_subtitle: "Turn raw energy into UU-Matter"
+	quest.4B10000000000041.title: "Matter Fabricator"
+	quest.4B10000000000043.quest_desc: ["Combine &660k Helium Coolant Cells&r, &6Tungsten&r, &6Iridium Alloy Plates&r, and &6Energy Flow Chips&r."]
+	quest.4B10000000000043.quest_subtitle: "Zero-loss fusion wiring"
+	quest.4B10000000000043.title: "Superconductors"
 	quest.4B2ABB52E76B7A1F.quest_subtitle: "Obtain the Moon Charm and gain control of your transformations"
 	quest.4B45CCB8992EDE70.quest_desc: [
 		"{advancement.integrateddynamics.logical_list_building.desc}"
@@ -1849,20 +2015,11 @@
 		""
 		"&6Unlocks:&r {block.integrateddynamics.crystalized_chorus_brick}."
 	]
+	quest.4F7392F6DC704874.quest_subtitle: "3 ingots, then 6 rubber.. aaand here we have a cable!"
+	quest.4F7392F6DC704874.title: "Making Industrial Cables"
 	quest.4F844976AB675F75.quest_desc: ["Fuse Unholy Blood and arcane tools into the ultimate transmutation relic and heavy multi-tool."]
 	quest.4F844976AB675F75.quest_subtitle: "Craft the Philosopher's Stone and Mace"
 	quest.4F844976AB675F75.title: "Philosopher's Might"
-	quest.4F9933A4D8B28FC0.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y 0 to 96&r"
-		"&8  Biomes: Jungle, Sparse Jungle, Bamboo Jungle, Bamboo Wetlands, Tropical Woods, Sparse Tropical Woods, Tropical Basin.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.4F9933A4D8B28FC0.title: "&lBauxite&r"
 	quest.4F9D7F23E4A0D442.title: "Dials"
 	quest.4FC830938CE38420.quest_desc: [
 		"&6How to get it&r"
@@ -1930,18 +2087,6 @@
 		"&6Unlocks:&r A Thread Home, The First Sentence."
 	]
 	quest.518573063D7F3743.title: "Read the World"
-	quest.520BF5DD198FD2C5.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -64 to 15&r"
-		"&eGlacio&r &7- Y 32 to 96&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.520BF5DD198FD2C5.title: "&lCinnabar&r"
 	quest.525A683E03B53307.quest_desc: ["Craft an Arthana, a ceremonial blade. Place it on an Altar as a modifier, or use it against undead to seek Spectral Dust."]
 	quest.525A683E03B53307.quest_subtitle: "Altar power multipliers will be required for more potent actions"
 	quest.525A683E03B53307.title: "Power Boost"
@@ -1975,7 +2120,7 @@
 		"&7•&r {item.minecraft.leather} &7— dropped by {entity.minecraft.cow}, {entity.minecraft.horse}, {entity.minecraft.donkey} and more&r"
 		"&7•&r {item.inkbound.ink_bottle} &7— made from {item.minecraft.ink_sac} or {item.minecraft.black_dye}, {item.minecraft.potion}&r"
 	]
-	quest.5371219280852555.quest_subtitle: "Literally (*this is the last planet*)"
+	quest.5371219280852555.quest_subtitle: "Literally (*like, yeah, literally, this is the last planet*)"
 	quest.5371219280852555.title: "Welcome to The End"
 	quest.53EEFBD73E4E6709.quest_desc: [
 		"&6How to get it&r"
@@ -1986,6 +2131,7 @@
 		"Part of a family of blocks, along with {block.integrateddynamics.menril_wood}, {block.integrateddynamics.menril_fence}, {block.integrateddynamics.menril_planks}, {block.integrateddynamics.menril_fence_gate}."
 	]
 	quest.53EEFBD73E4E6709.quest_subtitle: "Building block"
+	quest.53F8500BE07AA29C.quest_subtitle: "Can be rarely find at the bottom of the Overworld"
 	quest.5451ED82D9A2E67A.quest_desc: [
 		"These little workers can dig for you and uncover valuable &l&6Koboldite Dust&r!"
 		""
@@ -2009,33 +2155,6 @@
 	quest.547A539CC763C75F.quest_desc: ["Shape clay into jars and fire them. A witch’s oven needs empty jars to capture its useful fumes."]
 	quest.547A539CC763C75F.quest_subtitle: "Shape a clay jar"
 	quest.547A539CC763C75F.title: "A Vessel for Vapours - Part 1"
-	quest.548FC05761F5F968.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -32 to 64&r"
-		"&8  Found in geodes.&r"
-		"&8  Biomes: Swamp, Mangrove Swamp, Marsh, Bamboo Wetlands, Wisteria Forest, Tropical Basin.&r"
-		"&eGlacio&r &7- Y -32 to 64&r"
-		"&8  Found in geodes.&r"
-		"&8  Biomes: Glacio Ice Peaks, Glacio Snowy Barrens.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.548FC05761F5F968.title: "&lOnyx&r"
-	quest.54DAB2C3258645CA.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -50 to 10&r"
-		"&eGlacio&r &7- Y -50 to 10&r"
-		"&8  Biomes: Glacio Ice Peaks, Glacio Snowy Barrens.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.54DAB2C3258645CA.title: "&lPeridot&r"
 	quest.5524350861FC8057.quest_desc: [
 		"&6What it does:&r Mechanical Drying Basin"
 		""
@@ -2052,37 +2171,6 @@
 	quest.552A5F58FDE70A96.quest_desc: ["Woven with Unholy Blood via Expert Nether Ritual, granting fire immunity and bending Nether cultists to your side."]
 	quest.552A5F58FDE70A96.quest_subtitle: "Craft the Unholy Hat and Unholy Robe"
 	quest.552A5F58FDE70A96.title: "Unholy Vestments"
-	quest.556C28C15C99EC19.quest_desc: [
-		"{info.prettypipes.pressurizer}"
-		""
-		"&6How to get it&r"
-		"{image:questwright:pictures/prettypipes-pressurizer-d9cf6673.png width:126 height:64 align:center text:Pipe%20Pressurizer%20from%20Iron%20Ingot,%20High%20Speed%20Increase%20Module,%20Block%20of%20Redstone.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:prettypipes:pressurizer}"
-		"&7•&r {item.prettypipes.high_speed_module} &7— made from {item.minecraft.gold_ingot}, {item.prettypipes.medium_speed_module}, {item.minecraft.sugar}&r"
-		"&7•&r {block.minecraft.redstone_block} &7— made from {item.minecraft.redstone}&r"
-		"&7•&r {item.minecraft.iron_ingot} &7— made from Iron Block or {block.minecraft.iron_block}&r"
-	]
-	quest.55BAA46B19F8BB9A.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y 29 to 39&r"
-		"&8  Biomes: Deep Ocean, Deep Cold Ocean, Deep Frozen Ocean, Deep Lukewarm Ocean.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.55BAA46B19F8BB9A.title: "&lAquamarine&r"
-	quest.562A42CA999F2717.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe Undergarden&r &7- Y -64 to 64&r"
-		"&8  Biomes: Frostfields, Frosty Smogstem Forest, Icy Sea.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.562A42CA999F2717.title: "&lFroststeel&r"
 	quest.569522114E01410D.title: "Making Totems!"
 	quest.56B44807FFF4B38F.title: "The Iron Age"
 	quest.56B81ECB102E4E12.quest_desc: [
@@ -2103,6 +2191,7 @@
 		"&7•&r {block.minecraft.dispenser} &7— made from {block.minecraft.cobblestone}, {item.minecraft.redstone}, {item.minecraft.bow}&r"
 		"&7•&r {item.prettypipes.blank_module} &7— made from {item.minecraft.redstone}, {block.prettypipes.pipe}, {block.minecraft.stone_slab}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 	]
+	quest.57155413F68CD2F0.title: "Danger: High Voltage!"
 	quest.575645E011F755E3.quest_desc: ["Direct your servants' targets, set guard zones, and teleport your undead retinue directly to you."]
 	quest.575645E011F755E3.quest_subtitle: "Craft the Command and Call Focuses"
 	quest.575645E011F755E3.title: "Necromancy - Command the Legion"
@@ -2150,31 +2239,132 @@
 		"&7&oRecord a linking book at home. Use a new linking book at your base.&r"
 	]
 	quest.58CE211383DBDD4F.title: "A Thread Home"
-	quest.58DDB22599F46203.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe Undergarden&r &7- Y -64 to 0&r"
-		"&8  Biomes: Depths, Infected Depths, Puff Mushroom Forest.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.58DDB22599F46203.title: "&lRogdorium&r"
-	quest.5909B062D679E022.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eEternal Starlight&r &7- Y -64 to 319&r"
-		"&8  Biomes: Dark Swamp.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.5909B062D679E022.title: "&lMalarite&r"
 	quest.59592019FDDF0CC0.title: "Getting Started"
 	quest.5970B7C0D8B8C644.quest_subtitle: "Break Stone, no tools"
 	quest.5970B7C0D8B8C644.title: "Lycanthropy - Feral Excavator"
+	quest.598C2DE05F5589A4.title: "A Large Distillation Machine"
+	quest.5A01000000000001.quest_desc: ["Place two Wooden Tables side by side and right-click one with Scribing Tools to form the Research Table."]
+	quest.5A01000000000001.quest_subtitle: "Your new home for the next 30 hours"
+	quest.5A01000000000001.title: "Desk Job"
+	quest.5A01000000000002.quest_subtitle: "Turn junk into Research Points"
+	quest.5A01000000000002.title: "Arcane Recycling"
+	quest.5A01000000000006.quest_desc: ["Place a Vanilla Cauldron over a heat source (like Nitor) and right-click it with Salis Mundus once Discovering Alchemy is unlocked."]
+	quest.5A01000000000006.quest_subtitle: "Bubble, bubble, flux and trouble"
+	quest.5A01000000000006.title: "Actual Alchemy For Blockheads"
+	quest.5A01000000000007.quest_subtitle: "Brass for pipes, Thaumium for literally everything else"
+	quest.5A01000000000007.title: "Alchemical Metallurgy - Brass"
+	quest.5A01000000000008.quest_subtitle: "Hyper-burning alchemical coal"
+	quest.5A01000000000008.title: "Alumentum"
+	quest.5A01000000000009.quest_subtitle: "Transmute everyday items in the Crucible"
+	quest.5A01000000000009.title: "Hedge Alchemy"
+	quest.5A0100000000000A.quest_subtitle: "Ceramic made from wood? Yup. Peak design choice"
+	quest.5A0100000000000A.title: "The Most Everfull Urn Ever"
+	quest.5A0100000000000C.quest_subtitle: "Wash off Warp in style"
+	quest.5A0100000000000C.title: "Arcane Spa \\& Sanity Soap"
+	quest.5A01000000000010.quest_subtitle: "Cooking raw Essentia"
+	quest.5A01000000000010.title: "Essentia Distilling - Novice"
+	quest.5A01000000000012.quest_subtitle: "Label them before you forget what's inside"
+	quest.5A01000000000012.title: "Jarred Up"
+	quest.5A01000000000013.quest_subtitle: "Suction, valves, and filtered Essentia routing"
+	quest.5A01000000000013.title: "Arcane Plumbing"
+	quest.5A01000000000014.quest_desc: ["Build a 3x3x3 structure of Nether Bricks and Obsidian with Iron Bars in front and Lava in the middle, then click with Salis Mundus."]
+	quest.5A01000000000014.quest_subtitle: "Split compound Essentia \\& crystallize it"
+	quest.5A01000000000014.title: "Spin Cycle"
+	quest.5A01000000000015.quest_subtitle: "Faster, cleaner, and with less Flux"
+	quest.5A01000000000015.title: "Essentia Distilling - Adept"
+	quest.5A01000000000016.quest_desc: ["Stack 2 Alchemical Constructs on top of a Crucible and right-click with Salis Mundus to build the Thaumatorium."]
+	quest.5A01000000000016.quest_subtitle: "Automated Crucible crafting"
+	quest.5A01000000000016.title: "Hands-Free Alchemy"
+	quest.5A01000000000017.quest_subtitle: "Speed up your smelter \\& vent the soot"
+	quest.5A01000000000017.title: "Output Purifier"
+	quest.5A01000000000018.quest_subtitle: "Wireless Essentia input \\& output"
+	quest.5A01000000000018.title: "Advanced Essentia Transport"
+	quest.5A0100000000001B.quest_desc: ["Build a 3x3x3 structure of Nether Bricks and Obsidian with Iron Bars in front and Lava in the middle, then click with Salis Mundus."]
+	quest.5A0100000000001B.quest_subtitle: "No fuel required, bonus nuggets included"
+	quest.5A0100000000001B.title: "The Infernal Furnace"
+	quest.5A0100000000001C.quest_subtitle: "Arcane Lamp, Dioptra, Hungry Chest \\& Shield"
+	quest.5A0100000000001C.title: "Artifice Utilities"
+	quest.5A01000000000021.quest_subtitle: "Aici sa fie wand/gauntlet?"
+	quest.5A01000000000021.title: "Auromancy"
+	quest.5A01000000000022.quest_desc: [""]
+	quest.5A01000000000022.title: "Modular Spellcasting - Part 1"
+	quest.5A0100000000002A.quest_desc: [""]
+	quest.5A0100000000002A.quest_subtitle: "Enchanted Fabric \\& Thaumaturge Robes"
+	quest.5A0100000000002A.title: "Dressing the Part"
+	quest.5A0100000000002B.quest_desc: ["Build the 3x3x3 Infusion Altar with Arcane Stone, Arcane Pedestals, and the Runic Matrix floating above, then click with Salis Mundus. Keep candles/skulls symmetrical!"]
+	quest.5A0100000000002B.quest_subtitle: "The centerpiece of Thaumaturge crafting"
+	quest.5A0100000000002B.title: "Infusion"
+	quest.5A0100000000002C.quest_subtitle: "Run faster, jump higher, and take to the skies"
+	quest.5A0100000000002C.title: "My Favourite Boots"
+	quest.5A0100000000002D.quest_desc: [""]
+	quest.5A0100000000002D.quest_subtitle: "Thaumium Fortress Armor \\& Elemental Tools"
+	quest.5A0100000000002D.title: "Heavy Armor"
+	quest.5A01000000000031.quest_desc: ["Requires Discovering Artifice, Auromancy, and Infusion. Assemble the 2x2x2 Golem Press using a Stone Table, Anvil, upward Piston, Cauldron, and Iron Bars, then click with Salis Mundus."]
+	quest.5A01000000000031.quest_subtitle: "Build your own tiny magical workforce"
+	quest.5A01000000000031.title: "The Golem Press"
+	quest.5A01000000000036.quest_desc: ["Build the 3x2x3 Advanced Alchemical Furnace using Void Smelter, Alembics, and Alchemical Constructs, then click with Salis Mundus."]
+	quest.5A01000000000036.quest_subtitle: "Blazing fast, practically zero Flux"
+	quest.5A01000000000036.title: "Essentia Distilling - Master"
+	quest.5A01000000000037.quest_subtitle: "Harvest Void Seeds \\& store 256 Essentia"
+	quest.5A01000000000037.title: "Void Seed Generator"
+	quest.5A01000000000038.quest_subtitle: "Void Robes, Void Caps, Shield \\& Primal Crusher"
+	quest.5A01000000000038.title: "Void Gear"
+	quest.5A01000000000039.quest_desc: ["Place 4 Eldritch Eyes onto an Eldritch Obelisk Altar. Then, use your Wand to open the portal to the Outer Lands"]
+	quest.5A01000000000039.quest_subtitle: "Open the way to the Outer Lands"
+	quest.5A01000000000039.title: "Four Eyes"
+	quest.5A0100000000003A.quest_subtitle: "Defeat the Outer Lands boss \\& claim its pearl"
+	quest.5A0100000000003A.title: "The Primordial Pearl"
+	quest.5A0100000000003B.title: "Absolute Thaumaturgy!"
+	quest.5A0100000000003C.quest_subtitle: "Farm Nether and End shards for the final tier"
+	quest.5A0100000000003C.title: "Dimensional Shards"
+	quest.5A0100000000003D.quest_desc: ["Requires Eldritch, Primordial Pearl, Osmotic Enchanter, and Dimensional Shards researched."]
+	quest.5A0100000000003D.quest_subtitle: "The blood of the gods"
+	quest.5A0100000000003D.title: "Ichor"
+	quest.5A0100000000003E.quest_subtitle: "Forge Ichorium \\& Ichorium Wand Caps"
+	quest.5A0100000000003E.title: "Ichorium"
+	quest.5A0100000000003F.quest_subtitle: "Base Ichorium tools \\& shield"
+	quest.5A0100000000003F.title: "Ichorium Tools"
+	quest.5A01000000000040.quest_subtitle: "Awakened Ichorium tools \\& shield"
+	quest.5A01000000000040.title: "Awakened Arsenal"
+	quest.5A01000000000041.title: "Worldshaping Relics"
+	quest.5A01000000000042.quest_subtitle: "Ichorcloth, Wand Core \\& Bottomless Pouch"
+	quest.5A01000000000042.title: "Ichorcloth"
+	quest.5A01000000000043.quest_subtitle: "Shadowbeam \\& XP Drain Foci"
+	quest.5A01000000000043.title: "Endgame Foci"
+	quest.5A01000000000044.quest_subtitle: "Base Ichorcloth Robes"
+	quest.5A01000000000044.title: "Ichorcloth Robes"
+	quest.5A01000000000045.quest_subtitle: "Flight, speed, night vision \\& near-immortality"
+	quest.5A01000000000045.title: "Awakened Kami Armor"
+	quest.5A01000000000046.quest_subtitle: "Warp across dimensions with Celestial Gateway"
+	quest.5A01000000000046.title: "Beyond Life"
+	quest.5A10000000000001.quest_desc: ["Uses your &6Inscriber Presses&r to stamp &6Printed Circuits&r and &6Silicon&r, then combines them with Redstone into AE2 processors."]
+	quest.5A10000000000003.quest_desc: ["Charges &6Certus Quartz Crystals&r into &bCharged Certus Quartz&r. Also works for recharging AE2 tools."]
+	quest.5A10000000000005.quest_desc: ["Crafted from &6Certus Quartz Dust&r and Glass. Used in almost every AE2 machine, terminal, and storage component."]
+	quest.5A10000000000007.quest_desc: ["Needed to create &6Fluix Crystals&r in water and to craft early AE2 network blocks."]
+	quest.5A10000000000009.quest_desc: ["Drop &6Charged Certus Quartz&r, &6Redstone&r, and &6Nether Quartz&r into water together to form &bFluix Crystals&r."]
+	quest.5A1000000000000B.quest_desc: ["Stamped from &6Gold&r and &6Silicon&r in the Inscriber. Used for 1k Storage Components, Terminals, and basic buses."]
+	quest.5A1000000000000D.quest_desc: ["Stamped from &6Certus Quartz&r and &6Silicon&r. Used for 4k+ Storage Components, Crafting CPUs, and Speed Cards."]
+	quest.5A1000000000000F.quest_desc: ["The entry-level storage core. Combine 3 of these with a &6Calculation Processor&r to upgrade to 4k."]
+	quest.5A10000000000011.quest_desc: ["Second tier of ME storage. Three 4k components craft a &616k ME Storage Component&r."]
+	quest.5A10000000000013.quest_desc: ["Third tier of ME storage. Three 16k components craft the &664k ME Storage Component&r needed for the Matter Condenser."]
+	quest.5A10000000000015.quest_desc: ["Stamped from &6Diamond&r and &6Silicon&r. Required for ME Drives, Controllers, Pattern Providers, and ExtendedAE machines."]
+	quest.5A10000000000017.quest_desc: ["Insert into Inscribers, Buses, or Molecular Assemblers to dramatically speed up operations."]
+	quest.5A10000000000019.quest_desc: ["Processes 4 Inscriber recipes in parallel with larger internal buffers."]
+	quest.5A1000000000001B.quest_desc: ["Place adjacent to &6Budding Certus Quartz&r and power it to speed up crystal growth."]
+	quest.5A1000000000001D.quest_desc: ["Consumes &6Charged Certus Quartz&r to repair adjacent Budding Quartz blocks all the way up to &bFlawless&r."]
+	quest.5A1000000000001F.quest_desc: ["Automates Fluix Crystal and batch Processor crafting with water and FE."]
+	quest.5A10000000000021.quest_desc: ["Converts external &6FE/RF&r power into &bAE&r energy for your ME network."]
+	quest.5A10000000000023.quest_desc: ["Carries up to 8 channels and visually displays how many channels are in use along the cable."]
+	quest.5A10000000000025.quest_desc: ["Holds up to 10 ME Storage Cells. Connect it to your ME network to store items and fluids digitally."]
+	quest.5A10000000000027.quest_desc: ["Combine a &6Storage Component&r with a Cell Housing to turn it into a usable &6ME Storage Cell&r."]
+	quest.5A10000000000029.quest_desc: ["Access your entire ME network inventory with a built-in crafting grid."]
+	quest.5A1000000000002B.quest_desc: ["The brain of a large ME network. Each face provides 32 channels instead of the 8-channel ad-hoc limit."]
+	quest.5A1000000000002D.quest_desc: ["Access and craft from your ME network anywhere within range of a &6Wireless Access Point&r."]
+	quest.5A1000000000002F.quest_desc: ["Connect external inventories with &6Storage Bus&r, pull items in with &6Import Bus&r, or push items out with &6Export Bus&r."]
+	quest.5A10000000000031.quest_desc: ["Multiblock memory required for autocrafting. Add &6Co-Processing Units&r so patterns can run in parallel."]
+	quest.5A10000000000033.quest_desc: ["Encode recipes at the &6Pattern Encoding Terminal&r, place them in a &6Pattern Provider&r next to a &6Molecular Assembler&r or machine."]
+	quest.5A10000000000035.quest_desc: ["Holds 4x more patterns than a standard Pattern Provider for compact autocrafting setups."]
+	quest.5A10000000000037.quest_desc: ["Explode a &6Singularity&r with &6Ender Dust&r for &6Quantum Entangled Singularities&r, then link two 8-Ring + Link multiblocks across any distance or dimension."]
 	quest.5A4D3C5B6A826248.title: "Skeletal Armor"
 	quest.5A57624304E16464.quest_desc: [
 		"&6How to get it&r"
@@ -2201,6 +2391,7 @@
 	]
 	quest.5AABD2A0F244CAF4.quest_subtitle: "Further, these plants will be of great use in the studies of mundane magic"
 	quest.5AABD2A0F244CAF4.title: "Some Witchery Required"
+	quest.5AB36FD39DCE3D65.title: "Clockwork Minds"
 	quest.5AC034D0557650E0.quest_desc: [
 		"{advancement.integrateddynamics.block_reading.desc}"
 		""
@@ -2232,6 +2423,9 @@
 		"&7•&r {block.minecraft.redstone_torch} &7— made from any Wooden Rods, {item.minecraft.redstone}&r"
 		"&7•&r {item.prettypipes.blank_module} &7— made from {item.minecraft.redstone}, {block.prettypipes.pipe}, {block.minecraft.stone_slab}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 	]
+	quest.5C4E1BF9C78086B4.quest_desc: [""]
+	quest.5C4E1BF9C78086B4.quest_subtitle: "Embrace the Warp and continue your studies of the forbidden knowledge"
+	quest.5C4E1BF9C78086B4.title: "Alchemical Metallurgy - Void Metal"
 	quest.5CC2F6217B9E452D.title: "Queen of the Nephilim "
 	quest.5CCF0C7A8B9F1110.quest_desc: [
 		"{info.prettypipes.pipe_frame}"
@@ -2297,6 +2491,7 @@
 	quest.5F090EC49051907F.title: "Tanning!"
 	quest.5F22D43AB84DAE8C.quest_subtitle: "Obtain your first metal tool head, or ingot. Copper would be the best choice"
 	quest.5F22D43AB84DAE8C.title: "The Copper Age"
+	quest.5F69E51028600E73.title: "A Project Table?"
 	quest.5F6CDB7F1533071C.quest_desc: [
 		"{advancement.integrateddynamics.expression_operator.desc}"
 		""
@@ -2337,17 +2532,6 @@
 		"&7•&r {item.minecraft.paper} &7— made from {block.minecraft.sugar_cane}&r"
 	]
 	quest.5FCB66B49CF203B4.quest_subtitle: "Lunar Power"
-	quest.60939EF091FE0EB6.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -16 to 80&r"
-		"&eThe Undergarden&r &7- Y -48 to 80&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.60939EF091FE0EB6.title: "&lLignite Coal&r"
 	quest.60AC525C53B93011.quest_desc: ["Finish this quest to receive The Black Book. Place a Cursed Infuser atop a Monster Spawner to infuse items with dark magic, and keep your Totem of Roots handy to gather Soul Energy."]
 	quest.60AC525C53B93011.title: "Automated Infusions!"
 	quest.60F467F39548274F.quest_desc: [
@@ -2359,6 +2543,7 @@
 		"&7•&r {block.minecraft.anvil} &7— found in the world&r"
 		"&7•&r {item.prettypipes.blank_module} &7— made from {item.minecraft.redstone}, {block.prettypipes.pipe}, {block.minecraft.stone_slab}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 	]
+	quest.61108EC0DBA42E5B.quest_subtitle: "Wasn't this supposed to be Resin?"
 	quest.611328B8B086288C.quest_subtitle: "Decursio Hourglass?"
 	quest.611328B8B086288C.title: "In Time and Space"
 	quest.614025226042E9C7.quest_desc: [
@@ -2387,26 +2572,11 @@
 		"Look for it in loot chests."
 	]
 	quest.6155C9EF3CD30DB9.quest_subtitle: "Resource"
+	quest.61D1BEF009F0DD39.title: "Aura Caretaker - Part 1"
 	quest.61EB2BE8FC59BF82.quest_subtitle: "Complete the Magic Ritual and obtain the Thaumonomicon"
 	quest.61EB2BE8FC59BF82.title: "One Book to Rule Them All!"
 	quest.62726EDB86A7717D.quest_subtitle: "Search through the Suspicious Dirt, with a Brush, to discover lost objects"
 	quest.62726EDB86A7717D.title: "Forbidden Knowledge"
-	quest.629BE8B913B24498.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -64 to 35, 100 to 319&r"
-		"&eMoon&r &7- Y -64 to 80&r"
-		"&8  Biomes: Lunar Wastelands.&r"
-		"&eMars&r &7- Y -64 to 80&r"
-		"&8  Biomes: Martian Wastelands, Martian Canyon Creek, Martian Polar Caps.&r"
-		"&eGlacio&r &7- Y -64 to 319&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.629BE8B913B24498.title: "&lNickel&r"
 	quest.62B482F1FB56A42A.title: "Concord Paste"
 	quest.62E41F4A0A2F0D03.quest_desc: [
 		"{advancement.integrateddynamics.state_latching.desc}"
@@ -2419,6 +2589,8 @@
 	]
 	quest.62E41F4A0A2F0D03.title: "{advancement.integrateddynamics.state_latching}"
 	quest.632ED6EB9D94B5B1.title: "Crafting Table 2.0"
+	quest.6349CF5C7E4534DF.quest_subtitle: "Build the Arc Furnace, refine your first Iron Ingot and move into The Industrial Age"
+	quest.6349CF5C7E4534DF.title: "Electrically Refined"
 	quest.6362755830E57373.quest_desc: [
 		"{info.prettypipes.low_priority_module}"
 		""
@@ -2454,6 +2626,7 @@
 		"&7&oPut up to three Binding Resin in the Book Binder with the manuscript and panel. Use shards to make [Binding Resin](entry://inkbound:field_guide/writing/resin) or a [Homeward Seal](entry://inkbound:field_guide/travel/seal).&r"
 	]
 	quest.64F71A62AFEDCE4D.title: "A World in Balance"
+	quest.650841A4D9B3416A.title: "Alchemical Metallurgy - Thaumium"
 	quest.653C07BCEDA39B07.quest_desc: [
 		"{info.prettypipes.crafting_module}"
 		""
@@ -2468,6 +2641,7 @@
 		"{image:questwright:pictures/list-used_to_make-prettypipes_high_crafting_module-af630908.png width:28 height:28 align:center text:High%20Crafting%20Module}"
 	]
 	quest.665BA9C032B0CB62.title: "Horse Power!!!"
+	quest.669B2E44B1E80A09.quest_subtitle: "Dupa questu asta, descoperi zinc pe harta?"
 	quest.66DBDA6EC8A2C5E5.quest_subtitle: "Your first light source"
 	quest.66DBDA6EC8A2C5E5.title: "There's a Light in the Dark"
 	quest.66E57C181088C106.quest_desc: [
@@ -2498,6 +2672,7 @@
 	]
 	quest.6713080358C0854A.quest_desc: ["{advancement.integrateddynamics.sponge_step_sound.desc}"]
 	quest.6713080358C0854A.title: "{advancement.integrateddynamics.sponge_step_sound}"
+	quest.6772DB2795A7081E.quest_subtitle: "Scrap. Yes. Scrap. It makes Scrap. Useful, right?"
 	quest.6812938872565A6D.quest_desc: [
 		"{parttype.integrateddynamics.entity_writer.info}"
 		""
@@ -2566,28 +2741,6 @@
 	]
 	quest.6BD8C36AA7535034.quest_subtitle: "Biome"
 	quest.6BD8C36AA7535034.title: "Visit {biome.integrateddynamics.meneglin}"
-	quest.6BEBFB97837CEDAB.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe Undergarden&r &7- Y -64 to 32&r"
-		"&8  Restricted to specific biomes.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.6BEBFB97837CEDAB.title: "&lUtherium&r"
-	quest.6C2E5BE74F61730D.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eThe End&r &7- Y 0 to 70&r"
-		"&8  Biomes: End Barrens, End Highlands, End Midlands, Small End Islands, The End.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.6C2E5BE74F61730D.title: "&lDraconium&r"
 	quest.6C30A7E5B1136604.quest_desc: [
 		"&7&oRecord a linking book at home. Use a new linking book at your base.&r"
 		""
@@ -2622,29 +2775,9 @@
 		"&7•&r {block.minecraft.iron_bars} &7— made from {item.minecraft.iron_ingot}&r"
 		"&7•&r {item.prettypipes.blank_module} &7— made from {item.minecraft.redstone}, {block.prettypipes.pipe}, {block.minecraft.stone_slab}, {item.minecraft.quartz} or {block.eternal_starlight.thioquartz_cluster}&r"
 	]
-	quest.6D0C98807AAE3992.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y 0 to 319&r"
-		"&eThe Nether&r &7- Y 0 to 255&r"
-		"&8  Biomes: Basalt Deltas, Crimson Forest, Nether Wastes, Soul Sand Valley, Warped Forest.&r"
-		"&eThe Undergarden&r &7- Y 0 to 192&r"
-		"&eMoon&r &7- Y 0 to 319&r"
-		"&8  Biomes: Lunar Wastelands.&r"
-		"&eMars&r &7- Y 0 to 319&r"
-		"&8  Biomes: Martian Wastelands, Martian Canyon Creek, Martian Polar Caps.&r"
-		"&eVenus&r &7- Y 0 to 319&r"
-		"&8  Biomes: Venus Wastelands, Infernal Venus Barrens.&r"
-		"&eMercury&r &7- Y 0 to 319&r"
-		"&8  Biomes: Mercury Deltas.&r"
-		"&eGlacio&r &7- Y 0 to 319&r"
-		"&8  Biomes: Glacio Snowy Barrens, Glacio Ice Peaks.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.6D0C98807AAE3992.title: "&lCoal&r"
+	quest.6C96ECA67510304B.quest_desc: ["Place the &6Fusion Control Computer&r in the center of your 16 &6Fusion Coils&r ring and charge it to &690,000,000 E&r."]
+	quest.6C96ECA67510304B.quest_subtitle: "Harnessing nuclear fusion"
+	quest.6C96ECA67510304B.title: "Fusion Control Computer"
 	quest.6D3ECF597B011F41.title: "Getting an Upgrade!"
 	quest.6D7BCEC10BC8E562.quest_subtitle: "Unlock the Night Vision and Transfix abilities"
 	quest.6D7BCEC10BC8E562.title: "Vampirism - Come Along With Me"
@@ -2689,9 +2822,12 @@
 		"&6Unlocks:&r {block.integrateddynamics.mechanical_drying_basin}, How to use: {block.integrateddynamics.drying_basin}."
 	]
 	quest.6E29A58F73373F90.quest_subtitle: "Workstation"
+	quest.6E4B487566CEE947.title: "Power of the Wind: Part 2"
 	quest.6E582C018C63001B.title: "Ember Balm"
 	quest.6F41CC41B41DD824.quest_subtitle: "A map for a confused traveller"
+	quest.6F41CC41B41DD824.title: "A Very Old Atlas"
 	quest.6F8AD7E50D52B380.quest_subtitle: "Beyond Death"
+	quest.6F8AD7E50D52B380.title: "A Rather Ghostly Totem"
 	quest.6FDB62F6E62DAB99.quest_desc: [
 		"{info.prettypipes.low_priority_module}"
 		""
@@ -2709,6 +2845,7 @@
 		"{image:questwright:pictures/nomowanderer-trader_rug-93cf9137.png width:126 height:64 align:center text:Trader%20Rug%20from%20Trader%20Cloth%20Piece.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:nomowanderer:trader_rug}"
 		"&7•&r {item.nomowanderer.trader_cloth_piece} &7— dropped by {entity.minecraft.trader_llama}, {entity.minecraft.wandering_trader}&r"
 	]
+	quest.709AC172B7F494FF.title: "Solid Heating For Steam"
 	quest.709BD26D69AE4079.quest_subtitle: "Anger an Ent and defeat it to obtain a twig from its branches"
 	quest.709BD26D69AE4079.title: "Guardian of the Forest"
 	quest.70EE2B63A8B44E23.quest_desc: [
@@ -2721,23 +2858,10 @@
 		"You'll need it for {item.ppfluids.high_fluid_extraction_module}."
 		"{image:questwright:pictures/list-used_to_make-ppfluids_high_fluid_extraction_module-ec19e6ac.png width:28 height:28 align:center text:High%20Fluid%20Extraction%20Module}"
 	]
-	quest.70F671306CCC05E9.quest_desc: [
-		"&6How to get it&r"
-		"{image:questwright:pictures/prettypipes-blank_module-bf528bcd.png width:126 height:64 align:center text:Blank%20Module%20from%20Nether%20Quartz,%20Redstone%20Dust,%20Stone%20Slab,%20Pipe.%20Click%20to%20see%20all%20its%20recipes. click_action:show_recipe:prettypipes:blank_module}"
-		"&7•&r {item.minecraft.redstone} &7— from {block.minecraft.redstone_ore}&r"
-		"&7•&r {block.prettypipes.pipe} &7— made from {item.minecraft.redstone}, {block.minecraft.iron_bars}, any Glass Blocks, {item.minecraft.copper_ingot}&r"
-		"&7•&r {block.minecraft.stone_slab} &7— made from {block.minecraft.stone}&r"
-		"&7•&r {item.minecraft.quartz} &7(or {block.eternal_starlight.thioquartz_cluster})&r &7— from {block.minecraft.nether_quartz_ore} in the Nether&r"
-		""
-		"&6What it's for&r"
-		"You'll need it for {item.prettypipes.low_crafting_module}, {item.prettypipes.low_extraction_module}, {item.prettypipes.low_filter_module} and more."
-		"{image:questwright:pictures/list-used_to_make-prettypipes_low_crafting_module-1aaf1eab.png width:136 height:28 align:center text:Low%20Crafting%20Module,%20Low%20Extraction%20Module,%20Low%20Filter%20Module,%20High%20Priority%20Module,%20Low%20Priority%20Module,%20Low%20Retrieval%20Module%20and%2014%20more}"
-		""
-		"&6Unlocks:&r {item.prettypipes.low_high_priority_module}, {item.prettypipes.low_low_priority_module}, {item.prettypipes.low_retrieval_module}, {item.prettypipes.low_speed_module} and more."
-	]
+	quest.70F671306CCC05E9.quest_desc: [""]
 	quest.70F671306CCC05E9.quest_subtitle: "Key component"
 	quest.71DA43640CF0CD5E.title: "Occult Offal"
-	quest.7228DCBA4F010864.quest_subtitle: "By using Sealed Planks, you can increase the number of chests you're gonna get on each craftt"
+	quest.7228DCBA4F010864.quest_subtitle: "By using Sealed Planks, you can increase the number of chests you're gonna get on each craft"
 	quest.7228DCBA4F010864.title: "Cheaper is better!"
 	quest.724399D2A1938F8A.quest_desc: [
 		"{parttype.integrateddynamics.world_reader.info}"
@@ -2791,6 +2915,7 @@
 		"You'll need it for {item.integrateddynamics.crystalized_chorus_chunk}."
 		"{image:questwright:pictures/list-used_to_make-integrateddynamics_crystalized_chorus_chun-1d625dcc.png width:28 height:28 align:center text:Crystallized%20Chorus%20Chunk}"
 	]
+	quest.75A166D3EF60AAD0.title: "A Micro Boiler"
 	quest.761C52AB67636DE0.quest_subtitle: "A place to sleep"
 	quest.7654CCD7E70C567E.quest_subtitle: "The Beast of Gévaudan"
 	quest.7654CCD7E70C567E.title: "Lycanthropy - La Bête"
@@ -2878,6 +3003,8 @@
 		"&6Unlocks:&r How to use: {block.integrateddynamics.mechanical_drying_basin}."
 	]
 	quest.789978C93CA6C72F.quest_subtitle: "Workstation"
+	quest.78ABAF6E9EBE5476.quest_subtitle: "By using an Astrolabe during night time, find a Focal Point"
+	quest.78ABAF6E9EBE5476.title: "A Beacon in the Night"
 	quest.78B70B238192185C.quest_desc: [
 		"{item.integrateddynamics.variable.info}"
 		"&7&oReference to the variable card with this ID. You can for example store the addition and2Operatorand0 in a variable card.&r"
@@ -2944,6 +3071,8 @@
 	quest.7ADF801949B0B5AB.quest_desc: ["Unlock the monstrous schematics for Redstone and Grave Monstrosities using the Shrouded Blueprint."]
 	quest.7ADF801949B0B5AB.quest_subtitle: "Decipher and read the Terminus Scroll"
 	quest.7ADF801949B0B5AB.title: "Golemancy - Terminus Protocol"
+	quest.7AFEEF90FFCE838D.quest_desc: [""]
+	quest.7AFEEF90FFCE838D.quest_subtitle: "By tossing the required ingredients in the center of a Focal Point during night time, you can obtain the Illuminated Crafting Table"
 	quest.7B1043AFA9A1F7AF.quest_desc: [
 		"{info.prettypipes.crafting_module}"
 		""
@@ -2997,6 +3126,8 @@
 	]
 	quest.7B9153A80779E480.quest_subtitle: "Make Mutandis"
 	quest.7B9153A80779E480.title: "Mutations"
+	quest.7B9B65D12336AB21.title: "Blink and you'll miss it!"
+	quest.7BB6F4DFF7F58A5E.title: "A Very Mysterious Cube"
 	quest.7C0008C2E25EAF12.title: "Ender IO"
 	quest.7C2F98A288399F76.quest_desc: ["Infuse an Emerald in a Cursed Infuser to awaken its magical potential. Awakened Emeralds are a cornerstone of Goety crafting."]
 	quest.7C2F98A288399F76.quest_subtitle: "Infuse an Emerald in the Cursed Infuser"
@@ -3044,18 +3175,6 @@
 		"&6Unlocks:&r {advancement.integrateddynamics.variable_materialization}, {advancement.integrateddynamics.variable_proxying}, {advancement.integrateddynamics.expression_writing}."
 	]
 	quest.7D566E4ADC5B66DB.title: "{advancement.integrateddynamics.arithmetic_addition}"
-	quest.7D5867B44C80688F.quest_desc: [
-		"&7Where to find it:&r"
-		""
-		"&eOverworld&r &7- Y -25 to 0&r"
-		"&eGlacio&r &7- Y -25 to 0&r"
-		"&8  Biomes: Glacio Ice Peaks, Glacio Snowy Barrens.&r"
-		""
-		"&8Y levels are deposit placement ranges;"
-		"the deposit can extend beyond these levels."
-		"Actual ore requires suitable terrain.&r"
-	]
-	quest.7D5867B44C80688F.title: "&lRuby&r"
 	quest.7D67EC5BB3103F85.title: "Oritech"
 	quest.7D6FFA87ED0DD0FC.title: "A Very Big Cow"
 	quest.7D75CBB01E0D5FC4.quest_desc: [
@@ -3070,11 +3189,14 @@
 	quest.7E3B0E099BAAD82A.quest_desc: ["Crafted via Necroturgy Ritual at night, this set doubles undead summon durations and boosts necromantic spells."]
 	quest.7E3B0E099BAAD82A.quest_subtitle: "Craft the Necro Crown, Cape, and Staff"
 	quest.7E3B0E099BAAD82A.title: "Necromancy - Vestments of Death"
+	quest.7E7D58BB37CB8B54.quest_desc: [""]
 	quest.7EA22EFAB2D88194.quest_desc: ["Update: idk... trebuie sa se faca dupa dwarven age ca sa aiba sens sa folosesti dwarven bloomery-ul o vreme"]
 	quest.7EA22EFAB2D88194.quest_subtitle: "Trb sa schimb textura sa fie din caminite. Se vor face cu plate-uri?"
 	quest.7EA22EFAB2D88194.title: "Dwarven Furnaces"
 	quest.7EB532981A7D6EB8.quest_subtitle: "Upgrade the Clay Kiln with the Bloomery to increase the maximum temperature and progress further"
 	quest.7EB532981A7D6EB8.title: "Raising the Temperature!"
+	quest.7ED1A7F3FF04B011.quest_subtitle: "The Vis Generator will use the Vis from the local Aura to generate RF. Congrats! You've officially discovered electricity! While 1 point of Vis will generate 1000RF, it is important to remember the Vis Generator will only produce 20RF/tick"
+	quest.7ED1A7F3FF04B011.title: "Discovering Electricity"
 	quest.7EF9CBA356C05E89.quest_desc: [
 		"&eOnly made with Applied Thaumaturge and Applied Energistics 2 together:&r neither can make it on its own."
 		""
@@ -3098,6 +3220,7 @@
 		"&7•&r {item.ae2.wireless_crafting_terminal} &7— made from {item.ae2.wireless_receiver}, {item.ae2.crafting_terminal}, {block.ae2.dense_energy_cell}&r"
 		"&7•&r {item.thaumaturge.salis_mundus} &7— in chests in {structure.minecraft.village_desert}, {structure.minecraft.stronghold} and more&r"
 	]
+	quest.7F816481F3F84AB3.quest_subtitle: "Startdust can be obtained by dropping Starmetal Ingots on the ground, then punching the ingots with the Starmetal Chisel"
 	quest.7F889E091296C5AB.quest_subtitle: "An Altar. Perfect for increasing a Witch's power"
 	quest.7F889E091296C5AB.title: "Witch's Groove"
 	quest.7FB9ECD60443DBC6.quest_subtitle: "The Dark Tools can repair themselves!"
@@ -3378,6 +3501,41 @@
 		"Actual ore requires suitable terrain.&r"
 	]
 	quest.DD4A622847A12D7C.title: "&lCopper&r"
+	quest.E100000000000001.quest_desc: ["Build a &6Void Chassis&r as the structural core for Ender IO's machines."]
+	quest.E100000000000003.quest_desc: ["The &6Alloy Smelter&r fuses metals and dusts into Ender IO's signature alloys, and can also run three smelting recipes in parallel."]
+	quest.E100000000000005.quest_desc: ["The &6SAG Mill&r crushes ores, rocks, and crystals with bonus byproduct chances. Insert &6Grinding Balls&r to boost output and lower energy cost."]
+	quest.E100000000000007.quest_desc: ["Smelt &6Conductive Alloy&r and &6Redstone Alloy&r in the Alloy Smelter to unlock basic conduits and higher-tier alloys."]
+	quest.E100000000000009.quest_desc: ["Alloy Iron, Coal Dust, and Obsidian into &6Dark Steel&r. &7&oDark Steel also unlocks the &6Steel Casing&r&7&o, bridging into &6Mekanism&r&7&o.&r"]
+	quest.E10000000000000B.quest_desc: ["Fuse Gold with &6Soul Sand&r or &6Soul Soil&r to forge &6Soularium&r, the foundation for soul-infused machinery."]
+	quest.E10000000000000F.quest_desc: ["Combine &6Conductive Alloy&r, Gold, and Redstone into &6Energetic Alloy&r for stronger capacitors and energized gear."]
+	quest.E100000000000011.quest_desc: ["Weave &6Soularium&r, &6Soul Chains&r, and Quartz into an &6Ensouled Chassis&r for Ender IO's soul-powered machines."]
+	quest.E100000000000013.quest_desc: ["Melt Nether Quartz in the Alloy Smelter to produce &6Fused Quartz&r, a blast-resistant glass used in Soul Vials and pressurized conduits."]
+	quest.E100000000000015.quest_desc: ["Upgrade your Basic Capacitors with &6Energetic Alloy&r and Coal Dust into &6Double-Layer Capacitors&r to double machine speed and energy storage."]
+	quest.E100000000000017.quest_desc: ["Alloy &6Energetic Alloy&r with Ender Pearls and Glowstone Dust to forge &6Vibrant Alloy&r."]
+	quest.E100000000000019.quest_desc: ["Craft a &6Soul Vial&r to capture mobs and transfer their souls into the Soul Binder."]
+	quest.E10000000000001B.quest_desc: ["Upgrade Double-Layer Capacitors with &6Vibrant Alloy&r and Glowstone into &6Octadic Capacitors&r, the strongest standard capacitor tier."]
+	quest.E10000000000001D.quest_desc: ["Surround an Emerald with &6Vibrant Alloy Nuggets&r to craft a &6Vibrant Crystal&r."]
+	quest.E10000000000001F.quest_desc: ["Slice a &6Zombie Head&r with &6Soularium&r, Silicon, and Redstone to craft a &6Z-Logic Controller&r."]
+	quest.E100000000000021.quest_desc: ["The &6Soul Binder&r infuses captured mob souls into crystals, spawners, and controllers using RF and experience."]
+	quest.E100000000000023.quest_desc: ["Bind an &6Enderman&r soul into a &6Vibrant Crystal&r inside the Soul Binder to create an &6Ender Crystal&r."]
+	quest.E100000000000025.quest_desc: ["Infuse a &6Witch&r soul into an &6Ender Resonator&r inside the Soul Binder to awaken a &6Sentient Ender&r. &7&oTogether with &6Mekanism&r&7&o, this leads toward &6Astral Sorcery&r&7&o.&r"]
+	quest.E100000000000027.quest_desc: ["Smelt &6Conduit Binder Composite&r into &6Conduit Binder&r, and craft a &6Yeta Wrench&r to configure, hide, and break conduits cleanly."]
+	quest.E10000000000002B.quest_desc: ["Wrap AE2 cables in &6Conduit Binder&r to run &6ME Conduits&r inside the same block space as your power, item, and fluid conduits."]
+	quest.E10000000000002D.quest_desc: ["Wrap Mekanism pressurized tubes in &6Conduit Binder&r to route &6Pressurized Chemical Conduits&r alongside other conduit types."]
+	quest.E10000000000002F.quest_desc: ["Craft &6Energy Conduits&r and &6Redstone Conduits&r to distribute RF and multi-channel redstone signals compactly."]
+	quest.E100000000000033.quest_desc: ["Alloy Iron and Ender Pearls into &6Pulsating Alloy&r to craft &6Item Conduits&r with built-in round-robin, priority, and filter support."]
+	quest.E100000000000035.quest_desc: ["Upgrade to &6Pressurized Fluid Conduits&r with &6Energetic Alloy&r and &6Fused Quartz&r for faster, gravity-independent fluid transport."]
+	quest.E100000000000037.quest_desc: ["Upgrade your conduits with &6Vibrant Alloy&r into &6Ender Energy&r and &6Ender Item Conduits&r for top-tier throughput."]
+	quest.E100000000000039.quest_desc: ["Build a &6Vibrant Capacitor Bank&r to store large amounts of RF and balance power across multiblock banks."]
+	quest.E10000000000003B.quest_desc: ["The &6Wireless Charger&r automatically recharges powered tools and armor in your inventory from a distance."]
+	quest.E10000000000003D.quest_desc: ["Craft &6Dark Steel Grinding Balls&r and load them into your SAG Mill for higher ore multiplication and bonus drops."]
+	quest.E100000000000041.quest_desc: ["Forge &6The Ender&r (&6Dark Steel Sword&r) to drastically increase &6Zombie&r and &6Enderman Head&r drops for the Slice'N'Splice."]
+	quest.E100000000000043.quest_desc: ["The &6Enchanter&r lets you craft specific Enchanted Books directly from Book and Quill, Lapis, and catalytic items."]
+	quest.E100000000000045.quest_desc: ["The &6Vat&r ferments water and crops into &6Hootch&r, &6Nutrient Distillation&r, &6Fire Water&r, and &6Rocket Fuel&r."]
+	quest.E100000000000047.quest_desc: ["The &6Farming Station&r automates planting, harvesting, and tree farming using RF and tools."]
+	quest.E100000000000049.quest_desc: ["Bind a captured mob soul to a &6Broken Spawner&r in the Soul Binder, then craft a &6Powered Spawner&r to spawn mobs on demand."]
+	quest.E10000000000004B.quest_desc: ["Place &6Travel Anchors&r around your base and blink between them using the &6Staff of Travelling&r."]
+	quest.E10000000000004F.quest_desc: ["The &6Inhibitor Obelisk&r prevents Endermen and other mobs from teleporting within its protected radius."]
 	quest.E2D6B9648FF3640D.quest_desc: ["Add a fume extension to your oven. A larger supply of captured essences makes future witchcraft less wasteful."]
 	quest.E2D6B9648FF3640D.quest_subtitle: "An oven improvement"
 	quest.E2D6B9648FF3640D.title: "Catch More Fumes"
@@ -3519,6 +3677,7 @@
 	]
 	quest.FF5E46E568897FAA.title: "&lGarnet&r"
 	reward.1C2A71F3772AAA3D.title: "Dwarven Logistics Crate"
+	reward.40377C3EEA242A2B.title: "Yeah, you'll spend some time here. Take a seat!"
 	reward_table.4BF99BCF1EE536B4.title: "Dwarven Logistics Crate"
 	reward_table.53326836D8D21385.title: "Besic Farming Utils"
 	task.029E90231400D688.title: "Obtain 18 nuggets of Copper, Lead or Silver"
@@ -3527,35 +3686,50 @@
 	task.05848EADB9006F29.title: "Obtain Charcoal from a Charcoal Pile"
 	task.0791A4F7D6804372.title: "Unlock Immersive Engineering"
 	task.0D0D3F723C770E3C.title: "Unlock Pretty Pipes"
+	task.18731D78F300BD4F.title: "Any Sheetmetal"
 	task.21059B23C580FB6E.title: "Make any Aqueducts"
-	task.21C6B6C177DB975A.title: "Unlock Modern Industrialization"
+	task.21C6B6C177DB975A.title: "Unlock Tech Reborn"
+	task.220579EB318FB4EE.title: "Look directly at a Mysterious Cube"
 	task.27AABBBA5E3D9F66.title: "Obtain a Cat Familiar"
 	task.2875C74146EF23D6.title: "Look directly at the Dirt"
 	task.2A59DC006CB2AA24.title: "Parrot Egg"
 	task.304962A25F93370D.title: "Reach the Undergarden"
 	task.322C9BBDA33F712A.title: "Get 6 Witches in your Coven"
 	task.325295C2F156E214.title: "Unlock Ender IO"
+	task.333265B2C91BB6AF.title: "Any Lumen Crystal"
 	task.39769A569B0925F3.title: "Find a Crypt"
 	task.3B4AB56B972A428D.title: "Look directly at a Hobgoblin"
+	task.3CD58BF092A5B8AB.title: "Activate the Crystal Ball by right-clicking it"
 	task.3FDB3B442088534F.title: "Check out a Villager's Trades"
 	task.41A3B8651CDC17CA.title: "Make a Copper, Lead or Silver pickaxe"
 	task.421209B53AEBFFDE.title: "Find an Ominous Blacksmith"
 	task.47E08F1432C3469F.title: "Unlock Mekanism"
 	task.48323CBDFBF0E285.title: "Candelabra"
+	task.486F54D745517C8E.title: "Any Treated Wood"
+	task.48F06A95CADF2060.title: "Got it!"
 	task.4B2B2DC1F9D01E5C.title: "Unlock Goety"
 	task.4E6DAF10FE720434.title: "Start The Stone Age"
+	task.5016E88BB5A5428B.title: "Interact with an Arcane Workbench"
+	task.50834417EA4A6F3D.title: "Find a Meteorite"
+	task.5A0100000001000C.title: "Any Nitor"
 	task.5C8A79A87BDCC42E.title: "Obtain some Ember product from the Ember Bore"
+	task.5E726687A07C98B3.title: "Unlock Ad Astra"
 	task.5F21B8C7205AF5F0.title: "Look directly at Elle"
 	task.64434900C4195F4C.title: "Any Shade Stone"
+	task.669549CC9CB8502D.title: "Constellation Papers from Astral Socery, require 4 *different* Celestial Notes"
 	task.6A25B6ABE4D5E5A7.title: "Totentanz"
+	task.6A5FD598E5E6C41C.title: "Look directly at a Certus Quartz Cluster"
 	task.6C2F455BFEF47701.title: "Obtain a Copper, Lead or Silver component"
 	task.6DE0F621CB6E7CB8.title: "Visit The Nether dimension"
 	task.6DE3B2F90A7E4565.title: "Totem Whittling Knife"
 	task.6DFA4245B6C9C40E.title: "Unlock Witchery"
 	task.73DD17ECE96D43E9.title: "Unlock Embers"
 	task.74BB719281AFA6A1.title: "Obtain a seed from Witchery"
-	task.763989B068E3A27D.title: "Any #firstworks:barrels"
+	task.763989B068E3A27D.title: "Any Brewing Barrel"
+	task.77489EFE2775034C.title: "Any Treated Wood"
 	task.77B43C8FAA1B44FC.title: "Unlock Thaumaturge"
 	task.79A87821AF1DBE6F.title: "Unlock Astral Sorcery"
+	task.7BFB4D717A4C31F7.title: "Unlock Oritech"
+	task.7C74546FD0F5453B.title: "Look directly at a Rubber Log"
 	task.7D22D4B21F26C9F1.title: "Find a Woodland Mansion"
 }

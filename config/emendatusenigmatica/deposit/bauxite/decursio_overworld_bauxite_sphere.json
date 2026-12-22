@@ -19,15 +19,11 @@
       },
       {
         "block": "natures_spirit:kaolin",
-        "weight": 8
+        "weight": 10
       },
       {
         "material": "iron",
         "weight": 5
-      },
-      {
-        "material": "titanium",
-        "weight": 2
       }
     ],
     "fillerTypes": [

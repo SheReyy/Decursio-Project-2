@@ -1,6 +1,6 @@
 {
   "disableVanillaPortals": {
-    "disableVanillaPortals": true
+    "disableVanillaPortals": false
   },
   "teleportCooldown": {
     "teleportCooldown": 15
@@ -56,17 +56,7 @@
         "teleporttype": "CAVE",
         "teleport_to_y": -60
       },
-      "abovey": 125
-    },
-    {
-      "from": "minecraft:overworld",
-      "to": "ad_astra:earth_orbit",
-      "teleporttype": {
-        "teleporttype": "AIR",
-        "teleport_to_y": -60
-      },
-      "abovey": 10000,
-      "slowFallDuration": 400
+      "abovey": 256
     }
   ]
 }

@@ -13,10 +13,7 @@
 	quests: [
 		{
 			icon: {
-				components: {
-					"ftbquests:icon": "stellara:textures/sky/the_end/dark_purple_star_5.png"
-				}
-				id: "ftbquests:custom_icon"
+				id: "thaumaturge:sapling_silverwood"
 			}
 			id: "2A6E79D946499B5E"
 			shape: "hexagon"

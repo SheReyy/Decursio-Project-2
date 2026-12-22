@@ -18,4 +18,7 @@ ServerEvents.tags('block', event => {
     event.remove('artifacts:mineable/digging_claws', 'embers:raw_caminite_block')
     event.add('overgeared:iron_anvil_bases', 'emendatusenigmatica:bronze_block')
     event.remove('overgeared:iron_anvil_bases', 'minecraft:anvil')
+    event.add('embers:world_bottom', 'minecraft:obsidian', 'undergarden:dreadrock', 'minecraft:netherrack')
+    event.remove('embers:world_bottom', 'minecraft:bedrock')
+    event.add('decursio_companion:budding_certus', 'ae2:small_quartz_bud', 'ae2:large_quartz_bud', 'ae2:medium_quartz_bud', 'ae2:quartz_cluster')
 })

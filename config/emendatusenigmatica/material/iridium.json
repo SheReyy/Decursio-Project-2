@@ -3,7 +3,6 @@
   "source": "modded",
   "localizedName": "Iridium",
   "processedTypes": [
-    "ore",
     "storage_block",
     "ingot",
     "nugget",
@@ -16,6 +15,6 @@
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "D7D9E0"
+    "materialColor": "91A09C"
   }
 }

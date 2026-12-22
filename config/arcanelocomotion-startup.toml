@@ -1,0 +1,64 @@
+#Items, carts and machines. Changes apply after a restart.
+[features]
+	#Thaumium and Void Metal crowbars
+	crowbars = true
+	#Thaumic steam locomotive
+	steam_locomotive = true
+	#Aura locomotive
+	aura_locomotive = true
+	#Essentia tank cart
+	essentia_tank_cart = true
+	#Eldritch rail and eldritch cart
+	eldritch_line = true
+	#Arcane booster track
+	arcane_booster_track = true
+	#Spectral rail rod and the rails it lays
+	spectral_rail = true
+	#Essentia loader
+	essentia_loader = true
+	#Rune signal
+	rune_signal = true
+	#Golem station
+	golem_station = true
+
+#Building blocks, each with slab, stairs and wall. Changes apply after a restart.
+[blocks]
+	#Riveted and tread plating: arcane steel, void steel and every plating metal
+	plating = true
+	#Runed abyssal and quarried bricks, and the nine Railcraft stone colours, plain and runed
+	stone_bricks = true
+	#Greatwood sleepers
+	greatwood_sleepers = true
+	#Metal banded bricks
+	banded_bricks = true
+
+#Support for other mods. Off leaves out the blocks and recipes made for that mod even when it is installed. Changes apply after a restart.
+[compat]
+	#Content for betterend
+	betterend = true
+	#Content for careerbees
+	careerbees = true
+	#Content for fieldframe
+	fieldframe = true
+	#Content for iceandfire
+	iceandfire = true
+	#Content for jei
+	jei = true
+	#Content for metallurgy
+	metallurgy = true
+	#Content for neovitae
+	neovitae = true
+	#Content for occultism
+	occultism = true
+	#Content for praxismechanica
+	praxismechanica = true
+	#Content for primalartifice
+	primalartifice = true
+	#Content for thaumaturgicbases
+	thaumaturgicbases = true
+	#Content for thaumaturgictinkerer
+	thaumaturgictinkerer = true
+	#Content for twilightforest
+	twilightforest = true
+	#Content for undergarden
+	undergarden = true

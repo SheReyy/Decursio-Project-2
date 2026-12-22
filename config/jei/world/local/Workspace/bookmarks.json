@@ -80,11 +80,10 @@
   {"ingredient":{"id":"goety:floral_scroll"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"goety:bygone_scroll"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"goety:terminus_scroll"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"modern_industrialization:materials/blast_furnace/steel","recipeType":"modern_industrialization:steam_blast_furnace","bookmarkType":"RECIPE"},
-  {"recipe":"modern_industrialization:materials/blast_furnace/steel_with_carbon","recipeType":"modern_industrialization:electric_blast_furnace_cupronickel_coil","bookmarkType":"RECIPE"},
-  {"recipe":"immersiveengineering:blastfurnace/steel","recipeType":"immersiveengineering:blast_furnace","bookmarkType":"RECIPE"},
-  {"recipe":"modern_industrialization:materials/mixer/uncooked_steel_dust","recipeType":"modern_industrialization:bronze_mixer","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"goety:resilience_lotion"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"goety:aging_cream"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"goety:flying_ointment"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"goety:flying_ointment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"immersiveengineering:craftingtable"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"mekanism:cardboard_box","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"techreborn:overclocker_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

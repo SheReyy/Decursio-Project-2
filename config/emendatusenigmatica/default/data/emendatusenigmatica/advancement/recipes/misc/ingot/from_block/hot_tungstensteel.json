@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "emendatusenigmatica:ingot/from_block/hot_tungstensteel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "hot_tungstensteel_unlock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/hot_tungstensteel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "hot_tungstensteel_unlock"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "emendatusenigmatica:ingot/from_block/hot_tungstensteel"
+    ]
+  }
+}

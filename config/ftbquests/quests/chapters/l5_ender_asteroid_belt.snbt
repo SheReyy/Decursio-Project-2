@@ -5,7 +5,7 @@
 	group: "2A93518553EAD753"
 	icon: {
 		components: {
-			"ftbquests:icon": "stellara:textures/sky/the_end/dark_purple_star_3.png"
+			"ftbquests:icon": "legendary_monsters:item/eye_crystal"
 		}
 		id: "ftbquests:custom_icon"
 	}
@@ -13,20 +13,41 @@
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [{
-		id: "5371219280852555"
-		tasks: [{
-			dimension: "minecraft:the_end"
+	quests: [
+		{
 			icon: {
 				components: {
-					"ftbquests:icon": "stellara:textures/sky/the_end/end_satellite_1.png"
+					"ftbquests:icon": "the_beyond:models/root_shockwave"
 				}
 				id: "ftbquests:custom_icon"
 			}
-			id: "5841AA9ED4F256AF"
-			type: "dimension"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+			id: "5371219280852555"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					components: {
+						"ftbquests:icon": "the_beyond:models/root_shockwave"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5841AA9ED4F256AF"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5371219280852555"]
+			id: "6D75A84CB612A73D"
+			tasks: [{
+				id: "2220B96A12E078FA"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+	]
 }

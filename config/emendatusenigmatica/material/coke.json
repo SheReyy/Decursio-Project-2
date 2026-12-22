@@ -3,7 +3,6 @@
   "source": "modded",
   "localizedName": "Coal Coke",
   "processedTypes": [
-    "gem",
     "storage_block",
     "dust"
   ],
@@ -16,6 +15,6 @@
     "gemTexture": 9
   },
   "colors": {
-    "materialColor": "2c3142"
+    "materialColor": "4C463D"
   }
 }

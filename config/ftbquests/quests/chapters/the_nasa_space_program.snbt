@@ -1,17 +1,419 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "gear"
 	filename: "the_nasa_space_program"
-	group: "33D45DF7371F2BA3"
+	group: "5644AB8B1E234C77"
 	icon: {
 		components: {
-			"ftbquests:icon": "stellara:textures/sky/cherry/pink_planet_4.png"
+			"ftbquests:icon": "thaumaturge:item/celestial_notes_stars_3"
 		}
 		id: "ftbquests:custom_icon"
 	}
 	id: "1E51AE0576A0A2DE"
 	images: [ ]
-	order_index: 5
+	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "34A0000000000001"
+			shape: "square"
+			tasks: [{
+				id: "34A000000000001A"
+				item: { count: 1, id: "ad_astra:coal_generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000002"
+			shape: "square"
+			tasks: [{
+				id: "34A000000000001B"
+				item: { count: 1, id: "ad_astra:compressor" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000003"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A000000000001C"
+					item: { count: 1, id: "ad_astra:etrionic_blast_furnace" }
+					type: "item"
+				}
+				{
+					id: "34A000000000001D"
+					item: { count: 1, id: "emendatusenigmatica:steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000004"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A000000000001E"
+					item: { count: 1, id: "ad_astra:nasa_workbench" }
+					type: "item"
+				}
+				{
+					id: "34A000000000001F"
+					item: { count: 1, id: "ad_astra:launch_pad" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000005"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000020"
+				item: { count: 1, id: "ad_astra:fuel_refinery" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000006"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A0000000000021"
+					item: { count: 1, id: "ad_astra:oxygen_loader" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000022"
+					item: { count: 1, id: "ad_astra:space_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000023"
+					item: { count: 1, id: "ad_astra:space_suit" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000024"
+					item: { count: 1, id: "ad_astra:space_pants" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000025"
+					item: { count: 1, id: "ad_astra:space_boots" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000007"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000026"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "34A0000000000008"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				icon: {
+					id: "ad_astra:moon_globe"
+				}
+				id: "34A0000000000027"
+				type: "dimension"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000009"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000028"
+				item: { count: 1, id: "emendatusenigmatica:desh_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "34A000000000000A"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000029"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ad_astra:mars_globe"
+			}
+			id: "34A000000000000B"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:mars"
+				icon: {
+					id: "ad_astra:mars_globe"
+				}
+				id: "34A000000000002A"
+				type: "dimension"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "34A000000000000C"
+			shape: "square"
+			tasks: [{
+				id: "34A000000000002B"
+				item: { count: 1, id: "emendatusenigmatica:ostrum_ingot" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			id: "34A000000000000D"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A000000000002C"
+					item: { count: 1, id: "ad_astra:netherite_space_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002D"
+					item: { count: 1, id: "ad_astra:netherite_space_suit" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002E"
+					item: { count: 1, id: "ad_astra:netherite_space_pants" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002F"
+					item: { count: 1, id: "ad_astra:netherite_space_boots" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "34A000000000000E"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000030"
+				item: { count: 1, id: "ad_astra:tier_3_rocket" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ad_astra:venus_globe"
+			}
+			id: "34A000000000000F"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:venus"
+				icon: {
+					id: "ad_astra:venus_globe"
+				}
+				id: "34A0000000000031"
+				type: "dimension"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000010"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000032"
+				item: { count: 1, id: "emendatusenigmatica:calorite_ingot" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000011"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000033"
+				item: { count: 1, id: "ad_astra:tier_4_rocket" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ad_astra:glacio_globe"
+			}
+			id: "34A0000000000012"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				icon: {
+					id: "ad_astra:glacio_globe"
+				}
+				id: "34A0000000000034"
+				type: "dimension"
+			}]
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			id: "34A0000000000013"
+			optional: true
+			tasks: [
+				{
+					id: "34A0000000000035"
+					item: { count: 1, id: "ad_astra:solar_panel" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000036"
+					item: { count: 1, id: "ad_astra:oxygen_distributor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.75d
+		}
+		{
+			dependencies: [
+				"34A000000000000C"
+				"34A0000000000013"
+			]
+			id: "34A0000000000014"
+			optional: true
+			tasks: [{
+				id: "34A0000000000037"
+				item: { count: 1, id: "ad_astra:gravity_normalizer" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -1.75d
+		}
+		{
+			icon: {
+				id: "ad_astra:mercury_globe"
+			}
+			id: "34A0000000000015"
+			optional: true
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				icon: {
+					id: "ad_astra:mercury_globe"
+				}
+				id: "34A0000000000038"
+				type: "dimension"
+			}]
+			x: 21.0d
+			y: -1.75d
+		}
+		{
+			id: "34A0000000000016"
+			optional: true
+			tasks: [
+				{
+					id: "34A0000000000039"
+					item: { count: 1, id: "ad_astra:tier_1_rover" }
+					type: "item"
+				}
+				{
+					id: "34A000000000003A"
+					item: { count: 1, id: "ad_astra:radio" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			id: "34A0000000000017"
+			optional: true
+			tasks: [{
+				id: "34A000000000003B"
+				item: { count: 1, id: "ad_astra:energizer" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			id: "34A0000000000018"
+			optional: true
+			tasks: [
+				{
+					id: "34A000000000003C"
+					item: { count: 1, id: "ad_astra:cryo_freezer" }
+					type: "item"
+				}
+				{
+					id: "34A000000000003D"
+					item: { count: 1, id: "ad_astra:cryo_fuel_bucket" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			id: "34A0000000000019"
+			optional: true
+			tasks: [
+				{
+					id: "34A000000000003E"
+					item: { count: 1, id: "ad_astra:jet_suit_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A000000000003F"
+					item: { count: 1, id: "ad_astra:jet_suit" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000040"
+					item: { count: 1, id: "ad_astra:jet_suit_pants" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000041"
+					item: { count: 1, id: "ad_astra:jet_suit_boots" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.75d
+		}
+	]
 }

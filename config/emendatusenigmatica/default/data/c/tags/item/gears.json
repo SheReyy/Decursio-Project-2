@@ -3,15 +3,16 @@
     "emendatusenigmatica:tin_gear",
     "emendatusenigmatica:invar_gear",
     "emendatusenigmatica:wood_gear",
-    "emendatusenigmatica:stainless_steel_gear",
+    "emendatusenigmatica:brass_gear",
     "emendatusenigmatica:bronze_gear",
-    "emendatusenigmatica:force_gear",
+    "emendatusenigmatica:silver_gear",
     "emendatusenigmatica:steel_gear",
-    "emendatusenigmatica:titanium_gear",
     "emendatusenigmatica:aluminum_gear",
     "emendatusenigmatica:gold_gear",
     "emendatusenigmatica:copper_gear",
+    "emendatusenigmatica:nickel_gear",
     "emendatusenigmatica:osmium_gear",
+    "emendatusenigmatica:lead_gear",
     "emendatusenigmatica:iron_gear"
   ]
 }

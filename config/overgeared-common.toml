@@ -14,14 +14,6 @@
 	#Requires specific hammers to forge on specific anvils
 	enableTieredHammerForging = false
 
-["Stone Smithing Anvil"]
-	#Number of uses before the Stone Smithing Anvil breaks. Set to 0 to disable.
-	# Default: 64
-	# Range: > 0
-	max_uses = 64
-	#Enable Stone Smithing Anvil turns into cobblestone after falling
-	enableAnvilToStone = true
-
 ["Heated Items"]
 	#How many ticks before a heated item cools off in inventory (default: 1200 = 60s)
 	# Default: 1200
@@ -310,6 +302,16 @@
 	# Range: 0.0 ~ 5.0
 	poorDurabilityBonus = 0.7
 
+["Quality Attribute Bonuses"]
+	#Apply the attribute bonuses (armor, damage, attack speed...) defined in data/*/quality_attributes
+	enableQualityAttributes = true
+	#Multiplier applied to every quality attribute bonus (0 = no stat change, 1 = as defined)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	qualityAttributeMultiplier = 1.0
+	#Attributes that forging quality never modifies, e.g. "minecraft:generic.armor"
+	qualityAttributeBlacklist = []
+
 ["Mining Speed Bonuses"]
 	# Default: 1.5
 	# Range: -5.0 ~ 5.0
@@ -330,6 +332,8 @@
 ["Item Break Chance"]
 	#Enable quality-based break chance system
 	enableQualityBreakSystem = true
+	#Items or tags that will NOT receive quality-based break chance system
+	qualityBreakBlacklist = ["minecraft:flint_and_steel", "overgeared:clay_tool_cast"]
 	#Break chance at 0 durability for POOR quality
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
@@ -339,7 +343,7 @@
 	# Range: 0.0 ~ 1.0
 	breakChanceWell = 0.75
 	#Break chance for EXPERT quality
-	# Default: 0.75
+	# Default: 0.25
 	# Range: 0.0 ~ 1.0
 	breakChanceExpert = 0.5
 	#Break chance for PERFECT quality

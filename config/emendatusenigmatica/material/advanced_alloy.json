@@ -1,0 +1,16 @@
+{
+  "id": "advanced_alloy",
+  "source": "modded",
+  "localizedName": "Advanced Alloy",
+  "processedTypes": [
+    "storage_block",
+    "ingot"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "C0735D"
+  }
+}

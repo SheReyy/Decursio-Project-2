@@ -77,6 +77,12 @@
 			alder = true
 			hawthorn = true
 
+		[types.wood_type.techreborn]
+			rubber = true
+
+		[types.wood_type.culturaldelights]
+			beanstalk = true
+
 		[types.leaves_type.ad_astra]
 			glacian = true
 
@@ -165,6 +171,15 @@
 			alder = true
 			hawthorn = true
 
+		[types.leaves_type.techreborn]
+			rubber = true
+
+		[types.leaves_type.culturaldelights]
+			avocado = true
+			fruiting_avocado = true
+			lemon = true
+			fruiting_lemon = true
+
 		[entries.wood_type.another_furniture]
 			table = true
 			flower_box = true
@@ -187,8 +202,3 @@
 			banister = true
 			hollow_log_climbable = false
 			hollow_log = false
-
-		[entries.wood_type.functionalstorage]
-			1 = true
-			4 = true
-			2 = true

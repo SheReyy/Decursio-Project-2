@@ -1,0 +1,25 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [],
+      "config": {
+        "chance": 2,
+        "fillerTypes": [
+          "minecraft_netherrack",
+          "minecraft_basalt",
+          "minecraft_blackstone"
+        ],
+        "material": "firestone",
+        "maxYLevel": 36,
+        "minYLevel": 8,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 4
+      },
+      "dimension": "minecraft:the_nether",
+      "registryName": "decursio_nether_firestone_vanilla"
+    }
+  }
+}

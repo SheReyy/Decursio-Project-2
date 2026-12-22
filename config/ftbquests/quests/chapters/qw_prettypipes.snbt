@@ -8,7 +8,7 @@
 	}
 	id: "402E512B0F1B54E7"
 	images: [ ]
-	order_index: 7
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -456,22 +456,6 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["2CDBB7CABF6FF643"]
-			id: "556C28C15C99EC19"
-			rewards: [{
-				id: "7F312E1441BDC3DD"
-				type: "xp"
-				xp: 130
-			}]
-			tasks: [{
-				id: "0C9E9DB7ABD656FA"
-				item: { count: 1, id: "prettypipes:pressurizer" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 10.5d
-		}
-		{
 			dependencies: ["7CDBFE9668BCA80F"]
 			id: "64704DB317F4F9A4"
 			rewards: [{
@@ -580,7 +564,7 @@
 				item: { count: 1, id: "prettypipes:filter_increase_modifier" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 5.0d
 			y: 1.5d
 		}
 		{
@@ -972,6 +956,21 @@
 			}]
 			x: 21.875d
 			y: 10.625d
+		}
+		{
+			dependencies: [
+				"0788C9F5613489D0"
+				"2CDBB7CABF6FF643"
+				"57155413F68CD2F0"
+			]
+			id: "6EBEC6B189CE77E9"
+			tasks: [{
+				id: "6D5A2C0F527F378E"
+				item: { count: 1, id: "prettypipes:pressurizer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.5d
 		}
 	]
 }

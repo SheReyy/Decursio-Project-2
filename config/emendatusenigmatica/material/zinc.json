@@ -1,0 +1,21 @@
+{
+  "id": "zinc",
+  "source": "modded",
+  "localizedName": "Zinc",
+  "processedTypes": [
+    "ore",
+    "storage_block",
+    "ingot",
+    "nugget",
+    "raw",
+    "dust",
+    "plate"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 1
+  },
+  "colors": {
+    "materialColor": "A5ADC2"
+  }
+}

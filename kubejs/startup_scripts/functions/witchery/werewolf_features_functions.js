@@ -176,9 +176,11 @@ global.syncWerewolfBuffs = (player, form) => {
     if (form == 'WOLF' || form == 'WEREWOLF') {
         if (!player.potionEffects.isActive(werewolfMobEffects.NIGHT_VISION)) {
             player.potionEffects.add(werewolfMobEffects.NIGHT_VISION, -1, 0, true, false)
+            player.persistentData.putBoolean('werewolf_nv_applied', true)
         }
-    } else {
+    } else if (player.persistentData.getBoolean('werewolf_nv_applied')) {
         player.removeEffect(werewolfMobEffects.NIGHT_VISION)
+        player.persistentData.remove('werewolf_nv_applied')
     }
 
     // Bonus generic.attack_damage: WEREWOLF form only, scaled at levels 2 / 5 / 10

@@ -38,4 +38,16 @@ NativeEvents.onEvent('low', 'net.neoforged.neoforge.event.entity.player.ItemTool
       }
     }
   }
+
+
+  if (itemId == 'railcraft:firestone_ore') {
+    for (let i = 0; i < text.size(); i++) {
+      let line = String(text.get(i).getString())
+
+      if (line.includes('It lies in the lava beds')) {
+        text.remove(i)
+        break
+      }
+    }
+  }
 })

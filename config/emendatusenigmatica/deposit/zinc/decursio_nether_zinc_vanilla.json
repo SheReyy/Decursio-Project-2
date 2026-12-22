@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [],
+  "registryName": "decursio_nether_zinc_vanilla",
+  "config": {
+    "material": "zinc",
+    "fillerTypes": [
+      "minecraft_netherrack",
+      "minecraft_basalt",
+      "minecraft_blackstone"
+    ],
+    "chance": 8,
+    "size": 8,
+    "minYLevel": 40,
+    "maxYLevel": 90,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

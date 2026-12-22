@@ -1,0 +1,28 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_zinc_vanilla",
+  "config": {
+    "material": "zinc",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 4,
+    "size": 6,
+    "minYLevel": -32,
+    "maxYLevel": 64,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

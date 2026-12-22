@@ -1,6 +1,6 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "gear"
 	filename: "assembly_line_engineer"
 	group: "33D45DF7371F2BA3"
 	icon: {
@@ -10,5 +10,502 @@
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "3F61F0BFDED8FC1B"
+			optional: true
+			tasks: [{
+				id: "356396471553514A"
+				item: { count: 1, id: "enderio:inhibitor_obelisk" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.5d
+		}
+		{
+			id: "227371E8C7734D1E"
+			optional: true
+			tasks: [
+				{
+					id: "7FC1B71EE6C021B7"
+					item: { count: 1, id: "enderio:travel_anchor" }
+					type: "item"
+				}
+				{
+					id: "746CE1266521FEB1"
+					item: { count: 1, id: "enderio:staff_of_travelling" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"41F52D2E93EAC1B9"
+				"5BAF4202DE5EE41B"
+			]
+			id: "39DB0A2EEF46041A"
+			optional: true
+			tasks: [{
+				id: "66B1F51E02CF68D3"
+				item: { count: 1, id: "enderio:powered_spawner" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "17A3A04EF5A2902C"
+			optional: true
+			tasks: [{
+				id: "5C12014BD7A8EE26"
+				item: { count: 1, id: "enderio:farming_station" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			id: "6BF70ECC568467A8"
+			optional: true
+			tasks: [{
+				id: "7057D41E91986432"
+				item: { count: 1, id: "enderio:vat" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			id: "3673C65084A070F7"
+			optional: true
+			tasks: [{
+				id: "3F4C1424B8B69AFB"
+				item: { count: 1, id: "enderio:enchanter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "666AAEE91E9B8E68"
+			optional: true
+			tasks: [{
+				id: "1DF25743E10E05AF"
+				item: { count: 1, id: "enderio:dark_steel_sword" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			id: "17A9BC907E6824C7"
+			optional: true
+			tasks: [{
+				id: "757592A60B51F488"
+				item: { count: 1, id: "enderio:dark_steel_grinding_ball" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["23F439243D85E76F"]
+			id: "2D702B2366004399"
+			optional: true
+			tasks: [{
+				id: "188ADD26B1C7EE13"
+				item: { count: 1, id: "enderio:wireless_charger" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			id: "684EC01B16135E04"
+			optional: true
+			tasks: [{
+				id: "7A6A4801E02EA5AE"
+				item: { count: 1, id: "enderio:vibrant_capacitor_bank" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			id: "22964EC0363EC140"
+			optional: true
+			tasks: [
+				{
+					id: "39BA93A3BE2B86F0"
+					item: { components: { "enderio:conduit": "enderio:ender_energy" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+				{
+					id: "3E5CCC1D88DDE542"
+					item: { components: { "enderio:conduit": "enderio:ender_item" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			id: "3576BC6B2FA36373"
+			optional: true
+			tasks: [{
+				id: "181A204C589126DF"
+				item: { components: { "enderio:conduit": "enderio:pressurized_fluid" }, count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "02926D236DF1EB94"
+			optional: true
+			tasks: [
+				{
+					id: "4BF62CD34FEC6A2B"
+					item: { count: 1, id: "enderio:pulsating_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "72C67731F2B67D45"
+					item: { components: { "enderio:conduit": "enderio:item" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			id: "07660E924FEC1350"
+			optional: true
+			tasks: [
+				{
+					id: "50FB421A324A5A7B"
+					item: { components: { "enderio:conduit": "enderio:energy" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+				{
+					id: "2FD7E688080EC045"
+					item: { components: { "enderio:conduit": "enderio:redstone" }, count: 1, id: "enderio:conduit" }
+					type: "item"
+				}
+				{
+					id: "7A5C04880A51C62D"
+					item: { count: 1, id: "enderio:redstone_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			id: "6D7CB23EFA221C45"
+			optional: true
+			tasks: [{
+				id: "23A2B5AFB3C98C9E"
+				item: { components: { "enderio:conduit": "enderio:pressurized_chemical" }, count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			id: "513AF34B94119BA0"
+			optional: true
+			tasks: [{
+				id: "57FC1FDFDEF01770"
+				item: { components: { "enderio:conduit": "enderio:me" }, count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "7AAA86D947A91D85"
+			optional: true
+			tasks: [{
+				id: "1F8794E50EAEB050"
+				item: { count: 1, id: "enderio:conduit_binder" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23F439243D85E76F"]
+			id: "3063F4D28305A5BD"
+			size: 1.0d
+			tasks: [{
+				id: "0DEF9BD527B25D7F"
+				item: { count: 1, id: "enderio:sentient_ender" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			id: "5254C1EAF95E696E"
+			shape: "square"
+			tasks: [{
+				id: "002B518303BD7DF5"
+				item: { count: 1, id: "enderio:ender_crystal" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			id: "2EB0ACE861E5EAB8"
+			shape: "square"
+			tasks: [{
+				id: "6BCA7BB09AFB0CF4"
+				item: { count: 1, id: "enderio:soul_binder" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2F1DE54DEE30FE3F"]
+			id: "5BAF4202DE5EE41B"
+			shape: "gear"
+			tasks: [{
+				id: "5720F88FEE1DD075"
+				item: { count: 1, id: "enderio:z_logic_controller" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2F1DE54DEE30FE3F"]
+			id: "23F439243D85E76F"
+			shape: "diamond"
+			tasks: [{
+				id: "5DBB2AF53E681565"
+				item: { count: 1, id: "enderio:ender_resonator" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7BB8E68832E08AF5"]
+			id: "41F52D2E93EAC1B9"
+			shape: "gear"
+			tasks: [{
+				id: "1D851A01F7F7FD52"
+				item: { count: 1, id: "enderio:vibrant_crystal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"7BB8E68832E08AF5"
+				"3D1BD89644AB848F"
+			]
+			id: "38ADC3AD2245802F"
+			shape: "gear"
+			tasks: [{
+				id: "1F09344555C6186C"
+				item: { count: 1, id: "enderio:octadic_capacitor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"05B821774543D651"
+				"35FC5FA844FEB395"
+			]
+			id: "29AB67ACEC1586EB"
+			shape: "gear"
+			tasks: [{
+				id: "126F3EFD143AA7F7"
+				item: { count: 1, id: "enderio:soul_vial" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2307C7A7E4D9942C"
+				"1887C02C7A4A8A7D"
+			]
+			id: "2F1DE54DEE30FE3F"
+			shape: "square"
+			tasks: [{
+				id: "0E7C54521C220A70"
+				item: { count: 1, id: "enderio:slice_and_splice" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5BE588DA779519E1"]
+			id: "7BB8E68832E08AF5"
+			shape: "square"
+			tasks: [{
+				id: "2E45951FB4B74E1F"
+				item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5BE588DA779519E1"
+				"308CED50901E3A4C"
+			]
+			id: "3D1BD89644AB848F"
+			shape: "square"
+			tasks: [{
+				id: "6447A9D2C0CA178D"
+				item: { count: 1, id: "enderio:double_layer_capacitor" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["325163C332AE0B12"]
+			id: "35FC5FA844FEB395"
+			shape: "gear"
+			tasks: [{
+				id: "1A977EE12E4920AB"
+				item: { count: 1, id: "enderio:fused_quartz" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["05B821774543D651"]
+			id: "2307C7A7E4D9942C"
+			shape: "square"
+			tasks: [{
+				id: "6F959D30227EBA8C"
+				item: { count: 1, id: "enderio:ensouled_chassis" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["58AD4C8B6C569BC9"]
+			hide_lock_icon: true
+			id: "5BE588DA779519E1"
+			shape: "none"
+			tasks: [{
+				id: "1887C02C7A4A8A7D"
+				item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["325163C332AE0B12"]
+			id: "7AA56A97424268FE"
+			shape: "diamond"
+			tasks: [{
+				id: "60A0A440D76F9A4A"
+				item: { count: 1, id: "enderio:dark_steel_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["325163C332AE0B12"]
+			id: "05B821774543D651"
+			shape: "square"
+			tasks: [{
+				id: "160AB993EA56C482"
+				item: { count: 1, id: "enderio:soularium_ingot" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["325163C332AE0B12"]
+			id: "58AD4C8B6C569BC9"
+			shape: "square"
+			tasks: [{
+				id: "59AAFC9743D948EF"
+				item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E42948E457BA53C"]
+			id: "1F1BC0013F4A8611"
+			shape: "square"
+			tasks: [{
+				id: "182EF18A47A66EEB"
+				item: { count: 1, id: "enderio:sag_mill" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0E42948E457BA53C"]
+			id: "325163C332AE0B12"
+			shape: "square"
+			tasks: [{
+				id: "5BD16082C3FA9081"
+				item: { count: 1, id: "enderio:alloy_smelter" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C0008C2E25EAF12"]
+			id: "0E42948E457BA53C"
+			rewards: [{
+				id: "356492F1C4084A0C"
+				item: {
+					count: 1
+					id: "enderio:yeta_wrench"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0AE9FA8FF9F4962B"
+				item: { count: 1, id: "enderio:void_chassis" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7C0008C2E25EAF12"]
+			id: "308CED50901E3A4C"
+			shape: "square"
+			tasks: [{
+				id: "032760578E4CB2D3"
+				item: { count: 1, id: "enderio:basic_capacitor" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+	]
 }

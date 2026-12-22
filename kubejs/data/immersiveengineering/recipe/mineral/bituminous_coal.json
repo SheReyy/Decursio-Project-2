@@ -1,0 +1,59 @@
+{
+    "type":  "immersiveengineering:mineral_mix",
+    "biome_predicates":  [
+                             [
+                                 "minecraft:is_overworld"
+                             ]
+                         ],
+    "fail_chance":  0.05,
+    "ores":  [
+                 {
+                     "chance":  0.8,
+                     "output":  {
+                                    "id":  "emendatusenigmatica:coal_ore"
+                                }
+                 },
+                 {
+                     "chance":  0.2,
+                     "output":  {
+                                    "id":  "emendatusenigmatica:sulfur_dust"
+                                }
+                 },
+                 {
+                     "chance":  0.2,
+                     "conditions":  [
+                                        {
+                                            "type":  "neoforge:not",
+                                            "value":  {
+                                                          "type":  "neoforge:tag_empty",
+                                                          "tag":  "c:dusts/phosphorus"
+                                                      }
+                                        }
+                                    ],
+                     "output":  {
+                                    "tag":  "c:dusts/phosphorus"
+                                }
+                 }
+             ],
+    "spoils":  [
+                   {
+                       "chance":  0.2,
+                       "output":  {
+                                      "id":  "minecraft:gravel"
+                                  }
+                   },
+                   {
+                       "chance":  0.5,
+                       "output":  {
+                                      "id":  "minecraft:cobblestone"
+                                  }
+                   },
+                   {
+                       "chance":  0.3,
+                       "output":  {
+                                      "id":  "minecraft:cobbled_deepslate"
+                                  }
+                   }
+               ],
+    "weight":  25
+}

@@ -24,7 +24,5 @@
   "showJeiToast": true,
   "showJeiChatMessages": true,
   "reloadAfterRemoval": false,
-  "blacklistedItems": [
-    "ytech:lead_plate"
-  ]
+  "blacklistedItems": []
 }

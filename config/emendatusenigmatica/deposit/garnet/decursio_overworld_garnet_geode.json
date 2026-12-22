@@ -30,6 +30,14 @@
       {
         "block": "emendatusenigmatica:budding_garnet",
         "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:yellow_garnet_cluster_shard_block",
+        "weight": 1
+      },
+      {
+        "block": "emendatusenigmatica:budding_yellow_garnet",
+        "weight": 1
       }
     ],
     "fillBlocks": [
@@ -55,7 +63,11 @@
       "emendatusenigmatica:small_garnet_bud",
       "emendatusenigmatica:medium_garnet_bud",
       "emendatusenigmatica:large_garnet_bud",
-      "emendatusenigmatica:garnet_cluster"
+      "emendatusenigmatica:garnet_cluster",
+      "emendatusenigmatica:small_yellow_garnet_bud",
+      "emendatusenigmatica:medium_yellow_garnet_bud",
+      "emendatusenigmatica:large_yellow_garnet_bud",
+      "emendatusenigmatica:yellow_garnet_cluster"
     ],
     "chance": 100,
     "crackChance": 0.1,

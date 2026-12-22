@@ -1,16 +1,19 @@
 {
   "values": [
-    "emendatusenigmatica:small_onyx_bud",
-    "emendatusenigmatica:medium_onyx_bud",
-    "emendatusenigmatica:large_onyx_bud",
     "emendatusenigmatica:small_garnet_bud",
     "emendatusenigmatica:medium_garnet_bud",
     "emendatusenigmatica:large_garnet_bud",
+    "emendatusenigmatica:small_onyx_bud",
+    "emendatusenigmatica:medium_onyx_bud",
+    "emendatusenigmatica:large_onyx_bud",
     "emendatusenigmatica:small_topaz_bud",
     "emendatusenigmatica:medium_topaz_bud",
     "emendatusenigmatica:large_topaz_bud",
     "emendatusenigmatica:small_moonstone_bud",
     "emendatusenigmatica:medium_moonstone_bud",
-    "emendatusenigmatica:large_moonstone_bud"
+    "emendatusenigmatica:large_moonstone_bud",
+    "emendatusenigmatica:small_yellow_garnet_bud",
+    "emendatusenigmatica:medium_yellow_garnet_bud",
+    "emendatusenigmatica:large_yellow_garnet_bud"
   ]
 }

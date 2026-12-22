@@ -1,0 +1,16 @@
+{
+  "id": "garnet",
+  "source": "modded",
+  "localizedName": "Red Garnet",
+  "processedTypes": [
+    "cluster",
+    "storage_block"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "C4161C"
+  }
+}

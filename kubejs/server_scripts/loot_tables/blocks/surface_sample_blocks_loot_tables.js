@@ -9,7 +9,6 @@ LootJS.lootTables(e => {
         'kubejs:blocks/decursio_gold_sample': 'emendatusenigmatica:gold_nugget',
         'kubejs:blocks/decursio_iron_sample': 'emendatusenigmatica:iron_nugget',
         'kubejs:blocks/decursio_lead_sample': 'emendatusenigmatica:lead_nugget',
-        'kubejs:blocks/decursio_lignite_coal_sample': null,
         'kubejs:blocks/decursio_moonstone_sample': null,
         'kubejs:blocks/decursio_nickel_sample': 'emendatusenigmatica:nickel_nugget',
         'kubejs:blocks/decursio_onyx_sample': null,
@@ -18,7 +17,6 @@ LootJS.lootTables(e => {
         'kubejs:blocks/decursio_saltpeter_sample': null,
         'kubejs:blocks/decursio_silver_sample': 'emendatusenigmatica:silver_nugget',
         'kubejs:blocks/decursio_tin_sample': 'emendatusenigmatica:tin_nugget',
-        'kubejs:blocks/decursio_titanium_sample': 'emendatusenigmatica:titanium_nugget',
         'kubejs:blocks/decursio_topaz_sample': null,
         'kubejs:blocks/decursio_tungsten_sample': 'emendatusenigmatica:tungsten_nugget',
         'kubejs:blocks/decursio_uranium_sample': 'emendatusenigmatica:uranium_nugget'

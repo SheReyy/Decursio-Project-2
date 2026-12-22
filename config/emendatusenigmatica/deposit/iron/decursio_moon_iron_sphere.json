@@ -12,12 +12,8 @@
         "weight": 8
       },
       {
-        "material": "titanium",
-        "weight": 1
-      },
-      {
         "block": "natures_spirit:chert",
-        "weight": 1
+        "weight": 2
       }
     ],
     "fillerTypes": [

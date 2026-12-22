@@ -1,0 +1,17 @@
+{
+  "id": "hot_tungstensteel",
+  "source": "modded",
+  "localizedName": "Hot Tungstensteel",
+  "processedTypes": [
+    "nugget",
+    "storage_block",
+    "ingot"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 3
+  },
+  "colors": {
+    "materialColor": "EEBF8C"
+  }
+}

@@ -1,0 +1,16 @@
+[oxygen]
+	#Oxygen a sealed chestplate holds before any Capacity Upgrade, in millibuckets.
+	#Ad Astra's space suit holds 1000. Insulated sealing starts at twice this.
+	# Default: 1000
+	# Range: 1 ~ 1000000
+	baseCapacity = 1000
+	#The most oxygen any chestplate can hold after Capacity Upgrades, in millibuckets.
+	#Applies to sealed chestplates and to upgraded Ad Astra suits. Each tank's own limit is in its recipe.
+	# Default: 10000
+	# Range: 1 ~ 1000000
+	maxCapacity = 10000
+
+[protection]
+	#A full set of Insulated-sealed pieces (netherite space suit pieces count too) takes no fire
+	#or lava damage, the same as a full netherite space suit in Ad Astra.
+	insulatedFireImmunity = true

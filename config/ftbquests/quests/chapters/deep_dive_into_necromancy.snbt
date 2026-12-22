@@ -146,13 +146,297 @@
 			y: 4.0d
 		}
 		{
+			click_action: "none:"
 			height: 2.5268052124118006d
 			id: "51A496BA350E5F30"
 			image: "goety:textures/entity/projectiles/grapple_hook.png"
+			order: 1
 			rotation: 0.0d
 			width: 2.5268052124118006d
 			x: 0.5d
 			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "3D6AF991BCD3A8F5"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			id: "2C57ED50DFA2DBFE"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			id: "49C62F01BF675789"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			id: "7D80155EDB925852"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			id: "2F7055F96A605FA6"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			id: "2BA48A9BCD0FDC3F"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			height: 2.0049338853208005d
+			id: "6F4E2142094461F3"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 2.0049338853208005d
+			x: 16.480261405499455d
+			y: 4.236965276139443d
+		}
+		{
+			click_action: "none:"
+			height: 3.2443948642062908d
+			id: "14C7C46B1B5180CC"
+			image: "goety:block/animator_top_activate"
+			order: 1
+			rotation: 45.0d
+			width: 3.2443948642062908d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			click_action: "none:"
+			height: 2.772990343415259d
+			id: "2627E0BC97D0AE67"
+			image: "goety:block/apparition_door_vanished"
+			order: 4
+			rotation: 45.0d
+			width: 2.772990343415259d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			click_action: "none:"
+			height: 2.006957997129833d
+			id: "7991212DC5E9471F"
+			image: "minecraft:block/soul_fire_0"
+			order: 3
+			rotation: -45.0d
+			width: 2.006957997129833d
+			x: 9.53159390524457d
+			y: 3.7460025118834537d
+		}
+		{
+			click_action: "none:"
+			height: 2.006957997129833d
+			id: "10137BA05B71B438"
+			image: "minecraft:block/soul_fire_0"
+			order: 3
+			rotation: 45.0d
+			width: 2.006957997129833d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			height: 2.1122355578114567d
+			id: "2D92362752FAC5F2"
+			image: "thaumaturge:item/causality_collapser"
+			rotation: 0.0d
+			width: 2.1122355578114567d
+			x: 16.49207499289276d
+			y: 4.238122246958255d
+		}
+		{
+			height: 0.8080068193141092d
+			id: "3491CF43151D4CBD"
+			image: "minecraft:soul_7"
+			rotation: 30.0d
+			width: 0.8080068193141092d
+			x: 8.153815469170212d
+			y: 2.6642716259748553d
+		}
+		{
+			height: 1.6458285376963342d
+			id: "60CF59EABF9F691A"
+			image: "minecraft:soul_7"
+			rotation: -15.0d
+			width: 1.6458285376963342d
+			x: 7.03159390524457d
+			y: 4.251985487710456d
+		}
+		{
+			height: 1.2678571428571428d
+			id: "0B37D94989363DBE"
+			image: "minecraft:soul_7"
+			rotation: 0.0d
+			width: 1.2678571428571428d
+			x: 11.890720732579894d
+			y: 3.055556916281887d
+		}
+		{
+			height: 0.817773564415106d
+			id: "3A0AF80A8DA797B7"
+			image: "minecraft:soul_8"
+			rotation: -15.0d
+			width: 0.817773564415106d
+			x: 10.695316844565546d
+			y: 1.8788080530792612d
+		}
+		{
+			click_action: "none:"
+			height: 2.3783907147051764d
+			id: "46CFCE0F6DD78D47"
+			image: "minecraft:soul_6"
+			order: 3
+			rotation: 0.0d
+			width: 2.3783907147051764d
+			x: 11.375469279204928d
+			y: 5.394321316224925d
+		}
+		{
+			click_action: "none:"
+			height: 2.609849742156076d
+			id: "7852B8E9DEEA3A2A"
+			image: "minecraft:soul_2"
+			order: 3
+			rotation: -60.0d
+			width: 2.609849742156076d
+			x: 7.952000943648386d
+			y: 6.0931981505859625d
+		}
+		{
+			height: 1.0d
+			id: "024D892A253DDE64"
+			image: "minecraft:soul_5"
+			rotation: -150.0d
+			width: 1.0d
+			x: 12.53159390524457d
+			y: 4.751985487710456d
+		}
+		{
+			height: 0.6828015512692525d
+			id: "183CA1151DADF9CB"
+			image: "minecraft:soul_9"
+			rotation: 15.0d
+			width: 0.6828015512692525d
+			x: 10.960622967014523d
+			y: 2.1517672367527183d
+		}
+		{
+			height: 0.7018527977117418d
+			id: "38E02ADC692F766B"
+			image: "minecraft:soul_8"
+			rotation: 45.0d
+			width: 0.7018527977117418d
+			x: 12.346263868824963d
+			y: 3.4687468962286303d
+		}
+		{
+			click_action: "none:"
+			height: 0.7018863769072934d
+			id: "702DD4E508A36FA7"
+			image: "minecraft:soul_9"
+			rotation: 0.0d
+			width: 0.7018863769072934d
+			x: 7.239047878924005d
+			y: 2.817709114565865d
+		}
+		{
+			click_action: "none:"
+			height: 1.5103762644023666d
+			id: "2AF84A55B4DC1A6C"
+			image: "minecraft:soul_6"
+			order: 3
+			rotation: 165.0d
+			width: 1.5103762644023666d
+			x: 8.015323420824714d
+			y: 4.944549911588183d
+		}
+		{
+			click_action: "none:"
+			height: 2.5268052124118006d
+			id: "7F42C739C202F2F7"
+			image: "goety:item/focus/feast_spell"
+			rotation: 90.0d
+			width: 2.5268052124118006d
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 1.0d
+			id: "290FE1836CEEF0A5"
+			image: "ftbchunks:textures/faces/twilightforest/lich.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.017797022902208d
+			y: -1.9188146397395798d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 2.077584699854123d
+			id: "1637C1D8B797D1C2"
+			image: "goety:item/dark_crown"
+			order: 1
+			rotation: 0.0d
+			width: 2.077584699854123d
+			x: 13.01508795758874d
+			y: -2.738074814366936d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 1.5355534763388008d
+			id: "11BBD3C506624CB6"
+			image: "goety:block/haunted_glass"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "5B12FF151F15A596"
+			image: "minecraft:soul_8"
+			rotation: 15.0d
+			width: 1.0625d
+			x: 6.822485832568738d
+			y: 3.042770785827855d
+		}
+		{
+			height: 0.6828015512692525d
+			id: "521EF54089A83355"
+			image: "minecraft:soul_9"
+			rotation: 15.0d
+			width: 0.6828015512692525d
+			x: 7.770338091915839d
+			y: 2.0920092508238497d
 		}
 	]
 	order_index: 1
@@ -167,6 +451,7 @@
 				"02B7CAA40452BB3C"
 				"4E04B0198268DF08"
 			]
+			hide_lock_icon: true
 			id: "3364E5BC21EBA21E"
 			shape: "none"
 			size: 2.5d
@@ -202,8 +487,8 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: 4.0d
+			x: 16.480261405499455d
+			y: 4.236965276139443d
 		}
 		{
 			dependencies: [
@@ -259,6 +544,7 @@
 		}
 		{
 			dependencies: ["54684723B0BE4B4C"]
+			hide_lock_icon: true
 			id: "5EB767D75240CB33"
 			rewards: [{
 				id: "01A384C1BB900D9D"
@@ -290,7 +576,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7C2F98A288399F76"]
@@ -379,26 +665,29 @@
 		{
 			dependencies: ["4C4FBA9C75B5F5D0"]
 			hide_dependency_lines: true
+			hide_lock_icon: true
 			id: "7B7F0C1CD791A5E7"
 			rewards: [{
 				id: "790E23A3DDE9DDFE"
 				type: "xp"
 				xp: 15
 			}]
-			size: 1.0d
+			shape: "none"
+			size: 2.75d
 			tasks: [{
 				id: "3FBDD7062BF3C153"
 				item: { count: 1, id: "goety:arca" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -3.5d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
 		}
 		{
 			dependencies: [
 				"4C4FBA9C75B5F5D0"
 				"21BC2EFB34F22CC8"
 			]
+			hide_lock_icon: true
 			id: "6A728EC60D440999"
 			rewards: [{
 				id: "4C57D57429C47E71"
@@ -499,6 +788,7 @@
 				"3A7D94F34C8485D9"
 				"3710808FF305037E"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "goety:unholy_hat_halo"
 			}
@@ -524,6 +814,7 @@
 		}
 		{
 			dependencies: ["03F0BB0234EAB22A"]
+			hide_lock_icon: true
 			icon: {
 				id: "goety:forbidden_scroll"
 			}
@@ -544,24 +835,8 @@
 			y: 0.0d
 		}
 		{
-			id: "01DF9C6A12211C19"
-			optional: true
-			rewards: [{
-				id: "2DA80C282C3262FF"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "04B25F4858A3E349"
-				item: { count: 1, id: "goety:dark_robe" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: -9.5d
-		}
-		{
 			dependencies: ["1CCCDA6F543DE908"]
+			hide_lock_icon: true
 			icon: {
 				components: {
 					"ftbquests:icon": "goety:item/eternal_cauldron"
@@ -606,451 +881,8 @@
 			y: 4.0d
 		}
 		{
-			id: "6BCCBC2B0A6DFEFC"
-			optional: true
-			rewards: [{
-				id: "63259FC9D50ED16A"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "674ED18F6D4A2E48"
-				item: { count: 1, id: "goety:brew_bag" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: -10.5d
-		}
-		{
-			id: "6E291C3A0143FB36"
-			optional: true
-			rewards: [{
-				id: "4B11C6E2DE6AB588"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "062F8D32DE4BE9E8"
-				item: { count: 1, id: "goety:soul_mender" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["6E291C3A0143FB36"]
-			id: "157889B2A5A50DF1"
-			optional: true
-			rewards: [{
-				id: "7EA893C20196FA06"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "5568F95F32D5468B"
-				item: { count: 1, id: "goety:soul_absorber" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: -9.5d
-		}
-		{
-			dependencies: ["157889B2A5A50DF1"]
-			id: "5A5A7AB3E96B2D59"
-			optional: true
-			rewards: [{
-				id: "0211442FA4F5685D"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "5245FA34E5C16B93"
-					item: { count: 1, id: "goety:sculk_devourer" }
-					type: "item"
-				}
-				{
-					id: "44FBD5CF3AD0E308"
-					item: { count: 1, id: "goety:sculk_converter" }
-					type: "item"
-				}
-			]
-			x: 14.0d
-			y: -10.5d
-		}
-		{
-			dependencies: ["5A5A7AB3E96B2D59"]
-			id: "39EADD992E97FE9F"
-			optional: true
-			rewards: [{
-				id: "7FB22B81B1779575"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "20AD1E4BA18A05C2"
-				item: { count: 1, id: "goety:sculk_grower" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: -11.5d
-		}
-		{
-			id: "19F177CDC81C14F2"
-			optional: true
-			rewards: [{
-				id: "35BDA4F48DD814F6"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "7D1B09D61BFCA3D8"
-					item: { count: 1, id: "goety:black_iron_helmet" }
-					type: "item"
-				}
-				{
-					id: "52BE27F42EB0CA78"
-					item: { count: 1, id: "goety:black_iron_chestplate" }
-					type: "item"
-				}
-				{
-					id: "2341BA2E1D2D9172"
-					item: { count: 1, id: "goety:black_iron_leggings" }
-					type: "item"
-				}
-				{
-					id: "6E354203B8D6D83E"
-					item: { count: 1, id: "goety:black_iron_boots" }
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["19F177CDC81C14F2"]
-			id: "7295B774E5F61DFD"
-			optional: true
-			rewards: [{
-				id: "37F0F5711FB49590"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "7F25E724AC0BC99C"
-				item: { count: 1, id: "goety:dark_scythe" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: -9.5d
-		}
-		{
-			dependencies: ["7295B774E5F61DFD"]
-			id: "377F2D818DE62085"
-			optional: true
-			rewards: [{
-				id: "776605EA8D5D7058"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "5DBBF84032BC397E"
-				item: { count: 1, id: "goety:waystone" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: -10.5d
-		}
-		{
-			dependencies: ["377F2D818DE62085"]
-			id: "7E0D28355A5556EE"
-			optional: true
-			rewards: [{
-				id: "73E44062B01A1AD4"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "41E0C324BDC8D9DC"
-					item: { count: 1, id: "goety:ring_of_want" }
-					type: "item"
-				}
-				{
-					id: "56CD7F75DF4A7A12"
-					item: { count: 1, id: "goety:star_amulet" }
-					type: "item"
-				}
-			]
-			x: 15.0d
-			y: -11.5d
-		}
-		{
-			icon: {
-				components: {
-					"ftbquests:icon": "born_in_chaos_v1:item/darkatrium"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "730F6D4EB22788CE"
-			rewards: [{
-				id: "73DAEF7B93EB56B6"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "hexagon"
-			tasks: [{
-				entity: "goety:wight"
-				id: "4CFF038C999A635F"
-				type: "kill"
-				value: 1L
-			}]
-			x: 17.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["730F6D4EB22788CE"]
-			id: "1F23D907E6F95562"
-			optional: true
-			rewards: [{
-				id: "4755D5F174E62082"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "4643865F6EFB9F9F"
-				item: { count: 1, id: "goety:black_crystal" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: -9.5d
-		}
-		{
-			dependencies: ["1F23D907E6F95562"]
-			id: "210EB378472FE8B3"
-			optional: true
-			rewards: [{
-				id: "5C3EC390278CA070"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "337D5F7F434B075F"
-				item: { count: 1, id: "goety:haunted_broom" }
-				type: "item"
-			}]
-			x: 17.0d
-			y: -10.5d
-		}
-		{
-			id: "3C235045A91F8F99"
-			optional: true
-			rewards: [{
-				id: "28ED8411A84E4297"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "194AC9DE90EC53A0"
-				item: { count: 1, id: "goety:dark_anvil" }
-				type: "item"
-			}]
-			x: 18.5d
-			y: -8.5d
-		}
-		{
-			dependencies: ["3C235045A91F8F99"]
-			id: "470819B4FF6A8F62"
-			optional: true
-			rewards: [{
-				id: "6D2BD05DC3B4DED0"
-				type: "xp"
-				xp: 20
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "5D85F19322A20230"
-					item: { count: 1, id: "goety:dark_helmet" }
-					type: "item"
-				}
-				{
-					id: "7949352611BFEAD3"
-					item: { count: 1, id: "goety:dark_chestplate" }
-					type: "item"
-				}
-				{
-					id: "34CC4847C1FD9D4B"
-					item: { count: 1, id: "goety:dark_leggings" }
-					type: "item"
-				}
-				{
-					id: "72E718F68D4BC825"
-					item: { count: 1, id: "goety:dark_boots" }
-					type: "item"
-				}
-			]
-			x: 18.5d
-			y: -9.5d
-		}
-		{
-			dependencies: ["470819B4FF6A8F62"]
-			id: "45BB58D11A21A55B"
-			optional: true
-			rewards: [{
-				id: "1AEB0D18A3AB9828"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "1866F64A55C9866D"
-				item: { count: 1, id: "goety:dark_metal_scythe" }
-				type: "item"
-			}]
-			x: 18.5d
-			y: -10.5d
-		}
-		{
-			icon: {
-				id: "goety:bygone_scroll"
-			}
-			id: "493A1AFA7FE878B1"
-			optional: true
-			rewards: [{
-				id: "5BBB730578F6F449"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			x: 20.0d
-			y: -8.5d
-		}
-		{
-			dependencies: ["493A1AFA7FE878B1"]
-			id: "07DB9E98B7EC1C57"
-			optional: true
-			rewards: [{
-				id: "3CEEF10FECE0E0B5"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "10D2A7C7B8CF35D8"
-					item: { count: 1, id: "goety:nether_robe" }
-					type: "item"
-				}
-				{
-					id: "72755F1313047635"
-					item: { count: 1, id: "goety:nether_staff" }
-					type: "item"
-				}
-			]
-			x: 20.0d
-			y: -10.5d
-		}
-		{
-			id: "552A5F58FDE70A96"
-			optional: true
-			rewards: [{
-				id: "7FCEC3C591262A01"
-				type: "xp"
-				xp: 20
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "0F0B5E7812D69C2A"
-					item: { count: 1, id: "goety:unholy_hat" }
-					type: "item"
-				}
-				{
-					id: "640493EF959A9FDC"
-					item: { count: 1, id: "goety:unholy_robe" }
-					type: "item"
-				}
-			]
-			x: 21.5d
-			y: -8.5d
-		}
-		{
-			dependencies: ["552A5F58FDE70A96"]
-			id: "799BD0050E076A19"
-			optional: true
-			rewards: [{
-				id: "2E689F48B1AEE0F5"
-				type: "xp"
-				xp: 20
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "6AC7EE398741FDA7"
-				item: { count: 1, id: "goety:death_scythe" }
-				type: "item"
-			}]
-			x: 21.5d
-			y: -9.5d
-		}
-		{
-			dependencies: ["799BD0050E076A19"]
-			id: "4F844976AB675F75"
-			optional: true
-			rewards: [{
-				id: "7290403F5246E9A3"
-				type: "xp"
-				xp: 20
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "7786B0EDB58053CE"
-					item: { count: 1, id: "goety:philosophers_stone" }
-					type: "item"
-				}
-				{
-					id: "5E64958BD2B8011D"
-					item: { count: 1, id: "goety:philosophers_mace" }
-					type: "item"
-				}
-			]
-			x: 21.5d
-			y: -10.5d
-		}
-		{
-			dependencies: ["452A8D805DBB1A56"]
-			id: "16A0848DF5B4526C"
-			optional: true
-			rewards: [{
-				id: "3DDF9BA2E5760625"
-				type: "xp"
-				xp: 20
-			}]
-			shape: "gear"
-			tasks: [{
-				id: "3ED00484205D9A2F"
-				item: { count: 1, id: "goety:heart_of_the_night" }
-				type: "item"
-			}]
-			x: 13.0d
-			y: -3.0d
-		}
-		{
 			dependencies: ["54684723B0BE4B4C"]
+			hide_lock_icon: true
 			id: "1B8134BA99234917"
 			rewards: [{
 				id: "67664255C573B5B5"
@@ -1064,7 +896,7 @@
 				type: "item"
 			}]
 			shape: "none"
-			size: 2.0d
+			size: 2.4375d
 			tasks: [{
 				id: "64434900C4195F4C"
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(goety:shade_stone)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
@@ -1074,7 +906,11 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["54684723B0BE4B4C"]
+			dependencies: [
+				"54684723B0BE4B4C"
+				"5FD00CB094C6A85D"
+			]
+			hide_lock_icon: true
 			id: "21BC2EFB34F22CC8"
 			shape: "none"
 			tasks: [{
@@ -1112,11 +948,16 @@
 		}
 		{
 			dependencies: ["08E6A002A2FA9F95"]
+			hide_lock_icon: true
 			icon: {
-				id: "goety:nameless_crown"
+				components: {
+					"ftbquests:icon": "mekanism:item/empty"
+				}
+				id: "ftbquests:custom_icon"
 			}
 			id: "452A8D805DBB1A56"
-			shape: "gear"
+			shape: "none"
+			size: 0.25d
 			tasks: [
 				{
 					id: "16851A6A1350A620"
@@ -1134,7 +975,7 @@
 				}
 			]
 			x: 13.0d
-			y: -2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -1198,6 +1039,7 @@
 				"08E6A002A2FA9F95"
 				"3364E5BC21EBA21E"
 			]
+			hide_lock_icon: true
 			id: "61EB2BE8FC59BF82"
 			shape: "none"
 			size: 3.4375d
@@ -1241,6 +1083,7 @@
 				"582271C8FD07D873"
 				"19D4516ECF433D9D"
 			]
+			hide_lock_icon: true
 			id: "1CCCDA6F543DE908"
 			shape: "none"
 			size: 2.5d
@@ -1274,11 +1117,16 @@
 			y: 4.0d
 		}
 		{
+			dependencies: [
+				"38C3939D79CB9859"
+				"54684723B0BE4B4C"
+			]
+			hide_dependency_lines: true
 			icon: {
 				id: "goety:flying_ointment"
 			}
 			id: "6F29FBA01B67F835"
-			shape: "square"
+			shape: "none"
 			tasks: [{
 				id: "6FFAA240C5E9077E"
 				item: { count: 1, id: "goety:flying_ointment" }
@@ -1288,14 +1136,26 @@
 			y: 4.5d
 		}
 		{
+			dependencies: [
+				"38C3939D79CB9859"
+				"7850D1674F28EF8D"
+			]
+			hide_dependency_lines: true
 			id: "02B7CAA40452BB3C"
-			shape: "square"
+			shape: "none"
+			tasks: [{
+				id: "2B871CC6C13F2C78"
+				item: { count: 1, id: "goety:ashen_unguent" }
+				type: "item"
+			}]
 			x: 15.0d
 			y: 3.0d
 		}
 		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
 			id: "19BE8E808D7BB331"
-			shape: "square"
+			shape: "none"
 			tasks: [{
 				id: "60B6B424FFC6DAD0"
 				item: { count: 1, id: "goety:aging_cream" }
@@ -1305,23 +1165,44 @@
 			y: 6.0d
 		}
 		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
 			id: "62B482F1FB56A42A"
-			shape: "square"
+			shape: "none"
+			tasks: [{
+				id: "3BCC1B87AC2E833D"
+				item: { count: 1, id: "goety:concord_paste" }
+				type: "item"
+			}]
 			x: 18.0d
 			y: 3.0d
 		}
 		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
 			id: "6E582C018C63001B"
-			shape: "square"
+			shape: "none"
+			tasks: [{
+				id: "238289A63372E1E6"
+				item: { count: 1, id: "goety:ember_balm" }
+				type: "item"
+			}]
 			x: 17.5d
 			y: 6.0d
 		}
 		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
 			icon: {
 				id: "goety:resilience_lotion"
 			}
 			id: "4E04B0198268DF08"
-			shape: "square"
+			shape: "none"
+			tasks: [{
+				id: "51CC50C6D60C13BF"
+				item: { count: 1, id: "goety:resilience_lotion" }
+				type: "item"
+			}]
 			x: 14.5d
 			y: 4.5d
 		}
@@ -1344,12 +1225,13 @@
 				"54684723B0BE4B4C"
 				"68ED90B6D3AEAA30"
 			]
+			hide_lock_icon: true
 			icon: {
-				id: "immersiveengineering:blast_furnace"
+				id: "immersiveengineering:blastbrick"
 			}
 			id: "35810BB7EF3A86AB"
 			shape: "none"
-			size: 2.0d
+			size: 2.75d
 			tasks: [{
 				count: 27L
 				id: "078135801BC91A12"
@@ -1377,13 +1259,23 @@
 		}
 		{
 			dependencies: ["48B2F0D49389200A"]
+			icon: {
+				id: "immersiveengineering:coal_coke"
+			}
 			id: "38C1E17CF5C5B6A8"
 			size: 1.0d
-			tasks: [{
-				id: "036787561296F773"
-				item: { count: 1, id: "immersiveengineering:coal_coke" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "036787561296F773"
+					item: { count: 1, id: "immersiveengineering:coal_coke" }
+					type: "item"
+				}
+				{
+					id: "77489EFE2775034C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(immersiveengineering:treated_wood)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
 			x: -1.0d
 			y: 5.5d
 		}
@@ -1401,30 +1293,6 @@
 			}]
 			x: -1.0d
 			y: 2.5d
-		}
-		{
-			id: "7E3B0E099BAAD82A"
-			optional: true
-			rewards: [{
-				id: "48CA2A257226987C"
-				type: "xp"
-				xp: 15
-			}]
-			shape: "gear"
-			tasks: [
-				{
-					id: "40FDB2E487BBA244"
-					item: { count: 1, id: "goety:necro_crown" }
-					type: "item"
-				}
-				{
-					id: "72958D4D164467A5"
-					item: { count: 1, id: "goety:necro_cape" }
-					type: "item"
-				}
-			]
-			x: 8.0d
-			y: -9.5d
 		}
 		{
 			dependencies: ["4C4FBA9C75B5F5D0"]
@@ -1471,6 +1339,18 @@
 			}]
 			x: 4.5d
 			y: 5.5d
+		}
+		{
+			dependencies: ["35810BB7EF3A86AB"]
+			id: "229C8D57DBFC7A25"
+			shape: "diamond"
+			tasks: [{
+				id: "486F54D745517C8E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(immersiveengineering:treated_wood)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
 		}
 	]
 }

@@ -10,253 +10,583 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "79B49A3AAF61A3D2"
-	images: [ ]
+	images: [
+		{
+			height: 1.0d
+			id: "3D0E1DFC1A389B5A"
+			image: "overgeared:item/knappable_rock"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "7D1D2AC0C0AF425A"
+			image: "embers:item/ancient_motive_core"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "1B8818430FD81CDB"
+			image: "witchery:item/pentacle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "4E32D23A3477C2F2"
+			image: "thaumaturge:item/mechanism_simple"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "1086D78930B8C10B"
+			image: "techreborn:item/part/electronic_circuit"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.8838834764831843d
+			id: "3533BD96EAF8B829"
+			image: "mekanism:item/ultimate_control_circuit"
+			rotation: 45.0d
+			width: 0.8838834764831843d
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "6DF81F7126CC773F"
+			image: "oritech:item/unholy_intelligence"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "1853231E8776ED17"
+			image: "overgeared:item/knappable_rock"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "3A5530A72C2F09A6"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "7C702E32BC4A1CAB"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "7013D6AF38F32EC6"
+			image: "embers:item/ancient_motive_core"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "3186EAADBB3A3F7D"
+			image: "witchery:item/pentacle"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "00A71484BAD26992"
+			image: "thaumaturge:item/mechanism_simple"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "16BF6EF5DD900C91"
+			image: "techreborn:item/part/electronic_circuit"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.8838834764831843d
+			id: "656CE8A2C9C40C68"
+			image: "mekanism:item/ultimate_control_circuit"
+			rotation: 45.0d
+			width: 0.8838834764831843d
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "13941A7E9D161B0A"
+			image: "oritech:item/unholy_intelligence"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "7EA9891106DB6B7D"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "66988A06795483F5"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "21257682D39127D1"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "37705E8562C1452D"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "7394252DC4FEBCD3"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "044DF8A420A1C84C"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "7B2128924E0A432D"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "627184CFBE4E5DCE"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "250D0618D886E82B"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "21929FEB14EC426C"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "3F3D729FED240B2D"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "03CF16306A476F25"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "61B8BEEA85CA4ECB"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 13.5d
+			y: -2.5d
+		}
+		{
+			height: 1.4270833333333333d
+			id: "4DC6FB5725A01351"
+			image: "appliedthaumaturge:block/arcane_assembler_lights"
+			rotation: 0.0d
+			width: 1.4270833333333333d
+			x: 13.5d
+			y: -1.0d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2A6E79D946499B5E"]
+			hide_lock_icon: true
 			icon: {
 				id: "minecraft:flint"
 			}
 			id: "2EDBC2051CC36A6E"
-			size: 1.5d
+			shape: "none"
+			size: 1.0d
 			tasks: [{
 				id: "4E6DAF10FE720434"
 				type: "checkmark"
 			}]
-			x: 2.0d
-			y: -2.0d
+			x: 4.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
 				"022B5B1A9D7EB571"
 				"66FDCFDA9F0A5D6E"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "embers:focal_lens"
 			}
 			id: "394D37E5E85017D8"
+			shape: "none"
 			tasks: [{
 				id: "73DD17ECE96D43E9"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -2.0d
+			x: 6.0d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"54684723B0BE4B4C"
 				"3364E5BC21EBA21E"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "thaumaturge:primal_charm"
 			}
 			id: "4858C88A111C28A9"
+			shape: "none"
 			tasks: [{
 				id: "77B43C8FAA1B44FC"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: -2.0d
+			x: 9.0d
+			y: -2.5d
 		}
 		{
-			dependencies: ["4858C88A111C28A9"]
+			dependencies: [
+				"4858C88A111C28A9"
+				"5A01000000000007"
+			]
+			hide_lock_icon: true
 			icon: {
 				id: "astralsorcery:raw_starmetal"
 			}
 			id: "0DACB83CC0CC7742"
+			shape: "none"
 			tasks: [{
 				id: "79A87821AF1DBE6F"
 				type: "checkmark"
 			}]
-			x: 7.5d
-			y: -3.0d
+			x: 9.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["4858C88A111C28A9"]
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"44CB360817FC5FCA"
+			]
+			hide_lock_icon: true
 			icon: {
 				components: {
-					"ftbquests:icon": "modern_industrialization:item/brass_gear"
+					"ftbquests:icon": "techreborn:item/tool/advanced_drill"
 				}
 				id: "ftbquests:custom_icon"
 			}
 			id: "068DE4358EB24B11"
+			shape: "none"
 			tasks: [{
 				id: "21C6B6C177DB975A"
 				type: "checkmark"
 			}]
-			x: 7.5d
+			x: 10.5d
 			y: -1.0d
 		}
 		{
-			dependencies: ["068DE4358EB24B11"]
+			dependencies: ["4858C88A111C28A9"]
+			hide_lock_icon: true
 			icon: {
 				id: "immersiveengineering:component_electronic_adv"
 			}
 			id: "64BC4CFE669F38AA"
+			shape: "none"
 			tasks: [{
 				id: "0791A4F7D6804372"
 				type: "checkmark"
 			}]
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["7C0008C2E25EAF12"]
-			icon: {
-				id: "mekanism:elite_control_circuit"
-			}
-			id: "6D7CF225620A203B"
-			tasks: [{
-				id: "47E08F1432C3469F"
-				type: "checkmark"
-			}]
-			x: 9.5d
+			x: 9.0d
 			y: -1.0d
 		}
 		{
 			dependencies: [
-				"6D7CF225620A203B"
-				"0DACB83CC0CC7742"
+				"7C0008C2E25EAF12"
+				"7AA56A97424268FE"
 			]
-			id: "0B19F081C1D7D570"
+			hide_lock_icon: true
+			icon: {
+				id: "mekanism:elite_control_circuit"
+			}
+			id: "6D7CF225620A203B"
+			shape: "none"
 			tasks: [{
-				id: "56D0A228DF64E3F8"
-				item: { count: 1, id: "ad_astra:space_helmet" }
+				id: "47E08F1432C3469F"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0DACB83CC0CC7742"
+				"32A0000000000011"
+			]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ad_astra:item/calorite_engine"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0B19F081C1D7D570"
+			shape: "none"
+			tasks: [{
+				id: "5E726687A07C98B3"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			hide_lock_icon: true
+			id: "35E70DAAE0EDF913"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "24181F1498D8928F"
+				item: { count: 1, id: "ae2:logic_processor_press" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -3.0d
+			x: 10.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
 				"6D7CF225620A203B"
 				"0B19F081C1D7D570"
 			]
-			id: "35E70DAAE0EDF913"
-			shape: "gear"
-			size: 1.5d
-			tasks: [{
-				id: "24181F1498D8928F"
-				item: { count: 1, id: "ae2:logic_processor_press" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["0B19F081C1D7D570"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "oritech:item/unholy_intelligence"
+				}
+				id: "ftbquests:custom_icon"
+			}
 			id: "7D67EC5BB3103F85"
+			shape: "none"
 			tasks: [{
-				id: "3FC2706164CE899E"
-				item: { count: 1, id: "oritech:fertilizer_block" }
-				type: "item"
+				id: "7BFB4D717A4C31F7"
+				type: "checkmark"
 			}]
-			x: 11.0d
-			y: -3.5d
+			x: 13.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["7D67EC5BB3103F85"]
+			dependencies: [
+				"7D67EC5BB3103F85"
+				"0B19F081C1D7D570"
+			]
+			hide_lock_icon: true
 			id: "296676F9FC254CBA"
+			shape: "none"
 			tasks: [{
 				id: "0799FD53B97B0777"
 				item: { count: 1, id: "draconicevolution:awakened_core" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -3.0d
+			x: 13.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["296676F9FC254CBA"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				id: "oritech:black_hole_block"
+			}
 			id: "611328B8B086288C"
-			shape: "diamond"
-			size: 1.5d
+			shape: "none"
+			size: 3.0d
 			tasks: [{
 				id: "14FE9EC4A7536FF3"
-				item: { count: 1, id: "modern_industrialization:singularity" }
+				item: { components: { "ftbquests:missing_item": "modern_industrialization:singularity" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -1.0d
+			x: 9.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["394D37E5E85017D8"]
+			hide_lock_icon: true
 			icon: {
 				id: "prettypipes:tag_filter_modifier"
 			}
 			id: "5297D7915448D533"
-			shape: "gear"
+			shape: "none"
 			tasks: [{
 				id: "0D0D3F723C770E3C"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -3.0d
+			x: 6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
 				"2EDBC2051CC36A6E"
 				"6EB676E658C0E81D"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "totemic:totemic_staff"
 			}
 			id: "66FDCFDA9F0A5D6E"
+			shape: "none"
 			tasks: [{
 				id: "04C544D57FEAA2B7"
 				type: "checkmark"
 			}]
-			x: 3.5d
-			y: -2.0d
+			x: 4.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
 				"5E8D2D96F34F8E93"
 				"6F8AD7E50D52B380"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "goety:unholy_hat_halo"
 			}
 			id: "54684723B0BE4B4C"
+			shape: "none"
 			tasks: [{
 				id: "4B2B2DC1F9D01E5C"
 				type: "checkmark"
 			}]
-			x: 6.5d
-			y: -2.0d
+			x: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
 				"5AABD2A0F244CAF4"
 				"394D37E5E85017D8"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "witchery:koboldite_pentacle"
 			}
 			id: "5E8D2D96F34F8E93"
+			shape: "none"
 			tasks: [{
 				id: "6DFA4245B6C9C40E"
 				type: "checkmark"
 			}]
-			x: 5.5d
-			y: -2.0d
+			x: 7.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
-				"64BC4CFE669F38AA"
-				"068DE4358EB24B11"
+				"35E70DAAE0EDF913"
+				"3C223CC4E084D9A2"
 			]
+			hide_lock_icon: true
 			icon: {
 				id: "enderio:octadic_capacitor"
 			}
 			id: "7C0008C2E25EAF12"
+			shape: "none"
 			tasks: [{
 				id: "325295C2F156E214"
 				type: "checkmark"
 			}]
-			x: 8.5d
-			y: -1.0d
+			x: 12.0d
+			y: -2.5d
 		}
 	]
 }

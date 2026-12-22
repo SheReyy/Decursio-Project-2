@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "minecraft:brown_mushroom_normal",
+    "minecraft:red_mushroom_normal"
+  ],
+  "steps": "vegetal_decoration"
+}

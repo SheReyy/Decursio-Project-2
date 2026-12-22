@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "emendatusenigmatica",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/hot_tungstensteel"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "emendatusenigmatica:hot_tungstensteel_ingot"
+  }
+}

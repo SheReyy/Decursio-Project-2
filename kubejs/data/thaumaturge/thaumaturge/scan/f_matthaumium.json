@@ -1,0 +1,5 @@
+{
+  "blocks": "#c:storage_blocks/thaumium",
+  "items": "#thaumaturge:scan/f_matthaumium",
+  "key": "thaumaturge:f_matthaumium"
+}

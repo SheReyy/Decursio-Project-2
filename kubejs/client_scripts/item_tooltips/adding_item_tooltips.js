@@ -62,44 +62,81 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemT
   }
 
   // adding qol tooltips
-  // GRAY color
   let qolTooltips = {
-    'immersiveengineering:seed': [
-      '1% chance to drop from grass'
-    ],
-    'firstworks:bellows': [
-      'Needs to be placed in the upgrade slot of a Kiln',
-      'Can also be used for decoration'
-    ],
-    'overgeared:stone_pickaxe_head': [
-      'Can only be used to make a pickaxe tool cast'
-    ],
-    'overgeared:unfired_tool_cast': [
-      'Needs to be crafted with a tool head to set the type'
-    ],
-    'decursio_companion:gps': [
-      'Used to unlock the FTB Chunks map'
-    ],
-    'decursio_companion:portable_dioptra': [
-      'Used to unlock the FTB Chunks map'
-    ],
-    'decursio_companion:nether_demonic_pass': [
-      'Used to grant access to the Nether'
-    ],
-    'goety:rotten_sapling': [
-      'Obtained by converting a Haunted Sapling with Mutandis Extremis, or a Mutating Sprig'
-    ],
-    'embers:tin_aspectus': [
-      'Tin aspectul for gentle alchemy.'
-    ],
-    'goety:unholy_blood': [
-      'Dropped by the Apostle'
-    ]
+    'immersiveengineering:seed': {
+      color: 'gray',
+      lines: [
+        '1% chance to drop from grass'
+      ]
+    },
+    'firstworks:bellows': {
+      color: 'gray',
+      lines: [
+        'Needs to be placed in the upgrade slot of a Kiln',
+        'Can also be used for decoration'
+      ]
+    },
+    'overgeared:stone_pickaxe_head': {
+      color: 'gray',
+      lines: [
+        'Can only be used to make a pickaxe tool cast'
+      ]
+    },
+    'overgeared:unfired_tool_cast': {
+      color: 'gray',
+      lines: [
+        'Needs to be crafted with a tool head to set the type'
+      ]
+    },
+    'decursio_companion:gps': {
+      color: 'gray',
+      lines: [
+        'Used to unlock the FTB Chunks map'
+      ]
+    },
+    'decursio_companion:portable_dioptra': {
+      color: 'gray',
+      lines: [
+        'Used to unlock the FTB Chunks map'
+      ]
+    },
+    'decursio_companion:nether_demonic_pass': {
+      color: 'gray',
+      lines: [
+        'Used to grant access to the Nether'
+      ]
+    },
+    'goety:rotten_sapling': {
+      color: 'gray',
+      lines: [
+        'Obtained by converting a Haunted Sapling with Mutandis Extremis, or a Mutating Sprig'
+      ]
+    },
+    'embers:tin_aspectus': {
+      color: 'gray',
+      lines: [
+        'Tin aspectul for gentle alchemy.'
+      ]
+    },
+    'goety:unholy_blood': {
+      color: 'gray',
+      lines: [
+        'Dropped by the Apostle'
+      ]
+    },
+    'immersiveengineering:thermoelectric_generator': {
+      color: 'red',
+      lines: [
+        'Disabled! Can only be used for crafting'
+      ]
+    }
   }
 
-  if (qolTooltips[itemId]) {
-    qolTooltips[itemId].forEach((line, index) => {
-      text.add(index + 1, Text.of(line).gray())
+  let tooltipEntry = qolTooltips[itemId]
+  if (tooltipEntry) {
+    let lines = Array.isArray(tooltipEntry) ? tooltipEntry : tooltipEntry.lines
+    lines.forEach((line, index) => {
+      text.add(index + 1, Text.of(line).color(tooltipEntry.color))
     })
   }
 })

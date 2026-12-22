@@ -24,19 +24,13 @@
             "block": "natures_spirit:kaolin",
             "max": 500,
             "min": -500,
-            "weight": 8
+            "weight": 10
           },
           {
             "material": "iron",
             "max": 500,
             "min": -500,
             "weight": 5
-          },
-          {
-            "material": "titanium",
-            "max": 500,
-            "min": -500,
-            "weight": 2
           }
         ],
         "chance": 100,

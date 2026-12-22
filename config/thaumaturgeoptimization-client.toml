@@ -1,0 +1,52 @@
+[tt_particle]
+	layer_cache_enabled = true
+
+[research_table]
+	aspect_sort_enabled = true
+	auto_craft_enabled = true
+	# Default: 16
+	# Range: 1 ~ 64
+	auto_craft_max_depth = 16
+	# Default: 64
+	# Range: 1 ~ 512
+	auto_craft_max_steps = 64
+
+[nitor_particles]
+	throttle_enabled = true
+	# Default: 96.0
+	# Range: 1.0 ~ 1024.0
+	max_distance = 96.0
+	# Default: 64.0
+	# Range: 1.0 ~ 1024.0
+	far_distance = 64.0
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	far_skip_chance = 0.75
+	# Default: 48.0
+	# Range: 1.0 ~ 1024.0
+	mid_distance = 48.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	mid_skip_chance = 0.5
+
+[ambient_particles]
+	spell_cloud_throttle_enabled = true
+	wisp_throttle_enabled = true
+	# Default: 64.0
+	# Range: 1.0 ~ 1024.0
+	max_distance = 64.0
+	# Default: 32.0
+	# Range: 1.0 ~ 1024.0
+	fade_distance = 32.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	skip_chance = 0.5
+
+[caster_hud]
+	cache_enabled = true
+	# Default: 1
+	# Range: 1 ~ 100
+	cache_ticks = 1
+
+[nitor_dynamic_lights]
+	skip_unchanged = true

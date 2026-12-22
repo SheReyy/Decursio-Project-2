@@ -22,5 +22,5 @@
 	
 	# Ignore slot changes where only NBT changed (same item & count).
 	# Default: true
-	detect.ignore_nbt_only_changes: true
+	detect.ignore_nbt_only_changes: false
 }

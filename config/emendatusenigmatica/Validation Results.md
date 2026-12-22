@@ -2,17 +2,33 @@
 
 # Emendatus Enigmatica Validation Results
 Emendatus Enigmatica version: 1.21.1-2.2.0-alpha-3<br>
-File generated at: 07-12-2026 17:47:38.764<br>
+File generated at: 22-12-2026 22:11:06.261<br>
 <hr>
 
 ## Strata
 All files were parsed and registered successfully!<br>
 ## Materials
-### File <code>material\force.json</code>
+### File <code>material\amber.json</code>
 Warnings:<br>
-- Element: <code>root.oreDrop.drop</code><br>
-Message: Provided ResourceLocation doesn't point to a valid item in the registry!<br>
-Problematic location: <code>forcecraft:force_gem</code><br>
+- Element: <code>root.properties.blockRecipeType</code><br>
+Message: This field is unnecessary. Array <code>root.processedTypes</code> doesn't contain any elements, which are required for this field to have any effect.<br>
+ Expected values: <code>gem, storage_block</code>.<br>
+
+
+- Element: <code>root.properties.gemTexture</code><br>
+Message: This field is unnecessary when <code>gem</code> is missing from the <code>root.processedTypes</code> array.<br>
+
+
+### File <code>material\coke.json</code>
+Warnings:<br>
+- Element: <code>root.properties.blockRecipeType</code><br>
+Message: This field is unnecessary. Array <code>root.processedTypes</code> doesn't contain some elements, which are required for this field to have any effect.<br>
+Expected values: <code>gem, storage_block</code><br>
+Found values: <code>storage_block</code><br>
+
+
+- Element: <code>root.properties.gemTexture</code><br>
+Message: This field is unnecessary when <code>gem</code> is missing from the <code>root.processedTypes</code> array.<br>
 
 
 ## Compatibility
@@ -21,7 +37,7 @@ All files were parsed and registered successfully!<br>
 All files were parsed and registered successfully!<br>
 ## Additional Information
 ### Performance
-<table><tr><td>Scanning and registration of addons</td><td>0.031s</td></tr><tr><td>Loading and parsing JSON Files</td><td>4.607s</td></tr><tr><td>Validation: Strata</td><td>0.198s</td></tr><tr><td>Validation: Material</td><td>0.482s</td></tr><tr><td>Validation: Compat</td><td>0.000s</td></tr><tr><td>Validation: Deposits</td><td>0.236s</td></tr><tr><td>Data Generation</td><td>0.988s</td></tr><tr><td>Validation: Registry</td><td>0.012s</td></tr><tr><td>Generation of Analytics Summary</td><td>0.020s</td></tr></table>
+<table><tr><td>Scanning and registration of addons</td><td>0.114s</td></tr><tr><td>Loading and parsing JSON Files</td><td>0.178s</td></tr><tr><td>Validation: Strata</td><td>0.125s</td></tr><tr><td>Validation: Material</td><td>0.736s</td></tr><tr><td>Validation: Compat</td><td>0.000s</td></tr><tr><td>Validation: Deposits</td><td>0.501s</td></tr><tr><td>Data Generation</td><td>0.785s</td></tr><tr><td>Validation: Registry</td><td>0.004s</td></tr><tr><td>Generation of Analytics Summary</td><td>0.025s</td></tr></table>
 
 
 > You can disable the generation of this summary and speed up the validation in the configuration file!

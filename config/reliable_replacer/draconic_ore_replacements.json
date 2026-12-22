@@ -1,0 +1,12 @@
+[
+  {
+    "inputs": [
+      "draconicevolution:end_draconium_ore"
+    ],
+    "output": "emendatusenigmatica:draconium_end_stone_ore",
+    "retrogen": true,
+    "player_blocks": true,
+    "keep_nbt": false,
+    "keep_states": false
+  }
+]

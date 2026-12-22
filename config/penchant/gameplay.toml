@@ -8,3 +8,8 @@
 	# Default: 1.0
 	# Range: 0.05 ~ 1000.0
 	multiplier = 1.0
+	#Stops an enchantment from leveling past the given level.
+	#One entry per line, written as namespace:path=level. Example: some_mod:excavate=1
+	#The table still applies level 1. An item already above the cap keeps that level and stops there.
+	#Enchantments missing from this list keep the maximum defined by their own mod.
+	levelCaps = []

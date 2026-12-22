@@ -1,0 +1,23 @@
+{
+  "feature": "minecraft:delta",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 40
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:height_filter",
+        "range_type": "absolute",
+        "permitted_range": {
+          "min_inclusive": 0,
+          "max_inclusive": 122
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

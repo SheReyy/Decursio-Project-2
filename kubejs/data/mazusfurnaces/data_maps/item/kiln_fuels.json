@@ -31,11 +31,6 @@
       "max_temperature": 1200,
       "heat_rate": 1.25
     },
-    "modern_industrialization:lignite_coal": {
-      "burn_time": 1600,
-      "max_temperature": 1200,
-      "heat_rate": 1.5
-    },
     "embers:ember_grit": {
       "burn_time": 3200,
       "max_temperature": 1300,

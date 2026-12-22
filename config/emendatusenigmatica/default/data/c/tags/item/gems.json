@@ -1,12 +1,10 @@
 {
   "values": [
-    "emendatusenigmatica:onyx_cluster_shard",
     "emendatusenigmatica:garnet_cluster_shard",
+    "emendatusenigmatica:onyx_cluster_shard",
     "emendatusenigmatica:fluorite_gem",
-    "emendatusenigmatica:monazite_gem",
     "emendatusenigmatica:topaz_cluster_shard",
     "emendatusenigmatica:moonstone_cluster_shard",
-    "emendatusenigmatica:coke_gem",
-    "emendatusenigmatica:amber_gem"
+    "emendatusenigmatica:yellow_garnet_cluster_shard"
   ]
 }

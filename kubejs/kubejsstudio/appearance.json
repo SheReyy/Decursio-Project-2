@@ -4,10 +4,6 @@
       "key": "item.another_furniture.furniture_hammer",
       "name": "Carpenter's Hammer"
     },
-    "farmersdelight:golden_knife": {
-      "key": "item.farmersdelight.golden_knife",
-      "name": "Bronze Knife"
-    },
     "shieldexp:golden_shield": {
       "key": "item.shieldexp.golden_shield",
       "name": "Bronze Shield"
@@ -59,6 +55,14 @@
     "goety:aging_cream": {
       "key": "item.goety.aging_cream",
       "name": "Elder Cream"
+    },
+    "irons_jewelry:garnet": {
+      "key": "item.irons_jewelry.garnet",
+      "name": "Red Garnet"
+    },
+    "railcraft:firestone_ore": {
+      "key": "block.railcraft.firestone_ore",
+      "name": "Firestone"
     }
   },
   "block": {

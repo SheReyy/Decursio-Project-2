@@ -88,7 +88,7 @@
       "type": "patchouli:text",
       "title": "Wind Caller Servants",
       "advancement": "goety:goety/read_mistral_scroll",
-      "text": "Requirements: $(li)Magic Neollager $(li)64 Lime Blocks $(li)32 Jade Blocks $(li)4 Indented Gold Blocks"
+      "text": "Requirements: $(li)Magic Neollager $(li)64 Limestone Blocks $(li)32 Jade Blocks $(li)4 Indented Gold Blocks"
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,53 @@
+{
+    "type":  "immersiveengineering:mineral_mix",
+    "biome_predicates":  [
+                             [
+                                 "minecraft:is_overworld"
+                             ],
+                             [
+                                 "minecraft:is_mountain"
+                             ]
+                         ],
+    "fail_chance":  0.05,
+    "ores":  [
+                 {
+                     "chance":  0.5,
+                     "output":  {
+                                    "id":  "emendatusenigmatica:iron_ore"
+                                }
+                 },
+                 {
+                     "chance":  0.45,
+                     "output":  {
+                                    "id":  "emendatusenigmatica:copper_ore"
+                                }
+                 },
+                 {
+                     "chance":  0.05,
+                     "output":  {
+                                    "id":  "emendatusenigmatica:sulfur_dust"
+                                }
+                 }
+             ],
+    "spoils":  [
+                   {
+                       "chance":  0.2,
+                       "output":  {
+                                      "id":  "minecraft:gravel"
+                                  }
+                   },
+                   {
+                       "chance":  0.5,
+                       "output":  {
+                                      "id":  "minecraft:cobblestone"
+                                  }
+                   },
+                   {
+                       "chance":  0.3,
+                       "output":  {
+                                      "id":  "minecraft:cobbled_deepslate"
+                                  }
+                   }
+               ],
+    "weight":  25
+}

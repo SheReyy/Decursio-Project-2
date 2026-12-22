@@ -5,6 +5,7 @@
   "processedTypes": [
     "ingot",
     "nugget",
+    "gear",
     "storage_block",
     "dust",
     "plate"
@@ -14,6 +15,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "D4A54A"
+    "materialColor": "C49736"
   }
 }

@@ -1,0 +1,195 @@
+		[types.wood_type.ad_astra]
+			aeronos = true
+			strophar = true
+			glacian = true
+
+		[types.wood_type.born_in_chaos_v1]
+			scorched = true
+
+		[types.wood_type.cataclysm]
+			chorus = true
+
+		[types.wood_type.eternal_starlight]
+			lunar = true
+			northland = true
+			banyin = true
+			scarlet = true
+			torreya = true
+			jinglestem = true
+			cradlewood = true
+
+		[types.wood_type.goety]
+			haunted = true
+			rotten = true
+			windswept = true
+			pine = true
+			chorus = true
+			corrupt_chorus = true
+			marsh = true
+
+		[types.wood_type.integrateddynamics]
+			menril = true
+
+		[types.wood_type.natures_spirit]
+			redwood = true
+			sugi = true
+			wisteria = true
+			fir = true
+			willow = true
+			aspen = true
+			maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.wood_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.wood_type.totemic]
+			cedar = true
+
+		[types.wood_type.twilightforest]
+			twilight_oak = true
+			canopy = true
+			mangrove = true
+			dark = true
+			time = true
+			transformation = true
+			mining = true
+			sorting = true
+
+		[types.wood_type.undergarden]
+			ancient_root = true
+			smogstem = true
+			wigglewood = true
+			grongle = true
+
+		[types.wood_type.witchery]
+			rowan = true
+			alder = true
+			hawthorn = true
+
+		[types.wood_type.techreborn]
+			rubber = true
+
+		[types.leaves_type.ad_astra]
+			glacian = true
+
+		[types.leaves_type.eternal_starlight]
+			lunar = true
+			cyan_lunar = true
+			purple_lunar = true
+			northland = true
+			banyin = true
+			scarlet = true
+			torreya = true
+			cradlewood = true
+
+		[types.leaves_type.goety]
+			hardened = true
+			rotten = true
+			windswept = true
+			pine = true
+			chorus = true
+			chorus_blossom = true
+			marsh = true
+
+		[types.leaves_type.integrateddynamics]
+			menril = true
+
+		[types.leaves_type.natures_spirit]
+			frosty_redwood = true
+			redwood = true
+			sugi = true
+			wisteria = true
+			white_wisteria = true
+			part_white_wisteria = true
+			blue_wisteria = true
+			part_blue_wisteria = true
+			pink_wisteria = true
+			part_pink_wisteria = true
+			purple_wisteria = true
+			part_purple_wisteria = true
+			frosty_fir = true
+			fir = true
+			willow = true
+			aspen = true
+			yellow_aspen = true
+			red_maple = true
+			orange_maple = true
+			yellow_maple = true
+			cypress = true
+			olive = true
+			joshua = true
+			ghaf = true
+			palo_verde = true
+			coconut = true
+			cedar = true
+			larch = true
+			mahogany = true
+			saxaul = true
+
+		[types.leaves_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.leaves_type.totemic]
+			cedar = true
+
+		[types.leaves_type.twilightforest]
+			thorn = true
+			beanstalk = true
+			twilight_oak = true
+			canopy = true
+			mangrove = true
+			dark = true
+			rainbow_oak = true
+			time = true
+			transformation = true
+			mining = true
+			sorting = true
+
+		[types.leaves_type.undergarden]
+			smogstem = true
+			wigglewood = true
+			grongle = true
+
+		[types.leaves_type.witchery]
+			rowan = true
+			rowan_berry = true
+			alder = true
+			hawthorn = true
+
+		[types.leaves_type.techreborn]
+			rubber = true
+
+		[entries.wood_type.another_furniture]
+			table = true
+			flower_box = true
+			shelf = true
+			drawer = true
+			shutter = true
+			bench = true
+			chair = true
+
+		[entries.wood_type.backpacked]
+			backpack_shelf = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.twilightforest]
+			hollow_log_horizontal = false
+			hollow_log_vertical = false
+			drying_rack = false
+			banister = true
+			hollow_log_climbable = false
+			hollow_log = false

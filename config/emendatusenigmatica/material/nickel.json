@@ -7,6 +7,7 @@
     "storage_block",
     "ingot",
     "nugget",
+    "gear",
     "raw",
     "dust",
     "plate"
@@ -16,6 +17,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "b2ab83"
+    "materialColor": "B0BC96"
   }
 }

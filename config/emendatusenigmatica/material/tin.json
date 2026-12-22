@@ -9,9 +9,8 @@
     "nugget",
     "raw",
     "dust",
-    "plate",
-    "rod",
     "gear",
+    "plate",
     "dirty_dust",
     "clump",
     "shard",
@@ -23,6 +22,6 @@
     "harvestLevel": 1
   },
   "colors": {
-    "materialColor": "ABABC2"
+    "materialColor": "878ABB"
   }
 }

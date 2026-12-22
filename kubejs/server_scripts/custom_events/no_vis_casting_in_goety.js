@@ -1,3 +1,6 @@
+/* ===================================================================================
+// Removed for now
+// ===================================================================================
 // With thauma-goety foci, you can use thaumaturge spells with soul energy from goety
 // Since I don't want that to happen, I'm taking the liberty of removing the ability to cast anything from thaumaturge
 const ThaumaturgeOnGoetyWand = Java.loadClass('com.kazakhpox.goetyfocuses.ThaumaturgeOnGoetyWand')
@@ -14,3 +17,4 @@ function cancelThaumaturgeFocus(e) {
 
 ItemEvents.rightClicked(cancelThaumaturgeFocus)
 BlockEvents.rightClicked(cancelThaumaturgeFocus)
+*/

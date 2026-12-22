@@ -2,7 +2,9 @@
   {
     "id": "stone",
     "enabled": true,
-    "blueprint": false
+    "blueprint": false,
+    "max_uses": 64,
+    "fall_block": "minecraft:cobblestone"
   },
   {
     "id": "iron",

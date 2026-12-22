@@ -3,15 +3,14 @@
   "source": "modded",
   "localizedName": "Rock Crystal",
   "processedTypes": [
-    "ore",
-    "storage_block"
+    "ore"
   ],
   "properties": {
     "materialType": "gem",
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "DEDEDE"
+    "materialColor": "D1D1D1"
   },
   "oreDrop": {
     "drop": "astralsorcery:rock_crystal",

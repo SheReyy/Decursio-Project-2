@@ -7,3 +7,5 @@ showTooltipKeyHint = true
 # Default: 32
 # Range: 4 ~ 128
 barWidth = 32
+#If notification should be shown when an enchantment levels up
+showLevelUpNotification = true

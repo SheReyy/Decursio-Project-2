@@ -8,7 +8,7 @@
 	}
 	id: "0B32A571A7788299"
 	images: [ ]
-	order_index: 3
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
@@ -39,7 +39,7 @@
 				item: { count: 1, id: "embers:smoky_tinker_lens" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 3.0d
 			y: 3.0d
 		}
 		{
@@ -268,8 +268,8 @@
 				item: { count: 1, id: "embers:focal_lens" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 2.0d
+			x: -1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3BC03F20E70E2E1F"]
@@ -285,8 +285,8 @@
 				item: { count: 1, id: "embers:winding_gears" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 2.0d
+			x: 1.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4F0077DB03A0B9B8"]
@@ -302,8 +302,8 @@
 				item: { count: 1, id: "embers:caster_orb" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.0d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4F0077DB03A0B9B8"]
@@ -314,8 +314,8 @@
 				item: { count: 1, id: "embers:cinder_jet" }
 				type: "item"
 			}]
-			x: -1.0d
-			y: 3.0d
+			x: -0.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3BC03F20E70E2E1F"]
@@ -326,8 +326,8 @@
 				item: { count: 1, id: "embers:blasting_core" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 3.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["394D37E5E85017D8"]
@@ -338,8 +338,8 @@
 				item: { count: 1, id: "embers:resonating_bell" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 2.0d
+			x: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3BC03F20E70E2E1F"]
@@ -350,8 +350,8 @@
 				item: { count: 1, id: "embers:eldritch_insignia" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 2.0d
+			x: -2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3BC03F20E70E2E1F"]
@@ -363,8 +363,8 @@
 				item: { count: 1, id: "embers:intelligent_apparatus" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 3.0d
+			x: -1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["462C51C5ACB636FF"]
@@ -589,6 +589,19 @@
 			}]
 			x: 1.0d
 			y: -0.5d
+		}
+		{
+			dependencies: ["4519B416DB0958DA"]
+			id: "149701337EB6E5EF"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "25A4E3F57DAEE5D0"
+				item: { count: 1, id: "mechtrowel:mech_trowel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
 		}
 	]
 }

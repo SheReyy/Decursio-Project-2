@@ -20,14 +20,14 @@
 		}
 		{
 			click_action: "none:"
-			height: 1.3728087565950335d
+			height: 0.9634097735384634d
 			id: "7F6B6F7705ED3171"
 			image: "witchery:item/wine_glass_blood"
 			order: 1
 			rotation: 0.0d
-			width: 1.3728087565950335d
-			x: 10.720505091831114d
-			y: -2.212889902945058d
+			width: 0.9634097735384634d
+			x: 12.5d
+			y: -1.5d
 		}
 		{
 			click_action: "none:"
@@ -106,46 +106,35 @@
 		{
 			click_action: "none:"
 			color: 16491522
-			height: 0.624887551536446d
-			id: "4035EDF7A8401149"
-			image: "stellara:textures/sky/mushroom/pale_star_6.png"
-			rotation: -67.5d
-			width: 0.624887551536446d
-			x: -2.6282183698264703d
-			y: -3.5746007665035044d
-		}
-		{
-			click_action: "none:"
-			color: 16491522
 			height: 0.8336907908670117d
 			id: "49C9D17960DA89C9"
-			image: "stellara:textures/sky/mushroom/pale_star_6.png"
-			rotation: -30.0d
+			image: "cherishedworlds:textures/gui/staricon.png"
+			rotation: 15.0d
 			width: 0.8336907908670117d
-			x: 2.1813862195093066d
-			y: -6.764331958757992d
+			x: 1.6624470417940316d
+			y: -6.4640023409380305d
 		}
 		{
 			click_action: "none:"
 			color: 16491522
 			height: 0.5580835826761207d
 			id: "47DCAEBEF014B77C"
-			image: "stellara:textures/sky/forest/pale_star_7.png"
+			image: "cherishedworlds:textures/gui/staricon.png"
 			rotation: 4.4d
 			width: 0.5580835826761207d
-			x: 1.7432910117523832d
-			y: -6.399009848131012d
+			x: 2.244716462751917d
+			y: -6.914523651328558d
 		}
 		{
 			click_action: "none:"
 			color: 16491522
 			height: 0.9934208137051029d
 			id: "46248D4C71977476"
-			image: "stellara:textures/sky/forest/pale_star_7.png"
+			image: "cherishedworlds:textures/gui/staricon.png"
 			rotation: 10.3d
 			width: 0.9934208137051029d
-			x: -3.056789798397901d
-			y: -3.803172195074932d
+			x: -2.4686468238448d
+			y: -3.7363769303956715d
 		}
 		{
 			height: 5.424342384010724d
@@ -191,22 +180,96 @@
 			y: -7.5d
 		}
 		{
-			height: 1.6295097705815589d
-			id: "78838B379BAF350E"
+			height: 1.0d
+			id: "3D30792223A4F731"
 			image: "witchery:block/golden_ritual_chalk"
-			rotation: 45.0d
-			width: 1.6295097705815589d
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "5E64A07306C1C936"
+			image: "witchery:block/golden_ritual_chalk"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			id: "620C066DB34689A4"
+			image: "witchery:block/golden_ritual_chalk"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			height: 1.0d
+			id: "18623D1CA5849F79"
+			image: "witchery:block/golden_ritual_chalk"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			height: 1.3571428571428572d
+			id: "5DCCC3DE3EFA5923"
+			image: "witchery:block/chalk_1"
+			rotation: 0.0d
+			width: 1.3571428571428572d
+			x: 12.5d
+			y: -0.5d
+		}
+		{
+			height: 1.3571428571428572d
+			id: "5C385B2F8654654B"
+			image: "witchery:block/chalk_1"
+			rotation: 0.0d
+			width: 1.3571428571428572d
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			height: 1.3571428571428572d
+			id: "1858E4376A8DB63C"
+			image: "witchery:block/chalk_1"
+			rotation: 0.0d
+			width: 1.3571428571428572d
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			height: 1.3571428571428572d
+			id: "7F1DB27C0C0CB91A"
+			image: "witchery:block/chalk_1"
+			rotation: 0.0d
+			width: 1.3571428571428572d
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			id: "0245E7965C13C919"
+			image: "witchery:item/quartz_sphere"
+			rotation: 0.0d
+			width: 1.0d
 			x: 13.5d
 			y: 1.5d
 		}
 		{
-			height: 1.8924136729846226d
-			id: "0CB5BBCC08281158"
-			image: "witchery:block/chalk_1"
-			rotation: 129.4d
-			width: 1.8924136729846226d
-			x: 12.5d
-			y: -1.5d
+			click_action: "none:"
+			color: 16491522
+			height: 0.4465622210660694d
+			id: "23309B99C3D8B922"
+			image: "cherishedworlds:textures/gui/staricon.png"
+			rotation: -15.0d
+			width: 0.4465622210660694d
+			x: -2.9493462997940654d
+			y: -3.1681408973316394d
 		}
 	]
 	order_index: 0
@@ -510,6 +573,7 @@
 		}
 		{
 			dependencies: ["6A2B7656113CA621"]
+			hide_lock_icon: true
 			id: "4A8DBA5D5E8D3FB0"
 			optional: true
 			rewards: [{
@@ -532,6 +596,7 @@
 		}
 		{
 			dependencies: ["6D7BCEC10BC8E562"]
+			hide_lock_icon: true
 			id: "068A926368FC8B78"
 			optional: true
 			rewards: [{
@@ -557,6 +622,7 @@
 		}
 		{
 			dependencies: ["068A926368FC8B78"]
+			hide_lock_icon: true
 			id: "5D190F7525623623"
 			optional: true
 			rewards: [{
@@ -1020,6 +1086,7 @@
 		}
 		{
 			dependencies: ["4A8DBA5D5E8D3FB0"]
+			hide_lock_icon: true
 			id: "6D7BCEC10BC8E562"
 			optional: true
 			shape: "none"
@@ -1124,6 +1191,8 @@
 		}
 		{
 			dependencies: ["35DE5E2B705E55B2"]
+			dependency_requirement: "one_started"
+			hide_lock_icon: true
 			id: "0CE4913CC952A096"
 			shape: "none"
 			size: 2.5d
@@ -1138,6 +1207,8 @@
 		}
 		{
 			dependencies: ["35DE5E2B705E55B2"]
+			dependency_requirement: "one_started"
+			hide_lock_icon: true
 			id: "0A20FF3990F20CEA"
 			shape: "none"
 			size: 2.5d
@@ -1260,6 +1331,7 @@
 				"4A060894798103EE"
 				"4314AEA9487874DE"
 			]
+			hide_lock_icon: true
 			icon: {
 				components: {
 					"ftbquests:icon": "goety:item/lesser_totem"
@@ -1391,12 +1463,13 @@
 				"67FA71F5FB3FD84B"
 			]
 			hide_dependency_lines: true
+			hide_lock_icon: true
 			icon: {
 				id: "decursio_companion:nether_demonic_pass"
 			}
 			id: "43C345DD6BBE82A5"
-			shape: "diamond"
-			size: 1.5d
+			shape: "none"
+			size: 2.1875d
 			tasks: [{
 				id: "2408736F38B4B3D9"
 				item: { count: 1, id: "decursio_companion:nether_demonic_pass" }

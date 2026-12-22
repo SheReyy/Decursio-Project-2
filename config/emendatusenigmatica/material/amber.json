@@ -3,9 +3,7 @@
   "source": "modded",
   "localizedName": "Amber",
   "processedTypes": [
-    "ore",
-    "gem",
-    "storage_block"
+    "ore"
   ],
   "properties": {
     "materialType": "gem",
@@ -14,6 +12,11 @@
     "gemTexture": 1
   },
   "colors": {
-    "materialColor": "e79d29"
+    "materialColor": "CD7B0F"
+  },
+    "oreDrop": {
+    "drop": "thaumaturge:amber",
+    "min": 1,
+    "max": 1
   }
 }

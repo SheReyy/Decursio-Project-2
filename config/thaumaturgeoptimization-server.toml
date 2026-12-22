@@ -1,0 +1,30 @@
+[aura]
+	snapshot_enabled = true
+	flux_floor_zero_enabled = true
+	withdraw_vis_fast_path = true
+
+[crucible]
+	froth_enabled = true
+	# Default: 4
+	# Range: 1 ~ 200
+	froth_interval_ticks = 4
+	right_click_guard_enabled = true
+
+[smelter]
+	skip_idle_sync = true
+
+[jar_brain]
+	merge_orb_queries = true
+
+[recharge_pedestal]
+	full_wand_shortcut = true
+	chunk_node_scan = true
+
+[vis_relay]
+	chunk_relink_scan = true
+
+[vis_relay_network]
+	near_cache_enabled = true
+	# Default: 5
+	# Range: 0 ~ 200
+	near_cache_ticks = 5

@@ -19,4 +19,7 @@ StartupEvents.registry('item', event => {
     event.create('goety:ember_balm').displayName('Ember Balm').texture('goety:item/ember_balm').maxStackSize(16)
     event.create('goety:concord_paste').displayName('Concord Paste').texture('goety:item/concord_paste').maxStackSize(16)
     event.create('goety:ashen_unguent').displayName('Ashen Unguent').texture('goety:item/ashen_unguent').maxStackSize(16)
+    event.create('irons_jewelry:yellow_garnet').displayName('Yellow Garnet').texture('irons_jewelry:item/yellow_garnet').tag('c:gems/yellow_garnet')
+    event.create('techreborn:limestone_dust').displayName('Limestone Dust').texture('techreborn:item/dust/quartz_dust').tag('c:dusts/limestone')
+    event.create('techreborn:raw_rubber').displayName('Raw Rubber').texture('oritech:item/raw_silicon')
 })

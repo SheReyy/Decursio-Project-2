@@ -1,0 +1,17 @@
+{
+  "id": "refined_iron",
+  "source": "modded",
+  "localizedName": "Refined Iron",
+  "processedTypes": [
+    "storage_block",
+    "ingot",
+    "nugget"
+  ],
+  "properties": {
+    "materialType": "alloy",
+    "harvestLevel": 2
+  },
+  "colors": {
+    "materialColor": "B4C0C6"
+  }
+}

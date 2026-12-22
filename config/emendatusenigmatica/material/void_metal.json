@@ -4,13 +4,15 @@
   "localizedName": "Void Metal",
   "processedTypes": [
     "ingot",
-    "plate"
+    "plate",
+    "nugget",
+    "storage_block"
   ],
   "properties": {
     "materialType": "alloy",
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "221136"
+    "materialColor": "432469"
   }
 }

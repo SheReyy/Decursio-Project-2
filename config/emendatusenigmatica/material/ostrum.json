@@ -22,10 +22,10 @@
     "harvestLevel": 3
   },
   "colors": {
-    "materialColor": "754150"
+    "materialColor": "714D58"
   },
   "oreDrop": {
-    "drop": "ad_astra:raw_desh",
+    "drop": "ad_astra:raw_ostrum",
     "min": 1,
     "max": 1
   }

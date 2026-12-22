@@ -1,0 +1,70 @@
+{
+  "item": {
+    "another_furniture:furniture_hammer": {
+      "key": "item.another_furniture.furniture_hammer",
+      "name": "Carpenter's Hammer"
+    },
+    "shieldexp:golden_shield": {
+      "key": "item.shieldexp.golden_shield",
+      "name": "Bronze Shield"
+    },
+    "yo_hooks:gold_grappling_hook": {
+      "key": "item.yo_hooks.gold_grappling_hook",
+      "name": "Bronze Grappling Hook"
+    },
+    "yo_hooks:gold_hook_head": {
+      "key": "item.yo_hooks.gold_hook_head",
+      "name": "Bronze Hook"
+    },
+    "totemic:iron_bells": {
+      "key": "item.totemic.iron_bells",
+      "name": "Copper Bells"
+    },
+    "immersiveengineering:hemp_fiber": {
+      "key": "item.immersiveengineering.hemp_fiber",
+      "name": "Hemp Fiber"
+    },
+    "immersiveengineering:seed": {
+      "key": "item.immersiveengineering.seed",
+      "name": "Hemp Seeds"
+    },
+    "witchery:waystone": {
+      "key": "item.witchery.waystone",
+      "name": "Witches Waystone"
+    },
+    "goety:waystone": {
+      "key": "item.goety.waystone",
+      "name": "Ominous Waystone"
+    },
+    "witchery:guidebook": {
+      "key": "item.witchery.guidebook",
+      "name": "The Book of Shadows"
+    },
+    "goety:empty_focus": {
+      "key": "item.goety.empty_focus",
+      "name": "Inert Stone"
+    },
+    "goety:repair_putty": {
+      "key": "item.goety.repair_putty",
+      "name": "Construct Repair Putty"
+    },
+    "goety:resilience_lotion": {
+      "key": "item.goety.resilience_lotion",
+      "name": "Tidal Lotion"
+    },
+    "goety:aging_cream": {
+      "key": "item.goety.aging_cream",
+      "name": "Elder Cream"
+    },
+    "irons_jewelry:garnet": {
+      "key": "item.irons_jewelry.garnet",
+      "name": "Red Garnet"
+    }
+  },
+  "block": {
+    "mekanism:block_salt": {
+      "key": "block.mekanism.block_salt",
+      "name": "Salt Cube :3"
+    }
+  }
+}
