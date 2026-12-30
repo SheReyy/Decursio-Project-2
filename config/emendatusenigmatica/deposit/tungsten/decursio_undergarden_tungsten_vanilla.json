@@ -1,0 +1,19 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "undergarden:undergarden",
+  "biomes": [],
+  "registryName": "decursio_undergarden_tungsten_vanilla",
+  "config": {
+    "material": "tungsten",
+    "fillerTypes": [
+      "undergarden_depthrock",
+      "undergarden_shiverstone"
+    ],
+    "chance": 16,
+    "size": 6,
+    "minYLevel": 0,
+    "maxYLevel": 120,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

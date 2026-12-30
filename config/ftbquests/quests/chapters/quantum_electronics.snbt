@@ -1,0 +1,691 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "quantum_electronics"
+	group: "5644AB8B1E234C77"
+	icon: {
+		components: {
+			"ftbquests:icon": "oritech:item/unholy_intelligence"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0C7A8040F932D25A"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5ECEED1B9762D1C9"]
+			id: "33A0000000000005"
+			shape: "gear"
+			tasks: [{
+				id: "33A0000000000025"
+				item: { count: 1, id: "oritech:fragment_forge_block" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["33A0000000000008"]
+			id: "33A0000000000006"
+			shape: "square"
+			tasks: [{
+				id: "33A0000000000026"
+				item: { count: 1, id: "oritech:assembler_block" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A84ED2CAE2D3AA8"]
+			id: "33A0000000000007"
+			shape: "square"
+			tasks: [{
+				id: "33A0000000000028"
+				item: { count: 1, id: "oritech:centrifuge_block" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["338EA495E7CDC4F5"]
+			id: "33A0000000000008"
+			shape: "square"
+			tasks: [{
+				id: "6002526C1347B08E"
+				item: { count: 1, id: "oritech:adamant_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["33A0000000000007"]
+			id: "33A0000000000009"
+			shape: "square"
+			tasks: [{
+				id: "33A000000000002C"
+				item: { count: 1, id: "oritech:laser_arm_block" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33A0000000000009"]
+			id: "33A000000000000A"
+			shape: "square"
+			tasks: [{
+				id: "33A000000000002E"
+				item: { count: 1, id: "oritech:fluxite" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"33A0000000000009"
+				"0CF22DF50A7CEF42"
+			]
+			id: "33A000000000000B"
+			shape: "square"
+			tasks: [{
+				id: "33A000000000002F"
+				item: { count: 1, id: "oritech:atomic_forge_block" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0CF22DF50A7CEF42"
+				"33A000000000000B"
+				"34A000000000000C"
+			]
+			id: "33A000000000000C"
+			shape: "square"
+			tasks: [{
+				id: "4A3E1D3248A0DEC9"
+				item: { count: 1, id: "oritech:duratium_ingot" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33A000000000000B"]
+			id: "33A000000000000D"
+			shape: "square"
+			tasks: [{
+				id: "33A0000000000032"
+				item: { count: 1, id: "oritech:advanced_computing_engine" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["12720503CB3EBDD9"]
+			icon: {
+				id: "oritech:accelerator_controller"
+			}
+			id: "33A000000000000E"
+			shape: "square"
+			tasks: [
+				{
+					id: "33A0000000000034"
+					item: { count: 1, id: "oritech:accelerator_controller" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000035"
+					item: { count: 1, id: "oritech:accelerator_ring" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000036"
+					item: { count: 1, id: "oritech:accelerator_motor" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["33A000000000000E"]
+			id: "33A000000000000F"
+			shape: "square"
+			tasks: [{
+				id: "33A0000000000037"
+				item: { count: 1, id: "oritech:overcharged_crystal" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5ECEED1B9762D1C9"
+				"658DDFA9101683FD"
+			]
+			icon: {
+				id: "oritech:unstable_container"
+			}
+			id: "33A0000000000011"
+			optional: true
+			size: 1.0d
+			tasks: [{
+				id: "33A000000000003A"
+				item: { count: 1, id: "oritech:unstable_container" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"34A0000000000009"
+				"7D67EC5BB3103F85"
+			]
+			id: "33A0000000000012"
+			optional: true
+			tasks: [{
+				id: "33A000000000003B"
+				item: { count: 1, id: "oritech:bio_generator_block" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["34A0000000000009"]
+			id: "33A0000000000013"
+			optional: true
+			tasks: [{
+				id: "33A000000000003D"
+				item: { count: 1, id: "oritech:steam_engine_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4E7193A423351C06"]
+			icon: {
+				id: "oritech:refinery_block"
+			}
+			id: "33A0000000000014"
+			optional: true
+			shape: "square"
+			tasks: [
+				{
+					id: "33A000000000003F"
+					item: { count: 1, id: "oritech:refinery_block" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5FA3FE9378951E33"
+					item: { count: 1, id: "oritech:refinery_module_block" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5ECEED1B9762D1C9"]
+			id: "33A0000000000015"
+			optional: true
+			tasks: [{
+				id: "33A0000000000041"
+				item: { count: 1, id: "oritech:fuel_generator_block" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["658DDFA9101683FD"]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "33A0000000000016"
+			optional: true
+			tasks: [
+				{
+					id: "33A0000000000043"
+					item: { count: 1, id: "oritech:reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000044"
+					item: { count: 1, id: "oritech:reactor_rod" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000045"
+					item: { count: 1, id: "oritech:reactor_fuel_port" }
+					type: "item"
+				}
+				{
+					id: "283B20032978E365"
+					item: { count: 1, id: "oritech:reactor_absorber_port" }
+					type: "item"
+				}
+				{
+					id: "3B6BC2A49B092865"
+					item: { count: 1, id: "oritech:reactor_energy_port" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["33A0000000000006"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:plutonium_pellet"
+			}
+			id: "33A0000000000017"
+			optional: true
+			tasks: [
+				{
+					id: "73F560E29EB1388C"
+					item: { count: 1, id: "oritech:plutonium_pellet" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000046"
+					item: { count: 1, id: "oritech:uranium_pellet" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5ECEED1B9762D1C9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:large_storage_block"
+			}
+			id: "33A0000000000018"
+			optional: true
+			tasks: [{
+				id: "33A0000000000049"
+				item: { count: 1, id: "oritech:large_storage_block" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["33A000000000000C"]
+			id: "33A0000000000019"
+			optional: true
+			tasks: [{
+				id: "33A000000000004C"
+				item: { count: 1, id: "oritech:machine_extender" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["658DDFA9101683FD"]
+			id: "33A000000000001C"
+			optional: true
+			tasks: [
+				{
+					id: "33A0000000000051"
+					item: { count: 1, id: "oritech:enchantment_catalyst_block" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000052"
+					item: { count: 1, id: "oritech:enchanter_block" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5ECEED1B9762D1C9"]
+			icon: {
+				id: "oritech:augment_application_block"
+			}
+			id: "33A000000000001D"
+			optional: true
+			tasks: [{
+				id: "33A0000000000053"
+				item: { count: 1, id: "oritech:augment_application_block" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["33A000000000000F"]
+			id: "55E347198B8E7E3A"
+			shape: "square"
+			tasks: [{
+				id: "3582BFA6821BEEA5"
+				item: { count: 1, id: "oritech:prometheum_ingot" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33A0000000000006"]
+			id: "2A84ED2CAE2D3AA8"
+			shape: "square"
+			tasks: [{
+				id: "17ABC179CE7DD58E"
+				item: { count: 1, id: "oritech:processing_unit" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"6C9254FDCAB50105"
+				"7D67EC5BB3103F85"
+			]
+			dependency_requirement: "one_completed"
+			id: "338EA495E7CDC4F5"
+			shape: "square"
+			tasks: [{
+				id: "6BCFF3B7579D581F"
+				item: { count: 1, id: "oritech:foundry_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"76B5B4D4E06BA049"
+				"5DF611686E33B256"
+			]
+			hide_lock_icon: true
+			id: "18CCFE5BE77D7E63"
+			shape: "none"
+			size: 4.0d
+			tasks: [{
+				id: "33D39E4F4832FF19"
+				item: { count: 1, id: "avaritia:neutron_pile" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7D67EC5BB3103F85"]
+			id: "6C9254FDCAB50105"
+			shape: "square"
+			tasks: [{
+				id: "30244A04AEEB8824"
+				item: { count: 1, id: "oritech:machine_core_1" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["33A000000000000A"]
+			id: "4E7193A423351C06"
+			shape: "square"
+			tasks: [{
+				id: "3ACC52E2CCC08726"
+				item: { count: 1, id: "oritech:energite_ingot" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["33A0000000000014"]
+			id: "0CF22DF50A7CEF42"
+			shape: "square"
+			tasks: [{
+				id: "45D455EB94783517"
+				item: { count: 1, id: "oritech:reinforced_carbon_sheet" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33A0000000000007"]
+			id: "6315CDDA27EB0F1C"
+			shape: "square"
+			tasks: [{
+				id: "2601B175C8C1B0E2"
+				item: { count: 1, id: "oritech:dubios_container" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33A000000000000C"]
+			id: "5ECEED1B9762D1C9"
+			shape: "square"
+			tasks: [{
+				id: "57459CF61217FD07"
+				item: { count: 1, id: "oritech:flux_gate" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"34A0000000000011"
+				"5ECEED1B9762D1C9"
+			]
+			id: "12720503CB3EBDD9"
+			shape: "diamond"
+			tasks: [{
+				id: "79050BAEB5A2B29F"
+				item: { count: 1, id: "oritech:ion_thruster" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["658DDFA9101683FD"]
+			hide_dependent_lines: true
+			id: "3A6541B603D70CE5"
+			shape: "square"
+			tasks: [{
+				id: "5B4CF13E5F16741E"
+				item: { count: 1, id: "oritech:heisenberg_compensator" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6315CDDA27EB0F1C"]
+			id: "2874FBADD5BBFC9C"
+			shape: "square"
+			tasks: [{
+				id: "0CF39410CA438199"
+				item: { count: 1, id: "oritech:unholy_intelligence" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"33A000000000000D"
+				"2874FBADD5BBFC9C"
+				"55599365370A163D"
+			]
+			id: "658DDFA9101683FD"
+			shape: "square"
+			tasks: [{
+				id: "46C7EDF5DC489A52"
+				item: { count: 1, id: "oritech:super_ai_chip" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["33A000000000000E"]
+			id: "5DF611686E33B256"
+			shape: "square"
+			tasks: [{
+				id: "590D9CCEE99CB570"
+				item: { count: 1, id: "oritech:black_hole_block" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DF611686E33B256"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			id: "4454D5123C23F12E"
+			optional: true
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				id: "3B9199CFF15314A6"
+				item: { count: 1, id: "tiab:time_in_a_bottle" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3355E4027B5C12BF"]
+			id: "76B5B4D4E06BA049"
+			shape: "square"
+			tasks: [{
+				id: "2C57DC8B319A1A20"
+				item: { count: 1, id: "avaritia:neutron_collector" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"097FAC43469C9905"
+				"3A6541B603D70CE5"
+			]
+			id: "3355E4027B5C12BF"
+			shape: "square"
+			tasks: [{
+				id: "79198B7671C429DE"
+				item: { count: 1, id: "oritech:particle_collector_block" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["55E347198B8E7E3A"]
+			id: "097FAC43469C9905"
+			shape: "square"
+			tasks: [{
+				id: "2CF52E1F2CCEB95E"
+				item: { count: 1, id: "techreborn:quantum_solar_panel" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55E347198B8E7E3A"]
+			id: "2187F83E8CE6D95E"
+			tasks: [
+				{
+					id: "1358BBDE76B1FC08"
+					item: { count: 1, id: "oritech:promethium_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "556D69009948166C"
+					item: { count: 1, id: "oritech:promethium_axe" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"34A0000000000009"
+				"7D67EC5BB3103F85"
+			]
+			id: "1808D42F73DCEC58"
+			optional: true
+			tasks: [{
+				id: "36736C6AC5B9A561"
+				item: { count: 1, id: "oritech:lava_generator_block" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34A0000000000009"]
+			id: "0085476A07E7C559"
+			optional: true
+			tasks: [{
+				id: "7B321F79C2810D3A"
+				item: { count: 1, id: "oritech:steam_boiler_addon" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33A000000000000F"]
+			id: "351F6A6CD07948E8"
+			rewards: [{
+				id: "05181C5AADAE61E1"
+				item: {
+					count: 1
+					id: "fluxnetworks:flux_configurator"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "487063873E73BC3B"
+				item: { count: 1, id: "fluxnetworks:flux_dust" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0CF22DF50A7CEF42"]
+			id: "36C059CF1CEC2ABC"
+			tasks: [{
+				id: "16D574E16176D3B7"
+				item: { count: 1, id: "oritech:destroyer_block" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+}

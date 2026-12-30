@@ -1,36 +1,23 @@
 {
-  "type": "emendatusenigmatica:dike_deposit",
+  "type": "emendatusenigmatica:vanilla_deposit",
   "dimension": "ad_astra:glacio",
   "biomes": [
     "ad_astra:glacio_snowy_barrens",
     "ad_astra:glacio_ice_peaks"
   ],
-  "registryName": "decursio_glacio_cinnabar_dike",
+  "registryName": "decursio_glacio_cinnabar_vanilla",
   "config": {
-    "blocks": [
-      {
-        "material": "cinnabar",
-        "weight": 80
-      },
-      {
-        "block": "minecraft:redstone_ore",
-        "weight": 19
-      },
-      {
-        "material": "quartz",
-        "weight": 1
-      }
-    ],
+    "material": "cinnabar",
     "fillerTypes": [
       "ad_astra_glacio_stone",
       "minecraft_deepslate",
       "minecraft_tuff"
     ],
-    "chance": 100,
-    "size": 10,
-    "minYLevel": 32,
-    "maxYLevel": 96,
+    "chance": 10,
+    "size": 6,
+    "minYLevel": -64,
+    "maxYLevel": 16,
     "placement": "uniform",
-    "rarity": "rare"
+    "rarity": "common"
   }
 }

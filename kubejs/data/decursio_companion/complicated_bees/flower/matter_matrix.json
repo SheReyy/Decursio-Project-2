@@ -1,0 +1,8 @@
+{
+  "blocks": [
+    "replication:replica_block",
+    "replication:raw_replica_block",
+    "oritech:energite_block",
+    "oritech:fluxite_block"
+  ]
+}

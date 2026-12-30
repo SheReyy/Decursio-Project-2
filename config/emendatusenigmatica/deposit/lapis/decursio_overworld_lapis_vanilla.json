@@ -1,0 +1,28 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_lapis_vanilla",
+  "config": {
+    "material": "lapis",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 2,
+    "size": 7,
+    "minYLevel": -32,
+    "maxYLevel": 32,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

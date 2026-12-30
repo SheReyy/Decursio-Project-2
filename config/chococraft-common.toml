@@ -1,0 +1,36 @@
+#Spawning configuration
+[spawning]
+	#Controls Chocobo Spawn Weight [Default: 10]
+	# Default: 10
+	# Range: > 0
+	chocoboSpawnWeight = 8
+	#Controls Chocobo Pack Size Min [Default: 1]
+	# Default: 1
+	# Range: > 0
+	chocoboPackSizeMin = 2
+	#Controls Chocobo Pack Size Max [Default: 3]
+	# Default: 3
+	# Range: > 0
+	chocoboPackSizeMax = 3
+
+#Chocobo configuration
+[chocobo]
+	#This multiplier controls the tame chance per gysahl used, so .15 results in 15% chance to tame [Default: 0.15]
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	tameChance = 0.15
+	#If certain chocobos are allowed to fly [Default: true]
+	canChocobosFly = true
+	#Determines the maximum interval duration for the Chocobo's ambient sound [Default: 100]
+	# Default: 100
+	# Range: > 1
+	kwehIntervalLimit = 200
+
+#Naming configuration
+[naming]
+	#If taming a chocobo will provide them with a name (unless already named) [Default: true]
+	nameTamedChocobos = true
+	#The list of male names it can choose from if 'nameTamedChocobos' is enabled
+	maleNames = ["Arkio", "Boco", "Choco", "Patch", "Eddie", "Chobi", "Mr. Yellowpuffs", "Oscar", "Wild", "Stitch", "Milo", "Lewis", "Simon", "Bobo", "Chobo", "Caspar", "Chubby", "Flopsy", "Cecil", "Golbez", "Garnet", "Celes", "Crafty", "Sparky", "Skippy", "Whiskers", "Ruffles", "Quistis", "Noctis", "Firecracker", "Blizzard", "Leon", "Jinx", "Beau", "Fury", "Jack", "Snow", "Ace", "Max", "Avian", "Blade", "Blaze", "Dandy", "Pluto", "Titan", "Sparks", "OminousWolf", "TakenDownBro", "Alexander", "Florian", "Deadpine", "JoprebondOdin", "Camus"]
+	#The list of female names it can choose from if 'nameTamedChocobos' is enabled
+	femaleNames = ["Crystal", "Fuzzy", "Flopsy", "Lulu", "Yuna", "Cecil", "Celes", "Selphie", "Whiskers", "Victory", "Liberty", "Emma", "Fortune", "Luna", "Violet", "Lilith", "Lilli", "Jinx", "Coco", "Flora", "Chic", "Ciel", "Fury", "Iris", "Jade", "Joli", "Moon", "Nana", "Nova", "Rose", "Ruby", "Star", "Vega", "Aki", "Fee", "Sky", "Sun", "Amber", "Angel", "Azure", "Belle", "Clair", "Ember", "Fairy", "Jaune", "Jeune", "Jolly", "Olive", "Venus", "Rey", "Lexy", "Lily", "Belle", "Mrs. Bluebelle"]

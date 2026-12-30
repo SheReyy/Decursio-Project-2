@@ -1,0 +1,17 @@
+{
+  "id": "replica",
+  "source": "modded",
+  "localizedName": "Replica",
+  "processedTypes": [
+    "ore"
+  ],
+  "properties": {
+    "materialType": "metal",
+    "harvestLevel": 3
+  },
+  "oreDrop": {
+    "drop": "replication:raw_replica",
+    "min": 1,
+    "max": 1
+  }
+}

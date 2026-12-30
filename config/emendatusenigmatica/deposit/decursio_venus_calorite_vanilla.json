@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:venus",
+  "biomes": [
+    "ad_astra:venus_wastelands",
+    "ad_astra:infernal_venus_barrens"
+  ],
+  "registryName": "decursio_venus_calorite_vanilla",
+  "config": {
+    "material": "calorite",
+    "fillerTypes": [
+      "ad_astra_venus_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 12,
+    "size": 5,
+    "minYLevel": -64,
+    "maxYLevel": 25,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

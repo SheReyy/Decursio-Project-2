@@ -5,6 +5,7 @@
       "type": "emendatusenigmatica:vanilla_deposit",
       "biomes": [],
       "config": {
+        "chance": 8,
         "fillerTypes": [
           "minecraft_stone",
           "minecraft_andesite",
@@ -23,8 +24,7 @@
         "minYLevel": -32,
         "placement": "uniform",
         "rarity": "common",
-        "size": 8,
-        "chance": 8
+        "size": 8
       },
       "dimension": "minecraft:overworld",
       "registryName": "decursio_overworld_lead_vanilla"

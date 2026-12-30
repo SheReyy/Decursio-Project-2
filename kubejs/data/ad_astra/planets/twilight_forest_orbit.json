@@ -1,9 +1,9 @@
 {
-  "solar_system": "ad_astra:solar_system",
+  "solar_system": "ad_astra:proxima_centauri",
   "solar_power": 32,
   "dimension": "decursio:twilight_forest_orbit",
   "oxygen": false,
   "temperature": -270,
   "gravity": 0.0,
-  "tier": 1
+  "tier": 2
 }

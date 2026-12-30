@@ -1,0 +1,34 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "into_the_nether"
+	group: "2A93518553EAD753"
+	icon: {
+		components: {
+			"ftbquests:icon": "eternal_starlight:item/starfire"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0C07E84471B9E74A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["0399E096378D6D49"]
+		id: "68ED90B6D3AEAA30"
+		shape: "square"
+		tasks: [{
+			icon: {
+				components: {
+					"ftbquests:icon": "backpacked:augment/imbued_hide"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4F2E25AE5999827F"
+			structure: "minecraft:fortress"
+			type: "structure"
+		}]
+		x: 1.5d
+		y: 0.5d
+	}]
+}

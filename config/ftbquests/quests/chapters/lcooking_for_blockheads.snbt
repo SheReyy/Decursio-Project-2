@@ -1,0 +1,28 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "lcooking_for_blockheads"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "farmersdelight:item/skillet_gui"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "275EAF75ECF845DC"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["068DE4358EB24B11"]
+		id: "1CE8B2B6227027B5"
+		optional: true
+		tasks: [{
+			id: "5847D1D7EA7C6CC2"
+			item: { count: 1, id: "cookingforblockheads:recipe_book" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

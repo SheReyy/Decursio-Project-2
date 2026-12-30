@@ -58,7 +58,7 @@
   "item.overgeared.iron_pickaxe_head": "Iron Pickaxe Head",
   "item.overgeared.iron_shovel_head": "Iron Shovel Head",
   "item.overgeared.iron_sword_blade": "Iron Sword Blade",
-  "item.overgeared.iron_tongs": "Iron Tongs",
+  "item.overgeared.iron_tongs": "Copper Tongs",
   "item.overgeared.smithing_hammer": "Bronze Hammer",
   "item.overgeared.steel_hammer_head": "Bronze Hammer Head",
   "item.overgeared.copper_smithing_hammer": "Copper Hammer",
@@ -95,9 +95,9 @@
   "item.overgeared.copper_shovel_head": "Copper Shovel Head",
   "item.overgeared.copper_sword": "Copper Sword",
   "item.overgeared.copper_sword_blade": "Copper Sword Blade",
-  "item.overgeared.steel_tong": "Steel Tong Single",
-  "item.overgeared.iron_tong": "Iron Tong Single",
-  "item.overgeared.steel_tongs": "Steel Tongs",
+  "item.overgeared.steel_tong": "Bronze Tong Single",
+  "item.overgeared.iron_tong": "Copper Tong Single",
+  "item.overgeared.steel_tongs": "Bronze Tongs",
   "item.overgeared.stone_axe_head": "Stone Axe Head",
   "item.overgeared.stone_hoe_head": "Stone Hoe Head",
   "item.overgeared.stone_pickaxe_head": "Stone Pickaxe Head",
@@ -300,4 +300,3 @@
   "tooltip.overgeared.item_broken": "Broken",
   "gui.overgeared.jei.category.drafting": "Drafting"
 }
-

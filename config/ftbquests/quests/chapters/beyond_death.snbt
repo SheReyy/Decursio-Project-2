@@ -1,0 +1,1412 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "beyond_death"
+	group: "23BDECBFB42C8164"
+	icon: {
+		components: {
+			"ftbquests:icon": "goety:item/unholy_hat_halo"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "143E531D898C15A4"
+	images: [
+		{
+			height: 1.9873626998854408d
+			id: "08C2D60A8283D1F3"
+			image: "goety:item/full_totem"
+			rotation: -30.0d
+			width: 1.9873626998854408d
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			height: 4.666666666666667d
+			id: "33865740E82ECC87"
+			image: "thaumaturge:block/mirrorframe"
+			rotation: 0.0d
+			width: 4.666666666666667d
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			height: 2.887352689845069d
+			id: "3BA63DABB384BAC8"
+			image: "thaumaturge:block/metal_brass"
+			rotation: 45.0d
+			width: 2.887352689845069d
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			height: 5.424342384010724d
+			id: "16CE1A09E9106499"
+			image: "goety:block/mandala"
+			rotation: 0.0d
+			width: 5.424342384010724d
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.646245640590118d
+			id: "70E3AA460EE93F95"
+			image: "witchery:textures/gui/modonomicon/images/sacrificial_circle.png"
+			rotation: 0.0d
+			width: 2.646245640590118d
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.9999804187746637d
+			id: "445E95978069DABC"
+			image: "goety:block/cursed_cage"
+			rotation: 45.0d
+			width: 1.9999804187746637d
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			height: 3.004933885320819d
+			id: "42BA6CE04763CE64"
+			image: "immersiveengineering:block/stone_decoration/blastbrick_reinforced"
+			rotation: 0.0d
+			width: 3.004933885320819d
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			height: 1.5355534763388008d
+			id: "0EEBF5FB99532082"
+			image: "minecraft:block/sculk_vein"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.5355534763388008d
+			id: "4FD150D35F180A2E"
+			image: "goety:block/haunted_glass"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.8046332518738185d
+			id: "31D2FDAAF5632846"
+			image: "goety:block/haunted_glass"
+			order: 1
+			rotation: 45.0d
+			width: 0.8046332518738185d
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.8046332518738185d
+			id: "7D58313055939785"
+			image: "minecraft:block/sculk_vein"
+			rotation: 45.0d
+			width: 0.8046332518738185d
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			height: 2.1122355578114567d
+			id: "1F0B092254F94AD7"
+			image: "thaumaturge:item/causality_collapser"
+			rotation: 0.0d
+			width: 2.1122355578114567d
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.5355534763388008d
+			id: "3A8C4D72EB8B13BA"
+			image: "goety:block/crypt_vault/vault_top"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.5355534763388008d
+			id: "246057DC1DD922F6"
+			image: "goety:block/haunted_glass"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.5268052124118006d
+			id: "51A496BA350E5F30"
+			image: "goety:textures/entity/projectiles/grapple_hook.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.5268052124118006d
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "3D6AF991BCD3A8F5"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			id: "2C57ED50DFA2DBFE"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			id: "49C62F01BF675789"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			id: "7D80155EDB925852"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			id: "2F7055F96A605FA6"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			id: "2BA48A9BCD0FDC3F"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			height: 2.0049338853208005d
+			id: "6F4E2142094461F3"
+			image: "thaumaturge:item/seal_blank"
+			rotation: 0.0d
+			width: 2.0049338853208005d
+			x: 16.480261405499455d
+			y: 4.236965276139443d
+		}
+		{
+			click_action: "none:"
+			height: 3.2443948642062908d
+			id: "14C7C46B1B5180CC"
+			image: "goety:block/animator_top_activate"
+			order: 1
+			rotation: 45.0d
+			width: 3.2443948642062908d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			click_action: "none:"
+			height: 2.772990343415259d
+			id: "2627E0BC97D0AE67"
+			image: "goety:block/apparition_door_vanished"
+			order: 4
+			rotation: 45.0d
+			width: 2.772990343415259d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			click_action: "none:"
+			height: 2.006957997129833d
+			id: "7991212DC5E9471F"
+			image: "minecraft:block/soul_fire_0"
+			order: 3
+			rotation: -45.0d
+			width: 2.006957997129833d
+			x: 9.53159390524457d
+			y: 3.7460025118834537d
+		}
+		{
+			click_action: "none:"
+			height: 2.006957997129833d
+			id: "10137BA05B71B438"
+			image: "minecraft:block/soul_fire_0"
+			order: 3
+			rotation: 45.0d
+			width: 2.006957997129833d
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			height: 2.1122355578114567d
+			id: "2D92362752FAC5F2"
+			image: "thaumaturge:item/causality_collapser"
+			rotation: 0.0d
+			width: 2.1122355578114567d
+			x: 16.49207499289276d
+			y: 4.238122246958255d
+		}
+		{
+			height: 0.8080068193141092d
+			id: "3491CF43151D4CBD"
+			image: "minecraft:soul_7"
+			rotation: 30.0d
+			width: 0.8080068193141092d
+			x: 8.153815469170212d
+			y: 2.6642716259748553d
+		}
+		{
+			height: 1.6458285376963342d
+			id: "60CF59EABF9F691A"
+			image: "minecraft:soul_7"
+			rotation: -15.0d
+			width: 1.6458285376963342d
+			x: 7.03159390524457d
+			y: 4.251985487710456d
+		}
+		{
+			height: 1.2678571428571428d
+			id: "0B37D94989363DBE"
+			image: "minecraft:soul_7"
+			rotation: 0.0d
+			width: 1.2678571428571428d
+			x: 11.890720732579894d
+			y: 3.055556916281887d
+		}
+		{
+			height: 0.817773564415106d
+			id: "3A0AF80A8DA797B7"
+			image: "minecraft:soul_8"
+			rotation: -15.0d
+			width: 0.817773564415106d
+			x: 10.695316844565546d
+			y: 1.8788080530792612d
+		}
+		{
+			click_action: "none:"
+			height: 2.3783907147051764d
+			id: "46CFCE0F6DD78D47"
+			image: "minecraft:soul_6"
+			order: 3
+			rotation: 0.0d
+			width: 2.3783907147051764d
+			x: 11.375469279204928d
+			y: 5.394321316224925d
+		}
+		{
+			click_action: "none:"
+			height: 2.609849742156076d
+			id: "7852B8E9DEEA3A2A"
+			image: "minecraft:soul_2"
+			order: 3
+			rotation: -60.0d
+			width: 2.609849742156076d
+			x: 7.952000943648386d
+			y: 6.0931981505859625d
+		}
+		{
+			height: 1.0d
+			id: "024D892A253DDE64"
+			image: "minecraft:soul_5"
+			rotation: -150.0d
+			width: 1.0d
+			x: 12.53159390524457d
+			y: 4.751985487710456d
+		}
+		{
+			height: 0.6828015512692525d
+			id: "183CA1151DADF9CB"
+			image: "minecraft:soul_9"
+			rotation: 15.0d
+			width: 0.6828015512692525d
+			x: 10.960622967014523d
+			y: 2.1517672367527183d
+		}
+		{
+			height: 0.7018527977117418d
+			id: "38E02ADC692F766B"
+			image: "minecraft:soul_8"
+			rotation: 45.0d
+			width: 0.7018527977117418d
+			x: 12.346263868824963d
+			y: 3.4687468962286303d
+		}
+		{
+			click_action: "none:"
+			height: 0.7018863769072934d
+			id: "702DD4E508A36FA7"
+			image: "minecraft:soul_9"
+			rotation: 0.0d
+			width: 0.7018863769072934d
+			x: 7.239047878924005d
+			y: 2.817709114565865d
+		}
+		{
+			click_action: "none:"
+			height: 1.5103762644023666d
+			id: "2AF84A55B4DC1A6C"
+			image: "minecraft:soul_6"
+			order: 3
+			rotation: 165.0d
+			width: 1.5103762644023666d
+			x: 8.015323420824714d
+			y: 4.944549911588183d
+		}
+		{
+			click_action: "none:"
+			height: 2.5268052124118006d
+			id: "7F42C739C202F2F7"
+			image: "goety:item/focus/feast_spell"
+			rotation: 90.0d
+			width: 2.5268052124118006d
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 1.0d
+			id: "290FE1836CEEF0A5"
+			image: "ftbchunks:textures/faces/twilightforest/lich.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.017797022902208d
+			y: -1.9188146397395798d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 2.077584699854123d
+			id: "1637C1D8B797D1C2"
+			image: "goety:item/dark_crown"
+			order: 1
+			rotation: 0.0d
+			width: 2.077584699854123d
+			x: 13.01508795758874d
+			y: -2.738074814366936d
+		}
+		{
+			click_action: "open_quest:452A8D805DBB1A56"
+			height: 1.5355534763388008d
+			id: "11BBD3C506624CB6"
+			image: "goety:block/haunted_glass"
+			rotation: 45.0d
+			width: 1.5355534763388008d
+			x: 13.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "5B12FF151F15A596"
+			image: "minecraft:soul_8"
+			rotation: 15.0d
+			width: 1.0625d
+			x: 6.822485832568738d
+			y: 3.042770785827855d
+		}
+		{
+			height: 0.6828015512692525d
+			id: "521EF54089A83355"
+			image: "minecraft:soul_9"
+			rotation: 15.0d
+			width: 0.6828015512692525d
+			x: 7.770338091915839d
+			y: 2.0920092508238497d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6E582C018C63001B"
+				"19BE8E808D7BB331"
+				"62B482F1FB56A42A"
+				"6F29FBA01B67F835"
+				"02B7CAA40452BB3C"
+				"4E04B0198268DF08"
+			]
+			hide_lock_icon: true
+			id: "3364E5BC21EBA21E"
+			shape: "none"
+			size: 2.5d
+			tasks: [
+				{
+					id: "58FD28A2C62D881F"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:aqua" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+				{
+					id: "3A0B6FDD514B8FAF"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:terra" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+				{
+					id: "2AD8A9F0258C479E"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:ignis" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+				{
+					id: "31CA6F79115E2165"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:aer" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+				{
+					id: "0B70728BA135290F"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:perditio" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+				{
+					id: "443D50037F3214A1"
+					item: { components: { "thaumaturge:crystal_aspect": { aspect: "thaumaturge:ordo" } }, count: 1, id: "thaumaturge:essentia_crystal" }
+					type: "item"
+				}
+			]
+			x: 16.480261405499455d
+			y: 4.236965276139443d
+		}
+		{
+			dependencies: [
+				"54684723B0BE4B4C"
+				"1B8134BA99234917"
+				"2EDC419FAC3E2BF2"
+			]
+			id: "60AC525C53B93011"
+			rewards: [
+				{
+					id: "345BEDC2B74AE5AE"
+					item: {
+						components: {
+							"patchouli:book": "goety:black_book"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+				{
+					id: "6165E96FFD7A6A8C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5B2636B190015737"
+				item: { count: 1, id: "goety:cursed_infuser" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60AC525C53B93011"]
+			id: "7C2F98A288399F76"
+			rewards: [{
+				id: "79956AC49B4C59F9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4C309946AFE578B8"
+				item: { count: 1, id: "goety:magic_emerald" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			hide_lock_icon: true
+			id: "5EB767D75240CB33"
+			rewards: [{
+				id: "01A384C1BB900D9D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "none"
+			size: 3.5d
+			tasks: [{
+				id: "4D205B0206C75CBA"
+				item: { count: 1, id: "goety:cursed_ingot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C4FBA9C75B5F5D0"]
+			id: "76840813D9BA1BDB"
+			rewards: [{
+				id: "53A5E57EAF1FB347"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6319FA17DCD64327"
+				item: { count: 1, id: "goety:empty_focus" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7C2F98A288399F76"]
+			id: "41FD7E65EF905B98"
+			rewards: [{
+				id: "251B33BDFF22B73F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1FDA3BBF731D01D5"
+				item: { count: 1, id: "goety:totem_of_souls" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EB767D75240CB33"]
+			id: "2EDC419FAC3E2BF2"
+			rewards: [{
+				id: "4090C3223137C330"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "7707CEA0C3F85FAA"
+					item: { count: 1, id: "goety:cursed_cage" }
+					type: "item"
+				}
+				{
+					id: "117C64AC90EE0C16"
+					item: { count: 1, id: "goety:flame_capture" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76840813D9BA1BDB"]
+			id: "04A0B8ED4753FAFE"
+			rewards: [{
+				id: "38430C72665D2344"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0366710F85A25570"
+				item: { count: 1, id: "goety:dark_wand" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["41FD7E65EF905B98"]
+			id: "4C4FBA9C75B5F5D0"
+			rewards: [{
+				id: "3BA1B0C4BCC90423"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0F53D76388D72C5F"
+					item: { count: 1, id: "goety:dark_altar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "500E12778139CE00"
+					item: { count: 1, id: "goety:pedestal" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C4FBA9C75B5F5D0"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			id: "7B7F0C1CD791A5E7"
+			rewards: [{
+				id: "790E23A3DDE9DDFE"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "none"
+			size: 2.75d
+			tasks: [{
+				id: "3FBDD7062BF3C153"
+				item: { count: 1, id: "goety:arca" }
+				type: "item"
+			}]
+			x: 9.53159390524457d
+			y: 3.7519854877104564d
+		}
+		{
+			dependencies: [
+				"4C4FBA9C75B5F5D0"
+				"21BC2EFB34F22CC8"
+			]
+			hide_lock_icon: true
+			id: "6A728EC60D440999"
+			rewards: [{
+				id: "4C57D57429C47E71"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "41C0CBD91C1E1D92"
+				item: { count: 1, id: "goety:necro_brazier" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6A728EC60D440999"]
+			id: "7850D1674F28EF8D"
+			rewards: [{
+				id: "1D133DCDB46D2F0E"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				count: 4L
+				id: "5B843F845A8A4792"
+				item: { count: 1, id: "goety:dark_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7850D1674F28EF8D"]
+			id: "3710808FF305037E"
+			rewards: [{
+				id: "1EE109C5CFB0926D"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "square"
+			tasks: [{
+				id: "27C410A7C305CC39"
+				item: { count: 1, id: "goety:infernal_tome" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0E45DC50A015318D"]
+			icon: {
+				id: "goety:crone_hat"
+			}
+			id: "4589DE57355D1AE7"
+			rewards: [{
+				id: "250405FACC61991B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:crone"
+				id: "4AAA1DCF850A8A59"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["291497EBC72CBD12"]
+			icon: {
+				id: "goety:malefic_helm"
+			}
+			id: "4AF385B9E9CCBB5D"
+			rewards: [{
+				id: "57F4233B99103E5D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:heresiarch"
+				id: "53F3E23A84AC30E5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4589DE57355D1AE7"
+				"4AF385B9E9CCBB5D"
+				"3A7D94F34C8485D9"
+				"3710808FF305037E"
+			]
+			hide_lock_icon: true
+			icon: {
+				id: "goety:unholy_hat_halo"
+			}
+			id: "03F0BB0234EAB22A"
+			rewards: [{
+				id: "0772AABDD8A4BF59"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			size: 2.4375d
+			tasks: [{
+				entity: "goety:apostle"
+				icon: {
+					id: "goety:unholy_hat"
+				}
+				id: "4E080A17B743CD96"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03F0BB0234EAB22A"]
+			hide_lock_icon: true
+			icon: {
+				id: "goety:forbidden_scroll"
+			}
+			id: "08E6A002A2FA9F95"
+			rewards: [{
+				id: "6B97DCE9D3C8ECC7"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				id: "154DACC840EDBB53"
+				item: { count: 1, id: "goety:forbidden_scroll" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CCCDA6F543DE908"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "goety:item/eternal_cauldron"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "38C3939D79CB9859"
+			optional: true
+			rewards: [
+				{
+					id: "1B0E4EB3FB66610B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3B78521939D18DFF"
+					item: {
+						components: {
+							"patchouli:book": "goety:witches_brew"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6412C05090A5BE0A"
+					item: { count: 1, id: "goety:witch_cauldron" }
+					type: "item"
+				}
+				{
+					id: "2CC50D186104CB56"
+					item: { count: 1, id: "goety:soul_candlestick" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			hide_lock_icon: true
+			id: "1B8134BA99234917"
+			rewards: [{
+				id: "67664255C573B5B5"
+				item: {
+					components: {
+						"patchouli:book": "goety:black_book"
+					}
+					count: 1
+					id: "patchouli:guide_book"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.4375d
+			tasks: [{
+				id: "64434900C4195F4C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(goety:shade_stone)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"54684723B0BE4B4C"
+				"5FD00CB094C6A85D"
+			]
+			hide_lock_icon: true
+			id: "21BC2EFB34F22CC8"
+			shape: "none"
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				icon: {
+					components: {
+						"ftbquests:icon": "inkbound:item/page_caverns"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "68F7D7EDA3F56C10"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["59DF7917A4DC32A2"]
+			icon: {
+				id: "goety:withered_manuscript"
+			}
+			id: "3A7D94F34C8485D9"
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:wither_necromancer"
+				icon: {
+					id: "goety:nether_staff"
+				}
+				id: "3BEF1C78C1FAFF5B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08E6A002A2FA9F95"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "mekanism:item/empty"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "452A8D805DBB1A56"
+			shape: "none"
+			size: 0.25d
+			tasks: [
+				{
+					id: "16851A6A1350A620"
+					item: { count: 1, id: "goety:undeath_potion" }
+					type: "item"
+				}
+				{
+					advancement: "goety:goety/become_lich"
+					criterion: ""
+					icon: {
+						id: "goety:nameless_crown"
+					}
+					id: "06221F398B1C3869"
+					type: "advancement"
+				}
+			]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"54684723B0BE4B4C"
+				"79BED1FF80B174DF"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:swamp_hut"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "39E526568F917F99"
+			tasks: [{
+				id: "2104839D485EAEDF"
+				structure: "goety:blighted_shack"
+				type: "structure"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39E526568F917F99"]
+			id: "0E45DC50A015318D"
+			tasks: [{
+				icon: {
+					id: "goety:crystal_ball"
+				}
+				id: "3CD58BF092A5B8AB"
+				interaction_type: "block"
+				to_interact: "goety:crystal_ball"
+				type: "interaction"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"54684723B0BE4B4C"
+				"79BED1FF80B174DF"
+			]
+			dependency_requirement: "one_completed"
+			id: "291497EBC72CBD12"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "backpacked:augment/imbued_hide"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "53A5D7CC91C34018"
+				structure: "goety:ruined_monastery"
+				type: "structure"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"08E6A002A2FA9F95"
+				"3364E5BC21EBA21E"
+			]
+			hide_lock_icon: true
+			id: "61EB2BE8FC59BF82"
+			shape: "none"
+			size: 3.4375d
+			tasks: [{
+				id: "4BE9188BBEA5DC3D"
+				item: { count: 1, id: "thaumaturge:thaumonomicon" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"68ED90B6D3AEAA30"
+				"79BED1FF80B174DF"
+			]
+			dependency_requirement: "one_completed"
+			id: "59DF7917A4DC32A2"
+			tasks: [{
+				id: "4FB025AA82EC9916"
+				item: { count: 1, id: "goety:blazing_horn" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CCCDA6F543DE908"]
+			id: "69937372B8A1E89A"
+			tasks: [{
+				id: "77A6598A0A4E5D28"
+				item: { count: 1, id: "goety:wicked_boline" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"60AC525C53B93011"
+				"582271C8FD07D873"
+				"19D4516ECF433D9D"
+			]
+			hide_lock_icon: true
+			id: "1CCCDA6F543DE908"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				id: "699E03825FBEC8BC"
+				item: { count: 1, id: "goety:pale_steel_ingot" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["69937372B8A1E89A"]
+			icon: {
+				id: "goety:nightshade_blossom"
+			}
+			id: "05086F5D3ACA65C5"
+			tasks: [
+				{
+					id: "26C2EE339A155EB4"
+					item: { count: 1, id: "goety:nightshade_seeds" }
+					type: "item"
+				}
+				{
+					id: "73A35C2D12371B8B"
+					item: { count: 1, id: "goety:nightshade_blossom" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"38C3939D79CB9859"
+				"54684723B0BE4B4C"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:flying_ointment"
+			}
+			id: "6F29FBA01B67F835"
+			shape: "none"
+			tasks: [{
+				id: "6FFAA240C5E9077E"
+				item: { count: 1, id: "goety:flying_ointment" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"38C3939D79CB9859"
+				"7850D1674F28EF8D"
+			]
+			hide_dependency_lines: true
+			id: "02B7CAA40452BB3C"
+			shape: "none"
+			tasks: [{
+				id: "2B871CC6C13F2C78"
+				item: { count: 1, id: "goety:ashen_unguent" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
+			id: "19BE8E808D7BB331"
+			shape: "none"
+			tasks: [{
+				id: "60B6B424FFC6DAD0"
+				item: { count: 1, id: "goety:aging_cream" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
+			id: "62B482F1FB56A42A"
+			shape: "none"
+			tasks: [{
+				id: "3BCC1B87AC2E833D"
+				item: { count: 1, id: "goety:concord_paste" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
+			id: "6E582C018C63001B"
+			shape: "none"
+			tasks: [{
+				id: "238289A63372E1E6"
+				item: { count: 1, id: "goety:ember_balm" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["38C3939D79CB9859"]
+			hide_dependency_lines: true
+			icon: {
+				id: "goety:resilience_lotion"
+			}
+			id: "4E04B0198268DF08"
+			shape: "none"
+			tasks: [{
+				id: "51CC50C6D60C13BF"
+				item: { count: 1, id: "goety:resilience_lotion" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"38C1E17CF5C5B6A8"
+				"35810BB7EF3A86AB"
+			]
+			id: "582271C8FD07D873"
+			tasks: [{
+				id: "5BEC47CD7691C386"
+				item: { count: 1, id: "emendatusenigmatica:steel_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"54684723B0BE4B4C"
+				"68ED90B6D3AEAA30"
+			]
+			hide_lock_icon: true
+			icon: {
+				id: "immersiveengineering:blastbrick"
+			}
+			id: "35810BB7EF3A86AB"
+			shape: "none"
+			size: 2.75d
+			tasks: [{
+				count: 27L
+				id: "078135801BC91A12"
+				item: { count: 1, id: "immersiveengineering:blastbrick" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			icon: {
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "48B2F0D49389200A"
+			size: 1.25d
+			tasks: [{
+				count: 27L
+				id: "25B113126D0E05DE"
+				item: { count: 1, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["48B2F0D49389200A"]
+			icon: {
+				id: "immersiveengineering:coal_coke"
+			}
+			id: "38C1E17CF5C5B6A8"
+			size: 1.0d
+			tasks: [
+				{
+					id: "036787561296F773"
+					item: { count: 1, id: "immersiveengineering:coal_coke" }
+					type: "item"
+				}
+				{
+					id: "77489EFE2775034C"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(immersiveengineering:treated_wood)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			id: "19D4516ECF433D9D"
+			tasks: [{
+				count: 8L
+				icon: {
+					id: "immersiveengineering:alloy_smelter"
+				}
+				id: "03E13D1CFB769371"
+				item: { count: 1, id: "immersiveengineering:alloybrick" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4C4FBA9C75B5F5D0"]
+			id: "79BED1FF80B174DF"
+			shape: "gear"
+			tasks: [{
+				id: "60365331E2B076F3"
+				item: { count: 1, id: "goety:pale_crystal_ball" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69937372B8A1E89A"]
+			icon: {
+				id: "goety:henbane_flower"
+			}
+			id: "1B6C6BFC5638D5B7"
+			shape: "gear"
+			tasks: [
+				{
+					id: "22B40CBF8A5AC873"
+					item: { count: 1, id: "goety:henbane_seeds" }
+					type: "item"
+				}
+				{
+					id: "168F157543C62B7F"
+					item: { count: 1, id: "goety:henbane_flower" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1B6C6BFC5638D5B7"]
+			id: "34AD9CDF9CFDAF58"
+			shape: "gear"
+			tasks: [{
+				id: "5302FC7D23062BFD"
+				item: { count: 1, id: "goety:witch_pole" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["35810BB7EF3A86AB"]
+			id: "229C8D57DBFC7A25"
+			shape: "diamond"
+			tasks: [{
+				id: "486F54D745517C8E"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(immersiveengineering:treated_wood)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			icon: {
+				components: {
+					"ftbquests:icon": "born_in_chaos_v1:item/darkatrium"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "730F6D4EB22788CE"
+			optional: true
+			rewards: [{
+				id: "73DAEF7B93EB56B6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			tasks: [{
+				entity: "goety:wight"
+				id: "4CFF038C999A635F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["730F6D4EB22788CE"]
+			id: "1F23D907E6F95562"
+			optional: true
+			rewards: [{
+				id: "4755D5F174E62082"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4643865F6EFB9F9F"
+				item: { count: 1, id: "goety:black_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1F23D907E6F95562"]
+			id: "5ED44BC3DCD16822"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "2339040B828B422D"
+				item: { count: 1, id: "transmutation:transmutation_table" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+	]
+}

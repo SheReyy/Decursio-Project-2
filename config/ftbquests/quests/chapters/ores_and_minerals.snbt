@@ -1,0 +1,708 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ores_and_minerals"
+	group: ""
+	icon: {
+		id: "irons_jewelry:onyx"
+	}
+	id: "11A8BF6218D68523"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			icon: {
+				id: "emendatusenigmatica:coal_ore"
+			}
+			id: "7A01000000000001"
+			tasks: [{
+				id: "7A02000000000001"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			icon: {
+				id: "emendatusenigmatica:copper_ore"
+			}
+			id: "7A01000000000002"
+			tasks: [{
+				id: "7A02000000000002"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:iron_ore"
+			}
+			id: "7A01000000000003"
+			tasks: [{
+				id: "7A02000000000003"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:gold_ore"
+			}
+			id: "7A01000000000004"
+			tasks: [{
+				id: "7A02000000000004"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:redstone_deepslate_ore"
+			}
+			id: "7A01000000000005"
+			tasks: [{
+				id: "7A02000000000005"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:lapis_ore"
+			}
+			id: "7A01000000000006"
+			tasks: [{
+				id: "7A02000000000006"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:diamond_deepslate_ore"
+			}
+			id: "7A01000000000007"
+			tasks: [{
+				id: "7A02000000000007"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:emerald_ore"
+			}
+			id: "7A01000000000008"
+			tasks: [{
+				id: "7A02000000000008"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:tin_ore"
+			}
+			id: "7A01000000000009"
+			tasks: [{
+				id: "7A02000000000009"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			icon: {
+				id: "emendatusenigmatica:lead_ore"
+			}
+			id: "7A0100000000000A"
+			tasks: [{
+				id: "7A0200000000000A"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			icon: {
+				id: "emendatusenigmatica:silver_ore"
+			}
+			id: "7A0100000000000B"
+			tasks: [{
+				id: "7A0200000000000B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4858C88A111C28A9"]
+			icon: {
+				id: "emendatusenigmatica:zinc_ore"
+			}
+			id: "7A0100000000000C"
+			tasks: [{
+				id: "7A0200000000000C"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			icon: {
+				id: "emendatusenigmatica:nickel_deepslate_ore"
+			}
+			id: "7A0100000000000D"
+			tasks: [{
+				id: "7A0200000000000D"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			icon: {
+				id: "emendatusenigmatica:bauxite_deepslate_ore"
+			}
+			id: "7A0100000000000E"
+			tasks: [{
+				id: "7A0200000000000E"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7C0008C2E25EAF12"]
+			icon: {
+				id: "emendatusenigmatica:osmium_ore"
+			}
+			id: "7A0100000000000F"
+			tasks: [{
+				id: "7A0200000000000F"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6D7CF225620A203B"]
+			icon: {
+				id: "emendatusenigmatica:uranium_deepslate_ore"
+			}
+			id: "7A01000000000010"
+			tasks: [{
+				id: "7A02000000000010"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			icon: {
+				id: "emendatusenigmatica:tungsten_deepslate_ore"
+			}
+			id: "7A01000000000011"
+			tasks: [{
+				id: "7A02000000000011"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			icon: {
+				id: "emendatusenigmatica:platinum_deepslate_ore"
+			}
+			id: "7A01000000000012"
+			tasks: [{
+				id: "7A02000000000012"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:quartz_netherrack_ore"
+			}
+			id: "7A01000000000013"
+			tasks: [{
+				id: "7A02000000000013"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			icon: {
+				id: "emendatusenigmatica:salt_ore"
+			}
+			id: "7A01000000000014"
+			tasks: [{
+				id: "7A02000000000014"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4858C88A111C28A9"]
+			icon: {
+				id: "emendatusenigmatica:amber_ore"
+			}
+			id: "7A01000000000015"
+			tasks: [{
+				id: "7A02000000000015"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0DACB83CC0CC7742"]
+			icon: {
+				id: "emendatusenigmatica:aquamarine_sand_ore"
+			}
+			id: "7A01000000000016"
+			tasks: [{
+				id: "7A02000000000016"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["54684723B0BE4B4C"]
+			icon: {
+				id: "emendatusenigmatica:jade_ore"
+			}
+			id: "7A01000000000017"
+			tasks: [{
+				id: "7A02000000000017"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:peridot_ore"
+			}
+			id: "7A01000000000018"
+			tasks: [{
+				id: "7A02000000000018"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:sapphire_deepslate_ore"
+			}
+			id: "7A01000000000019"
+			tasks: [{
+				id: "7A02000000000019"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "emendatusenigmatica:ruby_deepslate_ore"
+			}
+			id: "7A0100000000001A"
+			tasks: [{
+				id: "7A0200000000001A"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0DACB83CC0CC7742"]
+			icon: {
+				id: "emendatusenigmatica:rock_crystal_deepslate_ore"
+			}
+			id: "7A0100000000001B"
+			tasks: [{
+				id: "7A0200000000001B"
+				type: "checkmark"
+			}]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "7A0100000000001C"
+			tasks: [{
+				id: "7A0200000000001C"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "irons_jewelry:garnet"
+			}
+			id: "7A0100000000001D"
+			tasks: [{
+				id: "7A0200000000001D"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "irons_jewelry:moonstone"
+			}
+			id: "7A0100000000001E"
+			tasks: [{
+				id: "7A0200000000001E"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "irons_jewelry:onyx"
+			}
+			id: "7A0100000000001F"
+			tasks: [{
+				id: "7A0200000000001F"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			icon: {
+				id: "irons_jewelry:topaz"
+			}
+			id: "7A01000000000020"
+			tasks: [{
+				id: "7A02000000000020"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["35E70DAAE0EDF913"]
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "7A01000000000021"
+			tasks: [{
+				id: "7A02000000000021"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6D7CF225620A203B"]
+			icon: {
+				id: "emendatusenigmatica:fluorite_netherrack_ore"
+			}
+			id: "7A01000000000022"
+			tasks: [{
+				id: "7A02000000000022"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			icon: {
+				id: "emendatusenigmatica:saltpeter_netherrack_ore"
+			}
+			id: "7A01000000000023"
+			tasks: [{
+				id: "7A02000000000023"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			icon: {
+				id: "emendatusenigmatica:firestone_netherrack_ore"
+			}
+			id: "7A01000000000024"
+			tasks: [{
+				id: "7A02000000000024"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0399E096378D6D49"]
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "7A01000000000025"
+			tasks: [{
+				id: "7A02000000000025"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:cloggrum_depthrock_ore"
+			}
+			id: "7A01000000000026"
+			tasks: [{
+				id: "7A02000000000026"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:froststeel_shiverstone_ore"
+			}
+			id: "7A01000000000027"
+			tasks: [{
+				id: "7A02000000000027"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:utherium_depthrock_ore"
+			}
+			id: "7A01000000000028"
+			tasks: [{
+				id: "7A02000000000028"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:regalium_depthrock_ore"
+			}
+			id: "7A01000000000029"
+			tasks: [{
+				id: "7A02000000000029"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:ember_depthrock_ore"
+			}
+			id: "7A0100000000002A"
+			tasks: [{
+				id: "7A0200000000002A"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0ED55717CE6071E6"]
+			icon: {
+				id: "emendatusenigmatica:rogdorium_dreadrock_ore"
+			}
+			id: "7A0100000000002B"
+			tasks: [{
+				id: "7A0200000000002B"
+				type: "checkmark"
+			}]
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["34A0000000000008"]
+			icon: {
+				id: "emendatusenigmatica:desh_moon_stone_ore"
+			}
+			id: "7A0100000000002C"
+			tasks: [{
+				id: "7A0200000000002C"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["34A000000000000B"]
+			icon: {
+				id: "emendatusenigmatica:ostrum_mars_stone_ore"
+			}
+			id: "7A0100000000002D"
+			tasks: [{
+				id: "7A0200000000002D"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["34A000000000000F"]
+			icon: {
+				id: "emendatusenigmatica:calorite_venus_stone_ore"
+			}
+			id: "7A0100000000002E"
+			tasks: [{
+				id: "7A0200000000002E"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4858C88A111C28A9"]
+			icon: {
+				id: "emendatusenigmatica:cinnabar_ore"
+			}
+			id: "7A0100000000002F"
+			tasks: [{
+				id: "7A0200000000002F"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0AB830CBECE3E7C6"]
+			icon: {
+				id: "emendatusenigmatica:deepsilver_grimstone_ore"
+			}
+			id: "7A01000000000030"
+			tasks: [{
+				id: "7A02000000000030"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0AB830CBECE3E7C6"]
+			icon: {
+				id: "emendatusenigmatica:malarite_grimstone_ore"
+			}
+			id: "7A01000000000031"
+			tasks: [{
+				id: "7A02000000000031"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0AB830CBECE3E7C6"]
+			icon: {
+				id: "emendatusenigmatica:starcore_grimstone_ore"
+			}
+			id: "7A01000000000032"
+			tasks: [{
+				id: "7A02000000000032"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0AB830CBECE3E7C6"]
+			icon: {
+				id: "emendatusenigmatica:starlit_diamond_grimstone_ore"
+			}
+			id: "7A01000000000033"
+			tasks: [{
+				id: "7A02000000000033"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"0AB830CBECE3E7C6"
+				"0C0F885E71BCB665"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "emendatusenigmatica:replica_grimstone_ore"
+			}
+			id: "7A01000000000034"
+			tasks: [{
+				id: "7A02000000000034"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5371219280852555"]
+			icon: {
+				id: "emendatusenigmatica:draconium_end_stone_ore"
+			}
+			id: "7A01000000000035"
+			tasks: [{
+				id: "7A02000000000035"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 12.0d
+		}
+	]
+}

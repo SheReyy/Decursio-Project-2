@@ -1,0 +1,187 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "equivalent_exchange"
+	group: "5644AB8B1E234C77"
+	icon: {
+		id: "rep_ae2_bridge:matter_storage_cell_1k"
+	}
+	id: "59F99137F6E5BA56"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0C0F885E71BCB665"
+				"0AB830CBECE3E7C6"
+			]
+			dependency_requirement: "one_completed"
+			id: "22C5EBB5F1C48C8D"
+			shape: "square"
+			tasks: [{
+				id: "6C78A97C076F4429"
+				item: { count: 1, id: "replication:raw_replica" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["22C5EBB5F1C48C8D"]
+			id: "50852EDBF8EABCF5"
+			shape: "square"
+			tasks: [{
+				id: "604C9266A3BBBB82"
+				item: { count: 1, id: "replication:replica_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"50852EDBF8EABCF5"
+				"6D7CF225620A203B"
+			]
+			id: "2814A43CE2CD5CF6"
+			shape: "square"
+			tasks: [{
+				id: "1ACDD07E02B8D706"
+				item: { count: 1, id: "replicatemekanism:replica_dust" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"2814A43CE2CD5CF6"
+				"7620311557C888D9"
+			]
+			id: "70DCC5C5A116F0FC"
+			shape: "square"
+			tasks: [{
+				id: "2CF701409D76A361"
+				item: { count: 1, id: "replicatemekanism:replica_alloy" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"70DCC5C5A116F0FC"
+				"5CD4012A889890BF"
+			]
+			id: "297207D0D7342253"
+			shape: "square"
+			tasks: [{
+				id: "20EB057B233DDF8A"
+				item: { count: 1, id: "replicatemekanism:replica_control_circuit" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2814A43CE2CD5CF6"]
+			id: "5CD4012A889890BF"
+			shape: "square"
+			tasks: [{
+				id: "70C99A7044372470"
+				item: { count: 1, id: "replicatemekanism:replica_incomplete_control_circuit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["297207D0D7342253"]
+			id: "22C4CD0A03D40604"
+			optional: true
+			tasks: [{
+				id: "45C7D7CE91333738"
+				item: { count: 1, id: "replicatemekanism:forensic_chamber" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["297207D0D7342253"]
+			id: "78F1315524FDD90E"
+			optional: true
+			tasks: [{
+				id: "08E7F9F16F08C354"
+				item: { count: 1, id: "replicatemekanism:imaginator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["297207D0D7342253"]
+			id: "211B618BA2978AB8"
+			optional: true
+			tasks: [{
+				id: "61A5C5F350054A95"
+				item: { count: 1, id: "replicatemekanism:collapser" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50852EDBF8EABCF5"]
+			id: "26EC9A22E869F74E"
+			optional: true
+			tasks: [{
+				id: "2BC661F621006B4C"
+				item: { count: 1, id: "replication:matter_network_pipe" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["50852EDBF8EABCF5"]
+			id: "2AFF8AECBC6F7467"
+			optional: true
+			tasks: [{
+				id: "49346B2293ED5CAE"
+				item: { count: 1, id: "replication:matter_tank" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["297207D0D7342253"]
+			id: "4BA12145299D8DD0"
+			optional: true
+			tasks: [{
+				id: "77AE216EFBCC2A57"
+				item: { count: 1, id: "replication:chip_storage" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"31A0000000000018"
+				"297207D0D7342253"
+			]
+			id: "55599365370A163D"
+			shape: "diamond"
+			tasks: [{
+				id: "1D385A25C992EBCD"
+				item: { count: 1, id: "replication:memory_chip" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+	]
+}

@@ -1,0 +1,41 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "natures_spirit:scorched_dunes",
+    "natures_spirit:stratified_desert",
+    "natures_spirit:lively_dunes",
+    "natures_spirit:blooming_dunes",
+    "natures_spirit:drylands",
+    "natures_spirit:red_sandy_river",
+    "natures_spirit:pink_sandy_river",
+    "natures_spirit:sandy_river"
+  ],
+  "registryName": "decursio_overworld_gold_vanilla_desert",
+  "config": {
+    "material": "gold",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 50,
+    "size": 9,
+    "minYLevel": 32,
+    "maxYLevel": 256,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

@@ -5,6 +5,19 @@
       "name": "Iam_Rey",
       "uniqueId": "832eb159-e4a5-43d8-8e6f-4000d0c0452b"
     },
+    "time": 1798561016611,
+    "type": "Heap dump summary",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/tI9LdG7RwM"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Iam_Rey",
+      "uniqueId": "832eb159-e4a5-43d8-8e6f-4000d0c0452b"
+    },
     "time": 1796077225943,
     "type": "Profiler",
     "data": {

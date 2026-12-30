@@ -1,0 +1,18 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [],
+  "registryName": "decursio_nether_uranium_vanilla",
+  "config": {
+    "material": "uranium",
+    "fillerTypes": [
+      "minecraft_netherrack"
+    ],
+    "chance": 10,
+    "size": 8,
+    "minYLevel": 8,
+    "maxYLevel": 112,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

@@ -268,7 +268,7 @@ buttonXOffset = 0
 # Default: 0
 # Range: -100000000 ~ 100000000
 buttonYOffset = 0
-# Default: -64
+# Default: -63
 # Range: -100000000 ~ 100000000
 last_bedrock_y_level = -64
 composite_temperature = [0.35, 0.35, 0.35, 0.55, 0.9, 0.82, 0.1, -0.1, -0.3, -0.75, -0.75, -0.8]

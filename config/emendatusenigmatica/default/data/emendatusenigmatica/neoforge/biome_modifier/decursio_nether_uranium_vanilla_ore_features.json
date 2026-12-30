@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "emendatusenigmatica:decursio_nether_uranium_vanilla",
+  "step": "underground_ores"
+}

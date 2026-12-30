@@ -1,0 +1,4 @@
+#Only show matter values in Integrated Terminals while Shift is held, with a hint line otherwise.
+require_shift = false
+#Show matter values below 1000 with up to two decimals, such as 0.25, instead of rounded up to a whole number. Applies to every Replication matter tooltip, not only Integrated Terminals.
+exact_values = false

@@ -1,0 +1,28 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:overworld",
+  "biomes": [],
+  "registryName": "decursio_overworld_nickel_vanilla",
+  "config": {
+    "material": "nickel",
+    "fillerTypes": [
+      "minecraft_stone",
+      "minecraft_andesite",
+      "minecraft_diorite",
+      "minecraft_granite",
+      "minecraft_tuff",
+      "minecraft_deepslate",
+      "natures_spirit_chert",
+      "natures_spirit_kaolin",
+      "natures_spirit_pink_sandstone",
+      "natures_spirit_travertine",
+      "natures_spirit_white_chalk"
+    ],
+    "chance": 7,
+    "size": 5,
+    "minYLevel": -64,
+    "maxYLevel": 24,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

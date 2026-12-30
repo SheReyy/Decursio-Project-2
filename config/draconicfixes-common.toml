@@ -1,7 +1,7 @@
 [chaosAltar]
 	#Enables the Chaos Altar: it appears when the Chaos Guardian dies and can respawn the island's
 	#Chaos Crystal and Guardian for a cost. When false, the altar does nothing and is not auto-placed.
-	enabled = true
+	enabled = false
 	#Item id, e.g. minecraft:end_crystal. An unknown id disables the altar.
 	costItem = "minecraft:end_crystal"
 	#How many cost items one respawn uses (taken from the hand used to click).

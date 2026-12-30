@@ -1,0 +1,15 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.09,
+  "conditions": {
+    "complicated_bees:block_under": {
+      "block": "undergarden:froststeel_block"
+    },
+    "complicated_bees:dimension": {
+      "dimension": "undergarden:undergarden"
+    }
+  },
+  "first": "decursio_companion:cloggrum",
+  "result": "decursio_companion:froststeel",
+  "second": "complicated_bees:gelid"
+}

@@ -1,0 +1,862 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "pretty_pipes"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "prettypipes:wrench"
+	}
+	id: "402E512B0F1B54E7"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7CDBFE9668BCA80F"]
+			hide_dependent_lines: true
+			id: "70F671306CCC05E9"
+			rewards: [
+				{
+					id: "7784DF0536D176B9"
+					type: "xp"
+					xp: 70
+				}
+				{
+					count: 4
+					id: "6984F77DEC97FEC8"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				id: "5B7BF6E3FD9CF4F1"
+				item: { count: 1, id: "prettypipes:blank_module" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5FA1408B5D1DE7A7"]
+			id: "6709D2848292A603"
+			rewards: [
+				{
+					id: "593D114286F3314F"
+					type: "xp"
+					xp: 130
+				}
+				{
+					count: 4
+					id: "46DA6681CA769F26"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "75DA7933484E253E"
+				item: { count: 1, id: "prettypipes:item_terminal" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6709D2848292A603"]
+			id: "2A2129B40911ADA4"
+			rewards: [
+				{
+					id: "0541662677FB5F7D"
+					type: "xp"
+					xp: 290
+				}
+				{
+					id: "0B25133963B5224F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "2A27DDC181C047D2"
+				item: { count: 1, id: "prettypipes:crafting_terminal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["79ACA0AC96723232"]
+			id: "5FA1408B5D1DE7A7"
+			rewards: [
+				{
+					id: "740E32EA3C6FC99A"
+					type: "xp"
+					xp: 115
+				}
+				{
+					count: 4
+					id: "01DC4400CCE7C38F"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "331EC46AEB9AE491"
+				item: { count: 1, id: "prettypipes:high_extraction_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7C32C949C42BD31D"]
+			id: "1B0A0E7D7B0519EB"
+			rewards: [
+				{
+					id: "090E613FB640220B"
+					type: "xp"
+					xp: 115
+				}
+				{
+					count: 4
+					id: "3B81578530504A62"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "63D0AC43671402B7"
+				item: { count: 1, id: "prettypipes:high_retrieval_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4BB3B778D84EB384"]
+			id: "2CDBB7CABF6FF643"
+			rewards: [{
+				id: "16148AA3FD79607A"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "1EBE485DF461FFE2"
+				item: { count: 1, id: "prettypipes:high_speed_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7B1043AFA9A1F7AF"]
+			id: "653C07BCEDA39B07"
+			rewards: [{
+				id: "120E5639B0E51E6A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5B0F3719D9D6F994"
+				item: { count: 1, id: "prettypipes:medium_crafting_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3B019B8B52B1D2FA"]
+			id: "79ACA0AC96723232"
+			rewards: [{
+				id: "059BD8F0EA87D64D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "14CBE909D16ABF24"
+				item: { count: 1, id: "prettypipes:medium_extraction_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["779A6A076EFFCDD9"]
+			id: "7B34003143526FA0"
+			rewards: [
+				{
+					id: "2B6FE52652D527EC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "3BED7FBEAAFA2A8F"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "604D49172A0A0778"
+				item: { count: 1, id: "prettypipes:medium_filter_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["338BEC246ECB4A8B"]
+			id: "506DB87B2C4929B6"
+			rewards: [{
+				id: "39C61A518F3BDF06"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3B16821AEFC052D9"
+				item: { count: 1, id: "prettypipes:medium_high_priority_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6362755830E57373"]
+			id: "6FDB62F6E62DAB99"
+			rewards: [{
+				id: "6E6890C65C69C56D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0B2B19CA9A00F4B6"
+				item: { count: 1, id: "prettypipes:medium_low_priority_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0D3567125D0D04A2"]
+			id: "7C32C949C42BD31D"
+			rewards: [{
+				id: "1DDF07CC5FD6679E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "1F738D9C9E9A8E51"
+				item: { count: 1, id: "prettypipes:medium_retrieval_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1BD7773C4F2B71EC"]
+			id: "4BB3B778D84EB384"
+			rewards: [
+				{
+					id: "126FFAFA0C3C9046"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "557FFBCC4ADDE91B"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "53F53F30DC8809B5"
+				item: { count: 1, id: "prettypipes:medium_speed_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "7B1043AFA9A1F7AF"
+			rewards: [{
+				id: "7EA13BC6F5401B3A"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "358ED998349B7682"
+				item: { count: 1, id: "prettypipes:low_crafting_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "3B019B8B52B1D2FA"
+			rewards: [{
+				id: "270B3E6F8F4B7BE8"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "17E76FD3FFE01E06"
+				item: { count: 1, id: "prettypipes:low_extraction_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "779A6A076EFFCDD9"
+			rewards: [
+				{
+					id: "5D8FD817D05B8C25"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "78D6E609FA3AEB80"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "14312A4F6CCBA94B"
+				item: { count: 1, id: "prettypipes:low_filter_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "338BEC246ECB4A8B"
+			rewards: [{
+				id: "1EFC7F9AD361C482"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "50EB86EB6E6D5061"
+				item: { count: 1, id: "prettypipes:low_high_priority_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "6362755830E57373"
+			rewards: [{
+				id: "36E4D40A6DE07B2D"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "76897FB052E6A17C"
+				item: { count: 1, id: "prettypipes:low_low_priority_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "0D3567125D0D04A2"
+			rewards: [{
+				id: "00143A49CE6E5CAB"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "087837BADEA009C1"
+				item: { count: 1, id: "prettypipes:low_retrieval_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "1BD7773C4F2B71EC"
+			rewards: [
+				{
+					id: "0024F79BCC3E77F3"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "712C0721E6C8FFA9"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4582D080AFE231DE"
+				item: { count: 1, id: "prettypipes:low_speed_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["653C07BCEDA39B07"]
+			id: "0B8D57D7DEE4D75F"
+			rewards: [{
+				id: "6C8F67A8E3A03AF2"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "4FFBA10284F9C7B1"
+				item: { count: 1, id: "prettypipes:high_crafting_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7B34003143526FA0"]
+			id: "1272C005931EAC65"
+			rewards: [{
+				id: "56180834BACDCC2F"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "218D6976228908ED"
+				item: { count: 1, id: "prettypipes:high_filter_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["506DB87B2C4929B6"]
+			id: "028951EC32768364"
+			rewards: [{
+				id: "7EC2EEF348A75F9D"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "13AFD19C396D1671"
+				item: { count: 1, id: "prettypipes:high_high_priority_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6FDB62F6E62DAB99"]
+			id: "1EE1EB8ADC577F61"
+			rewards: [{
+				id: "25C9A133F641C221"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "62C375D3743E5833"
+				item: { count: 1, id: "prettypipes:high_low_priority_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "1E87EEB064545368"
+			rewards: [{
+				id: "18BD887F0C281316"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6054EAFFA29127BA"
+				item: { count: 1, id: "prettypipes:damage_filter_modifier" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "6C8883457F442347"
+			rewards: [{
+				id: "4435D9671571C102"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "6C65C11F57B20DD6"
+				item: { count: 1, id: "prettypipes:filter_increase_modifier" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "60F467F39548274F"
+			rewards: [{
+				id: "051D21A5D46FE4F8"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "5036194B531D2306"
+				item: { count: 1, id: "prettypipes:mod_filter_modifier" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "18298122B87D2327"
+			rewards: [{
+				id: "31BBD05D00D010B3"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "0B7D45C8E606C6D4"
+				item: { count: 1, id: "prettypipes:nbt_filter_modifier" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "56F12507D178163A"
+			rewards: [{
+				id: "6FD9C44184D0AEA4"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "23F9F68AEF858B64"
+				item: { count: 1, id: "prettypipes:random_sorting_modifier" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "5C2C19C967253DF1"
+			rewards: [{
+				id: "11011069A3BBF700"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "16CC3D582777AC4C"
+				item: { count: 1, id: "prettypipes:redstone_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "2083EAAAC5F70F19"
+			rewards: [{
+				id: "4948B2AE52FEECF1"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "2781F721C6F6C090"
+				item: { count: 1, id: "prettypipes:round_robin_sorting_modifier" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			hide_dependency_lines: true
+			id: "529F2BEB9BAF3F5D"
+			rewards: [{
+				id: "0EC85F6FB83A886E"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "21727831B7E6BF87"
+				item: { count: 1, id: "prettypipes:stack_size_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CDBFE9668BCA80F"]
+			id: "5CCF0C7A8B9F1110"
+			rewards: [{
+				id: "54C77448A1615015"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				id: "106B93C628B44554"
+				item: { count: 1, id: "prettypipes:pipe_frame" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4846BD1ABD747980"]
+			id: "70EE2B63A8B44E23"
+			rewards: [{
+				id: "5FCFCF5F4E77F257"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2D21678AB04410A4"
+				item: { count: 1, id: "ppfluids:medium_fluid_extraction_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2CE1E9B933DAFA37"]
+			id: "4ADB2B9F20A3AEE2"
+			rewards: [
+				{
+					id: "6BD7E3948911EFDE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "4566753356BA6C50"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "34CAFFA677C1BADB"
+				item: { count: 1, id: "ppfluids:medium_fluid_filter_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["210149ECDFD9AACF"]
+			id: "1267B752A5CA5BE0"
+			rewards: [{
+				id: "60B35185C251EBFA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "05758BD01AA13724"
+				item: { count: 1, id: "ppfluids:medium_fluid_retrieval_module" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "4846BD1ABD747980"
+			rewards: [{
+				id: "3921DAF6083BAC11"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "3283FAB65680F39B"
+				item: { count: 1, id: "ppfluids:low_fluid_extraction_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "2CE1E9B933DAFA37"
+			rewards: [
+				{
+					id: "5E503EDC2BC02025"
+					type: "xp"
+					xp: 85
+				}
+				{
+					count: 2
+					id: "578FCF5C44248C04"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1CC239D71CA17997"
+				item: { count: 1, id: "ppfluids:low_fluid_filter_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "210149ECDFD9AACF"
+			rewards: [{
+				id: "4A95CD8164134392"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "600609584D40FC8D"
+				item: { count: 1, id: "ppfluids:low_fluid_retrieval_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["312F15D632B2036E"]
+			id: "52BAE4B0E60E68C7"
+			rewards: [{
+				id: "6B6E46E868BAD477"
+				type: "xp"
+				xp: 70
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "2DF79EDE086CCC5C"
+				item: { count: 1, id: "ppfluids:fluid_pipe" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["70EE2B63A8B44E23"]
+			id: "5A57624304E16464"
+			rewards: [{
+				id: "574E1D63A6C153EA"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "110F9C5AC59ACBAD"
+				item: { count: 1, id: "ppfluids:high_fluid_extraction_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4ADB2B9F20A3AEE2"]
+			id: "7C3A17124B4775F8"
+			rewards: [{
+				id: "7995F2F233AEB0A1"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "508912AF97A8F115"
+				item: { count: 1, id: "ppfluids:high_fluid_filter_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1267B752A5CA5BE0"]
+			id: "14807CFB611AB354"
+			rewards: [{
+				id: "57C71DF1ED0DD8C4"
+				type: "xp"
+				xp: 115
+			}]
+			tasks: [{
+				id: "64536E78D5C81BE1"
+				item: { count: 1, id: "ppfluids:high_fluid_retrieval_module" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["70F671306CCC05E9"]
+			id: "19FAFF19958B4F7A"
+			rewards: [{
+				id: "4E928038A1BADFE5"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				id: "28B3ED683B266627"
+				item: { count: 1, id: "ppfluids:fluid_limiter_module" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"2CDBB7CABF6FF643"
+				"5A01000000000007"
+				"5714E960B604FD7D"
+			]
+			id: "6EBEC6B189CE77E9"
+			tasks: [{
+				id: "6D5A2C0F527F378E"
+				item: { count: 1, id: "prettypipes:pressurizer" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.0d
+		}
+	]
+}

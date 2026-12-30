@@ -1,0 +1,158 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "integrated_dynamics"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "integrateddynamics:crystalized_menril_chunk"
+	}
+	id: "7B70741E101509A1"
+	images: [ ]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"068DE4358EB24B11"
+				"483CA3DAEF7B4471"
+			]
+			id: "071226E4A54AEB2C"
+			optional: true
+			tasks: [{
+				id: "66E6788146D5AD9C"
+				item: { count: 1, id: "integrateddynamics:proto_chorus" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"071226E4A54AEB2C"
+				"3D8DE165229AD661"
+			]
+			dependency_requirement: "one_completed"
+			id: "643CC41FF33F99BA"
+			optional: true
+			tasks: [{
+				id: "34A358B50AC9716C"
+				item: { count: 1, id: "integrateddynamics:crystalized_menril_chunk" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["643CC41FF33F99BA"]
+			id: "0958D81746751C18"
+			optional: true
+			tasks: [{
+				id: "39222DADC48A437E"
+				item: { count: 1, id: "integrateddynamics:cable" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			hide_dependency_lines: true
+			id: "4575A02FD1CBEC92"
+			optional: true
+			tasks: [{
+				id: "704B7AE37D162E78"
+				item: { count: 1, id: "integratedterminals:part_terminal_storage" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			id: "318DF3DC57D28CA8"
+			optional: true
+			tasks: [{
+				id: "4161EFE4C27AD851"
+				item: { count: 1, id: "integratedtunnels:part_interface_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			id: "0CEF928F3C431929"
+			optional: true
+			tasks: [{
+				id: "4BDDFB6C24F13C8A"
+				item: { count: 1, id: "integratedtunnels:part_interface_energy" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			id: "00FE37C70DBE67E9"
+			optional: true
+			tasks: [{
+				id: "7CE10B986A8B016C"
+				item: { count: 1, id: "integratedtunnels:part_interface_fluid" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			id: "2DBA94B31DD1334F"
+			optional: true
+			tasks: [{
+				id: "648EECDA7F62AC71"
+				item: { count: 1, id: "integratedmekanism:part_interface_chemical" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0958D81746751C18"]
+			id: "595F6E4499A2468A"
+			optional: true
+			tasks: [{
+				id: "531DDD5C7EDC8B7B"
+				item: { count: 1, id: "integratedmekanism:part_interface_qio" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			icon: {
+				id: "integrateddynamics:menril_sapling"
+			}
+			id: "3D8DE165229AD661"
+			optional: true
+			tasks: [{
+				id: "3676326C311790FE"
+				item: { count: 1, id: "integrateddynamics:menril_log" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3D8DE165229AD661"]
+			id: "483CA3DAEF7B4471"
+			optional: true
+			tasks: [{
+				id: "5AFC792F3D9BA01B"
+				item: { count: 1, id: "integrateddynamics:menril_berries" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+	]
+}

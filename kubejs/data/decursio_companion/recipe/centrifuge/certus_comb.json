@@ -1,0 +1,28 @@
+{
+  "type": "complicated_bees:centrifuge",
+  "input": {
+    "type": "neoforge:components",
+    "components": {
+      "complicated_bees:comb_type": "decursio_companion:certus"
+    },
+    "items": "complicated_bees:comb"
+  },
+  "outputs": [
+    {
+      "chance": 0.5,
+      "item": "complicated_bees:beeswax"
+    },
+    {
+      "chance": 0.3,
+      "item": "complicated_bees:honey_droplet"
+    },
+    {
+      "chance": 0.25,
+      "item": "ae2:certus_quartz_crystal"
+    },
+    {
+      "chance": 0.15,
+      "item": "ae2:certus_quartz_dust"
+    }
+  ]
+}

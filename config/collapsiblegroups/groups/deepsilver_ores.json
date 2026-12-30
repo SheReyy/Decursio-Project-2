@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "deepsilver_ores",
+  "name": {
+    "translate": "collapsible_groups.group.deepsilver_ores",
+    "fallback": "Deepsilver Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "eternal_starlight:nightfall_mud_deepsilver_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:deepsilver_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "feature": "decursio_companion:desert_oil_spring_with_node",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 120
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

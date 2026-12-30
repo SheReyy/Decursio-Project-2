@@ -8,7 +8,6 @@
     "emendatusenigmatica:platinum_nugget",
     "emendatusenigmatica:adamant_nugget",
     "emendatusenigmatica:tungsten_nugget",
-    "emendatusenigmatica:awakened_draconium_nugget",
     "emendatusenigmatica:tin_nugget",
     "emendatusenigmatica:invar_nugget",
     "emendatusenigmatica:zinc_nugget",
@@ -17,7 +16,6 @@
     "emendatusenigmatica:calorite_nugget",
     "emendatusenigmatica:brass_nugget",
     "emendatusenigmatica:bronze_nugget",
-    "emendatusenigmatica:draconium_nugget",
     "emendatusenigmatica:desh_nugget",
     "emendatusenigmatica:silver_nugget",
     "emendatusenigmatica:tungstensteel_nugget",
@@ -35,9 +33,11 @@
     "emendatusenigmatica:electrum_nugget",
     "emendatusenigmatica:chromium_nugget",
     "emendatusenigmatica:thaumium_nugget",
+    "emendatusenigmatica:black_steel_nugget",
     "emendatusenigmatica:osmium_nugget",
     "emendatusenigmatica:constantan_nugget",
     "emendatusenigmatica:lead_nugget",
+    "emendatusenigmatica:osmiridium_nugget",
     "emendatusenigmatica:iron_nugget",
     "emendatusenigmatica:energite_nugget"
   ]

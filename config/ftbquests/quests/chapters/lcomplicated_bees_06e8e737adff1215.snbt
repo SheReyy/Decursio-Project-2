@@ -1,0 +1,217 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "lcomplicated_bees_06e8e737adff1215"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "complicated_bees:item/primordial_bee_base"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "06E8E737ADFF1215"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"29AE97BA92144FE8"
+				"4C2C3A108971661A"
+			]
+			dependency_requirement: "one_completed"
+			id: "58618C208D51C6EA"
+			optional: true
+			tasks: [{
+				id: "7BACC4D7459777A6"
+				item: { count: 1, id: "complicated_bees:honey_generator" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["56B44807FFF4B38F"]
+			id: "19D7CD79F6EB9523"
+			optional: true
+			tasks: [{
+				id: "51B76CD353E9C36E"
+				item: { count: 1, id: "complicated_bees:apiary" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6991EF044E99DA01"]
+			id: "59AED9C3FF9435FD"
+			optional: true
+			tasks: [{
+				id: "48C74A10674036AA"
+				item: { count: 1, id: "complicated_bees:centrifuge" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"19D7CD79F6EB9523"
+				"73DCBC2AA97F7C75"
+			]
+			id: "0806F1DB412A4DBE"
+			optional: true
+			tasks: [{
+				id: "7B85902A4E4CF356"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(complicated_bees:comb)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["43F1D54456DB0220"]
+			id: "73DCBC2AA97F7C75"
+			optional: true
+			tasks: [{
+				id: "681C4C5137462A8D"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(complicated_bees:bee)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["394D37E5E85017D8"]
+			id: "43F1D54456DB0220"
+			optional: true
+			tasks: [{
+				id: "78F2F66494599D4E"
+				item: { count: 1, id: "complicated_bees:scoop" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"59AED9C3FF9435FD"
+				"0806F1DB412A4DBE"
+			]
+			icon: {
+				id: "complicated_bees:honey_droplet"
+			}
+			id: "4C2C3A108971661A"
+			optional: true
+			tasks: [
+				{
+					id: "07E483A01DD3CF19"
+					item: { count: 1, id: "complicated_bees:honey_droplet" }
+					type: "item"
+				}
+				{
+					id: "78380A382B17C6FD"
+					item: { count: 1, id: "complicated_bees:beeswax" }
+					type: "item"
+				}
+				{
+					id: "0B11045FE7F12222"
+					item: { count: 1, id: "complicated_bees:propolis" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["07E483A01DD3CF19"]
+			id: "4BF088B9951C3AFF"
+			optional: true
+			tasks: [{
+				id: "25263C641D20EC8A"
+				item: { count: 1, id: "complicated_bees:honey_bread" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["07E483A01DD3CF19"]
+			id: "297C3D93A45127A0"
+			optional: true
+			tasks: [{
+				id: "25C3F9219DCF1DFD"
+				item: { count: 1, id: "complicated_bees:honey_porkchop" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0D3399AA8A63BEA8"]
+			icon: {
+				id: "complicated_bees:apiarist_helmet"
+			}
+			id: "5CA5E7084558C27A"
+			optional: true
+			tasks: [
+				{
+					id: "2FDAD08F01B826A4"
+					item: { count: 1, id: "complicated_bees:apiarist_helmet" }
+					type: "item"
+				}
+				{
+					id: "59043778020F1632"
+					item: { count: 1, id: "complicated_bees:apiarist_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6D47979BB165D7C5"
+					item: { count: 1, id: "complicated_bees:apiarist_leggings" }
+					type: "item"
+				}
+				{
+					id: "29611630AC47D165"
+					item: { count: 1, id: "complicated_bees:apiarist_boots" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["59AED9C3FF9435FD"]
+			id: "0D3399AA8A63BEA8"
+			optional: true
+			tasks: [{
+				id: "6314ECB2566136F8"
+				item: { count: 1, id: "complicated_bees:woven_mesh" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["59AED9C3FF9435FD"]
+			icon: {
+				id: "complicated_bees:gyrofuge_base"
+			}
+			id: "355C56DD1F9E66B3"
+			optional: true
+			tasks: [
+				{
+					id: "5C4A64B6091B1100"
+					item: { count: 1, id: "complicated_bees:gyrofuge_base" }
+					type: "item"
+				}
+				{
+					id: "648CD6BC20CA1182"
+					item: { count: 1, id: "complicated_bees:gyrofuge_energy_cell" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+	]
+}

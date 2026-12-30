@@ -7,7 +7,11 @@
   "leaves": true,
   "vines": true,
   "waterPlants": true,
+  "waves": true,
+  "waveHeight": 2.0,
   "weather": true,
   "rustle": false,
-  "rustleVolume": 0.0
+  "rustleVolume": 0.0,
+  "immersive": false,
+  "overrideShaders": true
 }

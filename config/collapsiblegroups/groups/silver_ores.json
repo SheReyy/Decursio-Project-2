@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "silver_ores",
+  "name": {
+    "translate": "collapsible_groups.group.silver_ores",
+    "fallback": "Silver Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:silver_deepslate_ore"
+      }
+    ]
+  }
+}

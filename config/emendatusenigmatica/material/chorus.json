@@ -1,0 +1,15 @@
+{
+  "id": "chorus",
+  "source": "modded",
+  "localizedName": "Chorus",
+  "processedTypes": [
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "613161"
+  }
+}

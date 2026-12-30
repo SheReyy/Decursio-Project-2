@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "tungsten_ores",
+  "name": {
+    "translate": "collapsible_groups.group.tungsten_ores",
+    "fallback": "Tungsten Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_calcite_ore"
+      }
+    ]
+  }
+}

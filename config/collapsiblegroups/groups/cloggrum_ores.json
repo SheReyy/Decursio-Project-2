@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "cloggrum_ores",
+  "name": {
+    "translate": "collapsible_groups.group.cloggrum_ores",
+    "fallback": "Cloggrum Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:cloggrum_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

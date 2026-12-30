@@ -1,0 +1,27 @@
+{
+  "feature": "decursio_companion:quantum_fields_strata_stone",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 24
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 140
+        },
+        "min_inclusive": {
+          "absolute": 52
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

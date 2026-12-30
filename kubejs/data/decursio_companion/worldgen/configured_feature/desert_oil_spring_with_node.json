@@ -1,0 +1,11 @@
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "placement_type": "cancel_on_failure",
+    "features": [
+      "decursio_companion:desert_oil_spring_part",
+      "decursio_companion:bedrock_anchor_y_minus_60",
+      "decursio_companion:desert_resource_node_selector"
+    ]
+  }
+}

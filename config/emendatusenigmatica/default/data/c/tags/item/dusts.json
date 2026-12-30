@@ -7,7 +7,6 @@
     "emendatusenigmatica:platinum_dust",
     "emendatusenigmatica:adamant_dust",
     "emendatusenigmatica:tungsten_dust",
-    "emendatusenigmatica:awakened_draconium_dust",
     "emendatusenigmatica:tin_dust",
     "emendatusenigmatica:invar_dust",
     "emendatusenigmatica:fluorite_dust",
@@ -18,13 +17,14 @@
     "emendatusenigmatica:obsidian_dust",
     "emendatusenigmatica:calorite_dust",
     "emendatusenigmatica:brass_dust",
+    "emendatusenigmatica:plutonium_dust",
     "emendatusenigmatica:bronze_dust",
-    "emendatusenigmatica:draconium_dust",
     "emendatusenigmatica:desh_dust",
     "emendatusenigmatica:coal_dust",
     "emendatusenigmatica:silver_dust",
     "emendatusenigmatica:uranium_dust",
     "emendatusenigmatica:refined_obsidian_dust",
+    "emendatusenigmatica:menril_dust",
     "emendatusenigmatica:emerald_dust",
     "emendatusenigmatica:steel_dust",
     "emendatusenigmatica:petcoke_dust",
@@ -48,6 +48,7 @@
     "emendatusenigmatica:diamond_dust",
     "emendatusenigmatica:iron_dust",
     "emendatusenigmatica:charcoal_dust",
+    "emendatusenigmatica:chorus_dust",
     "emendatusenigmatica:energite_dust"
   ]
 }

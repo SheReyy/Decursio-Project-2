@@ -1,0 +1,81 @@
+{
+  "color": "cc9978",
+  "default_chromosome": {
+    "complicated_bees:active_time": {
+      "data": "cathemeral",
+      "dominant": 0
+    },
+    "complicated_bees:cave_dwelling": {
+      "data": 1,
+      "dominant": 1
+    },
+    "complicated_bees:effect": {
+      "data": "INVALID",
+      "dominant": 1
+    },
+    "complicated_bees:fertility": {
+      "data": 2,
+      "dominant": 1
+    },
+    "complicated_bees:flower": {
+      "data": "complicated_bees:mycelic",
+      "dominant": 1
+    },
+    "complicated_bees:humidity": {
+      "data": "normal",
+      "dominant": 1,
+      "tolerance": "BOTH_1"
+    },
+    "complicated_bees:lifespan": {
+      "data": "average",
+      "dominant": 1
+    },
+    "complicated_bees:productivity": {
+      "data": "average",
+      "dominant": 1
+    },
+    "complicated_bees:species": {
+      "data": "complicated_bees:invalid",
+      "dominant": 1
+    },
+    "complicated_bees:temperature": {
+      "data": "normal",
+      "dominant": 1,
+      "tolerance": "BOTH_1"
+    },
+    "complicated_bees:territory": {
+      "data": [
+        4,
+        2
+      ],
+      "dominant": 1
+    },
+    "complicated_bees:weatherproof": {
+      "data": 0,
+      "dominant": 1
+    }
+  },
+  "models": [
+    "complicated_bees:bee/base_drone",
+    "complicated_bees:bee/base_princess",
+    "complicated_bees:bee/base_queen"
+  ],
+  "nest_color": "cc9978",
+  "products": [
+    {
+      "chance": 0.2,
+      "components": {
+        "complicated_bees:comb_type": "complicated_bees:honey"
+      },
+      "item": "complicated_bees:comb"
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:brown_mushroom"
+    }
+  ]
+}

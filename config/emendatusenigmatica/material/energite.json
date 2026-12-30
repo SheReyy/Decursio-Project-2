@@ -3,7 +3,6 @@
   "source": "modded",
   "localizedName": "Energite",
   "processedTypes": [
-    "ingot",
     "nugget",
     "storage_block",
     "dust"
@@ -13,6 +12,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "D769F9"
+    "materialColor": "A840DF"
   }
 }

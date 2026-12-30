@@ -1,0 +1,236 @@
+{
+  "_comment": "Better Chaos Guardian bonus loot. Chances in %, shares in % within each rarity. “guaranteed” is given to every participant on top of the rolls. Reload with: /bcg reload",
+  "rarity_chances": {
+    "long_fight": {
+      "common": 45.0,
+      "rare": 33.0,
+      "epic": 17.0,
+      "legendary": 5.0
+    },
+    "medium_fight": {
+      "common": 32.0,
+      "rare": 35.0,
+      "epic": 23.0,
+      "legendary": 10.0
+    },
+    "short_fight": {
+      "common": 20.0,
+      "rare": 34.0,
+      "epic": 30.0,
+      "legendary": 16.0
+    }
+  },
+  "guaranteed": [
+    {
+      "item": "draconicevolution:awakened_draconium_ingot",
+      "count": 16,
+      "weight": 1.0
+    },
+    {
+      "item": "dog:draconic_soul_fragment",
+      "count": 1,
+      "weight": 1.0
+    }
+  ],
+  "rarities": {
+    "common": [
+      {
+        "item": "draconicevolution:awakened_draconium_ingot",
+        "count": 16,
+        "weight": 40.0
+      },
+      {
+        "item": "draconicevolution:dragon_heart",
+        "count": 1,
+        "weight": 30.0
+      },
+      {
+        "item": "draconicevolution:awakened_core",
+        "count": 1,
+        "weight": 30.0
+      }
+    ],
+    "rare": [
+      {
+        "item": "draconicevolution:awakened_draconium_block",
+        "count": 4,
+        "weight": 35.0
+      },
+      {
+        "item": "draconicevolution:awakened_core",
+        "count": 3,
+        "weight": 35.0
+      },
+      {
+        "item": "draconicevolution:large_chaos_frag",
+        "count": 6,
+        "weight": 30.0
+      }
+    ],
+    "epic": [
+      {
+        "item": "draconicevolution:chaotic_core",
+        "count": 1,
+        "weight": 40.0
+      },
+      {
+        "item": "draconicevolution:chaos_shard",
+        "count": 1,
+        "weight": 35.0
+      },
+      {
+        "item": "draconicevolution:awakened_draconium_block",
+        "count": 8,
+        "weight": 25.0
+      }
+    ],
+    "legendary": [
+      {
+        "item": "draconicevolution:chaotic_core",
+        "count": 2,
+        "weight": 30.0
+      },
+      {
+        "item": "draconicevolution:chaos_shard",
+        "count": 3,
+        "weight": 30.0
+      },
+      {
+        "pool": "random_chaotic_gear",
+        "count": 1,
+        "weight": 40.0
+      }
+    ]
+  },
+  "pools": {
+    "random_chaotic_gear": [
+      {
+        "item": "draconicevolution:chaotic_sword",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_chestpiece",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_pickaxe",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_axe",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_shovel",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_bow",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:chaotic_staff",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "pool": "chaotic_module",
+        "count": 1,
+        "weight": 1.0
+      }
+    ],
+    "chaotic_module": [
+      {
+        "item": "draconicevolution:item_chaotic_aoe",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_damage",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_energy",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_flight",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_jump",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_large_shield_capacity",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_proj_accuracy",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_proj_damage",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_proj_grav_comp",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_proj_penetration",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_proj_velocity",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_shield_capacity",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_shield_control",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_shield_recovery",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_speed",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_tree_harvest",
+        "count": 1,
+        "weight": 1.0
+      },
+      {
+        "item": "draconicevolution:item_chaotic_undying",
+        "count": 1,
+        "weight": 1.0
+      }
+    ]
+  }
+}

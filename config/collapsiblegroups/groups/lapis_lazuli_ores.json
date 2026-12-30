@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "lapis_lazuli_ores",
+  "name": {
+    "translate": "collapsible_groups.group.lapis_lazuli_ores",
+    "fallback": "Lapis Lazuli Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lapis_deepslate_ore"
+      }
+    ]
+  }
+}

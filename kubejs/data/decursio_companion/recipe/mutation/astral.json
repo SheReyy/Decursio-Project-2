@@ -1,0 +1,13 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "conditions": {
+    "complicated_bees:block_under": {
+      "block": "astralsorcery:raw_starmetal_block"
+    },
+    "complicated_bees:nighttime": {}
+  },
+  "first": "decursio_companion:marin",
+  "result": "decursio_companion:astral",
+  "second": "decursio_companion:argent"
+}

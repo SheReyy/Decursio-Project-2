@@ -3,7 +3,6 @@
   "source": "modded",
   "localizedName": "Biosteel",
   "processedTypes": [
-    "ingot",
     "nugget",
     "storage_block",
     "dust"
@@ -13,6 +12,6 @@
     "harvestLevel": 2
   },
   "colors": {
-    "materialColor": "6D8A6C"
+    "materialColor": "7FD03C"
   }
 }

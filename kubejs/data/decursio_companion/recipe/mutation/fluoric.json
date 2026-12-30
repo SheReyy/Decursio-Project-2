@@ -1,0 +1,12 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.1,
+  "conditions": {
+    "complicated_bees:block_under": {
+      "block": "emendatusenigmatica:fluorite_block"
+    }
+  },
+  "first": "complicated_bees:amethyst",
+  "result": "decursio_companion:fluoric",
+  "second": "complicated_bees:conductive"
+}

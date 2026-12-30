@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "ember_ores",
+  "name": {
+    "translate": "collapsible_groups.group.ember_ores",
+    "fallback": "Ember Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_dripstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_nighfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ember_cryobysslate_ore"
+      }
+    ]
+  }
+}

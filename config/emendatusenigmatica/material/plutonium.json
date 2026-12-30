@@ -1,0 +1,15 @@
+{
+  "id": "plutonium",
+  "source": "modded",
+  "localizedName": "Plutonium",
+  "processedTypes": [
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "60B2BB"
+  }
+}

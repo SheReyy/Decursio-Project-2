@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "froststeel_ores",
+  "name": {
+    "translate": "collapsible_groups.group.froststeel_ores",
+    "fallback": "Froststeel Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:froststeel_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

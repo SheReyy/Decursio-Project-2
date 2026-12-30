@@ -1,0 +1,262 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "mekanism"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "mekanism:item/configurator_config"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "6309A4D0B7762335"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["323615C322587607"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			id: "2106EE432E678C3D"
+			optional: true
+			tasks: [
+				{
+					id: "1B3FBA81C0308ECA"
+					item: { count: 1, id: "mekanism:mekasuit_helmet" }
+					type: "item"
+				}
+				{
+					id: "15BA5A033F80819D"
+					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					type: "item"
+				}
+				{
+					id: "4D45CB502086F2FF"
+					item: { count: 1, id: "mekanism:mekasuit_pants" }
+					type: "item"
+				}
+				{
+					id: "14A784160F1136F6"
+					item: { count: 1, id: "mekanism:mekasuit_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0194126C7BC14BA2"]
+			id: "7D65AE20EB3009A9"
+			tasks: [{
+				id: "28250CDD8A32F8A1"
+				item: { count: 1, id: "mekanism:meka_tool" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["323615C322587607"]
+			id: "0194126C7BC14BA2"
+			tasks: [{
+				id: "6C2EE7121D700126"
+				item: { count: 1, id: "mekanism:atomic_disassembler" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["323615C322587607"]
+			id: "31A0000000000022"
+			optional: true
+			tasks: [{
+				id: "31A000000000005D"
+				item: { count: 1, id: "mekanism:modification_station" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17E8A52E0452B983"]
+			id: "31A0000000000006"
+			shape: "gear"
+			tasks: [{
+				id: "31A0000000000029"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6D7CF225620A203B"]
+			icon: {
+				id: "mekanism:hazmat_mask"
+			}
+			id: "5AD3468E40AB484A"
+			tasks: [
+				{
+					id: "66C71C0FCDD28242"
+					item: { count: 1, id: "mekanism:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "086045DF3ED9FAF1"
+					item: { count: 1, id: "mekanism:hazmat_gown" }
+					type: "item"
+				}
+				{
+					id: "46B5524D8CF362C2"
+					item: { count: 1, id: "mekanism:hazmat_pants" }
+					type: "item"
+				}
+				{
+					id: "10379E6F4079D389"
+					item: { count: 1, id: "mekanism:hazmat_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6D7CF225620A203B"]
+			dependency_requirement: "one_started"
+			id: "31A0000000000020"
+			optional: true
+			tasks: [{
+				id: "31A0000000000058"
+				item: { count: 1, id: "mekanism:radioactive_waste_barrel" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6D7CF225620A203B"]
+			id: "401FF626D1A4BD08"
+			tasks: [
+				{
+					id: "23C4C066E2A5F443"
+					item: { count: 1, id: "mekanism:geiger_counter" }
+					type: "item"
+				}
+				{
+					id: "382C53312A03C913"
+					item: { count: 1, id: "mekanism:dosimeter" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["298C9A3DE8BAC808"]
+			id: "31A000000000001B"
+			optional: true
+			tasks: [{
+				id: "31A000000000004E"
+				item: { count: 1, id: "mekanism:purification_chamber" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31A0000000000007"]
+			id: "31A000000000001C"
+			optional: true
+			tasks: [{
+				id: "31A000000000004F"
+				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"298C9A3DE8BAC808"
+				"6D7CF225620A203B"
+			]
+			dependency_requirement: "one_completed"
+			id: "31A000000000001D"
+			optional: true
+			tasks: [
+				{
+					id: "31A0000000000050"
+					item: { count: 1, id: "mekanism:thermal_evaporation_controller" }
+					type: "item"
+				}
+				{
+					id: "31A0000000000051"
+					item: { count: 1, id: "mekanism:thermal_evaporation_block" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"298C9A3DE8BAC808"
+				"6D7CF225620A203B"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "mekanismgenerators:rotational_complex"
+			}
+			id: "31A0000000000017"
+			optional: true
+			tasks: [
+				{
+					id: "31A0000000000046"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+				{
+					id: "6CF21BCDBDA66DBA"
+					item: { count: 1, id: "mekanismgenerators:turbine_valve" }
+					type: "item"
+				}
+				{
+					id: "3FA43DE82D27A95E"
+					item: { count: 1, id: "mekanismgenerators:turbine_vent" }
+					type: "item"
+				}
+				{
+					id: "31A0000000000048"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+				{
+					id: "479B65874CB151CD"
+					item: { count: 1, id: "mekanism:pressure_disperser" }
+					type: "item"
+				}
+				{
+					id: "479D62DB1079F978"
+					item: { count: 1, id: "mekanismgenerators:electromagnetic_coil" }
+					type: "item"
+				}
+				{
+					id: "284C64A1C6635BB0"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					id: "31A0000000000047"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 2.5d
+		}
+	]
+}

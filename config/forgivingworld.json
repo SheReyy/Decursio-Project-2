@@ -43,6 +43,8 @@
     {
       "from": "undergarden:undergarden",
       "to": "minecraft:the_nether",
+      "xcoordmultiplier": 0.5,
+      "zcoordmultiplier": 0.5,
       "teleporttype": {
         "teleporttype": "CAVE",
         "teleport_to_y": 121
@@ -52,11 +54,13 @@
     {
       "from": "minecraft:the_nether",
       "to": "undergarden:undergarden",
+      "xcoordmultiplier": 2.0,
+      "zcoordmultiplier": 2.0,
       "teleporttype": {
         "teleporttype": "CAVE",
         "teleport_to_y": -60
       },
-      "abovey": 256
+      "abovey": 125
     }
   ]
 }

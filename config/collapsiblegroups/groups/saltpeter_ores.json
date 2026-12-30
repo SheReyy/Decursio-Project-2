@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "saltpeter_ores",
+  "name": {
+    "translate": "collapsible_groups.group.saltpeter_ores",
+    "fallback": "Saltpeter Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:saltpeter_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

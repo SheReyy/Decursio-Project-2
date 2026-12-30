@@ -1,7 +1,7 @@
 // Injects Overworld floor (Y = -59 obsidian) and Nether roof (undergarden:dreadrock)
 // directly into TerraBlender's BEFORE_BEDROCK stage so vanilla-namespace biomes
 // don't bypass the Lithostitched surface-rule modifiers
-StartupEvents.postInit(event => {
+StartupEvents.postInit(e => {
     let SurfaceRuleManager = Java.loadClass('terrablender.api.SurfaceRuleManager')
     let RuleCategory = Java.loadClass('terrablender.api.SurfaceRuleManager$RuleCategory')
     let RuleStage = Java.loadClass('terrablender.api.SurfaceRuleManager$RuleStage')

@@ -1,0 +1,267 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	filename: "to_infinity"
+	group: "74B900AE2FBBB1B3"
+	icon: {
+		id: "oritech:black_hole_block"
+	}
+	id: "0852C2C2B22522E0"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "07C85A38EC36A5E2"
+			tasks: [{
+				id: "0D2FC862215CE5DD"
+				item: { count: 1, id: "techreborn:creative_solar_panel" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "2290EAC4E54A2A12"
+			tasks: [{
+				id: "63C0C357E81E399D"
+				item: { count: 1, id: "mekanism:creative_fluid_tank" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "470B2FDDD27C6B97"
+			tasks: [{
+				id: "131494298D4737CC"
+				item: { count: 1, id: "thaumaturge:creative_flux_sponge" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "019746813CE97118"
+			tasks: [{
+				id: "26D9D0D9C48DE074"
+				item: { count: 1, id: "railcraft:creative_locomotive" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "0D3799EA0045ED8D"
+			tasks: [{
+				id: "40B7D680BE58EDB7"
+				item: { count: 1, id: "thaumaturge:creative_node_placer" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "216952D96F184AB0"
+			tasks: [{
+				id: "21C00401C490E3BA"
+				item: { count: 1, id: "mekanism:creative_chemical_tank" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["533D1517535AD74D"]
+			hide_dependent_lines: true
+			id: "3579C146E2B1D69E"
+			shape: "diamond"
+			tasks: [{
+				id: "1AB125BD0449B01C"
+				item: { count: 1, id: "avaritia:enhancement_core" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["611328B8B086288C"]
+			id: "533D1517535AD74D"
+			shape: "square"
+			tasks: [{
+				id: "17B866A2F08ACC20"
+				item: { count: 1, id: "avaritia:infinity_ingot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"611328B8B086288C"
+				"533D1517535AD74D"
+			]
+			hide_dependent_lines: true
+			id: "7FD410F4C6D47E06"
+			shape: "diamond"
+			tasks: [{
+				id: "07FD9D6F1B7C2480"
+				item: { count: 1, id: "avaritia:extreme_smithing_table" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["533D1517535AD74D"]
+			hide_dependent_lines: true
+			id: "06BE65D68F738D9C"
+			shape: "diamond"
+			tasks: [{
+				id: "4A9233B5F20083C8"
+				item: { count: 1, id: "avaritia:upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			icon: {
+				id: "avaritia:infinity_helmet"
+			}
+			id: "5169B092C523FAC2"
+			tasks: [
+				{
+					id: "65AB93AB940EA231"
+					item: { count: 1, id: "avaritia:infinity_helmet" }
+					type: "item"
+				}
+				{
+					id: "104F6FFB2B6EF288"
+					item: { count: 1, id: "avaritia:infinity_chestplate" }
+					type: "item"
+				}
+				{
+					id: "58DBA1ED6B8A3B8C"
+					item: { count: 1, id: "avaritia:infinity_pants" }
+					type: "item"
+				}
+				{
+					id: "2D7F5C7354206850"
+					item: { count: 1, id: "avaritia:infinity_boots" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			id: "6E158895E5A6B41F"
+			tasks: [{
+				id: "4921C4ABBF0F1043"
+				item: { components: { "minecraft:custom_data": { mode: { } } }, count: 1, id: "avaritia:infinity_sword" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			id: "1061CB7AFD205B3E"
+			tasks: [{
+				id: "2BD1C3426FFB9813"
+				item: { components: { "minecraft:custom_data": { mode: { } } }, count: 1, id: "avaritia:infinity_pickaxe" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			id: "680E703894B06BED"
+			tasks: [{
+				id: "3FEB82D3E39D12C2"
+				item: { count: 1, id: "avaritia:infinity_axe" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			id: "746C7CCCAC4C1D4F"
+			tasks: [{
+				id: "78B0E07EBEE70011"
+				item: { components: { "minecraft:custom_data": { mode: { } } }, count: 1, id: "avaritia:infinity_shovel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3579C146E2B1D69E"
+				"06BE65D68F738D9C"
+				"7FD410F4C6D47E06"
+			]
+			id: "68ED64BFC42FCAE4"
+			tasks: [{
+				id: "5A945B4D4B9CEEE1"
+				item: { components: { "minecraft:custom_data": { mode: { } } }, count: 1, id: "avaritia:infinity_bow" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "3C2327CB3E713F70"
+			tasks: [{
+				id: "4198DBB7B767FE02"
+				item: { count: 1, id: "mekanism:creative_bin" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3579C146E2B1D69E"]
+			id: "5770B5EFFD06DFA2"
+			tasks: [{
+				id: "2D71E7B5C150D42E"
+				item: { count: 1, id: "thaumaturge:jar_creative" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+}

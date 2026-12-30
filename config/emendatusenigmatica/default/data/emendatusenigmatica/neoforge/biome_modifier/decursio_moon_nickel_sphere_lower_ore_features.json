@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "ad_astra:lunar_wastelands",
-  "features": "emendatusenigmatica:decursio_moon_nickel_sphere_lower",
-  "step": "underground_ores"
-}

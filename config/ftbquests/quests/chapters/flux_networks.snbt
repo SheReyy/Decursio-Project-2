@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "flux_networks"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "fluxnetworks:item/flux_core"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "0CCA5D0269CB0D59"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["351F6A6CD07948E8"]
+			id: "527CBE245442F64A"
+			optional: true
+			tasks: [{
+				id: "56D5351151166154"
+				item: { count: 1, id: "fluxnetworks:flux_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["527CBE245442F64A"]
+			id: "3ABAA167B296035C"
+			optional: true
+			tasks: [{
+				id: "58A2B5BCC91AC03C"
+				item: { count: 1, id: "fluxnetworks:flux_plug" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["527CBE245442F64A"]
+			id: "17905F8876A386D7"
+			optional: true
+			tasks: [{
+				id: "58B0EBC49690F2ED"
+				item: { count: 1, id: "fluxnetworks:flux_point" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["527CBE245442F64A"]
+			id: "2EBFA20DDF3F38F3"
+			optional: true
+			tasks: [{
+				id: "5F971A7077791084"
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["527CBE245442F64A"]
+			id: "45D91D52FE6C792A"
+			tasks: [{
+				id: "551EB89755DB4D97"
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["45D91D52FE6C792A"]
+			id: "4573D977B3CAC982"
+			tasks: [{
+				id: "21604FE25B40F9B1"
+				item: { count: 1, id: "fluxnetworks:herculean_flux_storage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4573D977B3CAC982"]
+			id: "433E8F20149B329B"
+			tasks: [{
+				id: "6FB70AF0C6A0B415"
+				item: { count: 1, id: "fluxnetworks:gargantuan_flux_storage" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+}

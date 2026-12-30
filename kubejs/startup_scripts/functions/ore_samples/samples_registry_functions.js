@@ -31,26 +31,14 @@ const OPTIONS = {
 }
 const SHAPES = [[3, 0, 5, 8, 2, 9], [9, 0, 8, 11, 1, 10], [7, 0, 3, 9, 1, 5]]
 const MATERIALS = [
-    "bauxite",
     "certus_quartz",
-    "copper",
     "diamond",
     "fluorite",
     "garnet",
-    "gold",
-    "iron",
-    "lead",
     "moonstone",
-    "nickel",
     "onyx",
-    "osmium",
-    "quartz",
-    "silver",
-    "tin",
-    "topaz",
-    "tungsten",
-    "uranium",
-    "saltpeter"]
+    "topaz"
+]
 
 let MATERIAL_SET = {}
 MATERIALS.forEach(name => { MATERIAL_SET[name] = true })

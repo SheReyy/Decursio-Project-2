@@ -9,5 +9,19 @@
   "decursio_companion:ritual/totem_of_roots.tooltip": "A totem infused with esoteric energies. Formed beneath moon-lit skies, sustained by a familiar.",
   "decursio_companion:ritual/nether_demonic_pass": "Nether Demonic Pass",
   "decursio_companion:ritual/nether_demonic_pass.tooltip": "A Demonic Pass. Allows passage into the Nether. The ritual has to be perofrmed in The Undergarden, below Y: 0",
-  "entity.goety.wraith.tooltip": "Summon Wraith"
+  "entity.goety.wraith.tooltip": "Summon Wraith",
+  "plant.agricraft.witchery.mandrake": "Mandrake",
+  "seed.agricraft.witchery.mandrake": "Mandrake Seeds",
+  "plant.agricraft.witchery.belladonna": "Belladonna",
+  "seed.agricraft.witchery.belladonna": "Belladonna Seeds",
+  "plant.agricraft.witchery.garlic": "Garlic",
+  "seed.agricraft.witchery.garlic": "Garlic",
+  "plant.agricraft.witchery.snowbell": "Snowbell",
+  "seed.agricraft.witchery.snowbell": "Snowbell Seeds",
+  "plant.agricraft.witchery.water_artichoke": "Water Artichoke",
+  "seed.agricraft.witchery.water_artichoke": "Water Artichoke Seeds",
+  "plant.agricraft.witchery.wolfsbane": "Wolfsbane",
+  "seed.agricraft.witchery.wolfsbane": "Wolfsbane Seeds",
+  "plant.agricraft.witchery.wormwood": "Wormwood",
+  "seed.agricraft.witchery.wormwood": "Wormwood Seeds"
 }

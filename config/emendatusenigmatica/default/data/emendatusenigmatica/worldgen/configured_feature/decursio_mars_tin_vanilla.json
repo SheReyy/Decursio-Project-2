@@ -1,0 +1,29 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "ad_astra:martian_wastelands",
+        "ad_astra:martian_canyon_creek",
+        "ad_astra:martian_polar_caps"
+      ],
+      "config": {
+        "chance": 12,
+        "fillerTypes": [
+          "ad_astra_mars_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "material": "tin",
+        "maxYLevel": 80,
+        "minYLevel": -32,
+        "placement": "triangle",
+        "rarity": "common",
+        "size": 9
+      },
+      "dimension": "ad_astra:mars",
+      "registryName": "decursio_mars_tin_vanilla"
+    }
+  }
+}

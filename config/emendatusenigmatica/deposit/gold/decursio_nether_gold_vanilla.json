@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [],
+  "registryName": "decursio_nether_gold_vanilla",
+  "config": {
+    "material": "gold",
+    "fillerTypes": [
+      "minecraft_netherrack",
+      "minecraft_basalt",
+      "minecraft_blackstone"
+    ],
+    "chance": 40,
+    "size": 9,
+    "minYLevel": 10,
+    "maxYLevel": 117,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "lead_ores",
+  "name": {
+    "translate": "collapsible_groups.group.lead_ores",
+    "fallback": "Lead Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:lead_pink_sand_ore"
+      }
+    ]
+  }
+}

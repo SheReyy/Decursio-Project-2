@@ -18,6 +18,11 @@ const DEPOSIT_DISTANCES = {
 // Used for dimensions that are not listed above.
 const DEFAULT_DEPOSIT_DISTANCE = { min: 200, max: 300 }
 
+// Optional per-material overrides (takes priority over DEPOSIT_DISTANCES).
+const MATERIAL_DISTANCES = {
+    'diamond': { min: 400, max: 600 }
+}
+
 // Minimum distance between all tracked deposits, regardless of material.
 const MIN_DISTANCE_ALL_DEPOSITS = 50
 
@@ -143,8 +148,7 @@ global.decursioReserveDeposit = (level, origin, type, material) => {
     let serverLevel = level.getLevel()
     let server = serverLevel.server
     let dimension = String(serverLevel.dimension)
-    let limits = DEPOSIT_DISTANCES[dimension]
-    if (!limits) limits = DEFAULT_DEPOSIT_DISTANCE
+    let limits = MATERIAL_DISTANCES[material] || DEPOSIT_DISTANCES[dimension] || DEFAULT_DEPOSIT_DISTANCE
 
     let min = Number(limits.min)
     let max = Number(limits.max)

@@ -83,6 +83,9 @@
 		[types.wood_type.culturaldelights]
 			beanstalk = true
 
+		[types.wood_type.betterchaosguardian]
+			draconium = false
+
 		[types.leaves_type.ad_astra]
 			glacian = true
 

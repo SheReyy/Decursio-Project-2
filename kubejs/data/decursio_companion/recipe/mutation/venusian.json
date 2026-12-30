@@ -1,0 +1,15 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "conditions": {
+    "complicated_bees:block_under": {
+      "block": "ad_astra:calorite_block"
+    },
+    "complicated_bees:dimension": {
+      "dimension": "ad_astra:venus"
+    }
+  },
+  "first": "decursio_companion:martian",
+  "result": "decursio_companion:venusian",
+  "second": "complicated_bees:infernal"
+}

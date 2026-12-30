@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "gold_ores",
+  "name": {
+    "translate": "collapsible_groups.group.gold_ores",
+    "fallback": "Gold Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:gold_deepslate_ore"
+      }
+    ]
+  }
+}

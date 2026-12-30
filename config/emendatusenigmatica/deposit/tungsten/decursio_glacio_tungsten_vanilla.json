@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_tungsten_vanilla",
+  "config": {
+    "material": "tungsten",
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 16,
+    "size": 6,
+    "minYLevel": -24,
+    "maxYLevel": 60,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

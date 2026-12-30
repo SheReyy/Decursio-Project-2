@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "fire_stone_ores",
+  "name": {
+    "translate": "collapsible_groups.group.fire_stone_ores",
+    "fallback": "Fire Stone Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_dripstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_nighfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:firestone_kaolin_ore"
+      }
+    ]
+  }
+}

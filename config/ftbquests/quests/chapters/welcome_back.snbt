@@ -1,0 +1,27 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome_back"
+	group: ""
+	icon: {
+		id: "artifacts:crystal_heart"
+	}
+	id: "27F8ECF6AE0C68FE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		icon: {
+			id: "thaumaturge:sapling_silverwood"
+		}
+		id: "2A6E79D946499B5E"
+		shape: "hexagon"
+		size: 1.4d
+		tasks: [{
+			id: "5AA5A0972E920FF0"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

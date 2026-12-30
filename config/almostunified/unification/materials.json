@@ -15,13 +15,16 @@
     "goety",
     "draconicevolution",
     "firstworks",
-    "enderio",
     "techreborn",
+    "enderio",
+    "culturaldelights",
     "ad_astra",
     "undergarden",
     "twilightforest",
     "railcraft",
     "ytech",
+    "replication",
+    "cataclysm",
     "natures_spirit",
     "born_in_chaos",
     "naturalist",
@@ -72,8 +75,10 @@
     "voidstone"
   ],
   "tags": [
+    "c:slag",
     "c:{material}",
     "c:dusts/{material}",
+    "c:fuels/{material}",
     "c:tiny_dusts/{material}",
     "c:gears/{material}",
     "c:gems/{material}",
@@ -91,7 +96,8 @@
     "c:straws",
     "c:doughs/{material}",
     "c:foods/{material}",
-    "firstworks:primitive_bindings"
+    "firstworks:primitive_bindings",
+    "brewinandchewin:foods/{material}"
   ],
   "ignored_tags": [],
   "ignored_items": [

@@ -1,0 +1,371 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "thaumaturge"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "thaumaturge:goggles_revealing"
+	}
+	id: "4F4766C6A04D9CBB"
+	images: [ ]
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5A01000000000006"]
+			icon: {
+				id: "thaumaturge:cloth_chest"
+			}
+			id: "5A0100000000002A"
+			shape: "gear"
+			tasks: [
+				{
+					id: "5A01000000010056"
+					item: { count: 1, id: "thaumaturge:cloth_chest" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010057"
+					item: { count: 1, id: "thaumaturge:cloth_legs" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010058"
+					item: { count: 1, id: "thaumaturge:cloth_boots" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010059"
+					item: { count: 1, id: "thaumaturge:amulet_mundane" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000002B"
+				"5724BCD35790C493"
+			]
+			icon: {
+				id: "thaumaturge:traveller_boots"
+			}
+			id: "5A0100000000002C"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "5A0100000001005D"
+				item: { count: 1, id: "thaumaturge:traveller_boots" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5A0100000000002C"]
+			id: "06A6D090D5D4AD46"
+			shape: "gear"
+			tasks: [{
+				id: "7E1C3B9D33B06D08"
+				item: { count: 1, id: "thaumaturge:thaumostatic_harness" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A01000000000013"]
+			id: "5ED41E8A25D38F9E"
+			shape: "gear"
+			tasks: [{
+				id: "3A51D9834127F100"
+				item: { count: 1, id: "thaumaturge:essentia_crystalizer" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			id: "6AE1DEFB91A6D76F"
+			shape: "gear"
+			tasks: [{
+				id: "18AFA5B791144C80"
+				item: { count: 1, id: "thaumaturge:goggles_revealing" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A0100000000002B"]
+			id: "24469288F51435AE"
+			shape: "gear"
+			tasks: [{
+				id: "20722AE826DC5B8D"
+				item: { count: 1, id: "thaumaturge:cloud_ring" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5A0100000000002C"]
+			id: "0F805C79730EA94A"
+			shape: "gear"
+			tasks: [
+				{
+					id: "529D83FEB4806965"
+					item: { components: { "thaumaturge:infusion_enchantments": { arcing: 2 } }, count: 1, id: "thaumaturge:elemental_sword" }
+					type: "item"
+				}
+				{
+					id: "7228CBB5B8F71F26"
+					item: { components: { "thaumaturge:infusion_enchantments": { refining: 1, sounding: 2 } }, count: 1, id: "thaumaturge:elemental_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "272E18623995BEE5"
+					item: { components: { "thaumaturge:infusion_enchantments": { burrowing: 1, collector: 1 } }, count: 1, id: "thaumaturge:elemental_axe" }
+					type: "item"
+				}
+				{
+					id: "6B3EC0A5C104A8F6"
+					item: { components: { "thaumaturge:infusion_enchantments": { destructive: 1 } }, count: 1, id: "thaumaturge:elemental_shovel" }
+					type: "item"
+				}
+				{
+					id: "3197CA27C1F995A9"
+					item: { count: 1, id: "thaumaturge:elemental_hoe" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A0100000000002C"]
+			icon: {
+				id: "thaumaturge:fortress_chest"
+			}
+			id: "5A0100000000002D"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "5A0100000001005F"
+					item: { count: 1, id: "thaumaturge:fortress_helm" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010060"
+					item: { count: 1, id: "thaumaturge:fortress_chest" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010061"
+					item: { count: 1, id: "thaumaturge:fortress_legs" }
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			icon: {
+				id: "thaumaturge:lamp_arcane"
+			}
+			id: "5A0100000000001C"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "5A01000000010036"
+					item: { count: 1, id: "thaumaturge:lamp_arcane" }
+					type: "item"
+				}
+				{
+					id: "67466F6F6908BCBB"
+					item: { count: 1, id: "thaumaturge:lamp_growth" }
+					type: "item"
+				}
+				{
+					id: "7405D3F6FA291CAA"
+					item: { count: 1, id: "thaumaturge:lamp_fertility" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			icon: {
+				id: "thaumaturge:infernal_furnace"
+			}
+			id: "5A0100000000001B"
+			shape: "gear"
+			tasks: [
+				{
+					count: 12L
+					id: "5A01000000010031"
+					item: { count: 1, id: "minecraft:nether_bricks" }
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "5A01000000010032"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010033"
+					item: { count: 1, id: "minecraft:iron_bars" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010034"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010035"
+					item: { count: 1, id: "thaumaturge:bellows" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5C4E1BF9C78086B4"]
+			icon: {
+				id: "thaumaturge:void_robe_chest"
+			}
+			id: "5A01000000000038"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "5A01000000010087"
+					item: { count: 1, id: "thaumaturge:void_robe_helm" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010088"
+					item: { count: 1, id: "thaumaturge:void_robe_chest" }
+					type: "item"
+				}
+				{
+					id: "5A01000000010089"
+					item: { count: 1, id: "thaumaturge:void_robe_legs" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0641DCF9FD7F7449"
+				"7228CBB5B8F71F26"
+				"6B3EC0A5C104A8F6"
+			]
+			id: "7BD5D9236932F889"
+			shape: "gear"
+			tasks: [{
+				id: "49FE6EE9FFAD47A6"
+				item: { components: { "thaumaturge:infusion_enchantments": { destructive: 1, refining: 1 } }, count: 1, id: "thaumaturge:primal_crusher" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5C4E1BF9C78086B4"]
+			id: "0641DCF9FD7F7449"
+			shape: "gear"
+			tasks: [
+				{
+					id: "3CD7E7462AE78F77"
+					item: { count: 1, id: "thaumaturge:void_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "28AA5D14D22841A8"
+					item: { count: 1, id: "thaumaturge:void_shovel" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			icon: {
+				id: "thaumaturge:mirror"
+			}
+			id: "3784F3124320D329"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "5FA7AC760C0F31B8"
+					item: { count: 1, id: "thaumaturge:mirror" }
+					type: "item"
+				}
+				{
+					id: "7E5E7089FCC19314"
+					item: { count: 1, id: "thaumaturge:mirror_essentia" }
+					type: "item"
+				}
+				{
+					id: "28DE3C6E73F04D10"
+					item: { count: 1, id: "thaumaturge:hand_mirror" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5724BCD35790C493"
+				"5A01000000000007"
+			]
+			id: "6A8D5BF5FB8DB584"
+			tasks: [{
+				id: "4EC15DF33442FFAE"
+				item: { count: 1, id: "thaumaturge:grapple_gun" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			id: "6D6893E2E3537581"
+			tasks: [{
+				id: "6C87A05C1A87C116"
+				item: { count: 1, id: "thaumaturge:dioptra" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			id: "3434A642FCFF7C30"
+			optional: true
+			tasks: [{
+				id: "3CC9C9E02CA89250"
+				item: { count: 1, id: "thaumaturge:hungry_chest" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.0d
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": "decursio_companion:resource_node_common_underground",
+        "weight": 40
+      },
+      {
+        "data": "decursio_companion:resource_node_other_underground",
+        "weight": 37
+      },
+      {
+        "data": "decursio_companion:resource_node_rare_underground",
+        "weight": 28
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:mars",
+  "biomes": [
+    "ad_astra:martian_wastelands",
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps"
+  ],
+  "registryName": "decursio_mars_ostrum_vanilla",
+  "config": {
+    "material": "ostrum",
+    "fillerTypes": [
+      "ad_astra_mars_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 12,
+    "size": 6,
+    "minYLevel": -64,
+    "maxYLevel": 30,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

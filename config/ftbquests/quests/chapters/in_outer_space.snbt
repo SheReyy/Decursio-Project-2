@@ -1,0 +1,391 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "in_outer_space"
+	group: "5644AB8B1E234C77"
+	icon: {
+		id: "ad_astra:calorite_engine"
+	}
+	id: "1E51AE0576A0A2DE"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B19F081C1D7D570"]
+			id: "34A0000000000004"
+			shape: "square"
+			tasks: [{
+				id: "34A000000000001E"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0B19F081C1D7D570"]
+			id: "34A0000000000006"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A0000000000022"
+					item: { count: 1, id: "ad_astra:space_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000023"
+					item: { count: 1, id: "ad_astra:space_suit" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000024"
+					item: { count: 1, id: "ad_astra:space_pants" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000025"
+					item: { count: 1, id: "ad_astra:space_boots" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34A0000000000004"]
+			id: "34A0000000000007"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000026"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"34A0000000000007"
+				"34A0000000000006"
+			]
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "34A0000000000008"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				icon: {
+					id: "ad_astra:moon_globe"
+				}
+				id: "34A0000000000027"
+				type: "dimension"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["34A0000000000008"]
+			id: "34A0000000000009"
+			shape: "diamond"
+			tasks: [{
+				id: "34A0000000000028"
+				item: { count: 1, id: "emendatusenigmatica:desh_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["34A0000000000009"]
+			id: "34A000000000000A"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000029"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["34A000000000000A"]
+			icon: {
+				id: "ad_astra:mars_globe"
+			}
+			id: "34A000000000000B"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:mars"
+				icon: {
+					id: "ad_astra:mars_globe"
+				}
+				id: "34A000000000002A"
+				type: "dimension"
+			}]
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34A000000000000B"]
+			id: "34A000000000000C"
+			shape: "diamond"
+			tasks: [{
+				id: "34A000000000002B"
+				item: { count: 1, id: "emendatusenigmatica:ostrum_ingot" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["34A000000000000C"]
+			hide_dependency_lines: true
+			id: "34A000000000000D"
+			shape: "square"
+			tasks: [
+				{
+					id: "34A000000000002C"
+					item: { count: 1, id: "ad_astra:netherite_space_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002D"
+					item: { count: 1, id: "ad_astra:netherite_space_suit" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002E"
+					item: { count: 1, id: "ad_astra:netherite_space_pants" }
+					type: "item"
+				}
+				{
+					id: "34A000000000002F"
+					item: { count: 1, id: "ad_astra:netherite_space_boots" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["34A000000000000C"]
+			id: "34A000000000000E"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000030"
+				item: { count: 1, id: "ad_astra:tier_3_rocket" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"34A000000000000E"
+				"34A000000000000D"
+			]
+			icon: {
+				id: "ad_astra:venus_globe"
+			}
+			id: "34A000000000000F"
+			shape: "square"
+			tasks: [{
+				dimension: "ad_astra:venus"
+				icon: {
+					id: "ad_astra:venus_globe"
+				}
+				id: "34A0000000000031"
+				type: "dimension"
+			}]
+			x: 13.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["34A000000000000F"]
+			id: "34A0000000000010"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000032"
+				item: { count: 1, id: "emendatusenigmatica:calorite_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["34A0000000000010"]
+			id: "34A0000000000011"
+			shape: "square"
+			tasks: [{
+				id: "34A0000000000033"
+				item: { count: 1, id: "ad_astra:tier_4_rocket" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["34A0000000000011"]
+			icon: {
+				id: "ad_astra:glacio_globe"
+			}
+			id: "34A0000000000012"
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				icon: {
+					id: "ad_astra:glacio_globe"
+				}
+				id: "34A0000000000034"
+				type: "dimension"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["34A0000000000009"]
+			id: "34A0000000000013"
+			optional: true
+			tasks: [{
+				id: "34A0000000000036"
+				item: { count: 1, id: "ad_astra:oxygen_distributor" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34A0000000000013"]
+			id: "34A0000000000014"
+			optional: true
+			tasks: [{
+				id: "34A0000000000037"
+				item: { count: 1, id: "ad_astra:gravity_normalizer" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["34A0000000000011"]
+			icon: {
+				id: "ad_astra:mercury_globe"
+			}
+			id: "34A0000000000015"
+			optional: true
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				icon: {
+					id: "ad_astra:mercury_globe"
+				}
+				id: "34A0000000000038"
+				type: "dimension"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["34A0000000000009"]
+			id: "34A0000000000016"
+			optional: true
+			tasks: [{
+				id: "34A0000000000039"
+				item: { count: 1, id: "ad_astra:tier_1_rover" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34A0000000000010"]
+			id: "34A0000000000019"
+			optional: true
+			tasks: [
+				{
+					id: "34A000000000003E"
+					item: { count: 1, id: "ad_astra:jet_suit_helmet" }
+					type: "item"
+				}
+				{
+					id: "34A000000000003F"
+					item: { count: 1, id: "ad_astra:jet_suit" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000040"
+					item: { count: 1, id: "ad_astra:jet_suit_pants" }
+					type: "item"
+				}
+				{
+					id: "34A0000000000041"
+					item: { count: 1, id: "ad_astra:jet_suit_boots" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["34A000000000000A"]
+			id: "56B7F80939EF8586"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				icon: {
+					components: {
+						"ftbquests:icon": "twilightforest:block/hollow_oak_sapling"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1B455C9CFD928BFF"
+				type: "dimension"
+			}]
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34A000000000000E"]
+			id: "0AB830CBECE3E7C6"
+			shape: "diamond"
+			tasks: [{
+				dimension: "eternal_starlight:starlight"
+				icon: {
+					components: {
+						"ftbquests:icon": "eternal_starlight:item/abyssal_fruit"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1857076CC0F10E80"
+				type: "dimension"
+			}]
+			x: 15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["34A0000000000011"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				id: "legendary_monsters:eye_of_annihilation"
+			}
+			id: "5371219280852555"
+			shape: "none"
+			size: 2.5d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					components: {
+						"ftbquests:icon": "legendary_monsters:item/eye_crystal"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5841AA9ED4F256AF"
+				type: "dimension"
+			}]
+			x: 12.0d
+			y: 5.5d
+		}
+	]
+}

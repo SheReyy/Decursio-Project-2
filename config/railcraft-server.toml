@@ -105,13 +105,13 @@ dieselLocomotiveFuelConsumption = 1.0
 	#Steam consumption is not affected.
 	# Default: 1.0
 	# Range: 0.1 ~ 100.0
-	turbinePowerMultiplier = 1.0
+	turbinePowerMultiplier = 2.0
 	#Multiplier for the maximum energy (FE/t) a Steam Turbine pushes
 	#into adjacent blocks. Raise it together with turbinePowerMultiplier
 	#if the extra charge should also reach FE consumers.
 	# Default: 1.0
 	# Range: 0.1 ~ 100.0
-	turbineEnergyOutputRateMultiplier = 1.0
+	turbineEnergyOutputRateMultiplier = 1.5
 
 [steam]
 	#Adjust the heat value of Fuel in a Boiler

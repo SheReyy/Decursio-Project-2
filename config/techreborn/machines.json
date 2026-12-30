@@ -433,7 +433,7 @@
     },
     "FusionReactorMaxOutput": {
       "comment": "Fusion Reactor Max Output (Energy per tick)",
-      "value": 1000000
+      "value": 65536
     },
     "FusionReactorMaxInput": {
       "comment": "Fusion Reactor Max Input (Energy per tick)",
@@ -441,7 +441,7 @@
     },
     "FusionReactorMaxCoilSize": {
       "comment": "Fusion Reactor Max Coil size (Radius)",
-      "value": 50
+      "value": 10
     }
   },
   "centrifuge": {

@@ -3,3 +3,11 @@ loomInputAssistance = false
 #Temperature display unit: CELSIUS, FAHRENHEIT, or KELVIN. Converts automatically; does not change heat or forging.
 #Allowed Values: CELSIUS, FAHRENHEIT, KELVIN
 heatTemperatureUnit = "CELSIUS"
+#Scan for additional modded log textures. Disable to generate only vanilla and explicitly registered bark on reload.
+discoverModdedBark = true
+#Preferred tap duration in ticks. Zero uses the server default. Server limits apply.
+# Default: 0
+# Range: 0 ~ 20
+mortarTapPreference = 0
+#Show ingredients, controls and progress above the hotbar.
+workHud = true

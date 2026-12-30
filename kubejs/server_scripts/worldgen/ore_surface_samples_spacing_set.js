@@ -3,17 +3,17 @@
 let decursioSpacingSaveTicks = 0
 
 ServerEvents.loaded(e => {
-    decursioSpacingSaveTicks = 0
-    global.decursioInitDepositWorld(e.server)
+  decursioSpacingSaveTicks = 0
+  global.decursioInitDepositWorld(e.server)
 })
 
 ServerEvents.tick(e => {
-    if (++decursioSpacingSaveTicks < 100) return
-    decursioSpacingSaveTicks = 0
-    global.decursioSaveDepositSpacing(e.server, false)
+  if (++decursioSpacingSaveTicks < 100) return
+  decursioSpacingSaveTicks = 0
+  global.decursioSaveDepositSpacing(e.server, false)
 })
 
 ServerEvents.unloaded(e => {
-    decursioSpacingSaveTicks = 0
-    global.decursioForgetDepositWorld(e.server)
+  decursioSpacingSaveTicks = 0
+  global.decursioForgetDepositWorld(e.server)
 })

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "draconium_ores",
+  "name": {
+    "translate": "collapsible_groups.group.draconium_ores",
+    "fallback": "Draconium Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:draconium_voidstone_ore"
+      }
+    ]
+  }
+}

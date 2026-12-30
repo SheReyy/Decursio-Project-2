@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "nickel_ores",
+  "name": {
+    "translate": "collapsible_groups.group.nickel_ores",
+    "fallback": "Nickel Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:nickel_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

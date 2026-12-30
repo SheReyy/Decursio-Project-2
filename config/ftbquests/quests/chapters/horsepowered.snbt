@@ -1,0 +1,123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "horsepowered"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "minecraft:item/saddle"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "7AC6749E208BA5F2"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			hide_dependency_lines: true
+			id: "53BF6421D3AE6282"
+			shape: "gear"
+			tasks: [{
+				id: "5AE2FCD3DCD8A258"
+				item: { count: 1, id: "horsepowered:grindstone" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "5A32F83B5E6984E7"
+			shape: "gear"
+			tasks: [{
+				id: "46F499266B3DC83A"
+				item: { count: 1, id: "horsepowered:wooden_hopper" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "00B49D2112A4F61C"
+			rewards: [{
+				id: "32D4DE168DAA0591"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "0BA0BF210DEA250B"
+				item: { count: 1, id: "horsepowered:animal_trap" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			hide_dependency_lines: true
+			id: "7046BD7241388442"
+			shape: "gear"
+			tasks: [{
+				id: "22774AD5F2591CAB"
+				item: { count: 1, id: "horsepowered:chopper" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "0201B178389283A7"
+			shape: "gear"
+			tasks: [{
+				id: "36CE61A27A0632BD"
+				item: { count: 1, id: "horsepowered:drying_rack" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["53B4A01D8B2FF3CC"]
+			hide_dependency_lines: true
+			id: "0954C55E11ECAE64"
+			shape: "gear"
+			tasks: [{
+				id: "615E3B97586F7A51"
+				item: { count: 1, id: "firstworks:quern" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			icon: {
+				id: "horsepowered:press"
+			}
+			id: "665BA9C032B0CB62"
+			shape: "gear"
+			tasks: [
+				{
+					id: "74AB8B48E07D538F"
+					item: { count: 1, id: "horsepowered:press" }
+					type: "item"
+				}
+				{
+					id: "0654B6AB60BA1012"
+					item: { count: 1, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+}

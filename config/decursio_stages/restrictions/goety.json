@@ -178,8 +178,8 @@
     "name": "goety"
   },
   "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "What's this..?",
+    "advancedTooltips": "ADVANCED",
+    "itemsTitle": "Unfamiliar Item",
     "itemsPickupDelay": 60,
     "hideInJEI_REI": true,
     "canPickupItems": true,

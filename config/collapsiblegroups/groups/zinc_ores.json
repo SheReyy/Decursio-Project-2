@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "zinc_ores",
+  "name": {
+    "translate": "collapsible_groups.group.zinc_ores",
+    "fallback": "Zinc Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:zinc_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

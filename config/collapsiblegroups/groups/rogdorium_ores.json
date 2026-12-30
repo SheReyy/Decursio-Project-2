@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "rogdorium_ores",
+  "name": {
+    "translate": "collapsible_groups.group.rogdorium_ores",
+    "fallback": "Rogdorium Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rogdorium_deepslate_ore"
+      }
+    ]
+  }
+}

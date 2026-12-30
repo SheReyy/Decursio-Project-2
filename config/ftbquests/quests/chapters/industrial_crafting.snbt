@@ -1,0 +1,1608 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "industrial_crafting"
+	group: "0CA5D277D00787DF"
+	icon: {
+		components: {
+			"ftbquests:icon": "techreborn:item/part/electronic_circuit"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "40BBCDDD6F6D08BE"
+	images: [
+		{
+			height: 5.28189049184832d
+			id: "27D40E216C714D93"
+			image: "techreborn:item/part/uu_matter"
+			rotation: 15.0d
+			width: 5.28189049184832d
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			height: 3.623019015376929d
+			id: "03CE95ED5C43AE8A"
+			image: "techreborn:item/part/uu_matter"
+			rotation: -15.0d
+			width: 3.623019015376929d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			height: 4.641136145567618d
+			id: "4D01A148B5F7D7FD"
+			image: "techreborn:item/tool/advanced_chainsaw_animated"
+			rotation: 0.0d
+			width: 4.641136145567618d
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			height: 1.7215401567647266d
+			id: "0518CEF54CF32C98"
+			image: "techreborn:block/machines/tier2_machines/industrial_blast_furnace_front_on"
+			rotation: 0.0d
+			width: 1.7215401567647266d
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			height: 3.1426968052735447d
+			id: "74EDD88553BBA0B8"
+			image: "techreborn:block/machines/generators/dragon_egg_syphon_top_on"
+			rotation: 45.0d
+			width: 3.1426968052735447d
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			height: 1.7826803469493362d
+			id: "10CADDDA2E3EEC54"
+			image: "techreborn:block/machines/generators/dragon_egg_syphon_top_on"
+			rotation: 45.0d
+			width: 1.7826803469493362d
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "1EBA1759B7A89FD7"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			id: "0F9107A8E31A6897"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "72347878870D496F"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "69F026C116FD483B"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.5723767681764278d
+			id: "4FC5F2E2F6E9EBF9"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.5723767681764278d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "130C5B800D2CEA0E"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "0B067EF4D88E8156"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			height: 2.000187060514198d
+			id: "7AB70134F11880E3"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 2.000187060514198d
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			height: 2.000187060514198d
+			id: "2EA2330554EC72BF"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 2.000187060514198d
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			height: 2.000187060514198d
+			id: "6FBC2C7F290637C5"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 2.000187060514198d
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			height: 1.4143458341311768d
+			id: "0860A9B820DFC532"
+			image: "techreborn:block/machines/generators/dragon_egg_syphon_top_on"
+			rotation: 45.0d
+			width: 1.4143458341311768d
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "7488DA41CBC73303"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "44147E700B05E402"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "5BAC74CF9970DE77"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "3F355DF0CB88FD3E"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "1E41412EA71594DC"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "1C23A03BD69124DF"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "2FDDB3C14E0959C6"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "025D5C88715E71B6"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "5783B2636A47190B"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "76A857FB77A191BA"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "06CF46669CD1ACDD"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "1BC4E4770F651334"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "648C1B356F824308"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "4BD88C4A4F5FFFC7"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "68307582964D8744"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "501AF072BB9AEC53"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "1096DEBC5EF09BBC"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			id: "659C77C144C38AFE"
+			image: "techreborn:item/plate/refined_iron_plate"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			height: 1.0d
+			id: "55F5CEE09AF962B6"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "7ECF86D6C02A10A1"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "32BE6D8F1EC26E24"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			id: "12C62BEB1032350D"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			height: 1.5d
+			id: "7BE1352B8E7C233D"
+			image: "techreborn:item/part/data_storage_core"
+			rotation: 0.0d
+			width: 1.5d
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			height: 1.5d
+			id: "51FE5EE1F5D481F5"
+			image: "techreborn:item/part/data_storage_core"
+			rotation: 0.0d
+			width: 1.5d
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6791175227201798d
+			id: "646A461867AEC03F"
+			image: "techreborn:item/part/diamond_grinding_head"
+			order: 1
+			rotation: 30.0d
+			width: 1.6791175227201798d
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.6791175227201798d
+			id: "5E4D5D551A36DE8E"
+			image: "techreborn:item/part/diamond_grinding_head"
+			order: 1
+			rotation: 150.0d
+			width: 1.6791175227201798d
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			id: "67F7B1D6A57A4C07"
+			image: "techreborn:item/smalldust/emerald_small_dust"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			height: 2.083146272819136d
+			id: "20854D0199488694"
+			image: "techreborn:item/dust/emerald_dust"
+			rotation: 180.0d
+			width: 2.083146272819136d
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			height: 0.49002554397047d
+			id: "19A8FA3EA55D8E1A"
+			image: "techreborn:item/smalldust/emerald_small_dust"
+			rotation: 0.0d
+			width: 0.49002554397047d
+			x: 7.618623069284041d
+			y: -3.7456453258113953d
+		}
+		{
+			height: 0.3352642493122121d
+			id: "1690634BFF08E96E"
+			image: "techreborn:item/smalldust/emerald_small_dust"
+			rotation: 0.0d
+			width: 0.3352642493122121d
+			x: 7.3737251101003665d
+			y: -3.439522876831802d
+		}
+		{
+			height: 1.4143458341311768d
+			id: "65BDE0C0DED365B5"
+			image: "techreborn:block/machines/generators/dragon_egg_syphon_top_on"
+			rotation: 45.0d
+			width: 1.4143458341311768d
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "1F856099FF48949B"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			click_action: "none:"
+			height: 3.4166666666666665d
+			id: "203B36FEECE7A44A"
+			image: "techreborn:item/part/industrial_circuit"
+			order: 1
+			rotation: 180.0d
+			width: 3.4166666666666665d
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.948905537288081d
+			id: "2F323B5CE81D36F7"
+			image: "techreborn:item/battery/lapotronic_orb"
+			order: 1
+			rotation: 0.0d
+			width: 2.948905537288081d
+			x: -5.76857255448752d
+			y: -0.5511085101661664d
+		}
+		{
+			height: 2.193849287285097d
+			id: "0D10A4528501EE2F"
+			image: "techreborn:item/part/data_storage_core"
+			rotation: 0.0d
+			width: 2.193849287285097d
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "1BA6D275D73D651B"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 1.6954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "5CD7155F0B81BFDD"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 2.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "364BE1BCF81555CC"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 1.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "037F36309FD624E1"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 0.6954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "7C7AE6871D30A223"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 0.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "1895A9F585EC4D0A"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: -0.3045939703877707d
+		}
+		{
+			height: 1.0d
+			id: "31EA89F454DE137F"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.14012838670245d
+			y: 2.064415921966848d
+		}
+		{
+			height: 1.0d
+			id: "67935EA71D146DDB"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.4054345091514335d
+			y: 2.0440077587015395d
+		}
+		{
+			height: 1.0d
+			id: "357E28D9CFA2D3F6"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 2.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "2064B76CF84D9988"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 1.6954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "5D3F41770A4526CC"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 1.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "6327151001EE3228"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 0.6954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "41A8A2D1AD227A7B"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 0.1954060296122293d
+		}
+		{
+			height: 1.0d
+			id: "067B0768169C11DD"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: -0.3045939703877707d
+		}
+		{
+			height: 1.0d
+			id: "4A4F7D56D9D74D19"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.140128386702443d
+			y: 1.2889057178852212d
+		}
+		{
+			height: 1.0d
+			id: "58932B5C714CF7DF"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.140128386702443d
+			y: 0.4929873505382787d
+		}
+		{
+			height: 1.0d
+			id: "4BE4A7BF3F8183DD"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.1369137345179965d
+			y: -0.2940559321633387d
+		}
+		{
+			height: 1.0d
+			id: "0B5BF20208A7AFEB"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.405434509151412d
+			y: 1.2480893913546183d
+		}
+		{
+			height: 1.0d
+			id: "0B180C1104811594"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.400185524015477d
+			y: 0.43590387826181143d
+		}
+		{
+			height: 1.0d
+			id: "6FFE9F23CB5DCF1C"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.400185524015477d
+			y: -0.3083827627657385d
+		}
+		{
+			height: 1.0d
+			id: "3EF04D3D84DF5F9C"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.759054992808011d
+			y: 1.8573421549285953d
+		}
+		{
+			height: 1.0d
+			id: "2A97FCEB097C5826"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.766873462393498d
+			y: 1.1020780210497705d
+		}
+		{
+			height: 1.0d
+			id: "74C8825A4E8272F9"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.759362522363922d
+			y: 0.2725354508879718d
+		}
+		{
+			height: 2.4240312541058606d
+			id: "60140996AFC92717"
+			image: "techreborn:item/cables/superconductor"
+			rotation: -90.0d
+			width: 2.4240312541058606d
+			x: -5.76840882926885d
+			y: -1.9848771216819898d
+		}
+		{
+			height: 2.4240312541058606d
+			id: "15BD08DB6DFFB77F"
+			image: "techreborn:item/cables/superconductor"
+			rotation: -45.0d
+			width: 2.4240312541058606d
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			height: 2.995952098592611d
+			id: "52BB5A7CAE4B30FC"
+			image: "techreborn:item/armor/lapotronic_orbpack"
+			rotation: 90.0d
+			width: 2.995952098592611d
+			x: -5.734569019885633d
+			y: -3.467480721690208d
+		}
+		{
+			click_action: "none:"
+			height: 3.0044610928436364d
+			id: "5D0E6A5E8B1B52AF"
+			image: "techreborn:block/machines/generators/dragon_egg_syphon_side_on"
+			order: 1
+			rotation: 0.0d
+			width: 3.0044610928436364d
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			height: 2.4240312541058606d
+			id: "049A4B8D0BEE5567"
+			image: "techreborn:item/cables/superconductor"
+			rotation: -45.0d
+			width: 2.4240312541058606d
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			height: 1.9166666666666667d
+			id: "389DF24FF31E8D0D"
+			image: "techreborn:item/plate/carbon_plate"
+			rotation: 0.0d
+			width: 1.9166666666666667d
+			x: -2.6415536552034027d
+			y: -5.978683259364296d
+		}
+		{
+			height: 3.621062981837185d
+			id: "02EDD1AFA16F7BFF"
+			image: "techreborn:item/part/synthetic_redstone_crystal"
+			rotation: 135.0d
+			width: 3.621062981837185d
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 3.0044610928436364d
+			id: "578E906F968654BC"
+			image: "techreborn:block/machines/tier2_machines/industrial_centrifuge_front_on"
+			order: 1
+			rotation: 0.0d
+			width: 3.0044610928436364d
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			height: 1.0d
+			id: "12D610739894F662"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			id: "0377939FE81D1116"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			height: 1.0d
+			id: "03C093A438ACBA7F"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -6.132234582833654d
+			y: 2.782904901740423d
+		}
+		{
+			height: 1.0d
+			id: "3E0D0D82ED35A1BA"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.7444794807928545d
+			y: 2.6604559221485786d
+		}
+		{
+			height: 1.0d
+			id: "2F9194CFB329E735"
+			image: "techreborn:item/cables/hv"
+			rotation: 90.0d
+			width: 1.0d
+			x: -5.397540705282623d
+			y: 2.701272248679196d
+		}
+		{
+			height: 3.1182324469392695d
+			id: "4293CD3947E721C3"
+			image: "techreborn:item/part/synthetic_redstone_crystal"
+			rotation: 105.0d
+			width: 3.1182324469392695d
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			height: 2.8090107229620203d
+			id: "3E2D1F4F2CD3D22E"
+			image: "techreborn:item/cables/insulatedhv"
+			rotation: 0.0d
+			width: 2.8090107229620203d
+			x: -3.2057157123383746d
+			y: 4.675876683816455d
+		}
+		{
+			height: 1.9166666666666667d
+			id: "51F3789B5F87AAB6"
+			image: "techreborn:item/plate/carbon_plate"
+			rotation: 0.0d
+			width: 1.9166666666666667d
+			x: -2.6454642662757806d
+			y: 4.601176491008111d
+		}
+		{
+			height: 4.826875747229682d
+			id: "258C245305C19DEE"
+			image: "techreborn:item/tool/industrial_drill"
+			rotation: 30.0d
+			width: 4.826875747229682d
+			x: 12.272960441661475d
+			y: 4.491768879914581d
+		}
+		{
+			height: 1.5723767681764278d
+			id: "62DCDE41C3EE7FAD"
+			image: "techreborn:item/part/nichrome_heating_coil"
+			rotation: 0.0d
+			width: 1.5723767681764278d
+			x: -1.5d
+			y: 2.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2130E50C3D1556FD"]
+			dependency_requirement: "all_started"
+			icon: {
+				id: "techreborn:insulated_copper_cable"
+			}
+			id: "4F7392F6DC704874"
+			shape: "none"
+			tasks: [{
+				id: "47F3F3109F2CA677"
+				item: { count: 1, id: "techreborn:insulated_copper_cable" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F7392F6DC704874"]
+			hide_lock_icon: true
+			id: "29AE97BA92144FE8"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "575B74BC1E916788"
+				item: { count: 1, id: "techreborn:solid_fuel_generator" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4B10000000000021"]
+			hide_lock_icon: true
+			icon: {
+				id: "techreborn:wind_mill"
+			}
+			id: "6E4B487566CEE947"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "6F9AD44FEE6BEE81"
+				item: { count: 1, id: "techreborn:wind_mill" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4F7392F6DC704874"]
+			hide_lock_icon: true
+			icon: {
+				id: "techreborn:electronic_circuit"
+			}
+			id: "4B10000000000001"
+			rewards: [{
+				id: "10C0782F1A2AE2D9"
+				item: {
+					count: 1
+					id: "techreborn:wrench"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [
+				{
+					id: "098AC3F256EC5030"
+					item: { count: 1, id: "techreborn:basic_machine_frame" }
+					type: "item"
+				}
+				{
+					id: "4B10000000000002"
+					item: { count: 1, id: "techreborn:electronic_circuit" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			id: "4B10000000000007"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000008"
+				item: { count: 1, id: "techreborn:compressor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			id: "4B10000000000009"
+			shape: "none"
+			tasks: [{
+				id: "4B1000000000000A"
+				item: { count: 1, id: "techreborn:extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			hide_lock_icon: true
+			id: "4B1000000000000D"
+			optional: true
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "4B1000000000000E"
+				item: { count: 1, id: "techreborn:grinder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			hide_lock_icon: true
+			id: "4B1000000000000F"
+			optional: true
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "4B10000000000010"
+				item: { count: 1, id: "techreborn:solid_canning_machine" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B10000000000007"]
+			id: "4B10000000000017"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000018"
+				item: { count: 1, id: "techreborn:rolling_machine" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04FFFD548B83F75D"]
+			hide_lock_icon: true
+			icon: {
+				id: "techreborn:advanced_circuit"
+			}
+			id: "4B10000000000019"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "4B1000000000001A"
+				item: { count: 1, id: "techreborn:advanced_machine_frame" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4B10000000000007"
+				"4B10000000000009"
+			]
+			hide_lock_icon: true
+			id: "4B1000000000001B"
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "4B1000000000001C"
+				item: { count: 1, id: "techreborn:chemical_reactor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4B10000000000019"
+				"4B10000000000018"
+			]
+			icon: {
+				id: "techreborn:industrial_blast_furnace"
+			}
+			id: "4B1000000000001D"
+			shape: "none"
+			tasks: [{
+				id: "4B1000000000001E"
+				item: { count: 1, id: "techreborn:industrial_blast_furnace" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B10000000000019"]
+			id: "4B1000000000001F"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000020"
+				item: { count: 1, id: "techreborn:industrial_centrifuge" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B10000000000019"]
+			id: "4B10000000000021"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000022"
+				item: { count: 1, id: "techreborn:industrial_electrolyzer" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4B10000000000019"]
+			id: "4B10000000000023"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000024"
+				item: { count: 1, id: "techreborn:assembly_machine" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B10000000000019"]
+			id: "4B10000000000025"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000026"
+				item: { count: 1, id: "techreborn:implosion_compressor" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B10000000000021"]
+			hide_lock_icon: true
+			icon: {
+				id: "techreborn:industrial_grinder"
+			}
+			id: "4B10000000000027"
+			optional: true
+			shape: "none"
+			tasks: [
+				{
+					id: "4B10000000000028"
+					item: { count: 1, id: "techreborn:industrial_grinder" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "5A9CC2A23A99B266"
+					item: { count: 1, id: "techreborn:basic_machine_casing" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "449BE10E0475D650"
+					item: { count: 1, id: "techreborn:advanced_machine_casing" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B1000000000001F"]
+			id: "4B1000000000002B"
+			shape: "none"
+			tasks: [{
+				id: "4B1000000000002C"
+				item: { count: 1, id: "techreborn:helium_coolant_cell_60k" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7CC9A78B6D409EDB"
+				"4B1000000000001D"
+			]
+			hide_lock_icon: true
+			id: "4B1000000000002D"
+			shape: "none"
+			size: 1.5625d
+			tasks: [{
+				id: "4B1000000000002E"
+				item: { count: 1, id: "emendatusenigmatica:iridium_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4B10000000000023"]
+			hide_lock_icon: true
+			id: "4B10000000000031"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "4B10000000000032"
+				item: { count: 1, id: "techreborn:industrial_circuit" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"4B10000000000023"
+				"4B1000000000001C"
+			]
+			id: "4B10000000000033"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000034"
+				item: { count: 1, id: "techreborn:energy_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B1000000000002D"
+				"4B10000000000026"
+			]
+			id: "4B1000000000003B"
+			shape: "none"
+			tasks: [{
+				id: "4B1000000000003C"
+				item: { count: 1, id: "techreborn:iridium_alloy_plate" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4B10000000000033"
+				"4B10000000000031"
+				"4B10000000000020"
+			]
+			dependency_requirement: "one_completed"
+			id: "4B1000000000003D"
+			shape: "none"
+			tasks: [{
+				id: "4B1000000000003E"
+				item: { count: 1, id: "techreborn:lapotron_crystal" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4B1000000000003D"
+				"4B1000000000003B"
+			]
+			id: "4B1000000000003F"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000040"
+				item: { count: 1, id: "techreborn:energy_flow_chip" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"4B1000000000002B"
+				"4B1000000000003F"
+			]
+			id: "4B10000000000043"
+			shape: "none"
+			tasks: [{
+				id: "4B10000000000044"
+				item: { count: 1, id: "techreborn:superconductor" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"4B10000000000043"
+				"02DEBA978B991854"
+			]
+			hide_lock_icon: true
+			icon: {
+				id: "techreborn:fusion_control_computer"
+			}
+			id: "6C96ECA67510304B"
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					id: "5543CDF294B6E9D3"
+					item: { count: 1, id: "techreborn:fusion_control_computer" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6EE7C493B58F45A9"
+					item: { count: 1, id: "techreborn:fusion_coil" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["068DE4358EB24B11"]
+			hide_lock_icon: true
+			id: "2130E50C3D1556FD"
+			optional: true
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "08890281B5ECD283"
+				item: { count: 1, id: "techreborn:resin_basin" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4B1000000000001F"]
+			id: "7CC9A78B6D409EDB"
+			shape: "none"
+			tasks: [{
+				id: "7DF77A8FBC6EC2D5"
+				item: { count: 1, id: "emendatusenigmatica:iridium_dust" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5405F2471650A10B"
+				"4B1000000000003B"
+			]
+			id: "02DEBA978B991854"
+			shape: "none"
+			tasks: [{
+				id: "47E57B930FC2D72A"
+				item: { count: 1, id: "techreborn:iridium_neutron_reflector" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4B10000000000021"]
+			id: "5405F2471650A10B"
+			shape: "none"
+			tasks: [{
+				id: "08B3579CB4876447"
+				item: { count: 1, id: "techreborn:thick_neutron_reflector" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4B10000000000007"]
+			id: "04FFFD548B83F75D"
+			shape: "none"
+			tasks: [
+				{
+					id: "1EA8D520D494694F"
+					item: { count: 1, id: "techreborn:carbon_plate" }
+					type: "item"
+				}
+				{
+					id: "6991EF044E99DA01"
+					item: { count: 1, id: "techreborn:advanced_alloy_plate" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4B1000000000003F"
+				"04D2C1E16144DAF1"
+			]
+			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			id: "4B10000000000041"
+			optional: true
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "4B10000000000042"
+				item: { count: 1, id: "techreborn:matter_fabricator" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6C96ECA67510304B"]
+			hide_lock_icon: true
+			id: "4BD2EA795E19FE21"
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "6B639278F38700A8"
+				item: { count: 1, id: "techreborn:plasma_generator" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4B10000000000017"]
+			hide_lock_icon: true
+			id: "2E73D08FEF140AC2"
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "0D746D83D0641160"
+				item: { count: 1, id: "techreborn:alloy_smelter" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B10000000000031"]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "oritech:item/jetpack"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "044C2153B2344FC0"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "0CFEA332F05717FA"
+				item: { count: 1, id: "oritech:jetpack" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4B10000000000007"
+				"4B10000000000021"
+			]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "oritech:item/exo_chestplate"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "33A000000000001E"
+			optional: true
+			shape: "none"
+			tasks: [
+				{
+					id: "33A0000000000055"
+					item: { count: 1, id: "oritech:exo_helmet" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000056"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000057"
+					item: { count: 1, id: "oritech:exo_leggings" }
+					type: "item"
+				}
+				{
+					id: "33A0000000000058"
+					item: { count: 1, id: "oritech:exo_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"044C2153B2344FC0"
+				"33A000000000001E"
+			]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "oritech:item/exo_jetpack"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2B65CA8109BA6418"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "6955CB8E5EC1373B"
+				item: { count: 1, id: "oritech:exo_jetpack" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "techreborn:item/tool/basic_chainsaw"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1317675857C0AE7B"
+			shape: "none"
+			tasks: [{
+				id: "1AD6CF75BFCD5B4D"
+				item: { count: 1, id: "techreborn:basic_chainsaw" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "techreborn:item/tool/basic_drill"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "75565ECB97832BDA"
+			shape: "none"
+			tasks: [{
+				id: "5ECC268C75EDE693"
+				item: { count: 1, id: "techreborn:basic_drill" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4B10000000000001"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "techreborn:item/tool/basic_jackhammer"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "59D62617F6AF489D"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "53A6F18D3CFCFD94"
+				item: { count: 1, id: "techreborn:basic_jackhammer" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4B1000000000003D"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "eternal_starlight:item/energy_sword"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6443C2A72834001B"
+			shape: "none"
+			tasks: [{
+				id: "0906868C199202E0"
+				item: { components: { "techreborn:is_active": 0b }, count: 1, id: "techreborn:nanosaber" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B1000000000003B"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "techreborn:item/armor/cloaking_device"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "70016148AD41410A"
+			shape: "none"
+			tasks: [{
+				id: "5485C235FA4DC6B2"
+				item: { count: 1, id: "techreborn:cloaking_device" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4B10000000000019"
+				"643CC41FF33F99BA"
+			]
+			id: "3EB5013D2246ADCE"
+			tasks: [{
+				id: "1C0F0CA8B7A7499A"
+				item: { count: 1, id: "integrateddynamics:mechanical_squeezer" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+	]
+}

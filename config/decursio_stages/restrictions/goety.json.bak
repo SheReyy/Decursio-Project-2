@@ -179,9 +179,9 @@
   },
   "Settings": {
     "advancedTooltips": "ALWAYS",
-    "itemsTitle": "What's this..?",
+    "itemsTitle": "Unfamiliar Item",
     "itemsPickupDelay": 60,
-    "hideInJEI_REI": false,
+    "hideInJEI_REI": true,
     "canPickupItems": true,
     "dropItemsFromInventory": false,
     "dropArmorFromInventory": false,

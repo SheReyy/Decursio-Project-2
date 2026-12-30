@@ -1,0 +1,74 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 12896972,
+    "fog_color": 15791352,
+    "water_color": 7503488,
+    "water_fog_color": 4608080,
+    "grass_color": 8949904,
+    "foliage_color": 8949904,
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "mood_sound": {
+      "sound": "minecraft:ambient.basalt_deltas.mood",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": "minecraft:ambient.basalt_deltas.additions",
+      "tick_chance": 0.0111
+    },
+    "music": {
+      "sound": "minecraft:music.nether.basalt_deltas",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.118093334
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    ["decursio_companion:surface_boulders"],
+    [],
+    [],
+    [],
+    [
+      "decursio_companion:quantum_fields_strata_deepslate",
+      "decursio_companion:quantum_fields_strata_stone",
+      "decursio_companion:quantum_fields_strata_diorite",
+      "decursio_companion:quantum_fields_strata_calcite",
+      "decursio_companion:replica_ore_quantum_fields_lower",
+      "decursio_companion:replica_ore_quantum_fields_upper"
+    ],
+    ["minecraft:glow_lichen", "minecraft:large_dripstone"],
+    [],
+    ["minecraft:patch_grass_plain", "astralsorcery:placed_glimmer_amaranth_flowers", "eternal_starlight:ashen_snow"],
+    []
+  ],
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "spawn_costs": {}
+}

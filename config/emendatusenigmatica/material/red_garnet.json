@@ -12,5 +12,10 @@
   },
   "colors": {
     "materialColor": "C4161C"
+  },
+  "oreDrop": {
+    "drop": "irons_jewelry:garnet",
+    "min": 1,
+    "max": 1
   }
 }

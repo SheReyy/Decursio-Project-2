@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "copper_ores",
+  "name": {
+    "translate": "collapsible_groups.group.copper_ores",
+    "fallback": "Copper Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:copper_deepslate_ore"
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "osmium_ores",
+  "name": {
+    "translate": "collapsible_groups.group.osmium_ores",
+    "fallback": "Osmium Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:osmium_white_chalk_ore"
+      }
+    ]
+  }
+}

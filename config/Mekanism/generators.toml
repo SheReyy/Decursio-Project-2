@@ -14,18 +14,18 @@
 	#Peak energy generation in Joules/t for the Solar Generator. Note: It can go higher than this value in some extreme environments.
 	# Default: 50
 	# Range: 0 ~ 9223372036854775807
-	solarGeneration = 50
+	solarGeneration = 640
 	#Peak energy generation in Joules/t for the Advanced Solar Generator. Note: It can go higher than this value in some extreme environments.
 	# Default: 300
 	# Range: 0 ~ 9223372036854775807
-	advancedSolarGeneration = 300
+	advancedSolarGeneration = 2560
 
 #Settings for configuring Bio Generators
 [bio_generator]
 	#Energy produced by the Bio Generator in Joules/t.
 	# Default: 350
 	# Range: 0 ~ 9223372036854775807
-	bioGeneration = 350
+	bioGeneration = 800
 	#The capacity in mB of the fluid tank in the Bio Generator.
 	# Default: 24000
 	# Range: > 1
@@ -36,11 +36,11 @@
 	#Amount of energy in Joules the Heat Generator produces per tick. heatGeneration + heatGenerationLava * lavaSides + heatGenerationNether. Note: lavaSides is how many sides are adjacent to lava, this includes the block itself if it is lava logged allowing for a max of 7 "sides".
 	# Default: 200
 	# Range: 0 ~ 9223372036854775807
-	heatGeneration = 200
+	heatGeneration = 500
 	#Multiplier of effectiveness of Lava that is adjacent to the Heat Generator.
 	# Default: 30
 	# Range: 0 ~ 1317624576693539401
-	heatGenerationLava = 30
+	heatGenerationLava = 75
 	#Add this amount of Joules to the energy produced by a heat generator if it is in an 'ultrawarm' dimension, in vanilla this is just the Nether.
 	# Default: 100
 	# Range: 0 ~ 9223372036854775807
@@ -64,17 +64,17 @@
 	#Minimum energy generation in Joules/t that the Wind Generator can produce.
 	# Default: 60
 	# Range: 0 ~ 9223372036854775807
-	generationMin = 60
+	generationMin = 250
 	#Maximum energy generation in Joules/t that the Wind Generator can produce.
 	# Default: 480
 	# Range: 0 ~ 9223372036854775807
-	generationMax = 480
+	generationMax = 625
 	#The minimum Y value that affects the Wind Generators Power generation. This value gets clamped at the world's minimum height.
 	# Default: 24
 	# Range: -2032 ~ 2030
-	minY = 24
+	minY = 60
 	#The maximum Y value that affects the Wind Generators Power generation. This value gets clamped at the world's logical height. For example for worlds like the nether that are 256 blocks tall, but have a ceiling at 128 blocks, this would be clamped at 128.
-	maxY = 2031
+	maxY = 320
 
 #Settings for configuring Industrial Turbines
 [turbine]
@@ -168,7 +168,7 @@
 	#Affects the Injection Rate, Max Temp, and Ignition Temp.
 	# Default: 10000000
 	# Range: 0 ~ 9223372036854775807
-	fuelEnergy = 10000000
+	fuelEnergy = 3000000
 	#The fraction of the heat dissipated from the case that is converted to Joules.
 	# Default: 0.05
 	# Range: 0.0 ~ 1.0

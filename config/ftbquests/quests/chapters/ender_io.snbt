@@ -1,0 +1,110 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "ender_io"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "enderio:octadic_capacitor"
+	}
+	id: "5B52A6031887950B"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"58AD4C8B6C569BC9"
+				"7AA56A97424268FE"
+				"539AE201747A00CE"
+			]
+			id: "6BF70ECC568467A8"
+			optional: true
+			tasks: [{
+				id: "7057D41E91986432"
+				item: { count: 1, id: "enderio:vat" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7AA56A97424268FE"]
+			id: "666AAEE91E9B8E68"
+			optional: true
+			tasks: [{
+				id: "1DF25743E10E05AF"
+				item: { count: 1, id: "enderio:dark_steel_sword" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7BB8E68832E08AF5"]
+			id: "3F61F0BFDED8FC1B"
+			optional: true
+			tasks: [{
+				id: "356396471553514A"
+				item: { count: 1, id: "enderio:inhibitor_obelisk" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7BB8E68832E08AF5"]
+			id: "227371E8C7734D1E"
+			optional: true
+			tasks: [
+				{
+					id: "7FC1B71EE6C021B7"
+					item: { count: 1, id: "enderio:travel_anchor" }
+					type: "item"
+				}
+				{
+					id: "746CE1266521FEB1"
+					item: { count: 1, id: "enderio:staff_of_travelling" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C0008C2E25EAF12"]
+			id: "513AF34B94119BA0"
+			optional: true
+			tasks: [{
+				id: "57FC1FDFDEF01770"
+				item: { components: { "enderio:conduit": "enderio:me" }, count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7C0008C2E25EAF12"]
+			id: "6D7CB23EFA221C45"
+			optional: true
+			tasks: [{
+				id: "23A2B5AFB3C98C9E"
+				item: { components: { "enderio:conduit": "enderio:pressurized_chemical" }, count: 1, id: "enderio:conduit" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F1DE54DEE30FE3F"]
+			id: "17A3A04EF5A2902C"
+			optional: true
+			tasks: [{
+				id: "5C12014BD7A8EE26"
+				item: { count: 1, id: "enderio:farming_station" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+	]
+}

@@ -1,0 +1,435 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "a_final_evolution"
+	group: "74B900AE2FBBB1B3"
+	icon: {
+		id: "draconicevolution:awakened_core"
+	}
+	id: "775EE35C35D5965B"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["296676F9FC254CBA"]
+			dependency_requirement: "one_completed"
+			id: "35A0000000000001"
+			shape: "square"
+			tasks: [{
+				id: "681E4B3D06A97E24"
+				item: { count: 1, id: "draconicevolution:draconium_dust" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["21951963EFD28E2E"]
+			id: "35A0000000000002"
+			shape: "square"
+			tasks: [{
+				id: "35A000000000001A"
+				item: { count: 1, id: "draconicevolution:draconium_core" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35A0000000000002"]
+			hide_dependency_lines: true
+			id: "35A0000000000003"
+			shape: "square"
+			tasks: [
+				{
+					id: "35A000000000001B"
+					item: { count: 1, id: "draconicevolution:crafting_core" }
+					type: "item"
+				}
+				{
+					id: "35A000000000001C"
+					item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["35A0000000000003"]
+			hide_dependency_lines: true
+			icon: {
+				id: "draconicevolution:wyvern_core"
+			}
+			id: "35A0000000000004"
+			shape: "square"
+			tasks: [
+				{
+					id: "35A000000000001D"
+					item: { count: 1, id: "draconicevolution:wyvern_core" }
+					type: "item"
+				}
+				{
+					id: "35A000000000001E"
+					item: { count: 1, id: "draconicevolution:wyvern_energy_core" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35A0000000000004"]
+			id: "35A0000000000005"
+			shape: "square"
+			tasks: [{
+				id: "35A000000000001F"
+				item: { count: 1, id: "draconicevolution:wyvern_crafting_injector" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["296676F9FC254CBA"]
+			hide_dependent_lines: true
+			id: "35A0000000000006"
+			shape: "square"
+			tasks: [{
+				id: "35A0000000000020"
+				item: { count: 1, id: "draconicevolution:dragon_heart" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"35A0000000000005"
+				"35A0000000000006"
+			]
+			id: "35A0000000000007"
+			shape: "square"
+			tasks: [{
+				id: "61D256E451836F6A"
+				item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["35A0000000000007"]
+			icon: {
+				id: "draconicevolution:awakened_core"
+			}
+			id: "35A0000000000008"
+			shape: "square"
+			tasks: [
+				{
+					id: "35A0000000000022"
+					item: { count: 1, id: "draconicevolution:awakened_core" }
+					type: "item"
+				}
+				{
+					id: "35A0000000000023"
+					item: { count: 1, id: "draconicevolution:draconic_energy_core" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["35A0000000000008"]
+			hide_dependent_lines: true
+			id: "35A0000000000009"
+			shape: "square"
+			tasks: [{
+				id: "35A0000000000024"
+				item: { count: 1, id: "draconicevolution:awakened_crafting_injector" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1725E15CB25EDB14"]
+			id: "35A000000000000A"
+			shape: "square"
+			tasks: [{
+				id: "35A0000000000025"
+				item: { count: 1, id: "draconicevolution:chaos_shard" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"35A000000000000A"
+				"35A0000000000009"
+			]
+			icon: {
+				id: "draconicevolution:chaotic_core"
+			}
+			id: "35A000000000000B"
+			shape: "square"
+			tasks: [
+				{
+					id: "35A0000000000026"
+					item: { count: 1, id: "draconicevolution:chaotic_core" }
+					type: "item"
+				}
+				{
+					id: "35A0000000000027"
+					item: { count: 1, id: "draconicevolution:chaotic_energy_core" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["35A000000000000B"]
+			hide_dependent_lines: true
+			id: "35A000000000000C"
+			shape: "square"
+			tasks: [{
+				id: "35A0000000000028"
+				item: { count: 1, id: "draconicevolution:chaotic_crafting_injector" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["35A0000000000005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						1546319288
+						-777172913
+						-2138185358
+						-1035510445
+					]
+				}
+				id: "draconicarmorrewrite:wyvern_chestplate"
+			}
+			id: "35A0000000000014"
+			shape: "square"
+			tasks: [
+				{
+					id: "6C29DE0FBB89B1AE"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1542940549, -1602010522, -2063968719, -522589737 ] }, count: 1, id: "draconicarmorrewrite:wyvern_helmet" }
+					type: "item"
+				}
+				{
+					id: "4553346AD9529B9D"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1546319288, -777172913, -2138185358, -1035510445 ] }, count: 1, id: "draconicarmorrewrite:wyvern_chestplate" }
+					type: "item"
+				}
+				{
+					id: "18A6773D042214CB"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1985118170, 294733962, -1900564109, -1119955969 ] }, count: 1, id: "draconicarmorrewrite:wyvern_leggings" }
+					type: "item"
+				}
+				{
+					id: "32CEA2BAEF3F7507"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1806450210, 1695240136, -1345976576, 1174997667 ] }, count: 1, id: "draconicarmorrewrite:wyvern_boots" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"35A0000000000009"
+				"35A0000000000014"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-854458690
+						-2054732137
+						-1674348459
+						1850561364
+					]
+				}
+				id: "draconicarmorrewrite:draconic_chestplate"
+			}
+			id: "35A0000000000016"
+			shape: "square"
+			tasks: [
+				{
+					id: "3A47D1098EDBBE24"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1477839657, 177160933, -1910504360, -1849078439 ] }, count: 1, id: "draconicarmorrewrite:draconic_helmet" }
+					type: "item"
+				}
+				{
+					id: "3B9BC6C7192D9137"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -854458690, -2054732137, -1674348459, 1850561364 ] }, count: 1, id: "draconicarmorrewrite:draconic_chestplate" }
+					type: "item"
+				}
+				{
+					id: "708B2244E107DD72"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1872772631, 234898558, -1390281975, -488892412 ] }, count: 1, id: "draconicarmorrewrite:draconic_leggings" }
+					type: "item"
+				}
+				{
+					id: "3AD264FE1194C253"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -195015274, 1449607722, -1628512350, -1859715115 ] }, count: 1, id: "draconicarmorrewrite:draconic_boots" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"35A000000000000C"
+				"35A0000000000016"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-582506867
+						-1258140058
+						-1309644357
+						-233719522
+					]
+				}
+				id: "draconicarmorrewrite:chaotic_chestplate"
+			}
+			id: "35A0000000000018"
+			shape: "square"
+			tasks: [
+				{
+					id: "1BCC33FED4753705"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 714483322, 1330267549, -1967936910, 1083360867 ] }, count: 1, id: "draconicarmorrewrite:chaotic_helmet" }
+					type: "item"
+				}
+				{
+					id: "5C883F757ABD992A"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -582506867, -1258140058, -1309644357, -233719522 ] }, count: 1, id: "draconicarmorrewrite:chaotic_chestplate" }
+					type: "item"
+				}
+				{
+					id: "166F6BD2D98B5A68"
+					item: { components: { "draconicevolution:config_properties": [ ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; 1242264918, -1561112948, -1425904013, -759576670 ] }, count: 1, id: "draconicarmorrewrite:chaotic_leggings" }
+					type: "item"
+				}
+				{
+					id: "7ED6AA0208CEC1FA"
+					item: { count: 1, id: "draconicarmorrewrite:chaotic_boots_classic" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["35A000000000000C"]
+			id: "2670A6598425D502"
+			shape: "hexagon"
+			tasks: [{
+				entity: "dog:devourer_head"
+				icon: {
+					components: {
+						"ftbquests:icon": "avaritia:item/misc/matter_cluster/full_matter_cluster"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0A7DB39480613B8E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2670A6598425D502"]
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "avaritia:item/resource/infinity/infinity_catalyst"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0D09C48B21E77AA2"
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "1A046D3DB1F417F3"
+				item: { count: 1, id: "avaritia:infinity_catalyst" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["35A0000000000001"]
+			id: "21951963EFD28E2E"
+			shape: "square"
+			tasks: [{
+				id: "7BA5FDB3B91C4919"
+				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1725E15CB25EDB14"]
+			hide_dependent_lines: true
+			id: "0D1F6C11E5B3A389"
+			shape: "square"
+			tasks: [{
+				id: "76A9E6DFCA2AED3D"
+				item: { count: 1, id: "dog:draconic_soul_fragment" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["35A0000000000009"]
+			hide_dependency_lines: true
+			id: "5FA96A3B74456C9C"
+			shape: "square"
+			tasks: [{
+				id: "0208F44E6A47AA74"
+				item: { count: 1, id: "betterchaosguardian:chaos_seal" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"35A000000000000C"
+				"0D1F6C11E5B3A389"
+			]
+			id: "6456CA3CFCC26DBE"
+			shape: "square"
+			tasks: [{
+				id: "5FF4B11BE7D99D3B"
+				item: { count: 1, id: "dog:cosmic_worm" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.5d
+		}
+	]
+}

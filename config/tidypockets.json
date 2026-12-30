@@ -29,7 +29,7 @@
   "animAllScreens": false,
   "animHotbar": true,
   "animCountBump": true,
-  "animPlayerHop": true,
+  "animPlayerHop": false,
   "smoothScroll": true,
   "blur": false,
   "blurStrength": 0

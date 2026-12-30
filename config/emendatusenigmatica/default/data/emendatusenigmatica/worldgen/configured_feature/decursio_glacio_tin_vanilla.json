@@ -1,0 +1,28 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "ad_astra:glacio_snowy_barrens",
+        "ad_astra:glacio_ice_peaks"
+      ],
+      "config": {
+        "chance": 14,
+        "fillerTypes": [
+          "ad_astra_glacio_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "material": "tin",
+        "maxYLevel": 80,
+        "minYLevel": -32,
+        "placement": "triangle",
+        "rarity": "common",
+        "size": 9
+      },
+      "dimension": "ad_astra:glacio",
+      "registryName": "decursio_glacio_tin_vanilla"
+    }
+  }
+}

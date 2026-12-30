@@ -1,0 +1,65 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "oritech"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "oritech:super_ai_chip"
+	}
+	id: "33C786EBC88FE9DA"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["33A0000000000008"]
+			id: "33A000000000001A"
+			optional: true
+			tasks: [{
+				id: "33A000000000004D"
+				item: { count: 1, id: "oritech:machine_fluid_addon" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33A0000000000007"]
+			id: "371471D281315E0D"
+			optional: true
+			tasks: [{
+				id: "3CAD7FF5A37F52C6"
+				item: { count: 1, id: "oritech:machine_yield_addon" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"658DDFA9101683FD"
+				"5ECEED1B9762D1C9"
+			]
+			id: "3C12214FBB23CFC7"
+			tasks: [{
+				id: "01E446C97847EF83"
+				item: { count: 1, id: "oritech:machine_processing_addon" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["33A000000000000F"]
+			id: "33A000000000001B"
+			optional: true
+			tasks: [{
+				id: "33A000000000004F"
+				item: { count: 1, id: "oritech:deep_drill_block" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+	]
+}

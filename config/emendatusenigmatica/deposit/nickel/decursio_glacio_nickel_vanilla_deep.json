@@ -1,0 +1,23 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "ad_astra:glacio",
+  "biomes": [
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "registryName": "decursio_glacio_nickel_vanilla_deep",
+  "config": {
+    "material": "nickel",
+    "fillerTypes": [
+      "ad_astra_glacio_stone",
+      "minecraft_deepslate",
+      "minecraft_tuff"
+    ],
+    "chance": 6,
+    "size": 6,
+    "minYLevel": -64,
+    "maxYLevel": -8,
+    "placement": "triangle",
+    "rarity": "common"
+  }
+}

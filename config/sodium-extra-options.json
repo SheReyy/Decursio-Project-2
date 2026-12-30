@@ -14,7 +14,8 @@
     "block_break": true,
     "block_breaking": true,
     "other": {
-      "goety:fog_cloud": false
+      "goety:fog_cloud": false,
+      "particlerain:fog": true
     }
   },
   "detail_settings": {
@@ -31,8 +32,8 @@
       "advanced": false,
       "multi_dimension_fog_control": false,
       "atmospheric": {
-        "distance_chunks": 11,
-        "start_percent": 33,
+        "distance_chunks": 12,
+        "start_percent": 32,
         "shape_mode": "VANILLA",
         "cloud_fog_percent": 100
       },

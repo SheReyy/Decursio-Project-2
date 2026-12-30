@@ -33,12 +33,12 @@ log_timing = true
 	#explodes on packs with many enchantments.
 	#TRADE-OFF: those entries disappear from JEI. Real recipes are untouched.
 	#Default: false.
-	skip_generated_enchantment_recipes = false
+	skip_generated_enchantment_recipes = true
 	#Skip JEI's generated anvil and grindstone REPAIR entries.
 	#The grindstone half walks every damageable item in the pack.
 	#TRADE-OFF: those entries disappear from JEI. Real recipes are untouched.
 	#Default: false.
-	skip_generated_repair_recipes = false
+	skip_generated_repair_recipes = true
 	#JEI builds its anvil and grindstone entries by driving a hidden menu once per
 	#combination. Writing each input slot triggers a full recipe recalculation, and
 	#only the last one can see both inputs. Skip the redundant ones and recalculate

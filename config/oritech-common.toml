@@ -148,7 +148,7 @@
 		# Range: 0.0 ~ 1000.0
 		animationSpeedMultiplier = 10.0
 		#Fluid ID for steam produced by the steam boiler. Only this is accepted by steam engines.
-		steamId = "oritech:still_steam"
+		steamId = "railcraft:steam"
 
 		[machineSettings.generators.basicGeneratorData]
 			# Default: 50000
@@ -201,10 +201,10 @@
 			maxEnergyInsertion = 0
 			# Default: 2048
 			# Range: 0 ~ 9223372036854775807
-			maxEnergyExtraction = 2048
+			maxEnergyExtraction = 16384
 			# Default: 256
 			# Range: > 0
-			energyPerTick = 256
+			energyPerTick = 4096
 
 		[machineSettings.generators.steamEngineData]
 			# Default: 100000
@@ -220,7 +220,7 @@
 			#Energy per steam unit in the steam engine
 			# Default: 1
 			# Range: > 0
-			steamToRfRatio = 1
+			steamToRfRatio = 4
 			#When enabled, the steam engine stops when energy storage is full
 			stopOnEnergyFull = false
 			#When enabled, the steam engine stops when the water tank is full. Must be pumped out to resume.
@@ -462,11 +462,11 @@
 	#Maximum energy output in RF/t per energy port
 	# Default: 25000
 	# Range: > 0
-	reactorMaxEnergyOutput = 25000
+	reactorMaxEnergyOutput = 150000
 	#RF generated per reactor pulse
 	# Default: 64
 	# Range: > 0
-	rfPerPulse = 64
+	rfPerPulse = 256
 	#Neutron absorber heat reduction rate
 	# Default: 16
 	# Range: > 0
@@ -566,7 +566,7 @@
 	#Black hole pull range in blocks
 	# Default: 16
 	# Range: > 0
-	pullRange = 16
+	pullRange = 5
 	#Black hole idle wait ticks between operations
 	# Default: 200
 	# Range: > 0
@@ -574,7 +574,7 @@
 	#Energy of tachyons produced by black holes
 	# Default: 50000
 	# Range: > 0
-	blackHoleTachyonEnergy = 50000
+	blackHoleTachyonEnergy = 150000
 	#Unstable container base RF storage capacity
 	# Default: 20000000
 	# Range: 0 ~ 9223372036854775807

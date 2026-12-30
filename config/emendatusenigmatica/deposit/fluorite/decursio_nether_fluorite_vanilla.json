@@ -1,0 +1,20 @@
+{
+  "type": "emendatusenigmatica:vanilla_deposit",
+  "dimension": "minecraft:the_nether",
+  "biomes": [],
+  "registryName": "decursio_nether_fluorite_vanilla",
+  "config": {
+    "material": "fluorite",
+    "fillerTypes": [
+      "minecraft_netherrack",
+      "minecraft_basalt",
+      "minecraft_blackstone"
+    ],
+    "chance": 10,
+    "size": 10,
+    "minYLevel": 10,
+    "maxYLevel": 117,
+    "placement": "uniform",
+    "rarity": "common"
+  }
+}

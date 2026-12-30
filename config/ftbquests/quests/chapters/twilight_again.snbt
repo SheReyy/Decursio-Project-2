@@ -1,0 +1,29 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "twilight_again"
+	group: "2A93518553EAD753"
+	icon: {
+		components: {
+			"ftbquests:icon": "twilightforest:item/naga_scale"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "06F48B8C8A983D3E"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["56B7F80939EF8586"]
+		id: "16A56A708A98629D"
+		optional: true
+		tasks: [{
+			advancement: "twilightforest:progress_naga"
+			criterion: ""
+			id: "3F9727992C08037B"
+			type: "advancement"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

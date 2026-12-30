@@ -1,0 +1,46 @@
+{
+  "Restriction Data": {
+    "stage": "techreborn",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [
+      "integrateddynamics",
+      "integratedmekanism",
+      "integratedtunnels",
+      "integratedterminals"
+    ],
+    "exceptionList": [],
+    "recipeList": [],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:dark_oak_log",
+        "block": "integrateddynamics:menril_log"
+      },
+      {
+        "replacement": "minecraft:dark_oak_log",
+        "block": "integrateddynamics:menril_log_filled"
+      }
+    ],
+    "name": "techreborn"
+  },
+  "Settings": {
+    "advancedTooltips": "ADVANCED",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

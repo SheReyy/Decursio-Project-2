@@ -167,7 +167,7 @@
 		#Percentage increase in uI produced.
 		# Default: 1.0
 		# Range: 0.001 ~ 1.7976931348623157E308
-		generation = 1.0
+		generation = 3.0
 
 	[energy.drain]
 		#The base energy capacity in uI.

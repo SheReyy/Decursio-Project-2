@@ -5,7 +5,7 @@
       "type": "emendatusenigmatica:vanilla_deposit",
       "biomes": [],
       "config": {
-        "chance": 3,
+        "chance": 6,
         "fillerTypes": [
           "minecraft_stone",
           "minecraft_andesite",
@@ -20,8 +20,8 @@
           "natures_spirit_white_chalk"
         ],
         "material": "ruby",
-        "maxYLevel": 0,
-        "minYLevel": -25,
+        "maxYLevel": -32,
+        "minYLevel": -64,
         "placement": "triangle",
         "rarity": "common",
         "size": 4

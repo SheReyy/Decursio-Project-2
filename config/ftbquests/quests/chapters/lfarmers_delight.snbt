@@ -1,0 +1,25 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "lfarmers_delight"
+	group: "0E539F282522AFEA"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "0ED4E59E902448E4"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["56B44807FFF4B38F"]
+		id: "2F1031382A5F0EA5"
+		optional: true
+		tasks: [{
+			id: "3BC0C2E50D16E471"
+			item: { count: 1, id: "farmersdelight:stove" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

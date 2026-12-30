@@ -1,0 +1,6 @@
+#Research sharing mode assigned when a party starts sharing.
+#MERGE_EXISTING imports members' existing research when they join or log in.
+#FUTURE_ONLY starts with an empty party ledger and shares research earned while in the party.
+#Existing parties keep their original mode.
+#Allowed Values: MERGE_EXISTING, FUTURE_ONLY
+sharingMode = "MERGE_EXISTING"

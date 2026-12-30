@@ -1,0 +1,1437 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "steam_and_engineering"
+	group: "78E9B05AD96C5D6D"
+	icon: {
+		id: "immersiveengineering:light_bulb"
+	}
+	id: "1052343AE7DE8F15"
+	images: [
+		{
+			click_action: "none:"
+			height: 2.5d
+			id: "5B9158BD5E7E8DDA"
+			image: "immersiveengineering:block/metal_decoration/resonanz_engineering"
+			order: 1
+			rotation: 45.0d
+			width: 2.5d
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			height: 2.5d
+			id: "0FEBEAA44D671CE4"
+			image: "immersiveengineering:block/metal_device/capacitor_hv_up_none"
+			rotation: 0.0d
+			width: 2.5d
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			height: 1.3114767901259252d
+			id: "1D397C4FFF358BAA"
+			image: "immersiveengineering:block/metal_device/furnace_heater_active"
+			rotation: 0.0d
+			width: 1.3114767901259252d
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			height: 4.72222222222221d
+			id: "18671BBCA56D2B3C"
+			image: "immersiveengineering:item/material_circuit_board"
+			rotation: -15.0d
+			width: 4.72222222222221d
+			x: 3.532972329960849d
+			y: 0.9374653231792607d
+		}
+		{
+			height: 2.6169219828932437d
+			id: "0B8B7BBD9BF255FF"
+			image: "immersiveengineering:item/material_component_electronic"
+			rotation: 15.0d
+			width: 2.6169219828932437d
+			x: 5.78789822208622d
+			y: -4.4931104548630785d
+		}
+		{
+			height: 3.239859282596803d
+			id: "776965A60DA03798"
+			image: "immersiveengineering:item/tool_hammer"
+			rotation: 0.0d
+			width: 3.239859282596803d
+			x: 3.0930244879100854d
+			y: 0.2786373047440662d
+		}
+		{
+			height: 2.4470148533176452d
+			id: "116749E589A556E7"
+			image: "immersiveengineering:item/tool_wirecutter"
+			rotation: -15.0d
+			width: 2.4470148533176452d
+			x: 3.5930244879100854d
+			y: 1.2786373047440662d
+		}
+		{
+			height: 3.268518518518527d
+			id: "500083D60B7822C6"
+			image: "immersiveengineering:item/maintenance_kit"
+			rotation: 0.0d
+			width: 3.268518518518527d
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			id: "33E65B806E2076E5"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "5FA2E144384BE5C3"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "50DE235410BDFF79"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "25B09661C23360B5"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "7C36FFE8A70DB612"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "32F7066C28400FD5"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "0FF5A52E0F1983A6"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "0F50EFBCBF602BC8"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "399889703490AAF0"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			id: "45C1DB8091960307"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "7024684876BFAC65"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "4B4C83781AB48FB7"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			id: "0EF06609EA1179E2"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			height: 1.0d
+			id: "32216BC0A7E8E7BA"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			height: 1.0d
+			id: "6864F8E3F4B2C087"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			id: "6A33652ADB00629F"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			id: "3712B5ACA8331852"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "05F38F820290E3A7"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "1B1EC2B8B81EFED9"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "1F8807645A760C76"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "7B89BBDD38CD987A"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "0F3C31E4AB57FF13"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: -90.0d
+			width: 1.0d
+			x: 11.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "43007422D972B712"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 90.0d
+			width: 1.0d
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "4C83FF4DAFC21A25"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "114FE51E6BA68DCD"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "6DA2B15AC3950079"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "592BF48A8C1294BF"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "5AC13DAA35898A75"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "08B5F7BCCE16AA93"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "54CD4421FEAD8E6E"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "781245BBB879C584"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			click_action: "open_quest:1B34DD34A75FB990"
+			height: 3.223167496915217d
+			id: "7BC905245EE8A5CD"
+			image: "techreborn:block/rubber_sapling"
+			order: 1
+			rotation: 0.0d
+			width: 3.223167496915217d
+			x: 17.546453861837463d
+			y: -1.0625d
+		}
+		{
+			height: 4.342996300374403d
+			id: "4661C17A6B0EF9A7"
+			image: "integrateddynamics:aspect/read/block"
+			rotation: 0.0d
+			width: 4.342996300374403d
+			x: 17.34375d
+			y: 0.7958725192499898d
+		}
+		{
+			height: 2.6022137616320937d
+			id: "6E542C5187B6C1AC"
+			image: "immersiveengineering:item/tool_screwdriver"
+			rotation: -30.0d
+			width: 2.6022137616320937d
+			x: 13.871883768273058d
+			y: -2.697361249592525d
+		}
+		{
+			height: 2.752416112891297d
+			id: "62E3F4186A11D5FE"
+			image: "immersiveengineering:block/metal_device/furnace_heater_active_overlay"
+			rotation: 0.0d
+			width: 2.752416112891297d
+			x: 9.5d
+			y: -3.5d
+		}
+		{
+			height: 1.4761904761904763d
+			id: "581667D1070CA83F"
+			image: "immersiveengineering:block/metal_decoration/aluminum_scaffolding_open"
+			rotation: 0.0d
+			width: 1.4761904761904763d
+			x: 9.5d
+			y: -3.5d
+		}
+		{
+			height: 1.0d
+			id: "3461449FDCE25F3E"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 14.5d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			id: "259D55210B911280"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 15.5d
+			y: -0.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.6603306009046985d
+			id: "5BCCFCC4009364E6"
+			image: "immersiveengineering:item/material_electron_tube"
+			order: 1
+			rotation: -30.0d
+			width: 1.6603306009046985d
+			x: 11.111659982143351d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.504528417633329d
+			id: "15811189DB1CDD36"
+			image: "immersivepetroleum:item/survey_result"
+			order: 2
+			rotation: 15.0d
+			width: 3.504528417633329d
+			x: 14.792550862042525d
+			y: -6.579165679563616d
+		}
+		{
+			click_action: "none:"
+			height: 3.066161294761116d
+			id: "027B015220AF5E82"
+			image: "immersivepetroleum:item/schematic"
+			order: 2
+			rotation: 90.0d
+			width: 3.066161294761116d
+			x: 14.335898249834727d
+			y: -6.889177788697289d
+		}
+		{
+			height: 1.0d
+			id: "73E8ADD54298F4DB"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "291F6F4C0D14038E"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.5d
+			y: -3.0d
+		}
+		{
+			height: 1.3125d
+			id: "131692B20A509E22"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			height: 1.0d
+			id: "51DDF38D26B4EB48"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "54694A8FCD4BCA59"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.5d
+			y: -3.5d
+		}
+		{
+			height: 1.4375d
+			id: "3A4B297626902BDA"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			height: 1.3125d
+			id: "297F67AD5F572F20"
+			image: "immersiveengineering:block/conveyor/conveyor"
+			rotation: 180.0d
+			width: 1.0d
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "713FDE0FF0254293"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "024CFC63676B0DE9"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			id: "3420BFD6D0CBE90B"
+			image: "immersiveengineering:block/metal_decoration/steel_scaffolding_top_standard"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: -0.5d
+		}
+		{
+			height: 1.3784751551716943d
+			id: "7002AF7234492602"
+			image: "immersiveengineering:item/material_wire_copper"
+			rotation: -15.0d
+			width: 1.3784751551716943d
+			x: 11.0d
+			y: -2.4092932577063806d
+		}
+		{
+			click_action: "none:"
+			height: 1.1925303572425596d
+			id: "0091629E9CF37C96"
+			image: "immersiveengineering:item/material_wire_electrum"
+			order: 2
+			rotation: 15.0d
+			width: 1.1925303572425596d
+			x: 11.424301992581938d
+			y: -2.8059345308302213d
+		}
+		{
+			height: 1.0d
+			id: "69BA9D6501ADA04D"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "7C1CF6B69317BA2C"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "19A39A2827FBD188"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "0696EF3BEDB95588"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "3B00158DCC81306D"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			height: 1.0d
+			id: "64F42B68C42B1123"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "7CC33E90C3530DB8"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			height: 1.0d
+			id: "3D502ED5ABE35F43"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			id: "373750E6A0ABE8C2"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			id: "3FF3C41731D0CEB0"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			height: 1.0d
+			id: "20045017358CCAC9"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			height: 1.0d
+			id: "0EBCFD5307332B2B"
+			image: "immersiveengineering:block/metal_device/dynamo_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			id: "3D79EC51B85E0399"
+			image: "ae2:item/unused/wooden_gear"
+			rotation: 45.0d
+			width: 1.0d
+			x: 15.0d
+			y: 1.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"709AC172B7F494FF"
+				"16ACAC3E919475C0"
+			]
+			dependency_requirement: "one_started"
+			icon: {
+				id: "railcraft:low_pressure_steam_boiler_tank"
+			}
+			id: "2314A07A1549DAFD"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "167583669E22CE4A"
+				item: { count: 1, id: "railcraft:low_pressure_steam_boiler_tank" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"2314A07A1549DAFD"
+				"669B2E44B1E80A09"
+			]
+			icon: {
+				id: "railcraft:steam_turbine"
+			}
+			id: "1A5140E98E117D34"
+			optional: true
+			shape: "none"
+			tasks: [
+				{
+					count: 12L
+					id: "3D989C8990D6E61C"
+					item: { count: 1, id: "railcraft:steam_turbine" }
+					type: "item"
+				}
+				{
+					id: "0A5A308144B7D2FD"
+					item: { count: 1, id: "railcraft:turbine_rotor" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"77489EFE2775034C"
+				"2D52531E2DF5D180"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "immersiveengineering:windmill"
+			}
+			id: "08DEF458AF4F5378"
+			optional: true
+			shape: "none"
+			tasks: [
+				{
+					id: "051C21C251361259"
+					item: { count: 1, id: "immersiveengineering:windmill" }
+					type: "item"
+				}
+				{
+					id: "76EFEB51D507C993"
+					item: { count: 1, id: "immersiveengineering:windmill_sail" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"77489EFE2775034C"
+				"2D52531E2DF5D180"
+			]
+			dependency_requirement: "one_completed"
+			id: "1020BF0A0134B7E7"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "4B34EF39878A78CB"
+				item: { count: 1, id: "immersiveengineering:watermill" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"412643AC589280C5"
+				"7ED1A7F3FF04B011"
+			]
+			id: "2D52531E2DF5D180"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "096DAE4E26C24A82"
+				item: { count: 1, id: "immersiveengineering:dynamo" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5A01000000000007"]
+			hide_lock_icon: true
+			id: "412643AC589280C5"
+			shape: "none"
+			size: 2.375d
+			tasks: [{
+				id: "028688AF01857295"
+				item: { count: 1, id: "immersiveengineering:workbench" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6349CF5C7E4534DF"
+				"12B02BA7F0C3BC9D"
+				"0AE9B5D52AC1C5D5"
+			]
+			hide_lock_icon: true
+			icon: {
+				id: "emendatusenigmatica:refined_iron_ingot"
+			}
+			id: "44CB360817FC5FCA"
+			shape: "none"
+			size: 2.75d
+			tasks: [
+				{
+					id: "34163168046355DA"
+					item: { count: 1, id: "emendatusenigmatica:refined_iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5714E960B604FD7D"
+					item: { count: 1, id: "techreborn:rubber" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["76FE5076C0472290"]
+			hide_lock_icon: true
+			icon: {
+				id: "immersiveengineering:arc_furnace"
+			}
+			id: "6349CF5C7E4534DF"
+			shape: "none"
+			tasks: [
+				{
+					count: 27L
+					id: "445F45CFE344C484"
+					item: { count: 1, id: "immersiveengineering:blastbrick_reinforced" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3C6948E518945367"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "02784DE112FDDBC8"
+					item: { count: 1, id: "immersiveengineering:slab_sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "422CA864EAC83FA6"
+					item: { count: 1, id: "immersiveengineering:storage_steel" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "39A154BA50F1E4B1"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6E685DBA129293EB"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "2D108F5F061EFEB9"
+					item: { count: 1, id: "minecraft:cauldron" }
+					type: "item"
+				}
+				{
+					id: "04095C2F99387B5B"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "20FBE25ADD47EDEA"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"2339A0A628D344D1"
+				"3C504BE42D4EBDBF"
+			]
+			hide_dependent_lines: true
+			id: "12B02BA7F0C3BC9D"
+			shape: "none"
+			tasks: [{
+				id: "0C694179F1D3C032"
+				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"1E70ED976A1151B5"
+				"4E7329CE5C14078A"
+			]
+			id: "2339A0A628D344D1"
+			shape: "none"
+			tasks: [{
+				id: "6F673A86815EB2E9"
+				item: { count: 1, id: "emendatusenigmatica:hop_graphite_dust" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["225E86F989D89D6E"]
+			icon: {
+				id: "immersiveengineering:squeezer"
+			}
+			id: "1E70ED976A1151B5"
+			shape: "none"
+			tasks: [
+				{
+					count: 2L
+					id: "1A4FD33BD62FBBA4"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5B6FFC69BA0B54F7"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "61E77D6DE966FA87"
+					item: { count: 1, id: "immersiveengineering:wooden_barrel" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "546CDA8A32E8B53D"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5B97C829565B4F8E"
+					item: { count: 1, id: "minecraft:piston" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6BF4651E3D0A6B57"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "3B852C24FE075F36"
+					item: { count: 1, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["225E86F989D89D6E"]
+			icon: {
+				id: "immersiveengineering:crusher"
+			}
+			id: "299F24CE78594FA2"
+			shape: "none"
+			tasks: [
+				{
+					count: 10L
+					id: "6C63E1738EE1DAA8"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "0AC740396059EA14"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "3B42D1DB7384D275"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "30F2B98A17471143"
+					item: { count: 1, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "72AEA39A723E8584"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"412643AC589280C5"
+				"5A01000000000007"
+			]
+			id: "669B2E44B1E80A09"
+			shape: "none"
+			tasks: [{
+				id: "02502F856D54C624"
+				item: { count: 1, id: "railcraft:manual_rolling_machine" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["669B2E44B1E80A09"]
+			hide_lock_icon: true
+			id: "1CA6D63F942ADCB0"
+			shape: "none"
+			tasks: [{
+				id: "18731D78F300BD4F"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:sheetmetals)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			id: "709AC172B7F494FF"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "50409FDC47B16B3D"
+				item: { count: 1, id: "railcraft:solid_fueled_firebox" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			id: "16ACAC3E919475C0"
+			optional: true
+			shape: "none"
+			tasks: [{
+				id: "22ECB43F3BB6B073"
+				item: { count: 1, id: "railcraft:fluid_fueled_firebox" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["76FE5076C0472290"]
+			icon: {
+				id: "immersiveengineering:metal_press"
+			}
+			id: "384302C3168E83C7"
+			shape: "none"
+			tasks: [
+				{
+					id: "3A55AA97A1BE082A"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					id: "187382F70EF93B86"
+					item: { count: 1, id: "minecraft:piston" }
+					type: "item"
+				}
+				{
+					id: "08E0C1C1C2B607D1"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "28AB3C5991D65A5D"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6C4273A7991E9434"
+					item: { count: 1, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["225E86F989D89D6E"]
+			hide_lock_icon: true
+			icon: {
+				id: "immersiveengineering:bottling_machine"
+			}
+			id: "3C504BE42D4EBDBF"
+			shape: "none"
+			tasks: [
+				{
+					id: "50A550BA56604CA9"
+					item: { count: 1, id: "immersiveengineering:fluid_pump" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "76D0E5E2B788DC57"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "4268F23EFEE4DEA4"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "644A421B2E0F1EE6"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "73DDAF0500344B92"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "7F2A79791496273F"
+					item: { count: 1, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["299F24CE78594FA2"]
+			id: "4E7329CE5C14078A"
+			shape: "none"
+			tasks: [{
+				id: "10F7DB523EADD12F"
+				item: { count: 1, id: "emendatusenigmatica:coke_dust" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1CA6D63F942ADCB0"]
+			hide_lock_icon: true
+			id: "76FE5076C0472290"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "2D630C491B669A78"
+				item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CA6D63F942ADCB0"]
+			hide_lock_icon: true
+			id: "225E86F989D89D6E"
+			shape: "none"
+			size: 1.0d
+			tasks: [{
+				id: "4C46E87330A94301"
+				item: { count: 1, id: "immersiveengineering:light_engineering" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"225E86F989D89D6E"
+				"76FE5076C0472290"
+			]
+			hide_dependency_lines: true
+			hide_lock_icon: true
+			icon: {
+				id: "immersiveengineering:refinery"
+			}
+			id: "598C2DE05F5589A4"
+			shape: "none"
+			tasks: [
+				{
+					count: 5L
+					id: "0D036DDD062C1202"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3E7A9DB72E976124"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "23BDE7E1191D981F"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7C2CC43B7B107B7C"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "432CD2FA7DE12E7B"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0B818F1F1C23FB6F"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3C504BE42D4EBDBF"
+				"598C2DE05F5589A4"
+			]
+			id: "0788C9F5613489D0"
+			shape: "none"
+			tasks: [{
+				id: "27C35C292AA6D4B1"
+				item: { count: 1, id: "immersiveengineering:plate_duroplast" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C504BE42D4EBDBF"
+				"598C2DE05F5589A4"
+				"61108EC0DBA42E5B"
+				"4A1B3103F52B4AE8"
+			]
+			hide_dependent_lines: true
+			id: "0AE9B5D52AC1C5D5"
+			shape: "none"
+			tasks: [{
+				id: "3975ADF515710933"
+				item: { count: 1, id: "techreborn:raw_rubber" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"4E7329CE5C14078A"
+				"6349CF5C7E4534DF"
+			]
+			hide_dependent_lines: true
+			hide_lock_icon: true
+			icon: {
+				id: "emendatusenigmatica:aluminum_ingot"
+			}
+			id: "57155413F68CD2F0"
+			shape: "none"
+			size: 1.6875d
+			tasks: [{
+				id: "6B9088082D18FA54"
+				item: { count: 1, id: "emendatusenigmatica:aluminum_ingot" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["16E18924259C8D82"]
+			hide_lock_icon: true
+			id: "61108EC0DBA42E5B"
+			shape: "none"
+			tasks: [{
+				id: "129194AD1B4F7857"
+				item: { count: 1, id: "techreborn:sap" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["225E86F989D89D6E"]
+			hide_lock_icon: true
+			icon: {
+				id: "immersiveengineering:fermenter"
+			}
+			id: "4A1B3103F52B4AE8"
+			shape: "none"
+			tasks: [
+				{
+					count: 2L
+					id: "0D44CCB7DDE3B254"
+					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "411EE6F4000A1DC6"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "3E4DF628FC8F81D2"
+					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1EAAEEDAEA8A5B69"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6EE69161A88B28AC"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "42BB2E9632CDCB4C"
+					item: { count: 1, id: "minecraft:cauldron" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1B34DD34A75FB990"
+				"64BC4CFE669F38AA"
+			]
+			dependency_requirement: "one_completed"
+			hide_lock_icon: true
+			id: "16E18924259C8D82"
+			shape: "none"
+			tasks: [{
+				id: "70921EB1E015A72F"
+				item: { count: 1, id: "techreborn:treetap" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["64BC4CFE669F38AA"]
+			hide_lock_icon: true
+			id: "1B34DD34A75FB990"
+			shape: "none"
+			size: 0.0625d
+			tasks: [{
+				icon: {
+					id: "techreborn:rubber_sapling"
+				}
+				id: "7C74546FD0F5453B"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "techreborn:rubber_log"
+				type: "observation"
+			}]
+			x: 17.369067927020907d
+			y: -0.46875d
+		}
+		{
+			dependencies: [
+				"57155413F68CD2F0"
+				"598C2DE05F5589A4"
+			]
+			id: "06951395CB200EAD"
+			shape: "none"
+			tasks: [{
+				id: "60C5228B34A1F25A"
+				item: { count: 1, id: "decursio_companion:gps" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:mushroom_fields"
+  ],
+  "features": "decursio_companion:mycelic_bee_nest",
+  "step": "vegetal_decoration"
+}

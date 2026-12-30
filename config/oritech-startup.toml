@@ -47,7 +47,7 @@ tightCableHitboxes = true
 	energyUsage = 128
 	# Default: 10
 	# Range: > 0
-	fuelUsage = 10
+	fuelUsage = 4
 	# Default: 1024
 	# Range: > 0
 	chargeSpeed = 1024

@@ -1,0 +1,43 @@
+#KubeVS connection to Visual Studio Code.
+[network]
+	#Address on which the Connector listens.
+	#For local play, keep 127.0.0.1.
+	#On a dedicated server, set its address or 0.0.0.0 and enable allowRemote.
+	#Set the address advertised in player connection codes separately in publicHost.
+	host = "127.0.0.1"
+	#Dedicated TCP port for the KubeVS extension. Use a port different from the Minecraft port.
+	# Default: 32145
+	# Range: 1024 ~ 65535
+	port = 32145
+	#Server address that /kvs join adds to the connection code.
+	#Required when host is 0.0.0.0 or when using a TLS proxy.
+	#Set a domain or IP address reachable by players, without a scheme or port.
+	publicHost = ""
+	#Port included in connection codes. Set to 0 to use network.port.
+	# Default: 0
+	# Range: 0 ~ 65535
+	publicPort = 0
+	#Generate connection codes that use wss://.
+	#Enable this when a TLS proxy is configured in front of the Connector.
+	#This setting changes the connection code. TLS is provided by the proxy.
+	publicSecure = false
+	#Allow connections from other computers.
+	#Remote connections use ws:// unless a TLS proxy is configured.
+	#Expose this port only on trusted networks.
+	allowRemote = false
+
+#Player permissions and server actions.
+[permissions]
+	#Allow operators and administrators to reload recipes from KubeVS and MCP.
+	allowReload = false
+	#Minimum Minecraft permission level for /kvs join.
+	#0 allows all players, 2 allows operators, and 4 allows administrators.
+	#The single-player world owner can connect with cheats disabled.
+	# Default: 2
+	# Range: 0 ~ 4
+	joinPermissionLevel = 2
+	#Role assigned when a player first connects through /kvs join.
+	#An administrator can change this with /kvs role <player> <role>.
+	#Viewer can browse, editor can edit files, operator can reload, and admin can manage access. Existing accounts keep their roles.
+	#Allowed Values: VIEWER, EDITOR, OPERATOR, ADMIN
+	defaultRole = "EDITOR"

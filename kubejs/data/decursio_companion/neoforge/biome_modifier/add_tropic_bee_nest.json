@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "natures_spirit:tropical_shores",
+    "natures_spirit:tropical_woods",
+    "natures_spirit:tropical_basin",
+    "natures_spirit:sparse_tropical_woods",
+    "natures_spirit:lukewarm_beach",
+    "minecraft:beach"
+  ],
+  "features": "decursio_companion:tropic_bee_nest",
+  "step": "vegetal_decoration"
+}

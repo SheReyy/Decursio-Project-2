@@ -4,7 +4,7 @@
   "temperature": 15,
   "gravity": 9.807,
   "orbit": "decursio:twilight_forest_orbit",
-  "solar_system": "ad_astra:solar_system",
+  "solar_system": "ad_astra:proxima_centauri",
   "oxygen": true,
-  "tier": 1
+  "tier": 2
 }

@@ -1,3 +1,4 @@
+/*
 const JeiTooltipEither = Java.loadClass('com.mojang.datafixers.util.Either')
 
 NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.client.event.RenderTooltipEvent$GatherComponents', e => {
@@ -16,3 +17,4 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.client.event.RenderToolti
         }
     }
 })
+    */

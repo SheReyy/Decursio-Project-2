@@ -3612,5 +3612,9 @@
   "info.goety.patrol.assign": "Added Patrol Path to %s",
   "subtitle.goety.royal_guard_pre_attack": "Royal Guard growls",
   "subtitle.goety.royal_guard_step": "Royal Guard steps",
-  "jade.goety.movement.patrol": "Patrolling"
+  "jade.goety.movement.patrol": "Patrolling",
+  "plant.agricraft.goety.henbane": "Henbane",
+  "seed.agricraft.goety.henbane": "Henbane Seeds",
+  "plant.agricraft.goety.nightshade": "Deadly Nightshade",
+  "seed.agricraft.goety.nightshade": "Nightshade Seeds"
 }

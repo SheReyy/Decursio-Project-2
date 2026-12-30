@@ -3,7 +3,6 @@
   "source": "modded",
   "localizedName": "Duratium",
   "processedTypes": [
-    "ingot",
     "nugget",
     "storage_block",
     "dust"

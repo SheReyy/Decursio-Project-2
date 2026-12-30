@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_overworld",
-  "features": "emendatusenigmatica:decursio_overworld_iron_sphere_lower",
-  "step": "underground_ores"
-}

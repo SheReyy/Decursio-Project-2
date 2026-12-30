@@ -61,8 +61,6 @@
     "overgeared:casting_furnace",
     "overgeared:empty_blueprint",
     "overgeared:blueprint",
-    "overgeared:steel_tongs",
-    "overgeared:steel_tong",
     "overgeared:heated_steel_ingot",
     "overgeared:steel_pickaxe",
     "overgeared:steel_helmet",
@@ -77,6 +75,8 @@
     "embers:dawnstone_shovel",
     "embers:dawnstone_pickaxe",
     "embers:dawnstone_axe",
-    "embers:dawnstone_hoe"
+    "embers:dawnstone_hoe",
+    "minecraft:honeycomb",
+    "minecraft:honeycomb_block"
   ]
 }

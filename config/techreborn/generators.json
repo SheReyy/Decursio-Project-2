@@ -20,15 +20,15 @@
   "dragon_egg_siphoner": {
     "DragonEggSiphonerMaxEnergy": {
       "comment": "Dragon Egg Siphoner Max Energy",
-      "value": 1000
+      "value": 100000
     },
     "DragonEggSiphonerMaxOutput": {
       "comment": "Dragon Egg Siphoner Max Output (Energy per tick)",
-      "value": 128
+      "value": 1024
     },
     "DragonEggSiphonerEnergyPerTick": {
       "comment": "Dragon Egg Siphoner Energy Per Tick",
-      "value": 4
+      "value": 512
     }
   },
   "water_mill": {
@@ -66,11 +66,11 @@
   "plasma_generator": {
     "PlasmaGeneratorEnergyPerTick": {
       "comment": "Plasma Generator Energy Per Tick",
-      "value": 400
+      "value": 8192
     },
     "PlasmaGeneratorMaxOutput": {
       "comment": "Plasma Generator Max Output (Energy per tick)",
-      "value": 2048
+      "value": 16384
     },
     "PlasmaGeneratorMaxEnergy": {
       "comment": "Plasma Generator Max Energy",
@@ -84,7 +84,7 @@
     },
     "basicDayRate": {
       "comment": "Generation rate during day for Basic Solar Panel (Energy per tick)",
-      "value": 3
+      "value": 12
     }
   },
   "thermal_generator": {
@@ -108,33 +108,33 @@
     },
     "advancedDayRate": {
       "comment": "Generation rate during day for Advanced Solar Panel (Energy per tick)",
-      "value": 12
+      "value": 32
     }
   },
   "solarPanelQuantum": {
     "quantumNightRate": {
       "comment": "Generation rate during night for Quantum Solar Panel (Energy per tick)",
-      "value": 32
+      "value": 1024
     },
     "quantumDayRate": {
       "comment": "Generation rate during day for Quantum Solar Panel (Energy per tick)",
-      "value": 512
+      "value": 4096
     }
   },
   "solarPanelIndustrial": {
     "industrialNightRate": {
       "comment": "Generation rate during night for Industrial Solar Panel (Energy per tick)",
-      "value": 4
+      "value": 8
     },
     "industrialDayRate": {
       "comment": "Generation rate during day for Industrial Solar Panel (Energy per tick)",
-      "value": 24
+      "value": 64
     }
   },
   "generator": {
     "GeneratorMaxOutput": {
       "comment": "Solid Fuel Generator Max Output (Energy per tick)",
-      "value": 32
+      "value": 64
     },
     "GeneratorMaxEnergy": {
       "comment": "Solid Fuel Generator Max Energy",
@@ -142,7 +142,7 @@
     },
     "GeneratorEnergyOutput": {
       "comment": "Solid Fuel Generator Energy Per Tick",
-      "value": 10
+      "value": 20
     }
   },
   "semifluid_generator": {
@@ -166,11 +166,11 @@
     },
     "GasGeneratorMaxOutput": {
       "comment": "Gas Generator Max Output (Energy per tick)",
-      "value": 128
+      "value": 4096
     },
     "GasGeneratorEnergyPerTick": {
       "comment": "Gas Generator Energy Per Tick",
-      "value": 16
+      "value": 2048
     }
   },
   "solarPanelGeneral": {
@@ -182,25 +182,25 @@
   "solarPanelUltimate": {
     "ultimateDayRate": {
       "comment": "Generation rate during day for Ultimate Solar Panel (Energy per tick)",
-      "value": 48
+      "value": 128
     },
     "ultimateNightRate": {
       "comment": "Generation rate during night for Ultimate Solar Panel (Energy per tick)",
-      "value": 8
+      "value": 16
     }
   },
   "diesel_generator": {
     "DieselGeneratorMaxEnergy": {
       "comment": "Diesel Generator Max Energy",
-      "value": 10000
+      "value": 500000
     },
     "DieselGeneratorMaxOutput": {
       "comment": "Diesel Generator Max Output (Energy per tick)",
-      "value": 32
+      "value": 2048
     },
     "DieselGeneratorEnergyPerTick": {
       "comment": "Diesel Generator Energy Per Tick",
-      "value": 20
+      "value": 1024
     }
   }
 }

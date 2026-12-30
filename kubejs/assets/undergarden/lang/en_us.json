@@ -677,5 +677,11 @@
   "trim_material.undergarden.froststeel": "Froststeel material",
   "trim_material.undergarden.regalium": "Regalium material",
   "trim_material.undergarden.utherium": "Utherium material",
-  "upgrade.undergarden.forgotten_upgrade": "Forgotten Tool Upgrade"
+  "upgrade.undergarden.forgotten_upgrade": "Forgotten Tool Upgrade",
+  "plant.agricraft.undergarden.gloomgourd": "Gloomgourd",
+  "seed.agricraft.undergarden.gloomgourd": "Gloomgourd Seeds",
+  "plant.agricraft.undergarden.blisterberry": "Blisterberry",
+  "seed.agricraft.undergarden.blisterberry": "Blisterberry",
+  "plant.agricraft.undergarden.underbeans": "Underbeans",
+  "seed.agricraft.undergarden.underbeans": "Underbeans"
 }

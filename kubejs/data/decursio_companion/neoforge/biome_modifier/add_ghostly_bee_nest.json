@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:soul_sand_valley"
+  ],
+  "features": "decursio_companion:ghostly_bee_nest",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "emendatusenigmatica:vanilla_feature",
+  "config": {
+    "model": {
+      "type": "emendatusenigmatica:vanilla_deposit",
+      "biomes": [
+        "ad_astra:lunar_wastelands"
+      ],
+      "config": {
+        "chance": 7,
+        "fillerTypes": [
+          "ad_astra_moon_stone",
+          "minecraft_deepslate",
+          "minecraft_tuff"
+        ],
+        "material": "nickel",
+        "maxYLevel": 24,
+        "minYLevel": -64,
+        "placement": "uniform",
+        "rarity": "common",
+        "size": 5
+      },
+      "dimension": "ad_astra:moon",
+      "registryName": "decursio_moon_nickel_vanilla"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "immersive_engineering"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "immersiveengineering:item/tool_voltmeter"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "2A38285E1790399F"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["669B2E44B1E80A09"]
+			id: "4BC9B81157A1683A"
+			tasks: [{
+				id: "2DC2B200EB360E07"
+				item: { count: 1, id: "immersiveengineering:revolver" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"57155413F68CD2F0"
+				"0788C9F5613489D0"
+			]
+			id: "5FE1F19C84FC88A3"
+			tasks: [{
+				id: "52E13A6B4CE6DF88"
+				item: { count: 1, id: "immersiveengineering:railgun" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["76FE5076C0472290"]
+			id: "15D39B6B7EA0E3C7"
+			rewards: [{
+				id: "3CC1D4E6213F71BB"
+				item: {
+					count: 1
+					id: "immersiveengineering:drillhead_steel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "287EFB20C3993E2E"
+				item: { count: 1, id: "immersiveengineering:drill" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["76FE5076C0472290"]
+			id: "1B64DD2368D8974D"
+			rewards: [{
+				id: "337642AF09C5D6CD"
+				item: {
+					count: 1
+					id: "immersiveengineering:sawblade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "381C407EEC702B6E"
+				item: { count: 1, id: "immersiveengineering:buzzsaw" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["76FE5076C0472290"]
+			id: "7600CDB1FD027701"
+			tasks: [{
+				id: "1DCA0E014FD49F13"
+				item: { count: 1, id: "immersiveengineering:chemthrower" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57155413F68CD2F0"]
+			id: "24077A6C6D940DB0"
+			tasks: [{
+				id: "7DC35DE553441A1E"
+				item: { count: 1, id: "immersiveengineering:toolbox" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["582271C8FD07D873"]
+			id: "59D6D4D88DBA6702"
+			tasks: [{
+				id: "380AD0CA28A8D97A"
+				item: { count: 1, id: "immersiveengineering:shield" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["57155413F68CD2F0"]
+			id: "6102E880A079DAD6"
+			tasks: [{
+				id: "5F63282D1ADC6AA9"
+				item: { count: 1, id: "immersiveengineering:glider" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["229C8D57DBFC7A25"]
+			id: "5F69E51028600E73"
+			tasks: [{
+				id: "50BA07AFB3269BEC"
+				item: { count: 1, id: "immersiveengineering:craftingtable" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["582271C8FD07D873"]
+			icon: {
+				id: "immersiveengineering:armor_steel_chestplate"
+			}
+			id: "196366194A236276"
+			tasks: [
+				{
+					id: "0A9BF1653D3FCD44"
+					item: { count: 1, id: "immersiveengineering:armor_steel_helmet" }
+					type: "item"
+				}
+				{
+					id: "4DC1AC04FCBD9696"
+					item: { count: 1, id: "immersiveengineering:armor_steel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7738C6AFD1DD834C"
+					item: { count: 1, id: "immersiveengineering:armor_steel_leggings" }
+					type: "item"
+				}
+				{
+					id: "1CFC24B19A92A982"
+					item: { count: 1, id: "immersiveengineering:armor_steel_boots" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["582271C8FD07D873"]
+			id: "3E55D165C166AF94"
+			tasks: [
+				{
+					id: "4906AF2A781BC9A7"
+					item: { count: 1, id: "immersiveengineering:sword_steel" }
+					type: "item"
+				}
+				{
+					id: "1D4E461664B897AF"
+					item: { count: 1, id: "immersiveengineering:pickaxe_steel" }
+					type: "item"
+				}
+				{
+					id: "48F5E094DE868569"
+					item: { count: 1, id: "immersiveengineering:axe_steel" }
+					type: "item"
+				}
+				{
+					id: "0C9EB186BA450AFF"
+					item: { count: 1, id: "immersiveengineering:shovel_steel" }
+					type: "item"
+				}
+				{
+					id: "49EE6B22CCC7C824"
+					item: { count: 1, id: "immersiveengineering:hoe_steel" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.0d
+		}
+	]
+}

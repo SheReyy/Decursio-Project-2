@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "starlit_diamond_ores",
+  "name": {
+    "translate": "collapsible_groups.group.starlit_diamond_ores",
+    "fallback": "Starlit Diamond Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:starlit_diamond_deepslate_ore"
+      }
+    ]
+  }
+}

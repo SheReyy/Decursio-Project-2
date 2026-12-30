@@ -49,6 +49,7 @@
     "entity_health.icons_per_line": 10,
     "total_enchantment_power": true,
     "potion_effects": true,
+    "fluid_storage.potion_effects": "OFF",
     "painting": true,
     "chiseled_bookshelf": true
   },
@@ -60,6 +61,11 @@
   },
   "ftbquests": {
     "barrier": true
+  },
+  "avaritia": {
+    "extreme_smithing": true,
+    "crafting_table": true,
+    "compressor": true
   },
   "thaumaturge": {
     "display.everfull_urns": "GOGGLES",
@@ -112,6 +118,12 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
+  },
+  "complicated_bees": {
+    "apiary_errors": true,
+    "show_cycle_ticks": false,
+    "show_errors": true,
+    "bee_nest_type": true
   },
   "extendedae": {
     "jade_chamber": true,
@@ -181,6 +193,17 @@
     "trainable": true,
     "extra_servant": true
   },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "toaster": true,
+    "milk_jar": true
+  },
+  "replication": {
+    "matter_tank": true
+  },
   "framedblocks": {
     "framed_item_frame": true,
     "framed_block_generic": true
@@ -207,6 +230,7 @@
   "firstworks": {
     "quern_progress": true,
     "mortar_progress": true,
+    "resin": true,
     "charcoal_pile": true,
     "bellows_air": true,
     "barrel_progress": true,
@@ -231,9 +255,6 @@
   },
   "modularrouters": {
     "router": true
-  },
-  "enderio_evolution": {
-    "capacitor_bank_render": true
   },
   "jadeaddons": {
     "equipment_requirement": ""

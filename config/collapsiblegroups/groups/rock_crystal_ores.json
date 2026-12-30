@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "id": "rock_crystal_ores",
+  "name": {
+    "translate": "collapsible_groups.group.rock_crystal_ores",
+    "fallback": "Rock Crystal Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_dripstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "astralsorcery:rock_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_nighfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:rock_crystal_andesite_ore"
+      }
+    ]
+  }
+}

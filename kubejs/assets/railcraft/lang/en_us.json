@@ -1,3 +1,4 @@
 {
-  "block.railcraft.firestone_ore": "Firestone"
+  "block.railcraft.firestone_ore": "Firestone",
+  "fluid_type.railcraft.steam": "Liquid Steam"
 }

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "redstone_ores",
+  "name": {
+    "translate": "collapsible_groups.group.redstone_ores",
+    "fallback": "Redstone Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:redstone_calcite_ore"
+      }
+    ]
+  }
+}

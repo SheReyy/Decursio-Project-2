@@ -1,0 +1,15 @@
+{
+  "id": "menril",
+  "source": "modded",
+  "localizedName": "Menril",
+  "processedTypes": [
+    "dust"
+  ],
+  "properties": {
+    "materialType": "gem",
+    "harvestLevel": 0
+  },
+  "colors": {
+    "materialColor": "17616F"
+  }
+}

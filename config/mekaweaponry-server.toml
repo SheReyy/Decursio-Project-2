@@ -1,0 +1,519 @@
+[general]
+	#Energy (J) to deploy an arm weapon with the transform key.
+	# Default: 1000
+	# Range: 0 ~ 9223372036854775807
+	transformEnergy = 1000
+
+[blaster]
+	#Bolt damage with one Arm Blaster Unit installed.
+	# Default: 7.0
+	# Range: 0.0 ~ 10000.0
+	baseDamage = 7.0
+	#Damage added by every additional installed unit (7 / 12 / 17 / 22 with 5).
+	# Default: 5.0
+	# Range: 0.0 ~ 10000.0
+	damagePerExtraModule = 5.0
+	#Damage multiplier of a fully charged shot.
+	# Default: 2.5
+	# Range: 1.0 ~ 100.0
+	chargedDamageMultiplier = 2.5
+	#Bolt speed in blocks per tick (max ~3.9, clients cannot show faster motion).
+	# Default: 3.5
+	# Range: 0.5 ~ 3.9
+	boltSpeed = 3.5
+	#Distance in blocks after which a bolt fizzles out.
+	# Default: 96.0
+	# Range: 8.0 ~ 512.0
+	range = 96.0
+	#Energy (J) per point of bolt damage: a 7-damage shot costs 7 x this.
+	#Creative players never pay energy (Mekanism's own rule).
+	# Default: 10000
+	# Range: 0 ~ 9223372036854775807
+	energyPerDamage = 10000
+	#Extra energy factor of a charged shot, on top of its higher damage.
+	# Default: 1.5
+	# Range: 1.0 ~ 100.0
+	chargedEnergyMultiplier = 1.5
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts).
+	#Superb Warfare vehicle armor is bypassed, so this is the only scaling applied to them.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.0
+	#Ticks between normal shots.
+	# Default: 6
+	# Range: 0 ~ 1200
+	shotCooldownTicks = 6
+	#Ticks after a charged shot before the next one.
+	# Default: 20
+	# Range: 0 ~ 1200
+	chargedCooldownTicks = 20
+	#Ticks the fire button must be held for a charged shot.
+	# Default: 20
+	# Range: 1 ~ 1200
+	chargeTicks = 20
+	#How hard a charged shot pushes the shooter back, in blocks per tick (0 = no push; normal shots never push).
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	chargedKnockback = 0.5
+
+[blades]
+	#Melee damage with one Retractable Blades Unit installed (replaces the 1 damage of a fist).
+	# Default: 9.0
+	# Range: 1.0 ~ 10000.0
+	baseDamage = 9.0
+	#Damage multiplier for every additional installed unit (2 = x2 per unit).
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	damageMultiplierPerModule = 2.0
+	#Attack speed with the blades out (sword = 1.6, fist = 4.0).
+	# Default: 1.6
+	# Range: 0.1 ~ 20.0
+	attackSpeed = 1.6
+	#Energy (J) per melee hit. Without enough energy the blades hit like a fist.
+	# Default: 2000
+	# Range: 0 ~ 9223372036854775807
+	hitEnergy = 2000
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.0
+
+[missiles]
+	#Damage of one missile to everything in its blast radius that it can see (no damage through walls).
+	#Hits from several missiles all count (no invulnerability frames between them).
+	# Default: 8.0
+	# Range: 0.0 ~ 10000.0
+	damagePerMissile = 8.0
+	#Blast radius in blocks (also the size of the visual explosion).
+	# Default: 4.0
+	# Range: 0.5 ~ 16.0
+	blastRadius = 4.0
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts).
+	#Superb Warfare vehicle armor is bypassed, so this is the only scaling applied to them.
+	# Default: 1.25
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.25
+	#Whether missile explosions break blocks.
+	breakBlocks = false
+	#Whether standard, cluster and incendiary missiles shatter light blocks around the blast (glass, leaves, plants, torches...), even with breakBlocks off.
+	#A protection mod can still refuse it: a block-break event is fired for the shooter.
+	breakLightBlocks = true
+	#Blocks softer than this count as light (glass 0.3, leaves 0.2, dirt and sand 0.5, wood 2).
+	# Default: 0.45
+	# Range: 0.0 ~ 50.0
+	lightBlockMaxHardness = 0.45
+	#Missiles follow the shooter's crosshair while within this many blocks of the shooter (also the crosshair ray length).
+	# Default: 128.0
+	# Range: 8.0 ~ 512.0
+	guidanceRange = 128.0
+	#Launcher magazine size with one Shoulder Missile Unit installed.
+	# Default: 6
+	# Range: 1 ~ 256
+	magazineBase = 6
+	#Magazine multiplier for every additional installed unit (6 / 12 / 24 with 2).
+	# Default: 2.0
+	# Range: 1.0 ~ 16.0
+	magazineMultiplierPerModule = 2.0
+	#Micro missiles of each kind the bay stores (loaded through the bay menu); the magazine reloads from it.
+	# Default: 64
+	# Range: 1 ~ 4096
+	bayStorage = 64
+	#Ticks a reload (reload key, R) takes to refill the magazine from storage (160 = 8 s).
+	# Default: 160
+	# Range: 0 ~ 12000
+	reloadDurationTicks = 160
+	#Energy (J) per launched missile.
+	# Default: 25000
+	# Range: 0 ~ 9223372036854775807
+	energyPerMissile = 25000
+	#Ticks a missile flies before it blows up on its own if it has hit nothing (60 = 3 s, about 85 blocks).
+	# Default: 60
+	# Range: 10 ~ 1200
+	flightTimeTicks = 60
+
+	#Cluster micro missiles: burst over the target and scatter bomblets that go off where they land.
+	[missiles.cluster]
+		#Bomblets one cluster missile scatters.
+		# Default: 6
+		# Range: 1 ~ 32
+		bomblets = 6
+		#Damage of one bomblet to everything in its blast radius that it can see.
+		# Default: 4.0
+		# Range: 0.0 ~ 10000.0
+		bombletDamage = 4.0
+		#Blast radius of one bomblet, in blocks.
+		# Default: 2.5
+		# Range: 0.5 ~ 8.0
+		bombletRadius = 2.5
+		#The missile bursts this far (blocks) from the point or entity it is guided to, or on impact.
+		# Default: 4.0
+		# Range: 0.0 ~ 32.0
+		burstDistance = 4.0
+		#How far from the target the bomblets land, in blocks: one on it, the rest in a ring this wide around it.
+		# Default: 4.5
+		# Range: 0.0 ~ 8.0
+		bombletSpread = 4.5
+		#Whether bomblets blow small craters into the ground (grass, dirt, wood, some stone), even with breakBlocks off.
+		#Like real submunitions: many small blasts rather than one big one.
+		bombletsBreakBlocks = true
+		#Explosion power of one bomblet when it breaks blocks (creeper 3, TNT 4): 1.6 digs out grass, dirt and wood and now and then chips stone at the centre.
+		# Default: 1.6
+		# Range: 0.5 ~ 6.0
+		bombletBlastPower = 1.6
+
+	#Incendiary micro missiles: a weaker blast that sets everything in it on fire and leaves a burning patch.
+	[missiles.incendiary]
+		#Share of the normal missile damage its blast does (0.5 = half).
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		damageShare = 0.5
+		#Seconds everything caught in the blast burns.
+		# Default: 8
+		# Range: 0 ~ 120
+		burnSeconds = 8
+		#Ticks the burning patch stays after the blast (sets fire to whatever stands in it).
+		# Default: 120
+		# Range: 0 ~ 1200
+		patchTicks = 120
+		#Radius of the burning patch, in blocks.
+		# Default: 3.0
+		# Range: 0.5 ~ 8.0
+		patchRadius = 3.0
+		#Whether the blast also lights real fire blocks on the ground around it (fire spreads! Turn off to keep bases safe).
+		placesFireBlocks = true
+
+	#Flak micro missiles: fast, with a proximity fuse that goes off next to anything hostile; hard on flyers.
+	[missiles.flak]
+		#Damage of one flak burst to everything in its radius that it can see.
+		# Default: 6.0
+		# Range: 0.0 ~ 10000.0
+		damage = 6.0
+		#Radius of the flak burst, in blocks.
+		# Default: 5.0
+		# Range: 0.5 ~ 16.0
+		burstRadius = 5.0
+		#The fuse goes off when anything hostile (a mob, a vehicle) is this close to the missile, in blocks.
+		# Default: 3.5
+		# Range: 0.5 ~ 16.0
+		fuseDistance = 3.5
+		#Damage multiplier against targets in the air (flying mobs, airborne vehicles: helicopters, planes, drones).
+		# Default: 2.5
+		# Range: 0.0 ~ 100.0
+		airTargetMultiplier = 2.5
+
+[flamethrower]
+	#Fire damage of the stream per hit (Mekanism's flamethrower: 10). Fire-immune mobs are not hurt.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	damage = 10.0
+	#Seconds a target keeps burning after it was hit (Mekanism's flamethrower: 5).
+	# Default: 5.0
+	# Range: 0.0 ~ 60.0
+	burnSeconds = 5.0
+	#Ticks between two hits on the same target while it stays in the stream (10 = twice a second).
+	# Default: 10
+	# Range: 1 ~ 200
+	hitIntervalTicks = 10
+	#How far the stream reaches, in blocks.
+	# Default: 7.0
+	# Range: 2.0 ~ 16.0
+	rangeBlocks = 7.0
+	#Hydrogen (mB) the flamethrower's fuel tank on the Bodyarmor holds.
+	# Default: 12000
+	# Range: 1 ~ 1000000
+	fuelCapacity = 12000
+	#Hydrogen (mB) burnt per tick of spraying (6 = 120 mB/s: a full 12000 mB tank lasts 100 s).
+	# Default: 6
+	# Range: 0 ~ 10000
+	fuelPerTick = 6
+	#Hydrogen (mB per second) the tank draws from chemical tanks or other hydrogen holders in the inventory
+	#while the module's auto-refuel setting is on.
+	# Default: 1000
+	# Range: 0 ~ 1000000
+	refuelPerSecond = 1000
+	#Whether the stream sets fire to the blocks it hits (fire on the ground, like Mekanism's Inferno mode).
+	setsFire = true
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.0
+
+[smoke]
+	#Smoke grenades thrown per press of the smoke key (the two back pods hold 6).
+	# Default: 3
+	# Range: 1 ~ 6
+	grenadesPerLaunch = 3
+	#Radius of one grenade's smoke cloud, in blocks.
+	# Default: 6.0
+	# Range: 1.0 ~ 12.0
+	screenRadius = 6.0
+	#How long a grenade keeps smoking once it has landed (300 = 15 s).
+	# Default: 300
+	# Range: 20 ~ 6000
+	cloudDurationTicks = 300
+	#Ticks between two launches.
+	# Default: 20
+	# Range: 0 ~ 1200
+	cooldownTicks = 20
+	#Energy (J) per thrown grenade.
+	# Default: 5000
+	# Range: 0 ~ 9223372036854775807
+	energyPerGrenade = 5000
+
+[tesla]
+	#Damage of one zap of the chain lightning on the target under the crosshair, with one Arm Tesla Unit.
+	# Default: 4.0
+	# Range: 0.0 ~ 10000.0
+	zapDamage = 4.0
+	#Zap damage added by every additional installed unit (4 / 6 / 8 with 2).
+	# Default: 2.0
+	# Range: 0.0 ~ 10000.0
+	damagePerExtraModule = 2.0
+	#Ticks between two zaps while the fire button is held (4 = five a second).
+	# Default: 4
+	# Range: 1 ~ 100
+	zapIntervalTicks = 4
+	#How far the lightning reaches from the hand to the first target, in blocks.
+	# Default: 12.0
+	# Range: 2.0 ~ 64.0
+	range = 12.0
+	#How many more mobs the lightning jumps on to after the first target (not players, nor your own pets).
+	# Default: 3
+	# Range: 0 ~ 16
+	chainTargets = 3
+	#How far each jump of the chain may reach, in blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 32.0
+	chainRange = 5.0
+	#Damage kept by each further jump of the chain (0.75 = -25 % per jump).
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	chainFalloff = 0.75
+	#Energy (J) per zap with one unit installed; each extra unit costs half of this again (it hits harder).
+	# Default: 40000
+	# Range: 0 ~ 9223372036854775807
+	energyPerZap = 40000
+	#Ticks the second fire button (RMB) must be held to charge a discharge around the player.
+	# Default: 20
+	# Range: 1 ~ 1200
+	dischargeChargeTicks = 20
+	#Radius of the discharge around the player, in blocks.
+	# Default: 6.0
+	# Range: 1.0 ~ 32.0
+	dischargeRadius = 6.0
+	#Discharge damage to everything around, with one unit (each extra unit adds 50 %).
+	# Default: 12.0
+	# Range: 0.0 ~ 10000.0
+	dischargeDamage = 12.0
+	#Energy (J) per discharge with one unit installed; each extra unit costs half of this again.
+	# Default: 600000
+	# Range: 0 ~ 9223372036854775807
+	dischargeEnergy = 600000
+	#Ticks after a discharge before the next one (60 = 3 s).
+	# Default: 60
+	# Range: 0 ~ 12000
+	dischargeCooldownTicks = 60
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.0
+
+[gravity]
+	#How far away the gravity grip can catch a mob, an item or a block, in blocks.
+	# Default: 10.0
+	# Range: 2.0 ~ 64.0
+	range = 10.0
+	#Mobs with more maximum health than this are too heavy to lift (bosses never can be).
+	# Default: 100.0
+	# Range: 1.0 ~ 100000.0
+	maxMobHealth = 100.0
+	#Whether blocks can be torn out of the ground, carried and thrown (never ones with contents, like chests or machines).
+	grabsBlocks = true
+	#Hardest block that can be torn out (stone 1.5, iron block 5, obsidian 50).
+	# Default: 20.0
+	# Range: 0.0 ~ 1000.0
+	maxBlockHardness = 20.0
+	#Speed of a throw, in blocks per tick.
+	# Default: 2.2
+	# Range: 0.1 ~ 5.0
+	throwSpeed = 2.2
+	#Damage a thrown mob or block deals on impact (to what it hits, and a thrown mob to itself).
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	impactDamage = 10.0
+	#How hard a push (LMB with nothing held) shoves everything in front, in blocks per tick.
+	# Default: 1.6
+	# Range: 0.0 ~ 5.0
+	pushStrength = 1.6
+	#Energy (J) to catch something.
+	# Default: 5000
+	# Range: 0 ~ 9223372036854775807
+	grabEnergy = 5000
+	#Energy (J) per tick while something is held.
+	# Default: 250
+	# Range: 0 ~ 9223372036854775807
+	holdEnergyPerTick = 250
+	#Energy (J) per throw.
+	# Default: 10000
+	# Range: 0 ~ 9223372036854775807
+	throwEnergy = 10000
+	#Energy (J) per push.
+	# Default: 8000
+	# Range: 0 ~ 9223372036854775807
+	pushEnergy = 8000
+
+[shield]
+	#Damage the energy shield soaks up per installed unit (up to 6 units: 1500 with the defaults) before it breaks.
+	#It takes any damage first (shots, explosions, melee, fire...), only suffocation, drowning, starving and the void go past it.
+	# Default: 250.0
+	# Range: 1.0 ~ 100000.0
+	pointsPerUnit = 250.0
+	#Ticks without being hit before the shield starts to recharge (200 = 10 s).
+	# Default: 200
+	# Range: 0 ~ 2400
+	rechargeDelayTicks = 200
+	#Ticks a recharge from empty to full takes, whatever the number of units (300 = 15 s).
+	# Default: 300
+	# Range: 1 ~ 12000
+	rechargeTicks = 300
+	#Energy (J) one recharged point costs (a full 1500-point shield: 3 MJ).
+	# Default: 2000
+	# Range: 0 ~ 10000000
+	energyPerPoint = 2000
+	#Ticks the shield stays down after it breaks (600 = 30 s); then it recharges from empty.
+	# Default: 600
+	# Range: 0 ~ 12000
+	breakTicks = 600
+
+[camouflage]
+	#Least energy (J) the active camouflage takes from the chestplate every tick while you stand still (10000 = 200 kJ/s: a basic MekaSuit of 16 MJ lasts 80 s).
+	# Default: 10000
+	# Range: 0 ~ 1000000
+	energyPerTick = 10000
+	#Longest time (seconds) a fully charged suit can keep you hidden while you stand still, however many Energy Units it has:
+	#every worn piece pays its share of its own battery each tick. 0 = no limit, only energyPerTick counts.
+	# Default: 360
+	# Range: 0 ~ 86400
+	fullBatterySeconds = 360
+	#Energy use multiplier while you move.
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	movingMultiplier = 2.0
+	#Ticks the camouflage drops for after you attack or fire any weapon (60 = 3 s).
+	# Default: 60
+	# Range: 0 ~ 1200
+	revealTicks = 60
+	#Ticks the camouflage flickers off for when you are hit.
+	# Default: 20
+	# Range: 0 ~ 1200
+	hitRevealTicks = 20
+	#Mobs this close (blocks) still notice you while you are cloaked.
+	# Default: 2.0
+	# Range: 0.0 ~ 16.0
+	closeRange = 2.0
+
+[orbital]
+	#How far the orbital strike's targeting laser reaches, in blocks (the target must be in loaded chunks).
+	# Default: 256.0
+	# Range: 16.0 ~ 1024.0
+	range = 256.0
+	#Extra energy (J) a strike takes from the helmet. 0 = none: the satellite in orbit powers its own strikes, only the cooldown limits them.
+	# Default: 0
+	# Range: 0 ~ 9223372036854775807
+	energyPerStrike = 0
+	#Ticks between calling the strike and the beam hitting (100 = 5 s). Only the caller sees the countdown.
+	# Default: 100
+	# Range: 0 ~ 1200
+	countdownTicks = 100
+	#Ticks the beam stands (120 = 6 s): its core keeps burning what is in it, a blast wave goes out every second, the crater grows; it ends in a last blast.
+	# Default: 120
+	# Range: 20 ~ 400
+	beamTicks = 120
+	#Ticks the satellite needs to recharge before the next strike (12000 = 10 min).
+	# Default: 12000
+	# Range: 0 ~ 720000
+	cooldownTicks = 12000
+	#Radius of the impact, in blocks: full damage at the centre, 30 % at the edge.
+	# Default: 39.0
+	# Range: 1.0 ~ 64.0
+	radius = 39.0
+	#Damage at the centre when the beam hits (the blast waves while it stands add 12 % of it each, the last blast 50 %).
+	# Default: 2250.0
+	# Range: 0.0 ~ 100000.0
+	damage = 2250.0
+	#Damage every quarter second to whatever stands in the beam's core while it lasts.
+	# Default: 150.0
+	# Range: 0.0 ~ 100000.0
+	coreDamage = 150.0
+	#Whether the strike blows a crater into the ground.
+	breakBlocks = true
+	#Radius of the crater at its rim, in blocks.
+	# Default: 33.0
+	# Range: 1.0 ~ 64.0
+	craterRadius = 33.0
+	#Depth of the crater's funnel at its middle, in blocks.
+	# Default: 48.0
+	# Range: 1.0 ~ 128.0
+	craterDepth = 48.0
+	#How deep the beam bores its shaft under the impact, in blocks (unbreakable blocks such as bedrock stop it).
+	# Default: 108.0
+	# Range: 0.0 ~ 384.0
+	shaftDepth = 108.0
+	#Whether the strike sets the ground around it on fire and leaves the crater's walls molten (magma, blackstone, basalt).
+	placesFire = true
+	#Energy (J) the Orbital Launch Pad must store to send a satellite into orbit (400 MJ).
+	# Default: 400000000
+	# Range: 0 ~ 9223372036854775807
+	launchEnergy = 400000000
+
+[scanner]
+	#Range of the Tactical Scanner Unit per installed unit, in blocks (up to 5 units: 120 with the default).
+	# Default: 24.0
+	# Range: 4.0 ~ 128.0
+	rangePerUnit = 24.0
+	#Energy (J) the scanner uses every tick while it is on.
+	# Default: 50
+	# Range: 0 ~ 1000000
+	energyPerTick = 50
+
+[railgun]
+	#Energy (J) per railgun shot: colossal on purpose (a fully charged basic MekaSuit holds 16 MJ).
+	# Default: 4000000
+	# Range: 0 ~ 9223372036854775807
+	energyPerShot = 4000000
+	#Ticks the scope (RMB) must be held before a shot can go (90 = 4.5 s); every shot starts the charge over.
+	# Default: 90
+	# Range: 1 ~ 1200
+	chargeTicks = 90
+	#Damage to the first target the slug passes through.
+	# Default: 180.0
+	# Range: 0.0 ~ 100000.0
+	damage = 180.0
+	#How many targets one slug passes through (it stops at the first solid block).
+	# Default: 5
+	# Range: 1 ~ 64
+	pierceTargets = 5
+	#Damage kept for each further target it passes through (0.85 = -15 % per target).
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	pierceFalloff = 0.85
+	#How far the slug flies, in blocks.
+	# Default: 128.0
+	# Range: 8.0 ~ 512.0
+	range = 128.0
+	#Ticks the barrel cools after a shot before the cannon can charge again (300 = 15 s).
+	# Default: 300
+	# Range: 0 ~ 12000
+	cooldownTicks = 300
+	#How much of the walking speed is lost while aiming through the scope (0.85 = 85 % slower).
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	aimSlowdown = 0.85
+	#How much of the walking speed is lost while the cannon is out (0.6 = 60 % slower): stow it to move fast again.
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	deployedSlowdown = 0.6
+	#Damage multiplier against non-living targets (Superb Warfare vehicles, boats, minecarts). 1.25 with 180 damage: a 500 HP main battle tank (armour -20) takes three shots, a 300 HP APC two.
+	# Default: 1.25
+	# Range: 0.0 ~ 100.0
+	vehicleDamageMultiplier = 1.25

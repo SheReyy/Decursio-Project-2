@@ -1,0 +1,13 @@
+{
+    "replace": true,
+    "values": {
+        "mekanism:ethene": {
+            "burn_time": 40,
+            "energy": 40
+        },
+        "mekanism:hydrogen": {
+            "burn_time": 1,
+            "energy": 20
+        }
+    }
+}

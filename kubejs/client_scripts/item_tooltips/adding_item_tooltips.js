@@ -4,7 +4,7 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemT
   let itemId = String(item.id)
   let text = e.getToolTip()
 
-  // decursio companion tooltips
+  /* decursio companion tooltips
   if (itemId.startsWith('decursio_companion:')) {
     for (let i = 0; i < text.size(); i++) {
       let line = String(text.get(i).getString())
@@ -14,6 +14,7 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemT
       }
     }
   }
+    */
 
   // armor tooltips
   let armor = [
@@ -129,6 +130,43 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemT
       lines: [
         'Disabled! Can only be used for crafting'
       ]
+    },
+    'techreborn:gas_turbine': {
+      color: 'gray',
+      lines: [
+        'Check the Cell\'s recipes in JEI to obtain the fuels!'
+      ]
+    },
+    'techreborn:diesel_generator': {
+      color: 'gray',
+      lines: [
+        'Check the Cell\'s recipes in JEI to obtain the fuels!'
+      ]
+    },
+    'decursio_companion:wooden_astrolabe': {
+      color: 'gray',
+      lines: [
+        'Displays the current X and Z coordinates'
+      ]
+    },
+    'decursio_companion:plumb_line': {
+      color: 'gray',
+      lines: [
+        'Displays the current Y level'
+      ]
+    },
+    'witchery:garlic': {
+      color: 'gray',
+      lines: [
+        'Also known in Romania, as Usturoi!'
+      ]
+    },
+    'avaritia:neutron_collector': {
+      color: 'gold',
+      lines: [
+        'Must be placed beneath a Black Hole.',
+        'The Black Hole must be constantly fed with blocks.'
+      ]
     }
   }
 
@@ -138,5 +176,52 @@ NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.entity.player.ItemT
     lines.forEach((line, index) => {
       text.add(index + 1, Text.of(line).color(tooltipEntry.color))
     })
+  }
+
+  let techreborn_machine_tooltips = [
+    'techreborn:alloy_smelter',
+    'techreborn:compressor',
+    'techreborn:extractor',
+    'techreborn:grinder',
+    'techreborn:rolling_machine',
+    'techreborn:solid_canning_machine',
+    'techreborn:solid_fuel_generator',
+    'techreborn:wire_mill',
+    'techreborn:chemical_reactor',
+    'techreborn:recycler',
+    'techreborn:vacuum_freezer',
+    'techreborn:basic_solar_panel',
+    'techreborn:advanced_solar_panel',
+    'techreborn:industrial_solar_panel',
+    'techreborn:diesel_generator',
+    'techreborn:plasma_generator',
+    'techreborn:gas_turbine',
+    'techreborn:dragon_egg_syphon',
+    'techreborn:assembly_machine',
+    'techreborn:fishing_station',
+    'techreborn:greenhouse_controller',
+    'techreborn:implosion_compressor',
+    'techreborn:industrial_blast_furnace',
+    'techreborn:industrial_centrifuge',
+    'techreborn:industrial_electrolyzer',
+    'techreborn:industrial_grinder',
+    'techreborn:industrial_sawmill',
+    'techreborn:ultimate_solar_panel',
+    'techreborn:quantum_solar_panel',
+    'techreborn:chunk_loader',
+    'techreborn:distillation_tower',
+    'techreborn:fluid_replicator',
+    'techreborn:matter_fabricator',
+    'techreborn:lightning_rod',
+    'techreborn:fusion_control_computer'
+  ]
+
+  if (techreborn_machine_tooltips.includes(itemId)) {
+    let shiftKeyPressed = Client.isShiftDown()
+
+    if (shiftKeyPressed) {
+      text.add(2, Text.translatable('Must be picked up with a Wrench (Shift + Right-Click)').red())
+      text.add(3, Text.translatable('Breaking it normally drops only the Machine Frame').red())
+    }
   }
 })

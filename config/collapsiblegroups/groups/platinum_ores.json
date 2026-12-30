@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "platinum_ores",
+  "name": {
+    "translate": "collapsible_groups.group.platinum_ores",
+    "fallback": "Platinum Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:platinum_calcite_ore"
+      }
+    ]
+  }
+}

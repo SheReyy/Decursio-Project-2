@@ -1,0 +1,16 @@
+#Vardeex's End Island Remastered - decoration of the main End island (Ender Dragon island).
+#Applies to chunks generated AFTER the change (already generated End chunks keep their look).
+[general]
+	#false = vanilla main island (no decoration).
+	enabled = true
+	#normal = vanilla layout decorated (plinths, temples, islets, chorus groves);
+	#large  = more/larger decorations + a citadel ring (wall + 12 towers) around the island;
+	#huge   = grand arena (stands, colonnade, gates, hidden vaults) around the island + many far satellites.
+	#Allowed Values: NORMAL, LARGE, HUGE
+	island_style = "NORMAL"
+	#Scaling in percent of the number of temples / islets / groves (100 = default).
+	# Default: 100
+	# Range: 0 ~ 300
+	satelliteDensity = 100
+	#Mob spawners (shulkers / endermen / endermites) in the hidden crypts, towers and vaults.
+	spawners = true

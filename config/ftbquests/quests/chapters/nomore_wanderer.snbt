@@ -1,0 +1,100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "nomore_wanderer"
+	group: "0E539F282522AFEA"
+	icon: {
+		components: {
+			"ftbquests:icon": "nomowanderer:item/trader_rug"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4160549480CA75B0"
+	images: [ ]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			id: "4528BADBDE1CB4AB"
+			rewards: [{
+				id: "34C5324E0269D64E"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "1C17C0FE3088F47B"
+				item: { count: 1, id: "nomowanderer:no_mo_wanderer_totem" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4ADA968217C90402"]
+			id: "3AEA723143595885"
+			rewards: [{
+				id: "7A8B06F388EDABE8"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "04DBF4A8F038DD82"
+				item: { count: 1, id: "nomowanderer:trader_cloth_piece" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3AEA723143595885"]
+			id: "706120DE08D3A942"
+			rewards: [{
+				id: "3458CE37942DA7D0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5FC92403DD56A928"
+				item: { count: 1, id: "nomowanderer:trader_rug" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			id: "68B93DB9EB75CDED"
+			rewards: [{
+				id: "12CF620783CAD63F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "2A624702B0C4B91C"
+				item: { count: 1, id: "nomowanderer:no_soliciting_sign" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2EDBC2051CC36A6E"]
+			id: "4ADA968217C90402"
+			tasks: [{
+				entity: "minecraft:trader_llama"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:textures/faces/minecraft/trader_llama.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "78EBC2267749DC3C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+	]
+}

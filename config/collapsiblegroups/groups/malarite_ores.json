@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "malarite_ores",
+  "name": {
+    "translate": "collapsible_groups.group.malarite_ores",
+    "fallback": "Malarite Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "eternal_starlight:nightfall_mud_malarite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:malarite_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

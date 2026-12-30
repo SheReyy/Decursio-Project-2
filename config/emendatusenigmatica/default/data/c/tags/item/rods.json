@@ -1,15 +1,12 @@
 {
   "values": [
     "emendatusenigmatica:netherite_rod",
-    "emendatusenigmatica:adamant_rod",
     "emendatusenigmatica:invar_rod",
     "emendatusenigmatica:bronze_rod",
-    "emendatusenigmatica:uranium_rod",
     "emendatusenigmatica:steel_rod",
     "emendatusenigmatica:aluminum_rod",
     "emendatusenigmatica:gold_rod",
     "emendatusenigmatica:copper_rod",
-    "emendatusenigmatica:osmium_rod",
     "emendatusenigmatica:iron_rod"
   ]
 }

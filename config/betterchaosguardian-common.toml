@@ -1,0 +1,930 @@
+[general]
+	#Enables the whole addon; false = Draconic Evolution's own fight
+	enabled = true
+	#Writes the duration of each phase to the logs
+	log_phase_durations = true
+	#Island radius (-1 = island size read from Draconic Evolution's config)
+	# Default: -1
+	# Range: -1 ~ 1000
+	arena_radius_blocks = -1
+	#Minimum share of the health (shield included) a player must deal to count as a participant, in percent
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	participant_min_damage_percent = 2.0
+	#Charging a beacon or an anchor also counts as taking part
+	participant_counts_beacon_anchor = true
+	#Permission level required for /bcg
+	# Default: 2
+	# Range: 0 ~ 4
+	command_permission_level = 2
+	#Particles are visible from far away
+	particles_force_long_distance = true
+	#Glowing zones, rings and beams drawn on top of the particles: visible from far away and without shaders
+	bright_effects_enabled = true
+	#Draconic Evolution's dark fog during the whole fight. Without shaders it hides almost everything beyond a few dozen blocks, like Blindness
+	boss_fog_enabled = false
+	#Boss bar while a beacon or an anchor is charging
+	charge_bossbar_enabled = false
+	#Fixes the Draconic Evolution bug that always cancels the melee charge
+	fix_base_charge_bug = true
+	#Its melee charge aims at the player wherever they are, in the air included, and leaves room to dodge
+	aerial_charge_enabled = true
+	#The Guardian flies over towers, claws, walls and peaks instead of going through them
+	avoid_arena = true
+	#Damage of the shockwaves of the opening scenes, as a multiple of a base fireball (a red zone warns first; never kills; 0 = no damage)
+	# Default: 0.6
+	# Range: 0.0 ~ 1000.0
+	awakening_damage_fireball_multiplier = 0.6
+	#Opening scenes: the first time, it climbs out of the eye of the court; when it comes back, it is born from the crystals or breaks through the sky; after an escape, it is found asleep
+	awakening_enabled = true
+	#When every player has fled, the Guardian falls asleep and the fight starts over. If everyone died, the fight waits for them instead
+	flee_resets_fight = true
+	#Time players have to come back after leaving the island before it counts as an escape, in seconds
+	# Default: 120.0
+	# Range: 5.0 ~ 3600.0
+	flee_delay_seconds = 120.0
+	#Same thing for a player who logged out during the fight, in minutes
+	# Default: 10.0
+	# Range: 0.0 ~ 1440.0
+	flee_offline_delay_minutes = 10.0
+	#Shows the fight phase in the boss bar name
+	bossbar_phase_indicator = true
+	#The Chaos Seal can summon the Guardian of a defeated island again (recipes: datapack data/betterchaosguardian/recipe)
+	chaos_seal_enabled = true
+	#The Chaos Seal is consumed on use
+	chaos_seal_consumed = true
+
+[crystals]
+	#Number of crystals (-1 = read from Draconic Evolution: 14)
+	# Default: -1
+	# Range: -1 ~ 64
+	crystal_count = -1
+	#Only the active crystal can have its link cut (laser and chaotic damage)
+	active_crystal_only = true
+	#How the active crystal is chosen: random or sequential
+	#Allowed Values: random, sequential
+	active_crystal_selection = "random"
+	#Number of the first crystal whose beacon is out in the open
+	# Default: 8
+	# Range: 1 ~ 64
+	second_half_starts_at_crystal = 8
+	#Delay before the next active crystal is chosen, in seconds
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	next_crystal_delay_seconds = 12.0
+	#Length of the destruction window, in seconds (0 = Draconic Evolution's value)
+	# Default: 0.0
+	# Range: 0.0 ~ 600.0
+	shield_window_seconds = 0.0
+	#Multiplies how often the base spontaneous lasers happen
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	spontaneous_laser_frequency_multiplier = 1.0
+	#Multiplies the charge time of the laser triggered by a second-half beacon
+	# Default: 1.0
+	# Range: 0.1 ~ 20.0
+	laser_charge_time_multiplier = 1.0
+	#Horizontal distance to the active pillar within which a blocked laser counts as a hit
+	# Default: 6.0
+	# Range: 1.0 ~ 30.0
+	active_pillar_hit_radius_blocks = 6.0
+	#Wither wave while a beacon is charging (second half)
+	wave_during_beacon_charge = true
+	#Guardian Withers summoned at each beacon charge (second half); at scaling_min_players players
+	# Default: 1.0
+	# Range: 0.0 ~ 50.0
+	second_half_wither_count_min_players = 1.0
+	#Guardian Withers summoned at each beacon charge (second half); at scaling_max_players players
+	# Default: 3.0
+	# Range: 0.0 ~ 50.0
+	second_half_wither_count_max_players = 3.0
+	#Maximum number of the addon's Guardian Withers alive at the same time; at scaling_min_players players
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	max_alive_withers_min_players = 4.0
+	#Maximum number of the addon's Guardian Withers alive at the same time; at scaling_max_players players
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	max_alive_withers_max_players = 10.0
+
+[beacons]
+	#Enables the beacons
+	beacons_enabled = true
+	#Radius of the zone
+	# Default: 3.0
+	# Range: 0.5 ~ 20.0
+	beacon_radius_blocks = 3.0
+	#Time to spend inside to charge it, in seconds
+	# Default: 5.0
+	# Range: 0.0 ~ 120.0
+	beacon_charge_seconds = 5.0
+	#Minimum time with several players, in seconds
+	# Default: 3.0
+	# Range: 0.0 ~ 120.0
+	beacon_min_charge_seconds = 3.0
+	#Time removed for each extra player inside, in seconds
+	# Default: 1.0
+	# Range: 0.0 ~ 60.0
+	beacon_reduction_per_extra_player_seconds = 1.0
+	#How fast the charge drops when nobody is inside
+	# Default: 1.0
+	# Range: 0.0 ~ 60.0
+	beacon_charge_decay_per_second = 1.0
+	#Cooldown if the crystal is not destroyed, in seconds
+	# Default: 30.0
+	# Range: 0.0 ~ 600.0
+	beacon_cooldown_seconds = 30.0
+	#Free, flat space between the edge of the zone and the foot of the pillar, on the side facing away from the center
+	# Default: 1.0
+	# Range: 0.0 ~ 30.0
+	first_half_beacon_clearance_blocks = 1.0
+	#Minimum distance to the active pillar (second half)
+	# Default: 15.0
+	# Range: 1.0 ~ 100.0
+	far_beacon_min_distance_blocks = 15.0
+	#Maximum distance to the active pillar (second half)
+	# Default: 25.0
+	# Range: 1.0 ~ 100.0
+	far_beacon_max_distance_blocks = 25.0
+
+[multistage]
+	#Triggered by crystal thresholds (false = Draconic Evolution's own trigger)
+	multistage_enabled = true
+	#Numbers of destroyed crystals that trigger it (whole numbers from 0 to 64)
+	multistage_trigger_crystals_destroyed = [5, 10, 14]
+	#Extra fireballs for each trigger, in percent (same length as the previous list) (whole numbers from 0 to 1000)
+	multistage_extra_fireballs_percent = [0, 20, 40]
+	#Guardian Withers summoned at the start of the multi-stage attack, minimum (Draconic Evolution: 8). They must be killed to move on
+	# Default: 3
+	# Range: 0 ~ 30
+	multistage_wither_count_min = 3
+	#Guardian Withers summoned at the start of the multi-stage attack, maximum (Draconic Evolution: 13)
+	# Default: 4
+	# Range: 0 ~ 30
+	multistage_wither_count_max = 4
+	#Draconic Evolution keeps summoning Withers during the shots that follow (true = Draconic Evolution's behavior)
+	multistage_wither_reinforcements = false
+
+[anchors]
+	#Enables the anchors
+	anchors_enabled = true
+	#Number of anchors on the ground
+	# Default: 6
+	# Range: 1 ~ 32
+	anchors_total = 6
+	#Distance between the anchors and the island center
+	# Default: 35.0
+	# Range: 5.0 ~ 200.0
+	anchor_ring_radius_blocks = 35.0
+	#Radius of each anchor
+	# Default: 3.0
+	# Range: 0.5 ~ 20.0
+	anchor_radius_blocks = 3.0
+	#Anchors to charge for 1, 2, 3, 4 or more players (whole numbers from 1 to 32)
+	anchors_required_by_players = [2, 3, 4, 5]
+	#Time to charge an anchor, in seconds
+	# Default: 5.0
+	# Range: 0.0 ~ 120.0
+	anchor_charge_seconds = 5.0
+	#How fast the charge drops when nobody is inside
+	# Default: 0.5
+	# Range: 0.0 ~ 60.0
+	anchor_charge_decay_per_second = 0.5
+	#How long the Guardian stays lowered once it has come down, in seconds
+	# Default: 25.0
+	# Range: 1.0 ~ 600.0
+	anchor_duration_seconds = 25.0
+	#Once down, the chains hold it for this many seconds: it neither moves nor attacks (part of the lowered duration)
+	# Default: 5.0
+	# Range: 0.0 ~ 60.0
+	anchor_chain_pin_seconds = 5.0
+	#Cooldown of the anchors, in seconds
+	# Default: 45.0
+	# Range: 0.0 ~ 600.0
+	anchor_cooldown_seconds = 45.0
+	#Distance between the bottom of its hitbox and the ground while lowered
+	# Default: 3.5
+	# Range: 0.0 ~ 100.0
+	anchor_perch_altitude_blocks = 3.5
+	#Minimum distance to the ground or to the chaos crystal
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	anchor_min_safe_altitude_blocks = 2.0
+	#The Guardian stays vulnerable while lowered
+	anchor_keeps_vulnerable = true
+	#It keeps its advanced attacks (laser, aerial bombardment) while lowered
+	anchor_allows_advanced_attacks = true
+	#Chance that an attack while lowered is one of Draconic Evolution's advanced attacks, in percent (see anchor_allows_advanced_attacks)
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	anchor_base_attack_chance_percent = 20.0
+
+[stun_target]
+	#Enables the stun
+	stun_enabled = true
+	#Duration after a missed melee charge, in seconds
+	# Default: 8.0
+	# Range: 0.0 ~ 120.0
+	stun_after_missed_charge_seconds = 8.0
+	#Extra damage taken during that time, in percent
+	# Default: 50.0
+	# Range: 0.0 ~ 1000.0
+	stun_damage_bonus_percent = 50.0
+	#Enables target switching
+	target_switch_enabled = true
+	#Time between two target switches, in seconds
+	# Default: 15.0
+	# Range: 1.0 ~ 600.0
+	target_switch_seconds = 15.0
+	#Never the same player twice in a row when there are several
+	target_never_same_twice = true
+
+[ground_attacks]
+	#Enables the attacks added to the lowered Guardian
+	ground_attacks_enabled = true
+	#Minimum time between two attacks, in seconds; at scaling_min_players players
+	# Default: 2.5
+	# Range: 0.0 ~ 120.0
+	ground_attack_min_gap_seconds_min_players = 2.5
+	#Minimum time between two attacks, in seconds; at scaling_max_players players
+	# Default: 0.5
+	# Range: 0.0 ~ 120.0
+	ground_attack_min_gap_seconds_max_players = 0.5
+	#Shockwave
+	shockwave_enabled = true
+	#Warning before the wave, in seconds (a ring closes in on the Guardian)
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	shockwave_telegraph_seconds = 1.5
+	#Message shown above the hotbar during the shockwave warning: auto = message in each player's language, empty = none, anything else = that exact text
+	shockwave_warning_text = "auto"
+	#Speed of the ring, in blocks per second
+	# Default: 14.0
+	# Range: 0.5 ~ 100.0
+	shockwave_ring_speed_blocks_per_second = 14.0
+	#Maximum radius
+	# Default: 45.0
+	# Range: 1.0 ~ 200.0
+	shockwave_max_radius_blocks = 45.0
+	#Thickness of the ring (area hit as it passes)
+	# Default: 1.0
+	# Range: 0.1 ~ 20.0
+	shockwave_ring_width_blocks = 1.0
+	#Damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.8
+	# Range: 0.0 ~ 1000.0
+	shockwave_damage_fireball_multiplier_min_players = 0.8
+	#Damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 1000.0
+	shockwave_damage_fireball_multiplier_max_players = 1.5
+	#The lowered Guardian walks towards its target instead of standing still
+	ground_walk_enabled = true
+	#Ground rush: the lowered Guardian charges its target, then skids to a stop
+	rush_enabled = true
+	#Ground rush: minimum number of charges in a row
+	# Default: 3
+	# Range: 1 ~ 10
+	rush_chain_min = 3
+	#Ground rush: maximum number of charges in a row
+	# Default: 5
+	# Range: 1 ~ 10
+	rush_chain_max = 5
+	#A player hit by the ground rush can be caught in its jaws, shaken and thrown (never lethal by itself)
+	rush_grab_enabled = true
+	#The lowered Guardian leaps at a target that is flying instead of rushing along the ground below it
+	pounce_enabled = true
+	#Damage of the leap, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.8
+	# Range: 0.0 ~ 1000.0
+	pounce_damage_fireball_multiplier_min_players = 0.8
+	#Damage of the leap, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 1000.0
+	pounce_damage_fireball_multiplier_max_players = 1.5
+	#The Guardian smashes ruins, small decorations and blocks placed by players when it charges, dives or blasts. The arena is repaired when it respawns
+	guardian_breaks_blocks = true
+	#Damage of the ground rush, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.8
+	# Range: 0.0 ~ 1000.0
+	rush_damage_fireball_multiplier_min_players = 0.8
+	#Damage of the ground rush, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 1000.0
+	rush_damage_fireball_multiplier_max_players = 1.5
+	#Tail swipe
+	tail_enabled = true
+	#Warning before the hit, in seconds
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	tail_telegraph_seconds = 1.0
+	#Range
+	# Default: 12.0
+	# Range: 1.0 ~ 100.0
+	tail_range_blocks = 12.0
+	#Knockback strength
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	tail_knockback_strength = 1.5
+	#Damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.6
+	# Range: 0.0 ~ 1000.0
+	tail_damage_fireball_multiplier_min_players = 0.6
+	#Damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.2
+	# Range: 0.0 ~ 1000.0
+	tail_damage_fireball_multiplier_max_players = 1.2
+	#Breath
+	breath_enabled = true
+	#Warning before the breath, in seconds
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	breath_telegraph_seconds = 1.5
+	#Angle of the cone, in degrees
+	# Default: 90.0
+	# Range: 1.0 ~ 360.0
+	breath_cone_degrees = 90.0
+	#Range
+	# Default: 30.0
+	# Range: 1.0 ~ 100.0
+	breath_range_blocks = 30.0
+	#Duration, in seconds
+	# Default: 2.0
+	# Range: 0.1 ~ 60.0
+	breath_duration_seconds = 2.0
+	#Total damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.8
+	# Range: 0.0 ~ 1000.0
+	breath_damage_fireball_multiplier_min_players = 0.8
+	#Total damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 1000.0
+	breath_damage_fireball_multiplier_max_players = 1.5
+
+[final_attacks]
+	#Enables the attacks added to the final phase (rain, dive, rift, sweep, withers)
+	final_attacks_enabled = true
+	#Shortest wait before the next attack, in seconds (picked at random between the shortest and the longest); at scaling_min_players players
+	# Default: 12.0
+	# Range: 0.0 ~ 600.0
+	final_attack_shortest_gap_seconds_min_players = 12.0
+	#Shortest wait before the next attack, in seconds (picked at random between the shortest and the longest); at scaling_max_players players
+	# Default: 2.5
+	# Range: 0.0 ~ 600.0
+	final_attack_shortest_gap_seconds_max_players = 2.5
+	#Longest wait before the next attack, in seconds; at scaling_min_players players
+	# Default: 20.0
+	# Range: 0.0 ~ 600.0
+	final_attack_longest_gap_seconds_min_players = 20.0
+	#Longest wait before the next attack, in seconds; at scaling_max_players players
+	# Default: 6.0
+	# Range: 0.0 ~ 600.0
+	final_attack_longest_gap_seconds_max_players = 6.0
+	#Maximum number of added attacks running at the same time (dive and sweep: only one at a time); at scaling_min_players players
+	# Default: 1.0
+	# Range: 1.0 ~ 100.0
+	final_simultaneous_attacks_min_players = 1.0
+	#Maximum number of added attacks running at the same time (dive and sweep: only one at a time); at scaling_max_players players
+	# Default: 4.0
+	# Range: 1.0 ~ 100.0
+	final_simultaneous_attacks_max_players = 4.0
+	#Shows the attack name and what to do above the hotbar
+	final_attack_warning_text = true
+	#Chaos Rain: weight in the random pick (0 = disabled)
+	# Default: 30
+	# Range: 0 ~ 1000
+	meteor_weight = 30
+	#How long meteors keep being launched, in seconds
+	# Default: 8.0
+	# Range: 0.5 ~ 120.0
+	meteor_duration_seconds = 8.0
+	#Time between two meteors on the same player, in seconds; at scaling_min_players players
+	# Default: 0.9
+	# Range: 0.05 ~ 20.0
+	meteor_interval_seconds_min_players = 0.9
+	#Time between two meteors on the same player, in seconds; at scaling_max_players players
+	# Default: 0.4
+	# Range: 0.05 ~ 20.0
+	meteor_interval_seconds_max_players = 0.4
+	#Time between the circle appearing and the impact, in seconds
+	# Default: 1.5
+	# Range: 0.1 ~ 20.0
+	meteor_warning_seconds = 1.5
+	#Impact radius; at scaling_min_players players
+	# Default: 2.5
+	# Range: 0.5 ~ 30.0
+	meteor_radius_blocks_min_players = 2.5
+	#Impact radius; at scaling_max_players players
+	# Default: 4.5
+	# Range: 0.5 ~ 30.0
+	meteor_radius_blocks_max_players = 4.5
+	#Damage of one meteor, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.45
+	# Range: 0.0 ~ 1000.0
+	meteor_damage_fireball_multiplier_min_players = 0.45
+	#Damage of one meteor, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 0.9
+	# Range: 0.0 ~ 1000.0
+	meteor_damage_fireball_multiplier_max_players = 0.9
+	#Dive: weight in the random pick (0 = disabled)
+	# Default: 25
+	# Range: 0 ~ 1000
+	dive_weight = 25
+	#Height above the ground it dives from
+	# Default: 30.0
+	# Range: 8.0 ~ 150.0
+	dive_height_blocks = 30.0
+	#Time between marking the impact point and diving, in seconds
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	dive_warning_seconds = 1.0
+	#Impact radius (also hits flying players in its path); at scaling_min_players players
+	# Default: 4.5
+	# Range: 0.5 ~ 30.0
+	dive_impact_radius_blocks_min_players = 4.5
+	#Impact radius (also hits flying players in its path); at scaling_max_players players
+	# Default: 8.0
+	# Range: 0.5 ~ 30.0
+	dive_impact_radius_blocks_max_players = 8.0
+	#Impact damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.8
+	# Range: 0.0 ~ 1000.0
+	dive_damage_fireball_multiplier_min_players = 0.8
+	#Impact damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 1000.0
+	dive_damage_fireball_multiplier_max_players = 1.5
+	#Radius of the shockwave leaving the impact point (0 = none; other settings: ground_attacks section)
+	# Default: 22.0
+	# Range: 0.0 ~ 200.0
+	dive_shockwave_radius_blocks = 22.0
+	#Gravity rift: weight in the random pick (0 = disabled)
+	# Default: 20
+	# Range: 0 ~ 1000
+	rift_weight = 20
+	#Rifts open at the same time, on different players when possible; at scaling_min_players players
+	# Default: 1.0
+	# Range: 1.0 ~ 50.0
+	rift_count_min_players = 1.0
+	#Rifts open at the same time, on different players when possible; at scaling_max_players players
+	# Default: 4.0
+	# Range: 1.0 ~ 50.0
+	rift_count_max_players = 4.0
+	#How long it pulls before exploding, in seconds
+	# Default: 5.0
+	# Range: 0.5 ~ 60.0
+	rift_duration_seconds = 5.0
+	#Pull range; at scaling_min_players players
+	# Default: 14.0
+	# Range: 1.0 ~ 100.0
+	rift_pull_radius_blocks_min_players = 14.0
+	#Pull range; at scaling_max_players players
+	# Default: 28.0
+	# Range: 1.0 ~ 100.0
+	rift_pull_radius_blocks_max_players = 28.0
+	#Pull strength (from 0.25 on, running away is no longer possible); at scaling_min_players players
+	# Default: 0.08
+	# Range: 0.0 ~ 2.0
+	rift_pull_strength_min_players = 0.08
+	#Pull strength (from 0.25 on, running away is no longer possible); at scaling_max_players players
+	# Default: 0.16
+	# Range: 0.0 ~ 2.0
+	rift_pull_strength_max_players = 0.16
+	#Radius of the final explosion; at scaling_min_players players
+	# Default: 5.0
+	# Range: 0.5 ~ 60.0
+	rift_blast_radius_blocks_min_players = 5.0
+	#Radius of the final explosion; at scaling_max_players players
+	# Default: 11.0
+	# Range: 0.5 ~ 60.0
+	rift_blast_radius_blocks_max_players = 11.0
+	#Explosion damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	rift_damage_fireball_multiplier_min_players = 1.0
+	#Explosion damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 2.2
+	# Range: 0.0 ~ 1000.0
+	rift_damage_fireball_multiplier_max_players = 2.2
+	#Chaotic sweep: weight in the random pick (0 = disabled)
+	# Default: 15
+	# Range: 0 ~ 1000
+	sweep_weight = 15
+	#Time the path of the first cut is shown before it starts, in seconds (half for the next ones)
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	sweep_warning_seconds = 2.0
+	#Number of cuts, each in the opposite direction
+	# Default: 3
+	# Range: 1 ~ 10
+	sweep_passes = 3
+	#Duration of one cut, in seconds
+	# Default: 1.7
+	# Range: 0.4 ~ 20.0
+	sweep_pass_seconds = 1.7
+	#Angle covered by one cut, in degrees
+	# Default: 200.0
+	# Range: 30.0 ~ 350.0
+	sweep_arc_degrees = 200.0
+	#Number of beams, each cutting at its own distance; at scaling_min_players players
+	# Default: 2.0
+	# Range: 1.0 ~ 8.0
+	sweep_arms_min_players = 2.0
+	#Number of beams, each cutting at its own distance; at scaling_max_players players
+	# Default: 4.0
+	# Range: 1.0 ~ 8.0
+	sweep_arms_max_players = 4.0
+	#Furthest distance from the island center a beam can cut at
+	# Default: 60.0
+	# Range: 5.0 ~ 200.0
+	sweep_length_blocks = 60.0
+	#Damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.6
+	# Range: 0.0 ~ 1000.0
+	sweep_damage_fireball_multiplier_min_players = 0.6
+	#Damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.2
+	# Range: 0.0 ~ 1000.0
+	sweep_damage_fireball_multiplier_max_players = 1.2
+	#Wither squad: weight in the random pick (0 = disabled)
+	# Default: 10
+	# Range: 0 ~ 1000
+	wither_squad_weight = 10
+	#Guardian Withers in the squad (limited by max_alive_withers; no new squad while some are left); at scaling_min_players players
+	# Default: 1.0
+	# Range: 1.0 ~ 50.0
+	wither_squad_count_min_players = 1.0
+	#Guardian Withers in the squad (limited by max_alive_withers; no new squad while some are left); at scaling_max_players players
+	# Default: 6.0
+	# Range: 1.0 ~ 50.0
+	wither_squad_count_max_players = 6.0
+
+[lock_laser]
+	#Locked laser in the final phase: weight in the random pick (0 = disabled)
+	# Default: 30
+	# Range: 0 ~ 1000
+	lock_laser_weight = 30
+	#Shots in a row; at scaling_min_players players
+	# Default: 2.0
+	# Range: 1.0 ~ 50.0
+	lock_laser_shots_min_players = 2.0
+	#Shots in a row; at scaling_max_players players
+	# Default: 5.0
+	# Range: 1.0 ~ 50.0
+	lock_laser_shots_max_players = 5.0
+	#Players targeted at the same time, each by their own beam; at scaling_min_players players
+	# Default: 1.0
+	# Range: 1.0 ~ 100.0
+	lock_laser_targets_min_players = 1.0
+	#Players targeted at the same time, each by their own beam; at scaling_max_players players
+	# Default: 4.0
+	# Range: 1.0 ~ 100.0
+	lock_laser_targets_max_players = 4.0
+	#Time the aiming beam follows the player, in seconds
+	# Default: 1.8
+	# Range: 0.1 ~ 20.0
+	lock_laser_track_seconds = 1.8
+	#Time between the lock (the beam stops moving) and the shot, in seconds: this is when to dodge
+	# Default: 0.8
+	# Range: 0.05 ~ 20.0
+	lock_laser_lock_seconds = 0.8
+	#Width hit by the shot
+	# Default: 1.5
+	# Range: 0.1 ~ 20.0
+	lock_laser_width_blocks = 1.5
+	#Damage of one shot, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.9
+	# Range: 0.0 ~ 1000.0
+	lock_laser_damage_fireball_multiplier_min_players = 0.9
+	#Damage of one shot, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.7
+	# Range: 0.0 ~ 1000.0
+	lock_laser_damage_fireball_multiplier_max_players = 1.7
+
+[crystal_events]
+	#Enables the crystal phase events (grid, overload, locked laser, rain, rift)
+	crystal_events_enabled = true
+	#Shortest wait before the next event, in seconds (picked at random between the shortest and the longest); at scaling_min_players players
+	# Default: 14.0
+	# Range: 0.0 ~ 600.0
+	crystal_event_shortest_gap_seconds_min_players = 14.0
+	#Shortest wait before the next event, in seconds (picked at random between the shortest and the longest); at scaling_max_players players
+	# Default: 4.0
+	# Range: 0.0 ~ 600.0
+	crystal_event_shortest_gap_seconds_max_players = 4.0
+	#Longest wait before the next event, in seconds; at scaling_min_players players
+	# Default: 24.0
+	# Range: 0.0 ~ 600.0
+	crystal_event_longest_gap_seconds_min_players = 24.0
+	#Longest wait before the next event, in seconds; at scaling_max_players players
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	crystal_event_longest_gap_seconds_max_players = 8.0
+	#Maximum number of events running at the same time; at scaling_min_players players
+	# Default: 1.0
+	# Range: 1.0 ~ 100.0
+	crystal_simultaneous_events_min_players = 1.0
+	#Maximum number of events running at the same time; at scaling_max_players players
+	# Default: 3.0
+	# Range: 1.0 ~ 100.0
+	crystal_simultaneous_events_max_players = 3.0
+	#Chaos Grid (energy walls between crystals): weight (0 = disabled)
+	# Default: 30
+	# Range: 0 ~ 1000
+	crystal_arcs_weight = 30
+	#Overload (crystals send out a shockwave): weight (0 = disabled)
+	# Default: 30
+	# Range: 0 ~ 1000
+	crystal_nova_weight = 30
+	#Locked laser: weight (0 = disabled)
+	# Default: 25
+	# Range: 0 ~ 1000
+	crystal_lock_laser_weight = 25
+	#Chaos Rain: weight (0 = disabled)
+	# Default: 10
+	# Range: 0 ~ 1000
+	crystal_meteor_weight = 10
+	#Gravity rift: weight (0 = disabled)
+	# Default: 10
+	# Range: 0 ~ 1000
+	crystal_rift_weight = 10
+	#Grid: number of walls, all linked to the crystal closest to the targeted player; at scaling_min_players players
+	# Default: 2.0
+	# Range: 1.0 ~ 14.0
+	arcs_count_min_players = 2.0
+	#Grid: number of walls, all linked to the crystal closest to the targeted player; at scaling_max_players players
+	# Default: 7.0
+	# Range: 1.0 ~ 14.0
+	arcs_count_max_players = 7.0
+	#Grid: time the walls are visible without hurting, in seconds
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	arcs_warning_seconds = 2.0
+	#Grid: duration, in seconds
+	# Default: 8.0
+	# Range: 0.5 ~ 120.0
+	arcs_duration_seconds = 8.0
+	#Grid: how far the walls rise above the crystal towers
+	# Default: 20.0
+	# Range: 0.0 ~ 100.0
+	arcs_above_towers_blocks = 20.0
+	#Grid: damage when touching a wall, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.45
+	# Range: 0.0 ~ 1000.0
+	arcs_damage_fireball_multiplier_min_players = 0.45
+	#Grid: damage when touching a wall, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 0.9
+	# Range: 0.0 ~ 1000.0
+	arcs_damage_fireball_multiplier_max_players = 0.9
+	#Overload: number of crystals, starting with those closest to the targeted player; at scaling_min_players players
+	# Default: 2.0
+	# Range: 1.0 ~ 14.0
+	nova_crystals_min_players = 2.0
+	#Overload: number of crystals, starting with those closest to the targeted player; at scaling_max_players players
+	# Default: 7.0
+	# Range: 1.0 ~ 14.0
+	nova_crystals_max_players = 7.0
+	#Overload: charge time before the wave, in seconds
+	# Default: 2.5
+	# Range: 0.0 ~ 20.0
+	nova_warning_seconds = 2.5
+	#Overload: range of the wave (jump to dodge it)
+	# Default: 35.0
+	# Range: 1.0 ~ 200.0
+	nova_radius_blocks = 35.0
+	#Overload: speed of the wave, in blocks per second
+	# Default: 12.0
+	# Range: 0.5 ~ 100.0
+	nova_speed_blocks_per_second = 12.0
+	#Overload: damage, as a multiple of a base fireball; at scaling_min_players players
+	# Default: 0.6
+	# Range: 0.0 ~ 1000.0
+	nova_damage_fireball_multiplier_min_players = 0.6
+	#Overload: damage, as a multiple of a base fireball; at scaling_max_players players
+	# Default: 1.2
+	# Range: 0.0 ~ 1000.0
+	nova_damage_fireball_multiplier_max_players = 1.2
+
+[terrain]
+	#Obsidian walls rise from the ground at the start of the fight, to hide from the laser (removed at the end)
+	covers_enabled = true
+	#Number of ruins to hide behind (Chaos Temple)
+	# Default: 6
+	# Range: 0 ~ 12
+	ruins_count = 6
+	#Height of the covers
+	# Default: 7
+	# Range: 2 ~ 20
+	covers_height_blocks = 7
+	#The active crystal's tower gets an obsidian base (Draconic Evolution's towers float), which can be used to hide from the laser. Removed at the end of the fight
+	active_pillar_base_enabled = true
+	#The Guardian explodes at the end of its death throes: leave the island center. Loot is never destroyed
+	death_explosion_enabled = true
+	#Deadly radius of the explosion (shown on the ground beforehand)
+	# Default: 55.0
+	# Range: 1.0 ~ 200.0
+	death_wave_radius_blocks = 55.0
+	#Damage at the center, as a multiple of a base fireball
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	death_explosion_center_damage_fireball_multiplier = 10.0
+	#Damage at the edge of the radius, as a multiple of a base fireball
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	death_explosion_edge_damage_fireball_multiplier = 2.0
+
+[flight]
+	#Disables flight during the added attacks
+	cut_flight_during_added_attacks = true
+	#Visual and sound warning before flight is cut, in seconds
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	cut_flight_warning_seconds = 1.0
+	#No fall damage caused by the flight cut
+	fall_damage_protection = true
+	#Protection after flight comes back, in seconds
+	# Default: 5.0
+	# Range: 0.0 ~ 120.0
+	fall_damage_protection_seconds_after_restore = 5.0
+
+[multiplayer]
+	#Number of players (or fewer) for which the "..._min_players" settings of this whole file apply
+	# Default: 1
+	# Range: 1 ~ 1000
+	scaling_min_players = 1
+	#Number of players for which the "..._max_players" settings apply; in between, the value changes steadily
+	# Default: 10
+	# Range: 2 ~ 1000
+	scaling_max_players = 10
+	#Beyond scaling_max_players, values keep changing at the same pace (false = they stop)
+	scaling_continues_beyond_max = true
+	#Minimum pause between two of Draconic Evolution's own attacks, in seconds. It attacks faster when hit hard: without a pause, a very well equipped player gets no rest (0 = Draconic Evolution's behavior); at scaling_min_players players
+	# Default: 8.0
+	# Range: 0.0 ~ 600.0
+	base_attack_min_gap_seconds_min_players = 8.0
+	#Minimum pause between two of Draconic Evolution's own attacks, in seconds. It attacks faster when hit hard: without a pause, a very well equipped player gets no rest (0 = Draconic Evolution's behavior); at scaling_max_players players
+	# Default: 1.5
+	# Range: 0.0 ~ 600.0
+	base_attack_min_gap_seconds_max_players = 1.5
+	#Minimum damage of a Guardian hit, base attacks included, before armor and shield (0 = no minimum)
+	# Default: 0.0
+	# Range: 0.0 ~ 1000000.0
+	guardian_hit_min_damage = 0.0
+	#Maximum damage of a Guardian hit, base attacks included, before armor and shield (0 = no maximum). Draconic Evolution's laser stays deadly if it hits all the way through
+	# Default: 0.0
+	# Range: 0.0 ~ 1000000.0
+	guardian_hit_max_damage = 0.0
+	#Enables scaling with the number of players
+	multiplayer_scaling_enabled = true
+	#Guardian health for 1, 2, 3, 4 players, in percent (whole numbers from 1 to 100000)
+	health_percent_by_players = [100, 150, 200, 250]
+	#Guardian shield for 1, 2, 3, 4 players, in percent (whole numbers from 1 to 100000)
+	shield_percent_by_players = [100, 150, 200, 250]
+	#Guardian damage for 1, 2, 3, 4 players, in percent (whole numbers from 0 to 100000)
+	damage_percent_by_players = [100, 100, 100, 100]
+	#Health added per player beyond 4, in percent
+	# Default: 50.0
+	# Range: 0.0 ~ 10000.0
+	health_percent_per_extra_player = 50.0
+	#Shield added per player beyond 4, in percent
+	# Default: 50.0
+	# Range: 0.0 ~ 10000.0
+	shield_percent_per_extra_player = 50.0
+	#Damage added per player beyond 4, in percent
+	# Default: 0.0
+	# Range: 0.0 ~ 10000.0
+	damage_percent_per_extra_player = 0.0
+	#Radius in which players are counted (-1 = arena_radius_blocks)
+	# Default: -1
+	# Range: -1 ~ 1000
+	count_players_radius_blocks = -1
+
+[loot]
+	#Enables the bonus loot
+	bonus_loot_enabled = true
+	#Keeps the base drops
+	keep_base_loot = true
+	#Rolls per participating player
+	# Default: 1
+	# Range: 0 ~ 64
+	bonus_rolls_per_player = 1
+	#Medium fight threshold for 1, 2, 3, 4 or more players, in minutes (whole numbers from 0 to 100000)
+	duration_medium_minutes_by_players = [31, 27, 23, 20]
+	#Long fight threshold for 1, 2, 3, 4 or more players, in minutes (whole numbers from 0 to 100000)
+	duration_long_minutes_by_players = [45, 40, 35, 30]
+	#After this many wins in a row without Epic or better, the next one gives at least Epic (0 = never)
+	# Default: 2
+	# Range: 0 ~ 1000
+	pity_epic_after_runs = 2
+	#After this many wins in a row without Legendary, the next one gives Legendary (0 = never)
+	# Default: 5
+	# Range: 0 ~ 1000
+	pity_legendary_after_runs = 5
+
+	[signs.beacon]
+		#Particle for "beacon" (vanilla identifier)
+		particle = "minecraft:end_rod"
+		#Sound for "beacon" (vanilla identifier, empty = none)
+		sound = "minecraft:block.beacon.activate"
+
+	[signs.active_crystal_marker]
+		#Particle for "active_crystal_marker" (vanilla identifier)
+		particle = "minecraft:soul_fire_flame"
+		#Sound for "active_crystal_marker" (vanilla identifier, empty = none)
+		sound = ""
+
+	[signs.anchor_zone]
+		#Particle for "anchor_zone" (vanilla identifier)
+		particle = "minecraft:glow"
+		#Sound for "anchor_zone" (vanilla identifier, empty = none)
+		sound = "minecraft:block.beacon.power_select"
+
+	[signs.anchor_chains]
+		#Particle for "anchor_chains" (vanilla identifier)
+		particle = "minecraft:electric_spark"
+		#Sound for "anchor_chains" (vanilla identifier, empty = none)
+		sound = "minecraft:block.chain.hit"
+
+	[signs.target_marker]
+		#Particle for "target_marker" (vanilla identifier)
+		particle = "minecraft:angry_villager"
+		#Sound for "target_marker" (vanilla identifier, empty = none)
+		sound = "minecraft:block.note_block.bell"
+
+	[signs.shockwave]
+		#Particle for "shockwave" (vanilla identifier)
+		particle = "minecraft:explosion"
+		#Sound for "shockwave" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.ender_dragon.growl"
+
+	[signs.shockwave_edge]
+		#Particle for "shockwave_edge" (vanilla identifier)
+		particle = "minecraft:soul_fire_flame"
+		#Sound for "shockwave_edge" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.generic.explode"
+
+	[signs.tail]
+		#Particle for "tail" (vanilla identifier)
+		particle = "minecraft:smoke"
+		#Sound for "tail" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.wither.shoot"
+
+	[signs.breath]
+		#Particle for "breath" (vanilla identifier)
+		particle = "minecraft:dragon_breath"
+		#Sound for "breath" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.ender_dragon.shoot"
+
+	[signs.flight_cut]
+		#Particle for "flight_cut" (vanilla identifier)
+		particle = "minecraft:cloud"
+		#Sound for "flight_cut" (vanilla identifier, empty = none)
+		sound = "minecraft:block.respawn_anchor.deplete"
+
+	[signs.meteor]
+		#Particle for "meteor" (vanilla identifier)
+		particle = "minecraft:flame"
+		#Sound for "meteor" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.generic.explode"
+
+	[signs.dive]
+		#Particle for "dive" (vanilla identifier)
+		particle = "minecraft:dragon_breath"
+		#Sound for "dive" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.ender_dragon.growl"
+
+	[signs.rift]
+		#Particle for "rift" (vanilla identifier)
+		particle = "minecraft:reverse_portal"
+		#Sound for "rift" (vanilla identifier, empty = none)
+		sound = "minecraft:block.respawn_anchor.charge"
+
+	[signs.sweep]
+		#Particle for "sweep" (vanilla identifier)
+		particle = "minecraft:electric_spark"
+		#Sound for "sweep" (vanilla identifier, empty = none)
+		sound = "minecraft:block.beacon.activate"
+
+	[signs.lock_laser]
+		#Particle for "lock_laser" (vanilla identifier)
+		particle = "minecraft:end_rod"
+		#Sound for "lock_laser" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.elder_guardian.curse"
+
+	[signs.lock_laser_fire]
+		#Particle for "lock_laser_fire" (vanilla identifier)
+		particle = "minecraft:flash"
+		#Sound for "lock_laser_fire" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.warden.sonic_boom"
+
+	[signs.arcs]
+		#Particle for "arcs" (vanilla identifier)
+		particle = "minecraft:electric_spark"
+		#Sound for "arcs" (vanilla identifier, empty = none)
+		sound = "minecraft:entity.lightning_bolt.impact"
+
+	[signs.death_warning]
+		#Particle for "death_warning" (vanilla identifier)
+		particle = "minecraft:soul_fire_flame"
+		#Sound for "death_warning" (vanilla identifier, empty = none)
+		sound = "minecraft:block.bell.use"
