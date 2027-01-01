@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "tag": "minecraft:planks"
     },
     "@": {
@@ -11,8 +11,8 @@
   },
   "pattern": [
     "@@",
-    "##",
-    "##"
+    "AA",
+    "AA"
   ],
   "result": {
     "count": 1,

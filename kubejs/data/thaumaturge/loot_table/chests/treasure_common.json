@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "thaumaturge:chests/treasure_common",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "pool0",
+      "entries": [
+        {
+          "weight": 6,
+          "type": "minecraft:empty"
+        },
+        {
+          "name": "thaumaturge:loot_bag_common",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": {
+                "min": 1,
+                "max": 3,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "thaumaturge:quicksilver",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": {
+                "min": 2,
+                "max": 6,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "thaumaturge:nugget_quicksilver",
+          "weight": 2,
+          "type": "minecraft:item"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "pool1",
+      "conditions": [
+        {
+          "chance": 0.1,
+          "condition": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "name": "thaumaturge:arcane_armor_trim_smithing_template",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

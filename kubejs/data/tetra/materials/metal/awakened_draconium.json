@@ -1,0 +1,35 @@
+{
+  "key": "awakened_draconium",
+  "category": "metal",
+  "primary": 13,
+  "secondary": 7.5,
+  "tertiary": 6,
+  "durability": 7500,
+  "integrityCost": 3,
+  "integrityGain": 11,
+  "magicCapacity": 192,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 16,
+  "tints": {
+    "glyph": "ff8c1a",
+    "texture": "ff8c1a"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "draconicevolution:awakened_draconium_ingot"
+    ]
+  },
+  "effects": {
+    "criticalStrike": [
+      25,
+      2
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:netherite"
+  }
+}

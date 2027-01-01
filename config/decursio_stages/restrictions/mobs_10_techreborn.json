@@ -1,0 +1,167 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_techreborn",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "CHUNK_GENERATION",
+          "SPAWNER",
+          "STRUCTURE",
+          "BREEDING",
+          "MOB_SUMMONED",
+          "JOCKEY",
+          "EVENT",
+          "CONVERSION",
+          "REINFORCEMENT",
+          "TRIGGERED",
+          "BUCKET",
+          "SPAWN_EGG",
+          "COMMAND",
+          "DISPENSER",
+          "PATROL",
+          "TRIAL_SPAWNER"
+        ],
+        "whitelist_blacklist": "WHITELIST",
+        "entityID": "minecraft:zombie",
+        "loadout": [
+          {
+            "item": "immersiveengineering:armor_steel_helmet",
+            "slot": "HEAD",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_helm",
+            "slot": "HEAD",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_chestplate",
+            "slot": "CHEST",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_chest",
+            "slot": "CHEST",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_leggings",
+            "slot": "LEGS",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_legs",
+            "slot": "LEGS",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_boots",
+            "slot": "FEET",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_boots",
+            "slot": "FEET",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:sword_steel",
+            "slot": "MAINHAND",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_sword",
+            "slot": "MAINHAND",
+            "chance": 15
+          }
+        ]
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "CHUNK_GENERATION",
+          "SPAWNER",
+          "STRUCTURE",
+          "BREEDING",
+          "MOB_SUMMONED",
+          "JOCKEY",
+          "EVENT",
+          "CONVERSION",
+          "REINFORCEMENT",
+          "TRIGGERED",
+          "BUCKET",
+          "SPAWN_EGG",
+          "COMMAND",
+          "DISPENSER",
+          "PATROL",
+          "TRIAL_SPAWNER"
+        ],
+        "whitelist_blacklist": "WHITELIST",
+        "entityID": "minecraft:skeleton",
+        "loadout": [
+          {
+            "item": "immersiveengineering:armor_steel_helmet",
+            "slot": "HEAD",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_helm",
+            "slot": "HEAD",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_chestplate",
+            "slot": "CHEST",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_chest",
+            "slot": "CHEST",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_leggings",
+            "slot": "LEGS",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_legs",
+            "slot": "LEGS",
+            "chance": 15
+          },
+          {
+            "item": "immersiveengineering:armor_steel_boots",
+            "slot": "FEET",
+            "chance": 20
+          },
+          {
+            "item": "thaumaturge:thaumium_boots",
+            "slot": "FEET",
+            "chance": 15
+          }
+        ]
+      }
+    ],
+    "name": "mobs_10_techreborn"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

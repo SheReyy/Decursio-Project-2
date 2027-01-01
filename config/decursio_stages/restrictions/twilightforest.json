@@ -1,0 +1,34 @@
+{
+  "Restriction Data": {
+    "stage": "twilightforest",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [
+      "twilightforest",
+      "twilight_endgame"
+    ],
+    "exceptionList": [],
+    "dimensionList": [
+      {
+        "dimension": "twilightforest:twilight_forest",
+        "message": "I can't enter the Twilight Forest yet!"
+      }
+    ],
+    "name": "twilightforest"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

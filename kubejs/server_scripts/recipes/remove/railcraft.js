@@ -7,7 +7,7 @@ ServerEvents.recipes(e => {
     const REMOVE_FILTERS = [
         {"type":"railcraft:coking","not":{"mod":"decursio_companion"}},
         {"type":"railcraft:blasting","not":{"mod":"decursio_companion"}},
-        {"type":"railcraft:crushing","not":{"mod":"decursio_companion"}},
+        {"type":"railcraft:crushing"},
     ]
 
     const REMOVE_REGEX_IDS = [

@@ -7,12 +7,13 @@
         "primary": true
       }
     ],
+    "recommendedRam": 8192,
     "javaVersion": 21
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
-  "name": "Decursio Project 1.21.1",
-  "version": "",
+  "name": "Decursio Project 2",
+  "version": "0.0.1",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -59,8 +60,20 @@
       "isLocked": false
     },
     {
+      "projectID": 1475770,
+      "fileID": 8715244,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 1148201,
       "fileID": 7511369,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1475755,
+      "fileID": 8715141,
       "required": true,
       "isLocked": false
     },
@@ -79,12 +92,6 @@
     {
       "projectID": 335673,
       "fileID": 7539725,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 358241,
-      "fileID": 8152234,
       "required": true,
       "isLocked": false
     },
@@ -138,7 +145,7 @@
     },
     {
       "projectID": 851046,
-      "fileID": 9220575,
+      "fileID": 10752449,
       "required": true,
       "isLocked": false
     },
@@ -204,7 +211,7 @@
     },
     {
       "projectID": 1852767,
-      "fileID": 10591004,
+      "fileID": 10774328,
       "required": true,
       "isLocked": false
     },
@@ -228,7 +235,7 @@
     },
     {
       "projectID": 1277786,
-      "fileID": 10638778,
+      "fileID": 10755893,
       "required": true,
       "isLocked": false
     },
@@ -247,6 +254,12 @@
     {
       "projectID": 227639,
       "fileID": 7797302,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 331746,
+      "fileID": 8589741,
       "required": true,
       "isLocked": false
     },
@@ -325,6 +338,12 @@
     {
       "projectID": 1735881,
       "fileID": 10679398,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 289712,
+      "fileID": 10756149,
       "required": true,
       "isLocked": false
     },
@@ -558,7 +577,7 @@
     },
     {
       "projectID": 398521,
-      "fileID": 8765184,
+      "fileID": 10755008,
       "required": true,
       "isLocked": false
     },
@@ -588,7 +607,7 @@
     },
     {
       "projectID": 1516512,
-      "fileID": 10727467,
+      "fileID": 10757475,
       "required": true,
       "isLocked": false
     },
@@ -775,6 +794,12 @@
     {
       "projectID": 885865,
       "fileID": 6472746,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 351914,
+      "fileID": 10368130,
       "required": true,
       "isLocked": false
     },
@@ -1031,12 +1056,6 @@
       "isLocked": false
     },
     {
-      "projectID": 1729471,
-      "fileID": 10611338,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 551586,
       "fileID": 8931182,
       "required": true,
@@ -1146,7 +1165,7 @@
     },
     {
       "projectID": 1796128,
-      "fileID": 10342544,
+      "fileID": 10770147,
       "required": true,
       "isLocked": false
     },
@@ -1212,7 +1231,7 @@
     },
     {
       "projectID": 1649198,
-      "fileID": 10549249,
+      "fileID": 10792367,
       "required": true,
       "isLocked": false
     },
@@ -1266,7 +1285,7 @@
     },
     {
       "projectID": 342584,
-      "fileID": 10722196,
+      "fileID": 10746634,
       "required": true,
       "isLocked": false
     },
@@ -1368,7 +1387,7 @@
     },
     {
       "projectID": 499980,
-      "fileID": 10685599,
+      "fileID": 10754061,
       "required": true,
       "isLocked": false
     },
@@ -1386,7 +1405,7 @@
     },
     {
       "projectID": 1722735,
-      "fileID": 10628804,
+      "fileID": 10754492,
       "required": true,
       "isLocked": false
     },
@@ -1411,6 +1430,12 @@
     {
       "projectID": 1866284,
       "fileID": 10203791,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 811840,
+      "fileID": 5484392,
       "required": true,
       "isLocked": false
     },
@@ -1614,7 +1639,7 @@
     },
     {
       "projectID": 1661238,
-      "fileID": 10426292,
+      "fileID": 10779386,
       "required": true,
       "isLocked": false
     },
@@ -1716,7 +1741,7 @@
     },
     {
       "projectID": 1492763,
-      "fileID": 10346678,
+      "fileID": 10754008,
       "required": true,
       "isLocked": false
     },
@@ -1914,7 +1939,7 @@
     },
     {
       "projectID": 1757848,
-      "fileID": 10416081,
+      "fileID": 10785179,
       "required": true,
       "isLocked": false
     },
@@ -2053,12 +2078,6 @@
     {
       "projectID": 488090,
       "fileID": 10302766,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 661261,
-      "fileID": 8611586,
       "required": true,
       "isLocked": false
     },

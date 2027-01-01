@@ -37,6 +37,18 @@
     "froststeel_ores": null,
     "deepsilver_ores": null,
     "malarite_ores": null,
-    "starcore_ores": null
+    "starcore_ores": null,
+    "uranium_ores": null,
+    "amber_ore": null,
+    "sapphire_ores": null,
+    "peridot_ores": null,
+    "bauxite_ores": null,
+    "calorite_ores": null,
+    "ostrum_ores": null,
+    "ruby_ores": null,
+    "desh_ores": null,
+    "salt_ores": null,
+    "fluorite_ores": null,
+    "ice_shard_ores": null
   }
 }

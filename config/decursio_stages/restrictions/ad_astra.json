@@ -1,0 +1,63 @@
+{
+  "Restriction Data": {
+    "stage": "ad_astra",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [
+      "c:ores/desh",
+      "c:ingots/desh",
+      "c:nuggets/desh",
+      "c:plates/desh",
+      "c:dusts/desh",
+      "c:ores/ostrum",
+      "c:ingots/ostrum",
+      "c:nuggets/ostrum",
+      "c:plates/ostrum",
+      "c:dusts/ostrum",
+      "c:ores/calorite",
+      "c:ingots/calorite",
+      "c:nuggets/calorite",
+      "c:plates/calorite",
+      "c:dusts/calorite",
+      "c:ores/ice_shard"
+    ],
+    "modList": [
+      "ad_astra",
+      "adastra_sealing"
+    ],
+    "exceptionList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "ad_astra:moon_stone",
+        "tag": "c:ores/desh"
+      },
+      {
+        "replacement": "ad_astra:moon_stone",
+        "tag": "c:ores/ice_shard"
+      },
+      {
+        "replacement": "ad_astra:mars_stone",
+        "tag": "c:ores/ostrum"
+      },
+      {
+        "replacement": "ad_astra:venus_stone",
+        "tag": "c:ores/calorite"
+      }
+    ],
+    "name": "ad_astra"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

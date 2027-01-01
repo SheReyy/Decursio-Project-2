@@ -7,37 +7,37 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/totem_whittling_knife',
         output: 'totemic:totem_whittling_knife',
-        pattern: ['  #', ' AB', 'A  '],
-        key: { A: '#c:rods/wooden', B: 'minecraft:flint', '#': '#c:plates/copper' }
+        pattern: ['  A', ' BC', 'B  '],
+        key: { B: '#c:rods/wooden', C: 'minecraft:flint', A: '#c:plates/copper' }
       },
       {
         id: 'shaped/medicine_bag',
         output: 'totemic:medicine_bag',
-        pattern: ['#AB', 'C C', ' C '],
+        pattern: ['ABC', 'D D', ' D '],
         key: {
-          '#': 'totemic:cedar_planks',
-          A: '#c:strings',
-          B: 'totemic:buffalo_tooth',
-          C: 'totemic:buffalo_hide'
+          A: 'totemic:cedar_planks',
+          B: '#c:strings',
+          C: 'totemic:buffalo_tooth',
+          D: 'totemic:buffalo_hide'
         }
       },
       {
         id: 'shaped/flute',
         output: 'totemic:flute',
-        pattern: [' #A', ' A ', 'A  '],
-        key: { '#': 'totemic:cedar_leaves', A: '#c:rods/wooden' }
+        pattern: [' AB', ' B ', 'B  '],
+        key: { A: 'totemic:cedar_leaves', B: '#c:rods/wooden' }
       },
       {
         id: 'shaped/totem_torch',
         output: Item.of('totemic:totem_torch', 4),
-        pattern: ['#', 'A', 'B'],
-        key: { '#': '#c:straws', A: '#c:ropes', B: '#c:rods/wooden' }
+        pattern: ['A', 'B', 'C'],
+        key: { A: '#c:straws', B: '#c:ropes', C: '#c:rods/wooden' }
       },
       {
         id: 'shaped/iron_bells',
         output: 'totemic:iron_bells',
-        pattern: [' # ', '#A#', ' # '],
-        key: { '#': '#c:plates/copper', A: '#c:nuggets/copper' }
+        pattern: [' A ', 'ABA', ' A '],
+        key: { A: '#c:plates/copper', B: '#c:nuggets/copper' }
       }
     ]
 
@@ -53,44 +53,6 @@ ServerEvents.recipes(e => {
           experience: 0.35,
           cookingtime: 300,
           min_temperature: 600
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/cedar_planks_4',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'totemic:cedar_log' },
-          result: { id: 'totemic:cedar_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'totemic:stripped_cedar_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/cedar_planks_5',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'totemic:cedar_wood' },
-          result: { id: 'totemic:cedar_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'totemic:stripped_cedar_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/cedar_planks_6',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'totemic:stripped_cedar_log' },
-            { item: 'totemic:stripped_cedar_wood' }
-          ],
-          result: { id: 'totemic:cedar_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
         }
       }
     ]
@@ -115,38 +77,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'totemic_cedar_planks_from_totemic_cedar_logs',
-      ingredient: { tag: 'totemic:cedar_logs' },
-      result: 'totemic:cedar_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

@@ -440,6 +440,7 @@ global.eeSampleGenerateDeposit = (def, data, level, generator, random, origin, s
     if (original === null) throw new Error('Missing original EE feature: ' + def.registryName)
     let tracker
     let context
+    let result
     try {
         let source = original.config()
         // Each placement gets its own mutable EE state shared registered configs are not changed
@@ -451,14 +452,18 @@ global.eeSampleGenerateDeposit = (def, data, level, generator, random, origin, s
         tracker = global.eeSampleMakeTracker(def, data)
         let tracked = global.eeSampleTrackingLevel(level, tracker)
         context = new FeaturePlaceContext(Optional.empty(), tracked, generator, random, origin, config)
+        result = original.feature().place(context)
     } catch (error) {
         global.eeSampleReportOnce('tracking', def.registryName, '[Decursio indicators] Cannot track ' + def.registryName + ' using original EE generation: ' + error)
+        if (tracker && tracker.summary().count > 0) {
+            if (status) status.generated = true
+            return true
+        }
         let fallbackResult = original.place(level, generator, random, origin)
         // Without the tracker, the original feature's return value is the only available signal.
         if (status) status.generated = Boolean(fallbackResult)
         return fallbackResult
     }
-    let result = original.feature().place(context)
     let summary = tracker.summary()
     if (status) status.generated = summary.count > 0
     if (summary.count > 0) {

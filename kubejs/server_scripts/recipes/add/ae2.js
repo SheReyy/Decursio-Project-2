@@ -7,196 +7,196 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/inscriber',
             output: 'ae2:inscriber',
-            pattern: ['#A#', 'B #', '#A#'],
+            pattern: ['ABA', 'C A', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'minecraft:piston',
-                B: 'ae2:fluix_crystal'
+                A: '#c:ingots/black_steel',
+                B: 'minecraft:piston',
+                C: 'ae2:fluix_crystal'
             }
         },
         {
             id: 'shaped/charger',
             output: 'ae2:charger',
-            pattern: ['#A#', '#  ', '#A#'],
-            key: { '#': '#c:ingots/black_steel', A: '#c:ingots/copper' }
+            pattern: ['ABA', 'A  ', 'ABA'],
+            key: { A: '#c:ingots/black_steel', B: '#c:ingots/copper' }
         },
         {
             id: 'shaped/quantum_ring',
             output: 'ae2:quantum_ring',
-            pattern: ['#A#', 'BCD', '#A#'],
+            pattern: ['ABA', 'CDE', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:logic_processor',
-                B: 'ae2:engineering_processor',
-                C: 'ae2:energy_cell',
-                D: '#ae2:smart_dense_cable'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:logic_processor',
+                C: 'ae2:engineering_processor',
+                D: 'ae2:energy_cell',
+                E: '#ae2:smart_dense_cable'
             }
         },
         {
             id: 'shaped/spatial_io_port',
             output: 'ae2:spatial_io_port',
-            pattern: ['###', 'ABA', 'CDC'],
+            pattern: ['AAA', 'BCB', 'DED'],
             key: {
-                '#': '#c:glass_blocks/cheap',
-                A: 'ae2:fluix_glass_cable',
-                B: 'ae2:io_port',
-                C: '#c:ingots/black_steel',
-                D: 'ae2:engineering_processor'
+                A: '#c:glass_blocks/cheap',
+                B: 'ae2:fluix_glass_cable',
+                C: 'ae2:io_port',
+                D: '#c:ingots/black_steel',
+                E: 'ae2:engineering_processor'
             }
         },
         {
             id: 'shaped/controller',
             output: 'ae2:controller',
-            pattern: ['#A#', 'ABA', '#A#'],
+            pattern: ['ABA', 'BCB', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:fluix_crystal',
-                B: 'ae2:engineering_processor'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:fluix_crystal',
+                C: 'ae2:engineering_processor'
             }
         },
         {
             id: 'shaped/drive',
             output: 'ae2:drive',
-            pattern: ['#A#', 'B B', '#A#'],
+            pattern: ['ABA', 'C C', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:engineering_processor',
-                B: 'ae2:fluix_glass_cable'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:engineering_processor',
+                C: 'ae2:fluix_glass_cable'
             }
         },
         {
             id: 'shaped/chest',
             output: 'ae2:chest',
-            pattern: ['#A#', 'B B', 'CDC'],
+            pattern: ['ABA', 'C C', 'DED'],
             key: {
-                '#': '#c:glass_blocks/cheap',
-                A: 'ae2:terminal',
-                B: 'ae2:fluix_glass_cable',
-                C: '#c:ingots/black_steel',
-                D: '#c:ingots/copper'
+                A: '#c:glass_blocks/cheap',
+                B: 'ae2:terminal',
+                C: 'ae2:fluix_glass_cable',
+                D: '#c:ingots/black_steel',
+                E: '#c:ingots/copper'
             }
         },
         {
             id: 'shaped/cell_workbench',
             output: 'ae2:cell_workbench',
-            pattern: ['#A#', 'BCB', 'BBB'],
+            pattern: ['ABA', 'CDC', 'CCC'],
             key: {
-                '#': '#minecraft:wool',
-                A: 'ae2:calculation_processor',
-                B: '#c:ingots/black_steel',
-                C: '#c:chests/wooden'
+                A: '#minecraft:wool',
+                B: 'ae2:calculation_processor',
+                C: '#c:ingots/black_steel',
+                D: '#c:chests/wooden'
             }
         },
         {
             id: 'shaped/energy_acceptor',
             output: 'ae2:energy_acceptor',
-            pattern: ['#A#', 'ABA', '#A#'],
+            pattern: ['ABA', 'BCB', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:quartz_glass',
-                B: '#c:ingots/copper'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:quartz_glass',
+                C: '#c:ingots/copper'
             }
         },
         {
             id: 'shaped/growth_accelerator',
             output: 'ae2:growth_accelerator',
-            pattern: ['#A#', 'BCB', '#A#'],
+            pattern: ['ABA', 'CDC', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:fluix_glass_cable',
-                B: 'ae2:quartz_glass',
-                C: 'ae2:fluix_block'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:fluix_glass_cable',
+                C: 'ae2:quartz_glass',
+                D: 'ae2:fluix_block'
             }
         },
         {
             id: 'shaped/crafting_unit',
             output: 'ae2:crafting_unit',
-            pattern: ['#A#', 'BCB', '#A#'],
+            pattern: ['ABA', 'CDC', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:calculation_processor',
-                B: 'ae2:fluix_glass_cable',
-                C: 'ae2:logic_processor'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:calculation_processor',
+                C: 'ae2:fluix_glass_cable',
+                D: 'ae2:logic_processor'
             }
         },
         {
             id: 'shaped/interface',
             output: 'ae2:interface',
-            pattern: ['#A#', 'B C', '#A#'],
+            pattern: ['ABA', 'C D', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: '#c:glass_blocks/cheap',
-                B: 'ae2:annihilation_core',
-                C: 'ae2:formation_core'
+                A: '#c:ingots/black_steel',
+                B: '#c:glass_blocks/cheap',
+                C: 'ae2:annihilation_core',
+                D: 'ae2:formation_core'
             }
         },
         {
             id: 'shaped/pattern_provider',
             output: 'ae2:pattern_provider',
-            pattern: ['#A#', 'B C', '#A#'],
+            pattern: ['ABA', 'C D', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'minecraft:crafting_table',
-                B: 'ae2:annihilation_core',
-                C: 'ae2:formation_core'
+                A: '#c:ingots/black_steel',
+                B: 'minecraft:crafting_table',
+                C: 'ae2:annihilation_core',
+                D: 'ae2:formation_core'
             }
         },
         {
             id: 'shaped/molecular_assembler',
             output: 'ae2:molecular_assembler',
-            pattern: ['#A#', 'BCD', '#A#'],
+            pattern: ['ABA', 'CDE', 'ABA'],
             key: {
-                '#': '#c:ingots/black_steel',
-                A: 'ae2:quartz_glass',
-                B: 'ae2:annihilation_core',
-                C: 'minecraft:crafting_table',
-                D: 'ae2:formation_core'
+                A: '#c:ingots/black_steel',
+                B: 'ae2:quartz_glass',
+                C: 'ae2:annihilation_core',
+                D: 'minecraft:crafting_table',
+                E: 'ae2:formation_core'
             }
         },
         {
             id: 'shaped/spatial_anchor',
             output: 'ae2:spatial_anchor',
-            pattern: ['###', 'ABA', 'CDC'],
+            pattern: ['AAA', 'BCB', 'DED'],
             key: {
-                '#': 'ae2:spatial_pylon',
-                A: 'ae2:fluix_glass_cable',
-                B: 'ae2:spatial_cell_component_128',
-                C: '#c:ingots/black_steel',
-                D: 'ae2:engineering_processor'
+                A: 'ae2:spatial_pylon',
+                B: 'ae2:fluix_glass_cable',
+                C: 'ae2:spatial_cell_component_128',
+                D: '#c:ingots/black_steel',
+                E: 'ae2:engineering_processor'
             }
         },
         {
             id: 'shaped/condenser',
             output: 'ae2:condenser',
-            pattern: ['#A#', 'ABA', '#A#'],
+            pattern: ['ABA', 'BCB', 'ABA'],
             key: {
-                '#': 'ae2:fluix_block',
-                A: 'ae2:quartz_glass',
-                B: 'techreborn:matter_fabricator'
+                A: 'ae2:fluix_block',
+                B: 'ae2:quartz_glass',
+                C: 'techreborn:matter_fabricator'
             }
         },
         {
             id: 'shaped/wireless_access_point',
             output: 'ae2:wireless_access_point',
-            pattern: [' # ', 'ABA', 'ACA'],
+            pattern: [' A ', 'BCB', 'BDB'],
             key: {
-                '#': 'ae2:wireless_receiver',
-                A: '#c:ingots/black_steel',
-                B: 'ae2:calculation_processor',
-                C: 'ae2:fluix_glass_cable'
+                A: 'ae2:wireless_receiver',
+                B: '#c:ingots/black_steel',
+                C: 'ae2:calculation_processor',
+                D: 'ae2:fluix_glass_cable'
             }
         },
         {
             id: 'shaped/quartz_bricks_2',
             output: Item.of('ae2:quartz_bricks', 10),
-            pattern: ['#A#', 'A#A', '#A#'],
-            key: { '#': 'ae2:cut_quartz_block', A: 'firstworks:mortar' }
+            pattern: ['ABA', 'BAB', 'ABA'],
+            key: { A: 'ae2:cut_quartz_block', B: 'firstworks:mortar' }
         },
         {
             id: 'shaped/sky_stone_brick',
             output: Item.of('ae2:sky_stone_brick', 10),
-            pattern: ['#A#', 'A#A', '#A#'],
-            key: { '#': 'ae2:smooth_sky_stone_block', A: 'firstworks:mortar' }
+            pattern: ['ABA', 'BAB', 'ABA'],
+            key: { A: 'ae2:smooth_sky_stone_block', B: 'firstworks:mortar' }
         }
     ]
 
@@ -232,15 +232,6 @@ ServerEvents.recipes(e => {
                 ingredients: [{ item: 'ae2:sky_stone_block' }],
                 outputs: [{ count: 1, id: 'ae2:sky_dust' }],
                 power: 128,
-                time: 100
-            }
-        },
-        {
-            id: 'oritech_pulverizer/ender_dust',
-            json: {
-                type: 'oritech:pulverizer',
-                ingredients: [{ tag: 'c:ender_pearls' }],
-                results: [{ count: 3, id: 'ae2:ender_dust' }],
                 time: 100
             }
         },

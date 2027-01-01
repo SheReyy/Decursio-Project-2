@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:glowstone_dust"
     },
     "X": {
@@ -10,9 +10,9 @@
     }
   },
   "pattern": [
-    " # ",
-    "#X#",
-    " # "
+    " A ",
+    "AXA",
+    " A "
   ],
   "result": {
     "count": 2,

@@ -945,7 +945,9 @@
 			dependencies: [
 				"5A01000000000039"
 				"2A005F9858B70D30"
+				"3618B9B799636A11"
 			]
+			dependency_requirement: "one_completed"
 			hide_lock_icon: true
 			id: "5A0100000000003A"
 			shape: "none"

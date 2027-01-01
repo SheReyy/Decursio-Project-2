@@ -3,13 +3,13 @@
   "category": "redstone",
   "group": "wooden_trapdoor",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:mangrove_planks"
     }
   },
   "pattern": [
-    "###",
-    "###"
+    "AAA",
+    "AAA"
   ],
   "result": {
     "count": 2,

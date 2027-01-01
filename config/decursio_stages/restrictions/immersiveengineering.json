@@ -1,0 +1,171 @@
+{
+  "Restriction Data": {
+    "stage": "immersiveengineering",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "decursio_companion:gps"
+      },
+      {
+        "item": "redstonepen:basic_button"
+      },
+      {
+        "item": "redstonepen:basic_pulse_button"
+      },
+      {
+        "item": "redstonepen:remote"
+      },
+      {
+        "item": "redstonepen:control_box"
+      },
+      {
+        "item": "redstonepen:relay"
+      },
+      {
+        "item": "redstonepen:inverted_relay"
+      },
+      {
+        "item": "redstonepen:pulse_relay"
+      },
+      {
+        "item": "redstonepen:bistable_relay"
+      },
+      {
+        "item": "redstonepen:bridge_relay"
+      },
+      {
+        "item": "redstonepen:basic_gauge"
+      },
+      {
+        "item": "redstonepen:basic_lever"
+      }
+    ],
+    "tagList": [
+      "c:ores/nickel",
+      "c:raw_materials/nickel",
+      "c:nuggets/nickel",
+      "c:ingots/nickel",
+      "c:storage_blocks/nickel",
+      "c:storage_blocks/raw_nickel",
+      "c:dusts/nickel",
+      "c:plates/nickel",
+      "c:ores/bauxite",
+      "c:raw_materials/bauxite",
+      "c:dusts/bauxite",
+      "c:ingots/aluminum",
+      "c:nuggets/aluminum",
+      "c:storage_blocks/aluminum",
+      "c:dusts/aluminum",
+      "c:plates/aluminum",
+      "c:rods/aluminum",
+      "c:ores/saltpeter",
+      "c:dusts/saltpeter",
+      "c:ores/firestone",
+      "c:storage_blocks/hop_graphite",
+      "c:storage_blocks/bitumen",
+      "c:storage_blocks/petcoke",
+      "c:storage_blocks/coal_coke",
+      "c:storage_blocks/coke",
+      "c:storage_blocks/raw_bauxite",
+      "c:ingots/hop_graphite",
+      "c:dusts/coke",
+      "c:dusts/petcoke",
+      "c:dusts/hop_graphite",
+      "c:plates/hop_graphite"
+    ],
+    "modList": [
+      "immersiveengineering",
+      "railcraft",
+      "immersivebonsai"
+    ],
+    "exceptionList": [
+      {
+        "item": "immersiveengineering:stick_treated"
+      },
+      {
+        "item": "immersiveengineering:treated_fence"
+      },
+      {
+        "item": "immersiveengineering:treated_fence_gate"
+      },
+      {
+        "item": "immersiveengineering:treated_wood_horizontal"
+      },
+      {
+        "item": "immersiveengineering:slab_treated_wood_horizontal"
+      },
+      {
+        "item": "immersiveengineering:stairs_treated_wood_horizontal"
+      },
+      {
+        "item": "immersiveengineering:treated_wood_vertical"
+      },
+      {
+        "item": "immersiveengineering:slab_treated_wood_vertical"
+      },
+      {
+        "item": "immersiveengineering:stairs_treated_wood_vertical"
+      },
+      {
+        "item": "immersiveengineering:treated_wood_packaged"
+      },
+      {
+        "item": "immersiveengineering:treated_trapdoor_framed"
+      },
+      {
+        "item": "immersiveengineering:treated_wood_hanging_sign"
+      },
+      {
+        "item": "immersiveengineering:treated_wood_sign"
+      },
+      {
+        "item": "immersiveengineering:treated_door_framed"
+      },
+      {
+        "item": "immersiveengineering:treated_trapdoor"
+      },
+      {
+        "item": "immersiveengineering:stairs_treated_wood_packaged"
+      },
+      {
+        "item": "immersiveengineering:slab_treated_wood_packaged"
+      },
+      {
+        "item": "immersiveengineering:treated_door"
+      }
+    ],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/nickel"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/bauxite"
+      },
+      {
+        "replacement": "minecraft:netherrack",
+        "tag": "c:ores/saltpeter"
+      },
+      {
+        "replacement": "minecraft:netherrack",
+        "tag": "c:ores/firestone"
+      }
+    ],
+    "name": "immersiveengineering"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -7,58 +7,58 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/infinity_helmet',
             output: 'avaritia:infinity_helmet',
-            pattern: ['#A#', '# #'],
-            key: { '#': 'avaritia:infinity_ingot', A: 'avaritia:enhancement_core' }
+            pattern: ['ABA', 'A A'],
+            key: { A: 'avaritia:infinity_ingot', B: 'avaritia:enhancement_core' }
         },
         {
             id: 'shaped/infinity_chestplate',
             output: 'avaritia:infinity_chestplate',
-            pattern: ['# #', '#A#', '###'],
-            key: { '#': 'avaritia:infinity_ingot', A: 'avaritia:enhancement_core' }
+            pattern: ['A A', 'ABA', 'AAA'],
+            key: { A: 'avaritia:infinity_ingot', B: 'avaritia:enhancement_core' }
         },
         {
             id: 'shaped/infinity_pants',
             output: 'avaritia:infinity_pants',
-            pattern: ['#A#', '# #', '# #'],
-            key: { '#': 'avaritia:infinity_ingot', A: 'avaritia:enhancement_core' }
+            pattern: ['ABA', 'A A', 'A A'],
+            key: { A: 'avaritia:infinity_ingot', B: 'avaritia:enhancement_core' }
         },
         {
             id: 'shaped/infinity_boots',
             output: 'avaritia:infinity_boots',
-            pattern: [' # ', 'A A', 'A A'],
-            key: { '#': 'avaritia:enhancement_core', A: 'avaritia:infinity_ingot' }
+            pattern: [' A ', 'B B', 'B B'],
+            key: { A: 'avaritia:enhancement_core', B: 'avaritia:infinity_ingot' }
         },
         {
             id: 'shaped/extreme_smithing_table',
             output: 'avaritia:extreme_smithing_table',
-            pattern: ['###', 'ABA', 'CCC'],
+            pattern: ['AAA', 'BCB', 'DDD'],
             key: {
-                '#': 'avaritia:neutron_ingot',
-                A: 'avaritia:infinity_catalyst',
-                B: 'minecraft:smithing_table',
-                C: 'avaritia:diamond_lattice'
+                A: 'avaritia:neutron_ingot',
+                B: 'avaritia:infinity_catalyst',
+                C: 'minecraft:smithing_table',
+                D: 'avaritia:diamond_lattice'
             }
         },
         {
             id: 'shaped/tesseract',
             output: 'avaritia:tesseract',
-            pattern: ['###', '#A#', '###'],
-            key: { '#': 'avaritia:neutron_ingot', A: 'oritech:black_hole_block' }
+            pattern: ['AAA', 'ABA', 'AAA'],
+            key: { A: 'avaritia:neutron_ingot', B: 'oritech:black_hole_block' }
         },
         {
             id: 'shaped/neutron_collector',
             output: 'avaritia:neutron_collector',
-            pattern: ['###', '#A#', '###'],
+            pattern: ['AAA', 'ABA', 'AAA'],
             key: {
-                '#': 'oritech:prometheum_ingot',
-                A: 'oritech:particle_collector_block'
+                A: 'oritech:prometheum_ingot',
+                B: 'oritech:particle_collector_block'
             }
         },
         {
             id: 'shaped/upgrade_smithing_template',
             output: 'avaritia:upgrade_smithing_template',
-            pattern: ['###', '#A#', '###'],
-            key: { '#': 'avaritia:neutron_ingot', A: 'avaritia:infinity_ingot' }
+            pattern: ['AAA', 'ABA', 'AAA'],
+            key: { A: 'avaritia:neutron_ingot', B: 'avaritia:infinity_ingot' }
         }
     ]
 

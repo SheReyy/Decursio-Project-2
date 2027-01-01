@@ -1,0 +1,30 @@
+{
+  "Restriction Data": {
+    "stage": "hard_mode",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [
+      "born_in_chaos_v1",
+      "royalvariations",
+      "spider_overhaul",
+      "creeperoverhaul"
+    ],
+    "exceptionList": [],
+    "name": "hard_mode"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -79,6 +79,7 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingChangeTar
 	let target = e.newAboutToBeSetTarget
 	if (target == null || !target.isPlayer()) return
 	// If a player has baba yaga's hat, they are not targeted by crones, no matter what they do
+	let mobType = String(mob.type)
 	let immuneToCrone = mobType === 'goety:crone' && target.headArmorItem.item == global.getWitchArmorItems().babaHat
 	if (!immuneToCrone) {
 		if (!global.isWearingWitchArmor(target)) return

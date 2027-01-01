@@ -1,0 +1,887 @@
+{
+  "Restriction Data": {
+    "stage": "embers",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "overgeared:heated_bronze_ingot"
+      },
+      {
+        "item": "overgeared:steel_tong"
+      },
+      {
+        "item": "overgeared:steel_tongs"
+      },
+      {
+        "item": "overgeared:steel_hammer_head"
+      },
+      {
+        "item": "overgeared:smithing_hammer"
+      },
+      {
+        "item": "overgeared:golden_sword_blade"
+      },
+      {
+        "item": "overgeared:golden_pickaxe_head"
+      },
+      {
+        "item": "overgeared:golden_axe_head"
+      },
+      {
+        "item": "overgeared:golden_shovel_head"
+      },
+      {
+        "item": "overgeared:golden_hoe_head"
+      },
+      {
+        "item": "overgeared:iron_smithing_anvil"
+      },
+      {
+        "item": "techreborn:crude_storage_unit"
+      },
+      {
+        "item": "ytech:bronze_shears"
+      },
+      {
+        "item": "techreborn:bronze_sword"
+      },
+      {
+        "item": "techreborn:bronze_pickaxe"
+      },
+      {
+        "item": "techreborn:bronze_axe"
+      },
+      {
+        "item": "techreborn:bronze_hoe"
+      },
+      {
+        "item": "techreborn:bronze_spade"
+      },
+      {
+        "item": "techreborn:bronze_helmet"
+      },
+      {
+        "item": "techreborn:bronze_chestplate"
+      },
+      {
+        "item": "techreborn:bronze_leggings"
+      },
+      {
+        "item": "techreborn:bronze_boots"
+      },
+      {
+        "item": "minecraft:chest"
+      },
+      {
+        "item": "minecraft:trapped_chest"
+      },
+      {
+        "item": "minecraft:oak_chest_boat"
+      },
+      {
+        "item": "minecraft:spruce_chest_boat"
+      },
+      {
+        "item": "minecraft:birch_chest_boat"
+      },
+      {
+        "item": "minecraft:jungle_chest_boat"
+      },
+      {
+        "item": "minecraft:acacia_chest_boat"
+      },
+      {
+        "item": "minecraft:dark_oak_chest_boat"
+      },
+      {
+        "item": "minecraft:mangrove_chest_boat"
+      },
+      {
+        "item": "minecraft:cherry_chest_boat"
+      },
+      {
+        "item": "eternal_starlight:lunar_chest_boat"
+      },
+      {
+        "item": "natures_spirit:saxaul_chest_boat"
+      },
+      {
+        "item": "natures_spirit:cypress_chest_boat"
+      },
+      {
+        "item": "natures_spirit:olive_chest_boat"
+      },
+      {
+        "item": "natures_spirit:joshua_chest_boat"
+      },
+      {
+        "item": "natures_spirit:ghaf_chest_boat"
+      },
+      {
+        "item": "natures_spirit:palo_verde_chest_boat"
+      },
+      {
+        "item": "natures_spirit:coconut_chest_boat"
+      },
+      {
+        "item": "natures_spirit:cedar_chest_boat"
+      },
+      {
+        "item": "natures_spirit:larch_chest_boat"
+      },
+      {
+        "item": "natures_spirit:mahogany_chest_boat"
+      },
+      {
+        "item": "natures_spirit:maple_chest_boat"
+      },
+      {
+        "item": "natures_spirit:aspen_chest_boat"
+      },
+      {
+        "item": "natures_spirit:willow_chest_boat"
+      },
+      {
+        "item": "natures_spirit:fir_chest_boat"
+      },
+      {
+        "item": "natures_spirit:wisteria_chest_boat"
+      },
+      {
+        "item": "natures_spirit:sugi_chest_boat"
+      },
+      {
+        "item": "natures_spirit:redwood_chest_boat"
+      },
+      {
+        "item": "witchery:mandrake_seeds"
+      },
+      {
+        "item": "witchery:snowbell_seeds"
+      },
+      {
+        "item": "witchery:belladonna_seeds"
+      },
+      {
+        "item": "witchery:belladonna_flower"
+      },
+      {
+        "item": "witchery:icy_needle"
+      },
+      {
+        "item": "witchery:mandrake_root"
+      },
+      {
+        "item": "witchery:water_artichoke_seeds"
+      },
+      {
+        "item": "witchery:water_artichoke_globe"
+      },
+      {
+        "item": "witchery:garlic"
+      },
+      {
+        "item": "witchery:wolfsbane_seeds"
+      },
+      {
+        "item": "witchery:wolfsbane"
+      },
+      {
+        "item": "minecraft:clock"
+      },
+      {
+        "item": "minecraft:spyglass"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "minecraft:repeater"
+      },
+      {
+        "item": "minecraft:comparator"
+      },
+      {
+        "item": "minecraft:dispenser"
+      },
+      {
+        "item": "minecraft:dropper"
+      },
+      {
+        "item": "minecraft:daylight_detector"
+      },
+      {
+        "item": "minecraft:observer"
+      },
+      {
+        "item": "minecraft:bamboo_chest_raft"
+      },
+      {
+        "item": "minecraft:golden_shovel"
+      },
+      {
+        "item": "minecraft:golden_pickaxe"
+      },
+      {
+        "item": "minecraft:golden_axe"
+      },
+      {
+        "item": "minecraft:golden_hoe"
+      },
+      {
+        "item": "minecraft:golden_helmet"
+      },
+      {
+        "item": "minecraft:golden_chestplate"
+      },
+      {
+        "item": "minecraft:golden_leggings"
+      },
+      {
+        "item": "minecraft:golden_boots"
+      },
+      {
+        "item": "minecraft:golden_sword"
+      },
+      {
+        "item": "techreborn:ruby_sword"
+      },
+      {
+        "item": "techreborn:sapphire_sword"
+      },
+      {
+        "item": "techreborn:peridot_sword"
+      },
+      {
+        "item": "techreborn:ruby_pickaxe"
+      },
+      {
+        "item": "techreborn:ruby_axe"
+      },
+      {
+        "item": "techreborn:ruby_spade"
+      },
+      {
+        "item": "techreborn:ruby_hoe"
+      },
+      {
+        "item": "techreborn:sapphire_pickaxe"
+      },
+      {
+        "item": "techreborn:sapphire_axe"
+      },
+      {
+        "item": "techreborn:sapphire_spade"
+      },
+      {
+        "item": "techreborn:sapphire_hoe"
+      },
+      {
+        "item": "techreborn:peridot_pickaxe"
+      },
+      {
+        "item": "techreborn:peridot_axe"
+      },
+      {
+        "item": "techreborn:peridot_spade"
+      },
+      {
+        "item": "techreborn:peridot_hoe"
+      },
+      {
+        "item": "minecraft:amethyst_block"
+      },
+      {
+        "item": "minecraft:budding_amethyst"
+      },
+      {
+        "item": "minecraft:small_amethyst_bud"
+      },
+      {
+        "item": "minecraft:medium_amethyst_bud"
+      },
+      {
+        "item": "minecraft:large_amethyst_bud"
+      },
+      {
+        "item": "minecraft:amethyst_cluster"
+      },
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "astikorcartsredux:oak_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:spruce_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:birch_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:acacia_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:cherry_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:jungle_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:dark_oak_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:crimson_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:warped_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:mangrove_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:bamboo_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:oak_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:spruce_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:birch_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:acacia_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:cherry_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:jungle_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:dark_oak_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:crimson_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:warped_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:mangrove_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:bamboo_hand_cart"
+      },
+      {
+        "item": "minecraft:light_weighted_pressure_plate"
+      },
+      {
+        "item": "minecraft:redstone_block"
+      },
+      {
+        "item": "minecraft:bell"
+      },
+      {
+        "item": "minecraft:golden_horse_armor"
+      },
+      {
+        "item": "minecraft:lapis_lazuli"
+      },
+      {
+        "item": "minecraft:quartz"
+      },
+      {
+        "item": "minecraft:diamond"
+      },
+      {
+        "item": "emendatusenigmatica:budding_yellow_garnet"
+      },
+      {
+        "item": "emendatusenigmatica:budding_topaz"
+      },
+      {
+        "item": "emendatusenigmatica:budding_garnet"
+      },
+      {
+        "item": "emendatusenigmatica:budding_onyx"
+      },
+      {
+        "item": "emendatusenigmatica:budding_moonstone"
+      },
+      {
+        "item": "emendatusenigmatica:small_yellow_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:small_topaz_bud"
+      },
+      {
+        "item": "emendatusenigmatica:small_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:small_onyx_bud"
+      },
+      {
+        "item": "emendatusenigmatica:small_moonstone_bud"
+      },
+      {
+        "item": "emendatusenigmatica:medium_yellow_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:medium_topaz_bud"
+      },
+      {
+        "item": "emendatusenigmatica:medium_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:medium_onyx_bud"
+      },
+      {
+        "item": "emendatusenigmatica:medium_moonstone_bud"
+      },
+      {
+        "item": "emendatusenigmatica:large_yellow_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:large_topaz_bud"
+      },
+      {
+        "item": "emendatusenigmatica:large_garnet_bud"
+      },
+      {
+        "item": "emendatusenigmatica:large_onyx_bud"
+      },
+      {
+        "item": "emendatusenigmatica:large_moonstone_bud"
+      },
+      {
+        "item": "emendatusenigmatica:yellow_garnet_cluster"
+      },
+      {
+        "item": "emendatusenigmatica:topaz_cluster"
+      },
+      {
+        "item": "emendatusenigmatica:garnet_cluster"
+      },
+      {
+        "item": "emendatusenigmatica:onyx_cluster"
+      },
+      {
+        "item": "emendatusenigmatica:moonstone_cluster"
+      },
+      {
+        "item": "cyclinglunchbag:cycling_lunch_bag"
+      },
+      {
+        "item": "overgeared:diamond_shard"
+      },
+      {
+        "item": "overgeared:diamond_arrow"
+      },
+      {
+        "item": "quiver:diamond_quiver"
+      },
+      {
+        "item": "solstick:lunch_bag"
+      },
+      {
+        "item": "bhc:red_heart_melted"
+      },
+      {
+        "item": "bhc:yellow_heart_melted"
+      },
+      {
+        "item": "bhc:green_heart_melted"
+      },
+      {
+        "item": "bhc:blue_heart_melted"
+      },
+      {
+        "item": "bhc:soul_heart_crystal"
+      },
+      {
+        "item": "bhc:blade_of_vitality"
+      },
+      {
+        "item": "bhc:vigor_bow"
+      },
+      {
+        "item": "bhc:relic_apple"
+      },
+      {
+        "item": "framedblocks:framed_gold_pressure_plate"
+      },
+      {
+        "item": "launchers_and_arrows:rapid_bow"
+      },
+      {
+        "item": "culturaldelights:beanstalk_sign"
+      },
+      {
+        "item": "culturaldelights:beanstalk_raft"
+      },
+      {
+        "item": "culturaldelights:beanstalk_chest_raft"
+      },
+      {
+        "item": "culturaldelights:beanstalk"
+      },
+      {
+        "item": "culturaldelights:beanstalk_leaf"
+      },
+      {
+        "item": "culturaldelights:magic_beans"
+      },
+      {
+        "item": "culturaldelights:stripped_beanstalk"
+      },
+      {
+        "item": "culturaldelights:beanstalk_planks"
+      },
+      {
+        "item": "culturaldelights:beanstalk_button"
+      },
+      {
+        "item": "culturaldelights:beanstalk_pressure_plate"
+      },
+      {
+        "item": "culturaldelights:beanstalk_trapdoor"
+      },
+      {
+        "item": "culturaldelights:beanstalk_door"
+      },
+      {
+        "item": "culturaldelights:beanstalk_fence_gate"
+      },
+      {
+        "item": "culturaldelights:beanstalk_fence"
+      },
+      {
+        "item": "culturaldelights:beanstalk_slab"
+      },
+      {
+        "item": "culturaldelights:beanstalk_stairs"
+      },
+      {
+        "item": "farmersdelight:golden_knife"
+      },
+      {
+        "item": "framedblocks:framed_redstone_block"
+      },
+      {
+        "item": "ironchest:gold_to_diamond_chest_upgrade"
+      },
+      {
+        "item": "ironchest:diamond_to_crystal_chest_upgrade"
+      },
+      {
+        "item": "ironchest:diamond_to_obsidian_chest_upgrade"
+      },
+      {
+        "item": "ironchest:gold_chest"
+      },
+      {
+        "item": "ironchest:diamond_chest"
+      },
+      {
+        "item": "ironchest:crystal_chest"
+      },
+      {
+        "item": "ironchest:obsidian_chest"
+      },
+      {
+        "item": "ironchest:trapped_gold_chest"
+      },
+      {
+        "item": "ironchest:trapped_diamond_chest"
+      },
+      {
+        "item": "ironchest:trapped_crystal_chest"
+      },
+      {
+        "item": "ironchest:trapped_obsidian_chest"
+      },
+      {
+        "item": "launchers_and_arrows:mechanical_bow"
+      },
+      {
+        "item": "launchers_and_arrows:rainshot_bow"
+      },
+      {
+        "item": "launchers_and_arrows:bolt_thrower"
+      },
+      {
+        "item": "launchers_and_arrows:crosslauncher"
+      },
+      {
+        "item": "launchers_and_arrows:hook_launcher"
+      },
+      {
+        "item": "mazusfurnaces:iron_furnace"
+      }
+    ],
+    "tagList": [
+      "c:nuggets/bronze",
+      "c:ingots/bronze",
+      "c:storage_blocks/bronze",
+      "c:ores/tin",
+      "c:nuggets/tin",
+      "c:ingots/tin",
+      "c:storage_blocks/tin",
+      "c:storage_blocks/raw_tin",
+      "c:raw_materials/tin",
+      "c:dusts/tin",
+      "c:dusts/copper",
+      "c:dusts/silver",
+      "c:dusts/lead",
+      "c:ores/gold",
+      "c:nuggets/gold",
+      "c:ingots/gold",
+      "c:raw_materials/gold",
+      "c:storage_blocks/gold",
+      "c:storage_blocks/raw_gold",
+      "c:dusts/gold",
+      "c:ores/iron",
+      "c:nuggets/iron",
+      "c:ingots/iron",
+      "c:raw_materials/iron",
+      "c:storage_blocks/iron",
+      "c:dusts/iron",
+      "c:ores/redstone",
+      "c:ores/lapis",
+      "c:ores/diamond",
+      "c:ores/peridot",
+      "c:ores/ruby",
+      "c:ores/sapphire",
+      "c:ores/quartz",
+      "c:ores/cloggrum",
+      "c:ores/froststeel",
+      "c:ores/regalium",
+      "c:ores/rogdorium",
+      "c:ores/utherium",
+      "c:ores/ember",
+      "c:ores/emerald",
+      "c:storage_blocks/lapis",
+      "c:storage_blocks/dawnstone",
+      "c:ingots/dawnstone",
+      "c:ingots/invar",
+      "c:ingots/electrum",
+      "c:ingots/constantan",
+      "c:dusts/bronze",
+      "c:plates/bronze",
+      "c:nuggets/dawnstone",
+      "c:dusts/dawnstone",
+      "c:plates/dawnstone",
+      "c:nuggets/constantan",
+      "c:dusts/constantan",
+      "c:plates/constantan",
+      "c:nuggets/invar",
+      "c:dusts/invar",
+      "c:plates/invar",
+      "c:nuggets/electrum",
+      "c:dusts/electrum",
+      "c:plates/electrum",
+      "c:plates/gold",
+      "c:plates/tin",
+      "c:dusts/coal",
+      "c:dusts/charcoal",
+      "c:dusts/diamond",
+      "c:plates/diamond",
+      "c:dusts/emerald",
+      "c:dusts/lapis",
+      "c:dusts/quartz",
+      "c:dusts/ruby",
+      "c:dusts/obsidian"
+    ],
+    "modList": [
+      "embers",
+      "prettypipes",
+      "ppfluids",
+      "undergarden",
+      "camol",
+      "redstonepen",
+      "irons_jewelry"
+    ],
+    "exceptionList": [
+      {
+        "item": "embers:ancient_motive_core"
+      },
+      {
+        "item": "embers:caminite_blend"
+      },
+      {
+        "item": "embers:caminite_brick"
+      },
+      {
+        "item": "embers:unfired_caminite_brick"
+      },
+      {
+        "item": "embers:silver_hoe_head"
+      },
+      {
+        "item": "embers:lead_sword_blade"
+      },
+      {
+        "item": "embers:silver_sword_blade"
+      },
+      {
+        "item": "embers:lead_pickaxe_head"
+      },
+      {
+        "item": "embers:silver_pickaxe_head"
+      },
+      {
+        "item": "embers:lead_axe_head"
+      },
+      {
+        "item": "embers:silver_axe_head"
+      },
+      {
+        "item": "embers:lead_shovel_head"
+      },
+      {
+        "item": "embers:silver_shovel_head"
+      },
+      {
+        "item": "embers:lead_hoe_head"
+      },
+      {
+        "item": "redstonepen:control_box"
+      },
+      {
+        "item": "redstonepen:relay"
+      },
+      {
+        "item": "redstonepen:inverted_relay"
+      },
+      {
+        "item": "redstonepen:pulse_relay"
+      },
+      {
+        "item": "redstonepen:bistable_relay"
+      },
+      {
+        "item": "redstonepen:bridge_relay"
+      },
+      {
+        "item": "redstonepen:basic_gauge"
+      },
+      {
+        "item": "redstonepen:basic_lever"
+      },
+      {
+        "item": "redstonepen:remote"
+      },
+      {
+        "item": "redstonepen:basic_pulse_button"
+      },
+      {
+        "item": "redstonepen:basic_button"
+      }
+    ],
+    "recipeList": [
+      "decursio_companion:shapeless/unfired_clay_brick",
+      "decursio_companion:shapeless/unfired_caminite_brick"
+    ],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/tin"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/iron"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/gold"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/redstone"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/lapis"
+      },
+      {
+        "replacement": "minecraft:calcite",
+        "block": "minecraft:amethyst_block"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/diamond"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/emerald"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/peridot"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/ruby"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/sapphire"
+      },
+      {
+        "replacement": "minecraft:netherrack",
+        "tag": "c:ores/quartz"
+      },
+      {
+        "replacement": "undergarden:depthrock",
+        "tag": "c:ores/cloggrum"
+      },
+      {
+        "replacement": "undergarden:shiverstone",
+        "tag": "c:ores/froststeel"
+      },
+      {
+        "replacement": "undergarden:depthrock",
+        "tag": "c:ores/regalium"
+      },
+      {
+        "replacement": "undergarden:dreadrock",
+        "tag": "c:ores/rogdorium"
+      },
+      {
+        "replacement": "undergarden:depthrock",
+        "tag": "c:ores/utherium"
+      },
+      {
+        "replacement": "undergarden:depthrock",
+        "tag": "c:ores/ember"
+      },
+      {
+        "replacement": "minecraft:calcite",
+        "block": "minecraft:budding_amethyst"
+      }
+    ],
+    "name": "embers"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

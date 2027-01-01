@@ -1,0 +1,36 @@
+{
+  "key": "infinity",
+  "category": "metal",
+  "primary": 18,
+  "secondary": 9,
+  "tertiary": 8,
+  "durability": 9999,
+  "integrityCost": 1,
+  "integrityGain": 12,
+  "magicCapacity": 240,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 24,
+  "tints": {
+    "glyph": "e0f7ff",
+    "texture": "e0f7ff"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "avaritia:infinity_ingot"
+    ]
+  },
+  "effects": {
+    "unbreaking": 5,
+    "criticalStrike": [
+      50,
+      2
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:netherite"
+  }
+}

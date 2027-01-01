@@ -1,0 +1,29 @@
+{
+  "key": "sealed_wood",
+  "category": "wood",
+  "primary": 3.8,
+  "secondary": 2.2,
+  "tertiary": 6.4,
+  "durability": 140,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 96,
+  "toolLevel": "minecraft:stone",
+  "toolEfficiency": 2.8,
+  "tints": {
+    "glyph": "5c4433",
+    "texture": "5c4433"
+  },
+  "textures": [
+    "crude",
+    "wooden"
+  ],
+  "material": {
+    "items": [
+      "embers:sealed_planks"
+    ]
+  },
+  "requiredTools": {
+    "axe_dig": "minecraft:wood"
+  }
+}

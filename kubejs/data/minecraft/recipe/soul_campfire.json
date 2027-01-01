@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "tag": "minecraft:soul_fire_base_blocks"
     },
     "L": {
@@ -14,7 +14,7 @@
   },
   "pattern": [
     " S ",
-    "S#S",
+    "SAS",
     "LLL"
   ],
   "result": {

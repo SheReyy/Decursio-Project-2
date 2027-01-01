@@ -3,12 +3,12 @@
   "category": "building",
   "group": "wooden_slab",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:dark_oak_planks"
     }
   },
   "pattern": [
-    "###"
+    "AAA"
   ],
   "result": {
     "count": 6,

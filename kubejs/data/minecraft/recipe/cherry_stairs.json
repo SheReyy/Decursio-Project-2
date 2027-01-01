@@ -3,14 +3,14 @@
   "category": "building",
   "group": "wooden_stairs",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:cherry_planks"
     }
   },
   "pattern": [
-    "#  ",
-    "## ",
-    "###"
+    "A  ",
+    "AA ",
+    "AAA"
   ],
   "result": {
     "count": 4,

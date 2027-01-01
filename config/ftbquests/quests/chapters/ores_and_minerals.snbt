@@ -12,7 +12,10 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:coal_ore"
 			}
@@ -25,7 +28,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:copper_ore"
 			}
@@ -38,7 +44,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:iron_ore"
 			}
@@ -51,7 +60,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:gold_ore"
 			}
@@ -64,7 +76,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:redstone_deepslate_ore"
 			}
@@ -77,7 +92,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:lapis_ore"
 			}
@@ -90,7 +108,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:diamond_deepslate_ore"
 			}
@@ -103,7 +124,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:emerald_ore"
 			}
@@ -116,7 +140,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:tin_ore"
 			}
@@ -129,7 +156,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:lead_ore"
 			}
@@ -142,7 +172,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:silver_ore"
 			}
@@ -155,7 +188,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["4858C88A111C28A9"]
+			dependencies: [
+				"4858C88A111C28A9"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:zinc_ore"
 			}
@@ -168,7 +204,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["64BC4CFE669F38AA"]
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:nickel_deepslate_ore"
 			}
@@ -181,7 +220,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["64BC4CFE669F38AA"]
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:bauxite_deepslate_ore"
 			}
@@ -194,7 +236,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["7C0008C2E25EAF12"]
+			dependencies: [
+				"7C0008C2E25EAF12"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:osmium_ore"
 			}
@@ -207,7 +252,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["6D7CF225620A203B"]
+			dependencies: [
+				"6D7CF225620A203B"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:uranium_deepslate_ore"
 			}
@@ -220,7 +268,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["068DE4358EB24B11"]
+			dependencies: [
+				"068DE4358EB24B11"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:tungsten_deepslate_ore"
 			}
@@ -233,7 +284,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["068DE4358EB24B11"]
+			dependencies: [
+				"068DE4358EB24B11"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:platinum_deepslate_ore"
 			}
@@ -246,7 +300,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:quartz_netherrack_ore"
 			}
@@ -259,7 +316,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"2EDBC2051CC36A6E"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:salt_ore"
 			}
@@ -272,7 +332,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["4858C88A111C28A9"]
+			dependencies: [
+				"4858C88A111C28A9"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:amber_ore"
 			}
@@ -285,7 +348,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["0DACB83CC0CC7742"]
+			dependencies: [
+				"0DACB83CC0CC7742"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:aquamarine_sand_ore"
 			}
@@ -298,7 +364,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["54684723B0BE4B4C"]
+			dependencies: [
+				"54684723B0BE4B4C"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:jade_ore"
 			}
@@ -311,7 +380,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:peridot_ore"
 			}
@@ -324,7 +396,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:sapphire_deepslate_ore"
 			}
@@ -337,7 +412,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:ruby_deepslate_ore"
 			}
@@ -350,7 +428,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["0DACB83CC0CC7742"]
+			dependencies: [
+				"0DACB83CC0CC7742"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:rock_crystal_deepslate_ore"
 			}
@@ -363,7 +444,10 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "minecraft:amethyst_shard"
 			}
@@ -376,7 +460,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "irons_jewelry:garnet"
 			}
@@ -389,7 +476,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "irons_jewelry:moonstone"
 			}
@@ -402,7 +492,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "irons_jewelry:onyx"
 			}
@@ -415,7 +508,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["394D37E5E85017D8"]
+			dependencies: [
+				"394D37E5E85017D8"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "irons_jewelry:topaz"
 			}
@@ -428,7 +524,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["35E70DAAE0EDF913"]
+			dependencies: [
+				"35E70DAAE0EDF913"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "ae2:certus_quartz_crystal"
 			}
@@ -441,7 +540,10 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["6D7CF225620A203B"]
+			dependencies: [
+				"6D7CF225620A203B"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:fluorite_netherrack_ore"
 			}
@@ -454,7 +556,10 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["64BC4CFE669F38AA"]
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:saltpeter_netherrack_ore"
 			}
@@ -467,7 +572,10 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["64BC4CFE669F38AA"]
+			dependencies: [
+				"64BC4CFE669F38AA"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:firestone_netherrack_ore"
 			}
@@ -480,7 +588,10 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["0399E096378D6D49"]
+			dependencies: [
+				"0399E096378D6D49"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "minecraft:ancient_debris"
 			}
@@ -493,7 +604,10 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:cloggrum_depthrock_ore"
 			}
@@ -506,7 +620,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:froststeel_shiverstone_ore"
 			}
@@ -519,7 +636,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:utherium_depthrock_ore"
 			}
@@ -532,7 +652,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:regalium_depthrock_ore"
 			}
@@ -545,7 +668,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:ember_depthrock_ore"
 			}
@@ -558,7 +684,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0ED55717CE6071E6"]
+			dependencies: [
+				"0ED55717CE6071E6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:rogdorium_dreadrock_ore"
 			}
@@ -571,7 +700,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["34A0000000000008"]
+			dependencies: [
+				"34A0000000000008"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:desh_moon_stone_ore"
 			}
@@ -584,7 +716,10 @@
 			y: 9.0d
 		}
 		{
-			dependencies: ["34A000000000000B"]
+			dependencies: [
+				"34A000000000000B"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:ostrum_mars_stone_ore"
 			}
@@ -597,7 +732,10 @@
 			y: 9.0d
 		}
 		{
-			dependencies: ["34A000000000000F"]
+			dependencies: [
+				"34A000000000000F"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:calorite_venus_stone_ore"
 			}
@@ -610,7 +748,10 @@
 			y: 9.0d
 		}
 		{
-			dependencies: ["4858C88A111C28A9"]
+			dependencies: [
+				"4858C88A111C28A9"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:cinnabar_ore"
 			}
@@ -623,7 +764,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["0AB830CBECE3E7C6"]
+			dependencies: [
+				"0AB830CBECE3E7C6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:deepsilver_grimstone_ore"
 			}
@@ -636,7 +780,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["0AB830CBECE3E7C6"]
+			dependencies: [
+				"0AB830CBECE3E7C6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:malarite_grimstone_ore"
 			}
@@ -649,7 +796,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["0AB830CBECE3E7C6"]
+			dependencies: [
+				"0AB830CBECE3E7C6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:starcore_grimstone_ore"
 			}
@@ -662,7 +812,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["0AB830CBECE3E7C6"]
+			dependencies: [
+				"0AB830CBECE3E7C6"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:starlit_diamond_grimstone_ore"
 			}
@@ -678,6 +831,7 @@
 			dependencies: [
 				"0AB830CBECE3E7C6"
 				"0C0F885E71BCB665"
+				"332503827B988EE8"
 			]
 			dependency_requirement: "one_completed"
 			icon: {
@@ -692,7 +846,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["5371219280852555"]
+			dependencies: [
+				"5371219280852555"
+				"332503827B988EE8"
+			]
 			icon: {
 				id: "emendatusenigmatica:draconium_end_stone_ore"
 			}
@@ -703,6 +860,23 @@
 			}]
 			x: 4.5d
 			y: 12.0d
+		}
+		{
+			dependencies: ["3019C8475BE2E17C"]
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:item/iron_pickaxe"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "332503827B988EE8"
+			tasks: [{
+				id: "32485A67872D3783"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -1.5d
 		}
 	]
 }

@@ -1,0 +1,30 @@
+{
+  "key": "ruby",
+  "category": "gem",
+  "primary": 6.2,
+  "secondary": 3,
+  "tertiary": 0,
+  "durability": 1150,
+  "integrityCost": 2,
+  "integrityGain": 2,
+  "magicCapacity": 78,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.8,
+  "tints": {
+    "glyph": "d12e3d",
+    "texture": "d12e3d"
+  },
+  "textures": [
+    "shiny",
+    "crude"
+  ],
+  "material": {
+    "tag": "c:gems/ruby"
+  },
+  "improvements": {
+    "arrested": 0
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

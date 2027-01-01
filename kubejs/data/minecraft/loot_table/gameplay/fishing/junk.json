@@ -1,0 +1,98 @@
+{
+  "type": "minecraft:fishing",
+  "random_sequence": "minecraft:gameplay/fishing/junk",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "main",
+      "entries": [
+        {
+          "name": "minecraft:lily_pad",
+          "weight": 17,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "damage": {
+                "min": 0,
+                "max": 0.9,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_damage"
+            }
+          ],
+          "name": "minecraft:leather_boots",
+          "weight": 10,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "firstworks:raw_hide",
+          "weight": 10,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:bone",
+          "weight": 10,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:string",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "damage": {
+                "min": 0,
+                "max": 0.9,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_damage"
+            }
+          ],
+          "name": "minecraft:fishing_rod",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:stick",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 10,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:ink_sac",
+          "type": "minecraft:item"
+        },
+        {
+          "conditions": [
+            {
+              "predicate": {
+                "biomes": [
+                  "minecraft:jungle",
+                  "minecraft:sparse_jungle",
+                  "minecraft:bamboo_jungle"
+                ]
+              },
+              "condition": "minecraft:location_check"
+            }
+          ],
+          "name": "minecraft:bamboo",
+          "weight": 10,
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

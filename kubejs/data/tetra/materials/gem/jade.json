@@ -1,0 +1,30 @@
+{
+  "key": "jade",
+  "category": "gem",
+  "primary": 6.4,
+  "secondary": 3.2,
+  "tertiary": 0,
+  "durability": 1280,
+  "integrityCost": 2,
+  "integrityGain": 3,
+  "magicCapacity": 96,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 8,
+  "tints": {
+    "glyph": "4c6b59",
+    "texture": "4c6b59"
+  },
+  "textures": [
+    "shiny",
+    "crude"
+  ],
+  "material": {
+    "tag": "c:gems/jade"
+  },
+  "improvements": {
+    "arrested": 0
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "key": "unrealium",
+  "category": "metal",
+  "primary": 8.8,
+  "secondary": 5.4,
+  "tertiary": 4.6,
+  "durability": 2750,
+  "integrityCost": 3,
+  "integrityGain": 8,
+  "magicCapacity": 150,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 10.8,
+  "tints": {
+    "glyph": "7c62b8",
+    "texture": "7c62b8"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "eternal_starlight:unrealium_ingot"
+    ]
+  },
+  "effects": {
+    "enderReverb": [
+      2,
+      0.2
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:netherite"
+  }
+}

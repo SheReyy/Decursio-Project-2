@@ -1,0 +1,29 @@
+{
+  "key": "fused_bone",
+  "category": "bone",
+  "primary": 6.2,
+  "secondary": 2.6,
+  "tertiary": 4.8,
+  "durability": 380,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 120,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6,
+  "tints": {
+    "glyph": "b8b09c",
+    "texture": "cfc7b2"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "born_in_chaos_v1:fused_bone"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

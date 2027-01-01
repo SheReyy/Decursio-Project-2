@@ -3,14 +3,14 @@
   "category": "redstone",
   "group": "wooden_door",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:oak_planks"
     }
   },
   "pattern": [
-    "##",
-    "##",
-    "##"
+    "AA",
+    "AA",
+    "AA"
   ],
   "result": {
     "count": 3,

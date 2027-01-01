@@ -29,6 +29,7 @@ if (global.decursioSurfaceCatalogJSON) {
 
   // When a player breaks the supporting block, break the sample above it too.
   BlockEvents.broken(e => {
+    if (!e.player) return
     let abovePos = e.block.pos.above()
     let aboveBlock = e.level.getBlockState(abovePos).block
     if (!sampleBlocks.containsKey(aboveBlock)) return

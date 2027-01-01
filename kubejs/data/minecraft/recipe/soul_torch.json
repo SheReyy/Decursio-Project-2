@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:stick"
     },
     "S": {
@@ -19,7 +19,7 @@
   },
   "pattern": [
     "X",
-    "#",
+    "A",
     "S"
   ],
   "result": {

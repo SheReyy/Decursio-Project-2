@@ -284,15 +284,6 @@
 			y: -1.0d
 		}
 		{
-			height: 1.4270833333333333d
-			id: "1D023036A68199C6"
-			image: "appliedthaumaturge:block/arcane_assembler_lights"
-			rotation: 0.0d
-			width: 1.4270833333333333d
-			x: 7.5d
-			y: -4.0d
-		}
-		{
 			height: 1.0d
 			id: "2DFE5D65591B98D7"
 			image: "cataclysm:abyssal_curse"
@@ -324,12 +315,27 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2A6E79D946499B5E"]
+			dependencies: ["3019C8475BE2E17C"]
 			hide_lock_icon: true
 			icon: {
 				id: "horsepowered:flint_and_tinder"
 			}
 			id: "2EDBC2051CC36A6E"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "horsepowered:item/flint_and_tinder"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "78057855F7F9E91B"
+				ignore_reward_blocking: true
+				stage: "stone_age"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			size: 1.0d
 			tasks: [{
@@ -349,6 +355,18 @@
 				id: "embers:focal_lens"
 			}
 			id: "394D37E5E85017D8"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					id: "embers:winding_gears"
+				}
+				id: "49494E36F702B521"
+				ignore_reward_blocking: true
+				stage: "embers"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "73DD17ECE96D43E9"
@@ -367,6 +385,21 @@
 				id: "thaumaturge:primal_charm"
 			}
 			id: "4858C88A111C28A9"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "thaumaturge:item/thaumonomicon"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "705992C1274EA9A8"
+				ignore_reward_blocking: true
+				stage: "thaumaturge"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "77B43C8FAA1B44FC"
@@ -385,6 +418,21 @@
 				id: "astralsorcery:raw_starmetal"
 			}
 			id: "0DACB83CC0CC7742"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "astralsorcery:item/stardust"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2413E7FBEA198843"
+				ignore_reward_blocking: true
+				stage: "astralsorcery"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "79A87821AF1DBE6F"
@@ -406,6 +454,38 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "068DE4358EB24B11"
+			rewards: [
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "techreborn:item/tool/wrench"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "688FAB7ECE2EBF12"
+					ignore_reward_blocking: true
+					stage: ""
+					team_reward: true
+					type: "decursiostage"
+				}
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "cataclysm:abyssal_curse"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "34C2E45EC8494137"
+					ignore_reward_blocking: true
+					stage: "mobs_lock_techreborn"
+					team_reward: true
+					type: "decursiostage"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "21C6B6C177DB975A"
@@ -421,6 +501,21 @@
 				id: "immersiveengineering:component_electronic_adv"
 			}
 			id: "64BC4CFE669F38AA"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "immersiveengineering:item/material_light_bulb"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "31A86A47B5498F83"
+				ignore_reward_blocking: true
+				stage: "immersiveengineering"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "0791A4F7D6804372"
@@ -439,6 +534,38 @@
 				id: "mekanism:elite_control_circuit"
 			}
 			id: "6D7CF225620A203B"
+			rewards: [
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "mekanism:item/configurator_wrench"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "730DFF70CD2C00CA"
+					ignore_reward_blocking: true
+					stage: "mekanism"
+					team_reward: true
+					type: "decursiostage"
+				}
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "cataclysm:abyssal_curse"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "66449DF30DC838BD"
+					ignore_reward_blocking: true
+					stage: "mobs_lock_mekanism"
+					team_reward: true
+					type: "decursiostage"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "47E08F1432C3469F"
@@ -461,6 +588,21 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "0B19F081C1D7D570"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "ad_astra:item/space_helmet"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3DF59A9D4796C31E"
+				ignore_reward_blocking: true
+				stage: "ad_astra"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "5E726687A07C98B3"
@@ -476,6 +618,21 @@
 				id: "ae2:logic_processor_press"
 			}
 			id: "35E70DAAE0EDF913"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "ae2:item/certus_quartz_crystal_charged"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "33F0B9E65F9FA3CB"
+				ignore_reward_blocking: true
+				stage: "ae2"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			size: 1.0d
 			tasks: [{
@@ -500,6 +657,38 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "7D67EC5BB3103F85"
+			rewards: [
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "oritech:item/dubios_container"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "42B9A18F18F677A9"
+					ignore_reward_blocking: true
+					stage: "oritech"
+					team_reward: true
+					type: "decursiostage"
+				}
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "cataclysm:abyssal_curse"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "0CDD3DCC3C0A5B62"
+					ignore_reward_blocking: true
+					stage: "mobs_lock_oritech"
+					team_reward: true
+					type: "decursiostage"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "7BFB4D717A4C31F7"
@@ -518,6 +707,38 @@
 			]
 			hide_lock_icon: true
 			id: "296676F9FC254CBA"
+			rewards: [
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "draconicevolution:item/components/draconic_energy_core"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "179994E6EAD2C17D"
+					ignore_reward_blocking: true
+					stage: "draconicevolution"
+					team_reward: true
+					type: "decursiostage"
+				}
+				{
+					auto: "invisible"
+					disable_reward_screen_blur: true
+					icon: {
+						components: {
+							"ftbquests:icon": "cataclysm:abyssal_curse"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "3EB18F042274E12A"
+					ignore_reward_blocking: true
+					stage: "mobs_lock_draconicevolution"
+					team_reward: true
+					type: "decursiostage"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				id: "0799FD53B97B0777"
@@ -538,6 +759,21 @@
 				id: "oritech:black_hole_block"
 			}
 			id: "611328B8B086288C"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "avaritia:item/resource/infinity/infinity_catalyst"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "15D967ABF38BCCD4"
+				ignore_reward_blocking: true
+				stage: "avaritia"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			size: 7.0d
 			tasks: [{
@@ -573,6 +809,21 @@
 				id: "totemic:totemic_staff"
 			}
 			id: "66FDCFDA9F0A5D6E"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "totemic:item/rattle"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "1749FB583DB348D1"
+				ignore_reward_blocking: true
+				stage: "totemic"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "04C544D57FEAA2B7"
@@ -591,6 +842,18 @@
 				id: "goety:unholy_hat_halo"
 			}
 			id: "54684723B0BE4B4C"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					id: "goety:void_echo"
+				}
+				id: "1BA31C619973C5EF"
+				ignore_reward_blocking: true
+				stage: "goety"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "4B2B2DC1F9D01E5C"
@@ -609,6 +872,18 @@
 				id: "witchery:koboldite_pentacle"
 			}
 			id: "5E8D2D96F34F8E93"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					id: "witchery:taglock"
+				}
+				id: "68255503E68D08D3"
+				ignore_reward_blocking: true
+				stage: "witchery"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "6DFA4245B6C9C40E"
@@ -627,6 +902,21 @@
 				id: "enderio:octadic_capacitor"
 			}
 			id: "7C0008C2E25EAF12"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "enderio:item/dark_steel_sword"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4ACF9136C429D467"
+				ignore_reward_blocking: true
+				stage: "enderio"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "325295C2F156E214"
@@ -636,30 +926,27 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["54684723B0BE4B4C"]
-			hide_lock_icon: true
-			icon: {
-				components: {
-					"ftbquests:icon": "integrateddynamics:item/crystalized_menril_chunk"
-				}
-				id: "ftbquests:custom_icon"
-			}
-			id: "3A1C3F19D3DED1D4"
-			shape: "none"
-			tasks: [{
-				id: "68766059F17070C7"
-				type: "checkmark"
-			}]
-			x: 7.5d
-			y: -4.0d
-		}
-		{
 			dependencies: ["0B19F081C1D7D570"]
 			hide_lock_icon: true
 			icon: {
 				id: "rep_ae2_bridge:matter_storage_cell_256k"
 			}
 			id: "17F10F2ED39745F8"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "replicatemekanism:item/replica_control_circuit"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "0D16B19BB87B6397"
+				ignore_reward_blocking: true
+				stage: "replication"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "3780FB8ECA26D06D"

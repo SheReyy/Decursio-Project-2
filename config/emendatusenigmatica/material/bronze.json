@@ -7,9 +7,7 @@
     "nugget",
     "storage_block",
     "dust",
-    "plate",
-    "rod",
-    "gear"
+    "plate"
   ],
   "properties": {
     "materialType": "alloy",

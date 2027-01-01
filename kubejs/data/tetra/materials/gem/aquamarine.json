@@ -1,0 +1,32 @@
+{
+  "key": "aquamarine",
+  "category": "gem",
+  "primary": 6.2,
+  "secondary": 3,
+  "tertiary": 0,
+  "durability": 1080,
+  "integrityCost": 2,
+  "integrityGain": 3,
+  "magicCapacity": 126,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 8.4,
+  "tints": {
+    "glyph": "0079ba",
+    "texture": "0079ba"
+  },
+  "textures": [
+    "shiny",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "astralsorcery:aquamarine"
+    ]
+  },
+  "improvements": {
+    "arrested": 0
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

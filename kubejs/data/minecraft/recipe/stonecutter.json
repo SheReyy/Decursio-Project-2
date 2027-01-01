@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:stone"
     },
     "I": {
@@ -11,7 +11,7 @@
   },
   "pattern": [
     " I ",
-    "###"
+    "AAA"
   ],
   "result": {
     "count": 1,

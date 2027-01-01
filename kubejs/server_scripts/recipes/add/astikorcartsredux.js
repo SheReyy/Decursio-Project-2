@@ -7,150 +7,150 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/wheel',
             output: 'astikorcartsredux:wheel',
-            pattern: ['#A#', 'ABA', '#A#'],
-            key: { '#': '#minecraft:planks', A: 'minecraft:stick', B: '#c:gears/wood' }
+            pattern: ['ABA', 'BCB', 'ABA'],
+            key: { A: '#minecraft:planks', B: 'minecraft:stick', C: '#c:gears/wood' }
         },
         {
             id: 'shaped/cherry_seed_drill',
             output: 'astikorcartsredux:cherry_seed_drill',
-            pattern: ['#A#', '#B#', 'C#C'],
+            pattern: ['ABA', 'ACA', 'DAD'],
             key: {
-                '#': 'minecraft:cherry_planks',
-                A: 'minecraft:chest',
-                B: 'horsepowered:wooden_hopper',
-                C: 'astikorcartsredux:wheel'
+                A: 'minecraft:cherry_planks',
+                B: 'minecraft:chest',
+                C: 'horsepowered:wooden_hopper',
+                D: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/oak_reaper',
             output: 'astikorcartsredux:oak_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:oak_slab',
-                B: 'minecraft:oak_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:oak_slab',
+                C: 'minecraft:oak_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/spruce_reaper',
             output: 'astikorcartsredux:spruce_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:spruce_slab',
-                B: 'minecraft:spruce_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:spruce_slab',
+                C: 'minecraft:spruce_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/birch_reaper',
             output: 'astikorcartsredux:birch_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:birch_slab',
-                B: 'minecraft:birch_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:birch_slab',
+                C: 'minecraft:birch_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/acacia_reaper',
             output: 'astikorcartsredux:acacia_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:acacia_slab',
-                B: 'minecraft:acacia_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:acacia_slab',
+                C: 'minecraft:acacia_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/cherry_reaper',
             output: 'astikorcartsredux:cherry_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:cherry_slab',
-                B: 'minecraft:cherry_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:cherry_slab',
+                C: 'minecraft:cherry_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/jungle_reaper',
             output: 'astikorcartsredux:jungle_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:jungle_slab',
-                B: 'minecraft:jungle_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:jungle_slab',
+                C: 'minecraft:jungle_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/dark_oak_reaper',
             output: 'astikorcartsredux:dark_oak_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:dark_oak_slab',
-                B: 'minecraft:dark_oak_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:dark_oak_slab',
+                C: 'minecraft:dark_oak_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/crimson_reaper',
             output: 'astikorcartsredux:crimson_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:crimson_slab',
-                B: 'minecraft:crimson_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:crimson_slab',
+                C: 'minecraft:crimson_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/warped_reaper',
             output: 'astikorcartsredux:warped_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:warped_slab',
-                B: 'minecraft:warped_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:warped_slab',
+                C: 'minecraft:warped_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/mangrove_reaper',
             output: 'astikorcartsredux:mangrove_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:mangrove_slab',
-                B: 'minecraft:mangrove_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:mangrove_slab',
+                C: 'minecraft:mangrove_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         },
         {
             id: 'shaped/bamboo_reaper',
             output: 'astikorcartsredux:bamboo_reaper',
-            pattern: [' #A', '#BB', 'CDD'],
+            pattern: [' AB', 'ACC', 'DEE'],
             key: {
-                '#': 'minecraft:stick',
-                A: 'minecraft:bamboo_slab',
-                B: 'minecraft:bamboo_planks',
-                C: '#c:plates/copper',
-                D: 'astikorcartsredux:wheel'
+                A: 'minecraft:stick',
+                B: 'minecraft:bamboo_slab',
+                C: 'minecraft:bamboo_planks',
+                D: '#c:plates/copper',
+                E: 'astikorcartsredux:wheel'
             }
         }
     ]

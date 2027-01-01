@@ -7,33 +7,33 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/bloomery',
         output: 'mazusfurnaces:bloomery',
-        pattern: ['###', '#A#', 'BBB'],
+        pattern: ['AAA', 'ABA', 'CCC'],
         key: {
-          A: 'firstworks:crucible',
-          B: 'embers:caminite_bricks',
-          '#': 'minecraft:mud_bricks'
+          B: 'firstworks:crucible',
+          C: 'embers:caminite_bricks',
+          A: 'minecraft:mud_bricks'
         }
       },
       {
         id: 'shaped/clay_kiln',
         output: 'mazusfurnaces:clay_kiln',
-        pattern: [' # ', '#A#', '###'],
-        key: { '#': 'minecraft:bricks', A: 'minecraft:campfire' }
+        pattern: [' A ', 'ABA', 'AAA'],
+        key: { A: 'minecraft:bricks', B: 'minecraft:campfire' }
       },
       {
         id: 'shaped/earth_lining',
         output: 'mazusfurnaces:earth_lining',
-        pattern: ['#A#', '###'],
-        key: { '#': '#minecraft:dirt', A: '#c:straws' }
+        pattern: ['ABA', 'AAA'],
+        key: { A: '#minecraft:dirt', B: '#c:straws' }
       },
       {
         id: 'shaped/iron_furnace',
         output: 'mazusfurnaces:iron_furnace',
-        pattern: ['###', 'ABA', 'AAA'],
+        pattern: ['AAA', 'BCB', 'BBB'],
         key: {
-          '#': '#c:plates/dawnstone',
-          A: 'embers:caminite_bricks',
-          B: 'embers:wildfire_core'
+          A: '#c:plates/dawnstone',
+          B: 'embers:caminite_bricks',
+          C: 'embers:wildfire_core'
         }
       }
     ]

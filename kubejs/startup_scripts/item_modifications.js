@@ -1,5 +1,6 @@
 ItemEvents.modification(e => {
     let tools = [
+        /*
         {
             name: 'thaumium',
             items: [
@@ -23,6 +24,7 @@ ItemEvents.modification(e => {
             speed: 5,
             tier: 'iron'
         },
+        */
         {
             name: 'lead',
             items: [

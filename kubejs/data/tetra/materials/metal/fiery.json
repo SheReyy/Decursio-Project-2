@@ -1,0 +1,35 @@
+{
+  "key": "fiery",
+  "category": "metal",
+  "primary": 7,
+  "secondary": 4.4,
+  "tertiary": 3.6,
+  "durability": 1024,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 114,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 8.2,
+  "tints": {
+    "glyph": "d95b1e",
+    "texture": "d95b1e"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "twilightforest:fiery_ingot"
+    ]
+  },
+  "effects": {
+    "fierySelf": [
+      3,
+      0.1
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

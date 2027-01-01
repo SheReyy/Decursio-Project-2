@@ -7,21 +7,21 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/block',
         output: 'entangled:block',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ender_pearls',
-          A: '#c:obsidians',
-          B: 'thaumictinkerer:transvector_interface'
+          A: '#c:ender_pearls',
+          B: '#c:obsidians',
+          C: 'thaumictinkerer:transvector_interface'
         }
       },
       {
         id: 'shaped/item',
         output: 'entangled:item',
-        pattern: [' #A', '#B#', 'A# '],
+        pattern: [' AB', 'ACA', 'BA '],
         key: {
-          '#': '#c:ender_pearls',
-          A: '#c:gems/diamond',
-          B: 'thaumictinkerer:transvector_binder'
+          A: '#c:ender_pearls',
+          B: '#c:gems/diamond',
+          C: 'thaumictinkerer:transvector_binder'
         }
       }
     ]

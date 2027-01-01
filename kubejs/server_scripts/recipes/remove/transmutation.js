@@ -3,8 +3,10 @@
 // transmutation — Recipe Removals
 // ============================================================================
 
-ServerEvents.recipes(e =>{
+ServerEvents.recipes(e => {
     const REMOVE_IDS = [
+        'transmutation:netherquartz_dust',
+        'transmutation:blazing_dust',
         'transmutation:charcoal_from_charcoal_ingot',
         'transmutation:charcoal_ingot',
         'transmutation:coal_from_coal_ingot',

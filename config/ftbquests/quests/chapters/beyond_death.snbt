@@ -497,24 +497,6 @@
 				"2EDC419FAC3E2BF2"
 			]
 			id: "60AC525C53B93011"
-			rewards: [
-				{
-					id: "345BEDC2B74AE5AE"
-					item: {
-						components: {
-							"patchouli:book": "goety:black_book"
-						}
-						count: 1
-						id: "patchouli:guide_book"
-					}
-					type: "item"
-				}
-				{
-					id: "6165E96FFD7A6A8C"
-					type: "xp"
-					xp: 10
-				}
-			]
 			shape: "square"
 			size: 1.0d
 			tasks: [{
@@ -528,11 +510,6 @@
 		{
 			dependencies: ["60AC525C53B93011"]
 			id: "7C2F98A288399F76"
-			rewards: [{
-				id: "79956AC49B4C59F9"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "square"
 			tasks: [{
 				id: "4C309946AFE578B8"
@@ -546,11 +523,6 @@
 			dependencies: ["54684723B0BE4B4C"]
 			hide_lock_icon: true
 			id: "5EB767D75240CB33"
-			rewards: [{
-				id: "01A384C1BB900D9D"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "none"
 			size: 3.5d
 			tasks: [{
@@ -581,11 +553,6 @@
 		{
 			dependencies: ["7C2F98A288399F76"]
 			id: "41FD7E65EF905B98"
-			rewards: [{
-				id: "251B33BDFF22B73F"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "square"
 			tasks: [{
 				id: "1FDA3BBF731D01D5"
@@ -598,11 +565,6 @@
 		{
 			dependencies: ["5EB767D75240CB33"]
 			id: "2EDC419FAC3E2BF2"
-			rewards: [{
-				id: "4090C3223137C330"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "square"
 			tasks: [
 				{
@@ -622,11 +584,6 @@
 		{
 			dependencies: ["76840813D9BA1BDB"]
 			id: "04A0B8ED4753FAFE"
-			rewards: [{
-				id: "38430C72665D2344"
-				type: "xp"
-				xp: 10
-			}]
 			shape: "square"
 			tasks: [{
 				id: "0366710F85A25570"
@@ -639,11 +596,6 @@
 		{
 			dependencies: ["41FD7E65EF905B98"]
 			id: "4C4FBA9C75B5F5D0"
-			rewards: [{
-				id: "3BA1B0C4BCC90423"
-				type: "xp"
-				xp: 15
-			}]
 			shape: "square"
 			size: 1.0d
 			tasks: [
@@ -667,11 +619,6 @@
 			hide_dependency_lines: true
 			hide_lock_icon: true
 			id: "7B7F0C1CD791A5E7"
-			rewards: [{
-				id: "790E23A3DDE9DDFE"
-				type: "xp"
-				xp: 15
-			}]
 			shape: "none"
 			size: 2.75d
 			tasks: [{
@@ -689,11 +636,6 @@
 			]
 			hide_lock_icon: true
 			id: "6A728EC60D440999"
-			rewards: [{
-				id: "4C57D57429C47E71"
-				type: "xp"
-				xp: 15
-			}]
 			shape: "none"
 			size: 2.0d
 			tasks: [{
@@ -707,11 +649,6 @@
 		{
 			dependencies: ["6A728EC60D440999"]
 			id: "7850D1674F28EF8D"
-			rewards: [{
-				id: "1D133DCDB46D2F0E"
-				type: "xp"
-				xp: 15
-			}]
 			shape: "square"
 			tasks: [{
 				count: 4L
@@ -725,11 +662,6 @@
 		{
 			dependencies: ["7850D1674F28EF8D"]
 			id: "3710808FF305037E"
-			rewards: [{
-				id: "1EE109C5CFB0926D"
-				type: "xp"
-				xp: 15
-			}]
 			shape: "square"
 			tasks: [{
 				id: "27C410A7C305CC39"
@@ -745,11 +677,6 @@
 				id: "goety:crone_hat"
 			}
 			id: "4589DE57355D1AE7"
-			rewards: [{
-				id: "250405FACC61991B"
-				type: "xp"
-				xp: 50
-			}]
 			shape: "hexagon"
 			tasks: [{
 				entity: "goety:crone"
@@ -766,11 +693,6 @@
 				id: "goety:malefic_helm"
 			}
 			id: "4AF385B9E9CCBB5D"
-			rewards: [{
-				id: "57F4233B99103E5D"
-				type: "xp"
-				xp: 50
-			}]
 			shape: "hexagon"
 			tasks: [{
 				entity: "goety:heresiarch"
@@ -794,9 +716,20 @@
 			}
 			id: "03F0BB0234EAB22A"
 			rewards: [{
-				id: "0772AABDD8A4BF59"
-				type: "xp"
-				xp: 100
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:abyssal_curse"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "624D201302E38335"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "mobs_lock_hard_mode"
+				team_reward: true
+				type: "decursiostage"
 			}]
 			shape: "none"
 			size: 2.4375d
@@ -819,11 +752,6 @@
 				id: "goety:forbidden_scroll"
 			}
 			id: "08E6A002A2FA9F95"
-			rewards: [{
-				id: "6B97DCE9D3C8ECC7"
-				type: "xp"
-				xp: 20
-			}]
 			shape: "none"
 			size: 2.5d
 			tasks: [{
@@ -845,24 +773,6 @@
 			}
 			id: "38C3939D79CB9859"
 			optional: true
-			rewards: [
-				{
-					id: "1B0E4EB3FB66610B"
-					type: "xp"
-					xp: 15
-				}
-				{
-					id: "3B78521939D18DFF"
-					item: {
-						components: {
-							"patchouli:book": "goety:witches_brew"
-						}
-						count: 1
-						id: "patchouli:guide_book"
-					}
-					type: "item"
-				}
-			]
 			shape: "none"
 			size: 2.0d
 			tasks: [
@@ -884,17 +794,6 @@
 			dependencies: ["54684723B0BE4B4C"]
 			hide_lock_icon: true
 			id: "1B8134BA99234917"
-			rewards: [{
-				id: "67664255C573B5B5"
-				item: {
-					components: {
-						"patchouli:book": "goety:black_book"
-					}
-					count: 1
-					id: "patchouli:guide_book"
-				}
-				type: "item"
-			}]
 			shape: "none"
 			size: 2.4375d
 			tasks: [{

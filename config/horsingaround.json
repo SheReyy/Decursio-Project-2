@@ -1,0 +1,14 @@
+{
+  "ridingStyle": "HORSING_AROUND",
+  "thirdPersonOnMount": true,
+  "shoulder": "RIGHT",
+  "cameraDistance": 0.69,
+  "cameraHeight": 0.0,
+  "speedZoom": 1.0,
+  "freelook": "HOLD",
+  "viewBob": 1.0,
+  "handBob": 0.0,
+  "horseSounds": 1.0,
+  "hat": true,
+  "hatColor": 9132587
+}

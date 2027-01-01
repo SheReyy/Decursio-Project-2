@@ -7,14 +7,14 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/celestial_manipulator',
         output: 'draconicevolution:celestial_manipulator',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': 'techreborn:ultimate_solar_panel',
-          A: 'minecraft:clock',
-          B: '#c:ingots/draconium',
-          C: 'minecraft:dragon_egg',
-          D: '#c:ingots/iridium',
-          E: 'draconicevolution:wyvern_core'
+          A: 'techreborn:ultimate_solar_panel',
+          B: 'minecraft:clock',
+          C: '#c:ingots/draconium',
+          D: 'minecraft:dragon_egg',
+          E: '#c:ingots/iridium',
+          F: 'draconicevolution:wyvern_core'
         }
       }
     ]

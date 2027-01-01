@@ -667,6 +667,22 @@
 			dependency_requirement: "one_completed"
 			hide_lock_icon: true
 			id: "5AABD2A0F244CAF4"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:abyssal_fear"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "02E623BBF5367748"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "mobs_lock_witchery"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "none"
 			size: 2.5d
 			tasks: [{
@@ -775,7 +791,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["312F15D632B2036E"]
+			dependencies: [
+				"312F15D632B2036E"
+				"665BA9C032B0CB62"
+			]
 			id: "3A3567A62AB4489B"
 			tasks: [{
 				id: "31DC16AE791F34E8"
@@ -881,7 +900,7 @@
 				item: { count: 1, id: "embers:sealed_planks" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 9.0d
 			y: 3.5d
 		}
 		{
@@ -924,7 +943,7 @@
 				item: { count: 1, id: "embers:adhesive" }
 				type: "item"
 			}]
-			x: 9.5d
+			x: 9.0d
 			y: 2.0d
 		}
 		{
@@ -992,6 +1011,50 @@
 			}]
 			x: 0.0d
 			y: -1.5d
+		}
+		{
+			dependencies: ["56B44807FFF4B38F"]
+			id: "632ED6EB9D94B5B1"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "61C5ADF6B82A43F4"
+				item: { count: 1, id: "justenoughcraftingtables:crafting_station" }
+				type: "item"
+			}]
+			x: 10.007542544817412d
+			y: 2.763576483233315d
+		}
+		{
+			dependencies: ["0208B2F6F4D8FE1A"]
+			id: "698338FBF263057F"
+			shape: "gear"
+			tasks: [{
+				icon: {
+					id: "tetra:basic_workbench"
+				}
+				id: "6992E725E25424B2"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tetra:basic_workbench"
+				type: "observation"
+			}]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["56B44807FFF4B38F"]
+			id: "0208B2F6F4D8FE1A"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "7521975265E8EE48"
+				item: { components: { "!minecraft:rarity": { }, "minecraft:damage": 0, "minecraft:enchantments": { levels: { }, show_in_tooltip: 0b }, "minecraft:max_damage": 301, "tetra:modular_data": { id: "f05479f2-4088-4e5f-8b21-436e2c6871a7", modules: { "double/handle": "double/basic_handle", "double/head_left": "double/basic_hammer_left", "double/head_right": "double/basic_hammer_right" }, variants: { "double/handle": "basic_handle/spruce", "double/head_left": "basic_hammer/iron", "double/head_right": "basic_hammer/iron" } } }, count: 1, id: "tetra:modular_double" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.5d
 		}
 	]
 }

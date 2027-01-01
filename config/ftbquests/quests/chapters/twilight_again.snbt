@@ -18,10 +18,8 @@
 		id: "16A56A708A98629D"
 		optional: true
 		tasks: [{
-			advancement: "twilightforest:progress_naga"
-			criterion: ""
-			id: "3F9727992C08037B"
-			type: "advancement"
+			id: "5F1486CC399CE830"
+			type: "checkmark"
 		}]
 		x: 0.0d
 		y: 0.0d

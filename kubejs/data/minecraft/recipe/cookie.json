@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:wheat"
     },
     "X": {
@@ -10,7 +10,7 @@
     }
   },
   "pattern": [
-    "#X#"
+    "AXA"
   ],
   "result": {
     "count": 8,

@@ -8,6 +8,7 @@
 	wheelScrollWholePanel = true
 	#Allowed Values: SCROLL, PAGES, BOTH
 	viewMode = "SCROLL"
+	panelCollapsed = false
 
 [buttons]
 	# Default: 152

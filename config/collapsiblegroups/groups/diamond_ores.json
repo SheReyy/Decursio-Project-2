@@ -155,6 +155,10 @@
       {
         "type": "item",
         "id": "emendatusenigmatica:diamond_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:diamond_calcite_ore"
       }
     ]
   }

@@ -10,6 +10,7 @@ ServerEvents.recipes(e => {
     ]
 
     const REMOVE_IDS = [
+        'goety:philosophers_stone',
         'goety:cauldron/aging_cream',
         'goety:cauldron/flying_ointment',
         'goety:cauldron/resilience_lotion',

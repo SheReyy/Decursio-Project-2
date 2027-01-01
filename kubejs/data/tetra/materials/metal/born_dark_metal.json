@@ -1,0 +1,32 @@
+{
+  "key": "born_dark_metal",
+  "category": "metal",
+  "primary": 6.6,
+  "secondary": 4.2,
+  "tertiary": 3.4,
+  "durability": 720,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 108,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.6,
+  "tints": {
+    "glyph": "3b3440",
+    "texture": "3b3440"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "born_in_chaos_v1:dark_metal_ingot"
+    ]
+  },
+  "effects": {
+    "bleeding": 2
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

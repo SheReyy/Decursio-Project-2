@@ -13,7 +13,31 @@ log_pack_ids = false
 # This config allows you to add or remove folders or single files as Data-/Resourcepacks
 # For that simply specify the file path to the folder/file relative to your <instance> folder
 [resourcepacks]
-	required = ["global_packs/required_resources/"]
+	required = [
+		"global_packs/required_resources/",
+		"resourcepacks/DExJDT-1.21.1.zip",
+		"resourcepacks/draconic_evolution_jappafied_2.1.zip",
+		"resourcepacks/[Neoforge] IE Reimmersed v1.1.zip",
+		"resourcepacks/Pretty Pipes Refurbished.zip",
+		"resourcepacks/Lootr Prettyfied - Gold Edition 1.0.zip",
+		"resourcepacks/BB'sBOMDTweaks0.7.zip",
+		"resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+		"resourcepacks/Ender IO - Into the Void.zip",
+		"resourcepacks/Arky's Oritech [v1.0] [1.21.1 - 26.1.2].zip",
+		"resourcepacks/Cubic-rystals-v1.1.zip",
+		"resourcepacks/Explorer-s-Compass-Retextured-1.2.zip",
+		"resourcepacks/TwilightJAPPAPack-1.21.1-1.2.0.zip",
+		"resourcepacks/Thaumaturge-Refine-v0.2.zip",
+		"resourcepacks/Consistently-2D-121-100-Neoforge.zip",
+		"resourcepacks/AE2Blackout-V1.3.2.zip",
+		"resourcepacks/Better Replication Pipes.zip",
+		"resourcepacks/Oritech Clear Glass.zip",
+		"resourcepacks/Oritech Consistent Pipes Retexture.zip",
+		"resourcepacks/FreshRetextureTwilightForest-1.4.0.zip",
+		"resourcepacks/Naturier Compass.zip",
+		"resourcepacks/Tool_Belt_Retextured_1.21.1 V2.zip",
+		"resourcepacks/Atomic Disassembler MK2.zip"
+	]
 	# Check game log if log_pack_ids is set to true, you need to add the full IDs listed in there.
 	# Search for "# Listing Resource Packs #" inside the log
 	enable_builtin = []

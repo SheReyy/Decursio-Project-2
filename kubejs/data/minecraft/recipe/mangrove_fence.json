@@ -3,7 +3,7 @@
   "category": "misc",
   "group": "wooden_fence",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:stick"
     },
     "W": {
@@ -11,8 +11,8 @@
     }
   },
   "pattern": [
-    "W#W",
-    "W#W"
+    "WAW",
+    "WAW"
   ],
   "result": {
     "count": 3,

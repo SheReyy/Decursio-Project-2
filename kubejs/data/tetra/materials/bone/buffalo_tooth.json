@@ -1,0 +1,29 @@
+{
+  "key": "buffalo_tooth",
+  "category": "bone",
+  "primary": 5.4,
+  "secondary": 2.2,
+  "tertiary": 4.5,
+  "durability": 180,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 114,
+  "toolLevel": "minecraft:stone",
+  "toolEfficiency": 5,
+  "tints": {
+    "glyph": "e6dfc3",
+    "texture": "f0ebd5"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "totemic:buffalo_tooth"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:wood"
+  }
+}

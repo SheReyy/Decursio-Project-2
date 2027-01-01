@@ -1,0 +1,30 @@
+{
+  "key": "invar",
+  "category": "metal",
+  "primary": 6.3,
+  "secondary": 4.5,
+  "tertiary": 3.5,
+  "durability": 680,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 96,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.4,
+  "tints": {
+    "glyph": "808983",
+    "texture": "808983"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "tag": "c:ingots/invar"
+  },
+  "effects": {
+    "unbreaking": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

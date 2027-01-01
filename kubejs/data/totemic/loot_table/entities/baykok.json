@@ -1,0 +1,352 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "totemic:entities/baykok",
+  "pools": [
+    {
+      "rolls": 1,
+      "name": "pool0",
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "name": "minecraft:bone",
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "royalvariations:royal_bone_meal",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bone_meal",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "born_in_chaos_v1:fused_bone",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "name": "pool2",
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ],
+      "entries": [
+        {
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "name": "minecraft:arrow",
+          "type": "minecraft:item",
+          "weight": 80
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:healing"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_poison"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_harming"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "yungscavebiomes:frost"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 32
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:healing"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_poison"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_slowness"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_harming"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "overgeared:lingering_arrow",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "yungscavebiomes:frost"
+                }
+              }
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "weight": 4
+        },
+        {
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 64
+            }
+          ],
+          "name": "minecraft:arrow",
+          "type": "minecraft:item",
+          "weight": 80
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "name": "pool3",
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "conditions": [
+                {
+                  "unenchanted_chance": 0.1,
+                  "enchanted_chance": {
+                    "base": 0.3,
+                    "per_level_above_first": 0.05,
+                    "type": "minecraft:linear"
+                  },
+                  "enchantment": "minecraft:looting",
+                  "condition": "minecraft:random_chance_with_enchanted_bonus"
+                }
+              ],
+              "name": "minecraft:wither_skeleton_skull",
+              "type": "minecraft:item"
+            },
+            {
+              "name": "minecraft:skeleton_skull",
+              "type": "minecraft:item"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "launchers_and_arrows:long_bow",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "launchers_and_arrows:rapid_bow",
+          "weight": 45
+        },
+        {
+          "type": "minecraft:item",
+          "name": "launchers_and_arrows:multishot_bow",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:bottomless_quiver",
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "embers:ancient_motive_core"
+        }
+      ]
+    }
+  ]
+}

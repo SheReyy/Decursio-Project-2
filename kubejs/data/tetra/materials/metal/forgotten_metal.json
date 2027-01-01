@@ -1,0 +1,29 @@
+{
+  "key": "forgotten_metal",
+  "category": "metal",
+  "primary": 7.5,
+  "secondary": 4.8,
+  "tertiary": 4,
+  "durability": 1450,
+  "integrityCost": 2,
+  "integrityGain": 7,
+  "magicCapacity": 132,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 9,
+  "tints": {
+    "glyph": "4ea68a",
+    "texture": "4ea68a"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "undergarden:forgotten_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

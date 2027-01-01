@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:empty",
+  "random_sequence": "astralsorcery:gameplay/dig_site_archaeology",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "main",
+      "entries": [
+        {
+          "name": "minecraft:emerald",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:diamond",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:ender_pearl",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:gold_ingot",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "astralsorcery:aquamarine",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

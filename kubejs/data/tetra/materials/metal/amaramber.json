@@ -1,0 +1,29 @@
+{
+  "key": "amaramber",
+  "category": "metal",
+  "primary": 6.4,
+  "secondary": 4.2,
+  "tertiary": 3.6,
+  "durability": 820,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 114,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 8,
+  "tints": {
+    "glyph": "c97a38",
+    "texture": "c97a38"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "eternal_starlight:amaramber_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

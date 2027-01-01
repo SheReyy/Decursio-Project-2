@@ -1,0 +1,30 @@
+{
+  "key": "monster_skin",
+  "category": "skin",
+  "primary": 4.2,
+  "secondary": 2.6,
+  "tertiary": 5.2,
+  "durability": 340,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 108,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "4d5e48",
+    "texture": "5b6e55"
+  },
+  "textures": [
+    "skin",
+    "crude",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "born_in_chaos_v1:monster_skin"
+    ]
+  },
+  "requiredTools": {
+    "cut": "minecraft:iron"
+  }
+}

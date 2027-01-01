@@ -1,0 +1,368 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "thaumaturge:gameplay/loot_bag_common",
+  "pools": [
+    {
+      "rolls": {
+        "min": 8,
+        "max": 12,
+        "type": "minecraft:uniform"
+      },
+      "bonus_rolls": 0,
+      "name": "pool0",
+      "entries": [
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "emendatusenigmatica:gold_nugget",
+          "weight": 2500,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:chorus_fruit",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:compass",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:cookie",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:gold_ingot",
+          "weight": 100,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:ender_pearl",
+          "weight": 100,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:diamond",
+          "weight": 10,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:emerald",
+          "weight": 15,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:experience_bottle",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:enchanted_golden_apple",
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "count": 1,
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:golden_apple",
+          "weight": 3,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "levels": {
+                "min": 5,
+                "max": 5,
+                "type": "minecraft:uniform"
+              },
+              "options": "#minecraft:on_random_loot",
+              "function": "minecraft:enchant_with_levels"
+            }
+          ],
+          "name": "minecraft:book",
+          "weight": 10,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "damage": 0.875,
+              "add": false,
+              "function": "minecraft:set_damage"
+            }
+          ],
+          "name": "thaumaturge:primordial_pearl",
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:healing",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:healing",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:regeneration",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:regeneration",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:swiftness",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:swiftness",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:strength",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:strength",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:leaping",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:leaping",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:fire_resistance",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:fire_resistance",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:night_vision",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:night_vision",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:water_breathing",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        },
+        {
+          "functions": [
+            {
+              "id": "minecraft:water_breathing",
+              "function": "minecraft:set_potion"
+            }
+          ],
+          "name": "minecraft:splash_potion",
+          "weight": 2,
+          "type": "minecraft:item"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "pool1",
+      "conditions": [
+        {
+          "chance": 0.05,
+          "condition": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "name": "thaumaturge:arcane_armor_trim_smithing_template",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

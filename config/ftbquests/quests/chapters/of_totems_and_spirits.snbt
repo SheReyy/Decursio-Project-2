@@ -144,6 +144,22 @@
 				id: "born_in_chaos_v1:bone_heart"
 			}
 			id: "00C2C7B14AC99514"
+			rewards: [{
+				auto: "invisible"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "cataclysm:abyssal_fear"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "375E449844015017"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "mobs_lock_embers"
+				team_reward: true
+				type: "decursiostage"
+			}]
 			shape: "hexagon"
 			size: 1.0d
 			tasks: [{
@@ -571,6 +587,7 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["66FDCFDA9F0A5D6E"]
 			id: "55C0B093F6630266"
 			optional: true
 			shape: "gear"

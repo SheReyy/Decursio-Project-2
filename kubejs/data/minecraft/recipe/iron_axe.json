@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:stick"
     },
     "X": {
@@ -11,8 +11,8 @@
   },
   "pattern": [
     "XX",
-    "X#",
-    " #"
+    "XA",
+    " A"
   ],
   "result": {
     "count": 1,

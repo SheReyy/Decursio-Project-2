@@ -1,0 +1,33 @@
+{
+  "key": "amber",
+  "category": "gem",
+  "primary": 5.2,
+  "secondary": 2.6,
+  "tertiary": 0,
+  "durability": 640,
+  "integrityCost": 1,
+  "integrityGain": 2,
+  "magicCapacity": 114,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 7,
+  "tints": {
+    "glyph": "cd7b0f",
+    "texture": "cd7b0f"
+  },
+  "textures": [
+    "shiny",
+    "crude"
+  ],
+  "material": {
+    "tag": "c:gems/amber"
+  },
+  "effects": {
+    "intuit": 1
+  },
+  "improvements": {
+    "arrested": 0
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "undergarden:blocks/goo",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "main",
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "conditions": [
+                {
+                  "predicate": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "minecraft:silk_touch",
+                          "levels": {
+                            "min": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "condition": "minecraft:match_tool"
+                }
+              ],
+              "name": "undergarden:goo",
+              "type": "minecraft:item"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

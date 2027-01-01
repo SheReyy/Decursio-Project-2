@@ -7,10 +7,10 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/chaos_seal',
             output: 'betterchaosguardian:chaos_seal',
-            pattern: [' # ', '#A#', ' # '],
+            pattern: [' A ', 'ABA', ' A '],
             key: {
-                '#': '#c:ingots/draconium_awakened',
-                A: 'draconicevolution:dislocator'
+                A: '#c:ingots/draconium_awakened',
+                B: 'draconicevolution:dislocator'
             }
         }
     ]

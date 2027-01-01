@@ -1,0 +1,49 @@
+{
+  "Restriction Data": {
+    "stage": "draconicevolution",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "avaritia:infinity_catalyst"
+      },
+      {
+        "item": "avaritia:neutron_nugget"
+      }
+    ],
+    "tagList": [
+      "c:ores/draconium",
+      "c:ingots/draconium",
+      "c:ingots/draconium_awakened",
+      "c:dusts/draconium",
+      "c:nuggets/draconium",
+      "c:nuggets/draconium_awakened"
+    ],
+    "modList": [
+      "draconicevolution",
+      "draconicarmorrewrite",
+      "dog"
+    ],
+    "exceptionList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:end_stone",
+        "tag": "c:ores/draconium"
+      }
+    ],
+    "name": "draconicevolution"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

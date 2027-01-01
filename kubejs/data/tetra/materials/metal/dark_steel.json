@@ -1,0 +1,29 @@
+{
+  "key": "dark_steel",
+  "category": "metal",
+  "primary": 7.6,
+  "secondary": 4.8,
+  "tertiary": 4,
+  "durability": 1650,
+  "integrityCost": 2,
+  "integrityGain": 7,
+  "magicCapacity": 108,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 9,
+  "tints": {
+    "glyph": "42424a",
+    "texture": "42424a"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "enderio:dark_steel_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

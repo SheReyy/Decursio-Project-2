@@ -1,0 +1,184 @@
+{
+  "Restriction Data": {
+    "stage": "mekanism",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "emendatusenigmatica:calorite_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:calorite_clump"
+      },
+      {
+        "item": "emendatusenigmatica:calorite_shard"
+      },
+      {
+        "item": "emendatusenigmatica:calorite_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:copper_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:copper_clump"
+      },
+      {
+        "item": "emendatusenigmatica:copper_shard"
+      },
+      {
+        "item": "emendatusenigmatica:copper_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:desh_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:desh_clump"
+      },
+      {
+        "item": "emendatusenigmatica:desh_shard"
+      },
+      {
+        "item": "emendatusenigmatica:desh_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:gold_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:gold_clump"
+      },
+      {
+        "item": "emendatusenigmatica:gold_shard"
+      },
+      {
+        "item": "emendatusenigmatica:gold_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:iron_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:iron_clump"
+      },
+      {
+        "item": "emendatusenigmatica:iron_shard"
+      },
+      {
+        "item": "emendatusenigmatica:iron_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:lead_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:lead_clump"
+      },
+      {
+        "item": "emendatusenigmatica:lead_shard"
+      },
+      {
+        "item": "emendatusenigmatica:lead_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:osmium_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:osmium_clump"
+      },
+      {
+        "item": "emendatusenigmatica:osmium_shard"
+      },
+      {
+        "item": "emendatusenigmatica:osmium_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:ostrum_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:ostrum_clump"
+      },
+      {
+        "item": "emendatusenigmatica:ostrum_shard"
+      },
+      {
+        "item": "emendatusenigmatica:ostrum_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:tin_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:tin_clump"
+      },
+      {
+        "item": "emendatusenigmatica:tin_shard"
+      },
+      {
+        "item": "emendatusenigmatica:tin_crystal"
+      },
+      {
+        "item": "emendatusenigmatica:uranium_dirty_dust"
+      },
+      {
+        "item": "emendatusenigmatica:uranium_clump"
+      },
+      {
+        "item": "emendatusenigmatica:uranium_shard"
+      },
+      {
+        "item": "emendatusenigmatica:uranium_crystal"
+      }
+    ],
+    "tagList": [
+      "c:ores/uranium",
+      "c:raw_materials/uranium",
+      "c:nuggets/uranium",
+      "c:ingots/uranium",
+      "c:storage_blocks/uranium",
+      "c:storage_blocks/raw_uranium",
+      "c:dusts/uranium",
+      "c:plates/uranium",
+      "c:ores/fluorite",
+      "c:gems/fluorite",
+      "c:dusts/fluorite",
+      "c:storage_blocks/fluorite",
+      "c:storage_blocks/osmiridium",
+      "c:storage_blocks/refined_glowstone",
+      "c:storage_blocks/refined_obsidian",
+      "c:ingots/refined_glowstone",
+      "c:ingots/refined_obsidian",
+      "c:nuggets/refined_glowstone",
+      "c:nuggets/refined_obsidian",
+      "c:dusts/refined_obsidian",
+      "c:dusts/plutonium"
+    ],
+    "modList": [
+      "mekanism",
+      "mekanismgenerators",
+      "mekaweaponry",
+      "appmek",
+      "mekanisticrouters"
+    ],
+    "exceptionList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/uranium"
+      },
+      {
+        "replacement": "minecraft:netherrack",
+        "tag": "c:ores/fluorite"
+      }
+    ],
+    "name": "mekanism"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

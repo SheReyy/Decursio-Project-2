@@ -1,0 +1,30 @@
+{
+  "key": "peridot",
+  "category": "gem",
+  "primary": 5.6,
+  "secondary": 2.8,
+  "tertiary": 0,
+  "durability": 920,
+  "integrityCost": 2,
+  "integrityGain": 2,
+  "magicCapacity": 72,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.4,
+  "tints": {
+    "glyph": "65b842",
+    "texture": "65b842"
+  },
+  "textures": [
+    "shiny",
+    "crude"
+  ],
+  "material": {
+    "tag": "c:gems/peridot"
+  },
+  "improvements": {
+    "arrested": 0
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

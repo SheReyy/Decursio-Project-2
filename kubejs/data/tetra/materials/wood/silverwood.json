@@ -1,0 +1,32 @@
+{
+  "key": "silverwood",
+  "category": "wood",
+  "primary": 3.8,
+  "secondary": 2.2,
+  "tertiary": 7,
+  "durability": 150,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 144,
+  "toolLevel": "minecraft:stone",
+  "toolEfficiency": 3.2,
+  "tints": {
+    "glyph": "d8d4c8",
+    "texture": "d8d4c8"
+  },
+  "textures": [
+    "crude",
+    "wooden"
+  ],
+  "material": {
+    "items": [
+      "thaumaturge:plank_silverwood"
+    ]
+  },
+  "effects": {
+    "stabilizing": 10
+  },
+  "requiredTools": {
+    "axe_dig": "minecraft:stone"
+  }
+}

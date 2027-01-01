@@ -1,0 +1,107 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_witchery",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityModID": "witchery"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:pillager"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:vindicator"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:evoker"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:illusioner"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:ravager"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:vex"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:witch"
+      }
+    ],
+    "name": "mobs_02_lock_witchery"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

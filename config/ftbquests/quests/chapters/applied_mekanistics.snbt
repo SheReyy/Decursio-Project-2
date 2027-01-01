@@ -1,43 +1,18 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "gear"
 	filename: "applied_mekanistics"
 	group: "0E539F282522AFEA"
 	icon: {
 		id: "appmek:chemical_cell_housing"
 	}
 	id: "67ED31461A6B32F7"
-	images: [
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "1D9237E38EB4319A"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 5.25d
-			x: 4.88d
-			y: 5.25d
-		}
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "7761C9EC7B98D7C6"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 5.25d
-			x: 4.88d
-			y: 3.5d
-		}
-	]
+	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["36A15A20129B29D2"]
+			dependencies: ["6D7CF225620A203B"]
 			id: "1040B993C2EF8616"
 			rewards: [{
 				id: "1C11AB20F364A841"
@@ -50,10 +25,11 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 1.75d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
+			hide_dependency_lines: true
 			id: "4DBEB6AF7179ACFB"
 			rewards: [{
 				id: "76722E8C1A676545"
@@ -65,8 +41,8 @@
 				item: { count: 1, id: "appmek:chemical_storage_cell_1k" }
 				type: "item"
 			}]
-			x: 2.25d
-			y: 3.5d
+			x: 1.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -82,8 +58,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_1k" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.5d
+			x: 3.25d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -99,8 +75,8 @@
 				item: { count: 1, id: "appmek:chemical_storage_cell_4k" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.25d
+			x: 6.75d
+			y: 2.75d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -116,8 +92,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_4k" }
 				type: "item"
 			}]
-			x: 5.75d
-			y: 3.5d
+			x: 5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -133,11 +109,12 @@
 				item: { count: 1, id: "appmek:chemical_storage_cell_16k" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 3.5d
+			x: 6.75d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
+			hide_dependency_lines: true
 			id: "1D4E3F9EEA8E7D7E"
 			rewards: [{
 				id: "4214EEA75269E632"
@@ -149,8 +126,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_16k" }
 				type: "item"
 			}]
-			x: 2.25d
-			y: 5.25d
+			x: 1.5d
+			y: 2.75d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -166,7 +143,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 3.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -182,8 +159,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_64k" }
 				type: "item"
 			}]
-			x: 5.75d
-			y: 5.25d
+			x: 5.0d
+			y: 2.75d
 		}
 		{
 			dependencies: ["5E8D0947BC141BF0"]
@@ -201,14 +178,14 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.0d
 			tasks: [{
 				id: "02CF3508E85CD60E"
 				item: { count: 1, id: "appmek:chemical_storage_cell_256k" }
 				type: "item"
 			}]
 			x: 0.0d
-			y: 5.25d
+			y: 3.5d
 		}
 		{
 			dependencies: ["1040B993C2EF8616"]
@@ -224,27 +201,8 @@
 				item: { count: 1, id: "appmek:portable_chemical_cell_256k" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 5.25d
-		}
-		{
-			icon: {
-				id: "appmek:chemical_cell_housing"
-			}
-			id: "36A15A20129B29D2"
-			rewards: [{
-				id: "196D194671518B1B"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "square"
-			size: 1.5d
-			tasks: [{
-				id: "172D4FCD7830CDE7"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 0.0d
+			x: 3.25d
+			y: 2.75d
 		}
 	]
 }

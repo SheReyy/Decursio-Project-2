@@ -9,6 +9,6 @@ global.refillTiab = (stack) => {
   let type = TiabReg.STORED_TIME_COMPONENT.get()
   let comp = stack.get(type)
   if (!comp || comp.stored() < TIAB_REFILL_AT) {
-    stack.set(type, { stored: TIAB_MAX, total: TIAB_MAX }) // because of this line right here, it might be possible that I'll get a heart attack before I'm 30
+    stack.set(type, new StoredTimeComponent(TIAB_MAX, TIAB_MAX)) // because of this line right here, it might be possible that I'll get a heart attack before I'm 30
   }
 }

@@ -41,6 +41,7 @@ function setCollectorFrozen(level, pos, tile, shouldFreeze, entry) {
     } else {
         chunk.addAndRegisterBlockEntity(tile)
     }
+    entry.frozen = shouldFreeze
 }
 
 BlockEvents.placed('avaritia:neutron_collector', e => {

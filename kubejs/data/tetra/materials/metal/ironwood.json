@@ -1,0 +1,32 @@
+{
+  "key": "ironwood",
+  "category": "metal",
+  "primary": 5.4,
+  "secondary": 3.8,
+  "tertiary": 3.2,
+  "durability": 512,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 108,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6.5,
+  "tints": {
+    "glyph": "6a7355",
+    "texture": "6a7355"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "twilightforest:ironwood_ingot"
+    ]
+  },
+  "effects": {
+    "unbreaking": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

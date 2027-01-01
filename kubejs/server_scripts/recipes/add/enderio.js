@@ -7,184 +7,184 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/void_chassis',
         output: 'enderio:void_chassis',
-        pattern: ['#A#', 'A A', '#A#'],
-        key: { '#': '#c:ingots/tungstensteel', A: '#c:dusts/grains_of_infinity' }
+        pattern: ['ABA', 'B B', 'ABA'],
+        key: { A: '#c:ingots/tungstensteel', B: '#c:dusts/grains_of_infinity' }
       },
       {
         id: 'shaped/painting_machine',
         output: 'enderio:painting_machine',
-        pattern: ['#AB', 'CDC', 'EFE'],
+        pattern: ['ABC', 'DED', 'FGF'],
         key: {
-          '#': '#c:dyes/red',
-          A: '#c:dyes/green',
-          B: '#c:dyes/blue',
-          C: '#c:ingots/dark_steel',
-          D: 'enderio:void_chassis',
-          E: '#c:gears/iron',
-          F: '#c:ingots/redstone_alloy'
+          A: '#c:dyes/red',
+          B: '#c:dyes/green',
+          C: '#c:dyes/blue',
+          D: '#c:ingots/dark_steel',
+          E: 'enderio:void_chassis',
+          F: '#c:gears/iron',
+          G: '#c:ingots/redstone_alloy'
         }
       },
       {
         id: 'shaped/sag_mill',
         output: 'enderio:sag_mill',
-        pattern: ['#A#', 'BCB', 'BDB'],
+        pattern: ['ABA', 'CDC', 'CEC'],
         key: {
-          '#': '#c:gears/iron',
-          A: 'minecraft:flint',
-          B: '#c:ingots/dark_steel',
-          C: 'enderio:void_chassis',
-          D: 'minecraft:piston'
+          A: '#c:gears/iron',
+          B: 'minecraft:flint',
+          C: '#c:ingots/dark_steel',
+          D: 'enderio:void_chassis',
+          E: 'minecraft:piston'
         }
       },
       {
         id: 'shaped/crafter',
         output: 'enderio:crafter',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:silicon',
-          A: '#c:ingots/dark_steel',
-          B: 'enderio:void_chassis',
-          C: '#c:gears/iron',
-          D: 'minecraft:crafting_table'
+          A: '#c:silicon',
+          B: '#c:ingots/dark_steel',
+          C: 'enderio:void_chassis',
+          D: '#c:gears/iron',
+          E: 'minecraft:crafting_table'
         }
       },
       {
         id: 'shaped/vacuum_chest',
         output: 'enderio:vacuum_chest',
-        pattern: ['###', '#A#', '#B#'],
+        pattern: ['AAA', 'ABA', 'ACA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: '#c:chests/wooden',
-          B: '#c:gems/pulsating_crystal'
+          A: '#c:ingots/dark_steel',
+          B: '#c:chests/wooden',
+          C: '#c:gems/pulsating_crystal'
         }
       },
       {
         id: 'shaped/xp_vacuum',
         output: 'enderio:xp_vacuum',
-        pattern: ['###', '#A#', '#B#'],
+        pattern: ['AAA', 'ABA', 'ACA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: 'enderio:void_vial',
-          B: '#c:gems/pulsating_crystal'
+          A: '#c:ingots/dark_steel',
+          B: 'enderio:void_vial',
+          C: '#c:gems/pulsating_crystal'
         }
       },
       {
         id: 'shaped/travel_anchor',
         output: 'enderio:travel_anchor',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: 'enderio:conduit_binder',
-          B: '#c:gems/pulsating_crystal'
+          A: '#c:ingots/dark_steel',
+          B: 'enderio:conduit_binder',
+          C: '#c:gems/pulsating_crystal'
         }
       },
       {
         id: 'shaped/fluid_tank',
         output: 'enderio:fluid_tank',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: 'minecraft:iron_bars',
-          B: '#c:glass_blocks'
+          A: '#c:ingots/dark_steel',
+          B: 'minecraft:iron_bars',
+          C: '#c:glass_blocks'
         }
       },
       {
         id: 'shaped/alloy_smelter',
         output: 'enderio:alloy_smelter',
-        pattern: ['#A#', 'ABA', '#C#'],
+        pattern: ['ABA', 'BCB', 'ADA'],
         key: {
-          '#': '#c:ingots/tungstensteel',
-          A: 'techreborn:electric_furnace',
-          B: 'enderio:void_chassis',
-          C: '#c:gears/iron'
+          A: '#c:ingots/tungstensteel',
+          B: 'techreborn:electric_furnace',
+          C: 'enderio:void_chassis',
+          D: '#c:gears/iron'
         }
       },
       {
         id: 'shaped/wireless_charger',
         output: 'enderio:wireless_charger',
-        pattern: ['###', 'ABA', 'ACA'],
+        pattern: ['AAA', 'BCB', 'BDB'],
         key: {
-          '#': '#c:ingots/conductive_alloy',
-          A: '#c:ingots/dark_steel',
-          B: 'enderio:void_chassis',
-          C: 'enderio:ender_resonator'
+          A: '#c:ingots/conductive_alloy',
+          B: '#c:ingots/dark_steel',
+          C: 'enderio:void_chassis',
+          D: 'enderio:ender_resonator'
         }
       },
       {
         id: 'shaped/impulse_hopper',
         output: 'enderio:impulse_hopper',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': '#c:ingots/conductive_alloy',
-          A: 'minecraft:hopper',
-          B: '#c:gears/iron',
-          C: 'enderio:void_chassis',
-          D: '#c:ingots/dark_steel',
-          E: '#c:ingots/redstone_alloy'
+          A: '#c:ingots/conductive_alloy',
+          B: 'minecraft:hopper',
+          C: '#c:gears/iron',
+          D: 'enderio:void_chassis',
+          E: '#c:ingots/dark_steel',
+          F: '#c:ingots/redstone_alloy'
         }
       },
       {
         id: 'shaped/drain',
         output: 'enderio:drain',
-        pattern: ['#A#', 'BCB'],
+        pattern: ['ABA', 'CDC'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: 'techreborn:drain',
-          B: '#c:gears/iron',
-          C: 'minecraft:bucket'
+          A: '#c:ingots/dark_steel',
+          B: 'techreborn:drain',
+          C: '#c:gears/iron',
+          D: 'minecraft:bucket'
         }
       },
       {
         id: 'shaped/wired_charger',
         output: 'enderio:wired_charger',
-        pattern: ['###', 'ABA', 'AAA'],
+        pattern: ['AAA', 'BCB', 'BBB'],
         key: {
-          '#': '#c:ingots/conductive_alloy',
-          A: '#c:ingots/dark_steel',
-          B: 'enderio:void_chassis'
+          A: '#c:ingots/conductive_alloy',
+          B: '#c:ingots/dark_steel',
+          C: 'enderio:void_chassis'
         }
       },
       {
         id: 'shaped/wireless_charger_antenna',
         output: 'enderio:wireless_charger_antenna',
-        pattern: [' # ', 'A#A', 'BCB'],
+        pattern: [' A ', 'BAB', 'CDC'],
         key: {
-          '#': '#c:ingots/pulsating_alloy',
-          A: '#c:nuggets/dark_steel',
-          B: '#c:ingots/conductive_alloy',
-          C: 'enderio:ender_resonator'
+          A: '#c:ingots/pulsating_alloy',
+          B: '#c:nuggets/dark_steel',
+          C: '#c:ingots/conductive_alloy',
+          D: 'enderio:ender_resonator'
         }
       },
       {
         id: 'shaped/wireless_charger_antenna_advanced',
         output: 'enderio:wireless_charger_antenna_advanced',
-        pattern: [' # ', 'A#A', 'BCB'],
+        pattern: [' A ', 'BAB', 'CDC'],
         key: {
-          '#': '#c:ingots/vibrant_alloy',
-          A: '#c:nuggets/dark_steel',
-          B: '#c:ingots/conductive_alloy',
-          C: 'enderio:sentient_ender'
+          A: '#c:ingots/vibrant_alloy',
+          B: '#c:nuggets/dark_steel',
+          C: '#c:ingots/conductive_alloy',
+          D: 'enderio:sentient_ender'
         }
       },
       {
         id: 'shaped/block_detector',
         output: 'enderio:block_detector',
-        pattern: ['###', 'ABA', '###'],
+        pattern: ['AAA', 'BCB', 'AAA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: '#c:dusts/redstone',
-          B: 'minecraft:observer'
+          A: '#c:ingots/dark_steel',
+          B: '#c:dusts/redstone',
+          C: 'minecraft:observer'
         }
       },
       {
         id: 'shaped/alloy_smelter_3',
         output: 'enderio:alloy_smelter',
-        pattern: ['#A#', 'ABA', '#C#'],
+        pattern: ['ABA', 'BCB', 'ADA'],
         key: {
-          '#': '#c:ingots/dark_steel',
-          A: 'techreborn:electric_furnace',
-          B: 'enderio:void_chassis',
-          C: '#c:gears/iron'
+          A: '#c:ingots/dark_steel',
+          B: 'techreborn:electric_furnace',
+          C: 'enderio:void_chassis',
+          D: '#c:gears/iron'
         }
       }
     ]
@@ -218,8 +218,31 @@ ServerEvents.recipes(e => {
           ],
           output: { count: 2, id: 'enderio:end_steel_ingot' }
         }
-      }
-    ]
+      },
+
+  // === Continuity & Industrial Continuity ===
+  {
+    id: "industrial/oritech_foundry/soularium_ingot",
+    json: {
+      "type": "oritech:foundry",
+      "ingredients": [
+        {
+          "item": "minecraft:soul_sand"
+        },
+        {
+          "tag": "c:ingots/gold"
+        }
+      ],
+      "results": [
+        {
+          "id": "enderio:soularium_ingot",
+          "count": 1
+        }
+      ],
+      "time": 80
+    }
+  }
+]
 
   SHAPED_RECIPES.forEach(r => {
     let rec = e

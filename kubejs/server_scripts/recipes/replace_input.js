@@ -1,5 +1,15 @@
 ServerEvents.recipes(e => {
   e.replaceInput(
+    { mod: 'astikorcartsredux', input: 'minecraft:hopper' },
+    'minecraft:hopper',
+    'horsepowered:wooden_hopper'
+  )
+  e.replaceInput(
+    { input: 'culturaldelights:mint' },
+    'culturaldelights:mint',
+    'born_in_chaos_v1:river_mint'
+  )
+  e.replaceInput(
     { input: '#c:ores/aluminum' },
     '#c:ores/aluminum',
     '#c:ores/bauxite'

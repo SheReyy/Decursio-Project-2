@@ -3,13 +3,13 @@
   "category": "misc",
   "group": "boat",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:dark_oak_planks"
     }
   },
   "pattern": [
-    "# #",
-    "###"
+    "A A",
+    "AAA"
   ],
   "result": {
     "count": 1,

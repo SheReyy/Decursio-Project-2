@@ -1,0 +1,45 @@
+{
+  "Restriction Data": {
+    "stage": "enderio",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [
+      "c:ores/osmium",
+      "c:raw_materials/osmium",
+      "c:nuggets/osmium",
+      "c:ingots/osmium",
+      "c:storage_blocks/osmium",
+      "c:storage_blocks/raw_osmium",
+      "c:dusts/osmium",
+      "c:ingots/osmiridium",
+      "c:nuggets/osmiridium"
+    ],
+    "modList": [
+      "enderio",
+      "enderstorage",
+      "dankstorage"
+    ],
+    "exceptionList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/osmium"
+      }
+    ],
+    "name": "enderio"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

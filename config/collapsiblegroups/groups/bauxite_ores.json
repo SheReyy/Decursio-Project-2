@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "bauxite_ores",
+  "name": {
+    "translate": "collapsible_groups.group.bauxite_ores",
+    "fallback": "Bauxite Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:bauxite_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

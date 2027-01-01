@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "ytech:entities/saber_tooth_tiger",
+  "pools": []
+}

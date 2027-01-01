@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "amber_ore",
+  "name": {
+    "translate": "collapsible_groups.group.amber_ore",
+    "fallback": "Amber Ore"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:amber_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

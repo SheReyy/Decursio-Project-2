@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
+    "A": {
       "tag": "minecraft:planks"
     },
     "I": {
@@ -15,7 +15,7 @@
   "pattern": [
     "I",
     "S",
-    "#"
+    "A"
   ],
   "result": {
     "count": 2,

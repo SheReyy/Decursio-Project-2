@@ -11,11 +11,379 @@
     ],
     "mobList": [],
     "containerList": [],
-    "blockReplacementList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:netherrack",
+        "block": "minecraft:ancient_debris"
+      }
+    ],
     "stage": "nether",
     "fluidList": [],
-    "itemList": [],
-    "tagList": [],
+    "itemList": [
+      {
+        "item": "minecraft:crimson_stem"
+      },
+      {
+        "item": "minecraft:crimson_hyphae"
+      },
+      {
+        "item": "minecraft:stripped_crimson_stem"
+      },
+      {
+        "item": "minecraft:stripped_crimson_hyphae"
+      },
+      {
+        "item": "minecraft:crimson_planks"
+      },
+      {
+        "item": "minecraft:crimson_stairs"
+      },
+      {
+        "item": "minecraft:crimson_slab"
+      },
+      {
+        "item": "minecraft:crimson_fence"
+      },
+      {
+        "item": "minecraft:crimson_fence_gate"
+      },
+      {
+        "item": "minecraft:crimson_door"
+      },
+      {
+        "item": "minecraft:crimson_trapdoor"
+      },
+      {
+        "item": "minecraft:crimson_pressure_plate"
+      },
+      {
+        "item": "minecraft:crimson_button"
+      },
+      {
+        "item": "minecraft:warped_stem"
+      },
+      {
+        "item": "minecraft:warped_hyphae"
+      },
+      {
+        "item": "minecraft:stripped_warped_stem"
+      },
+      {
+        "item": "minecraft:stripped_warped_hyphae"
+      },
+      {
+        "item": "minecraft:warped_planks"
+      },
+      {
+        "item": "minecraft:warped_stairs"
+      },
+      {
+        "item": "minecraft:warped_slab"
+      },
+      {
+        "item": "minecraft:warped_fence"
+      },
+      {
+        "item": "minecraft:warped_fence_gate"
+      },
+      {
+        "item": "minecraft:warped_door"
+      },
+      {
+        "item": "minecraft:warped_trapdoor"
+      },
+      {
+        "item": "minecraft:warped_pressure_plate"
+      },
+      {
+        "item": "minecraft:warped_button"
+      },
+      {
+        "item": "minecraft:netherrack"
+      },
+      {
+        "item": "minecraft:nether_bricks"
+      },
+      {
+        "item": "minecraft:cracked_nether_bricks"
+      },
+      {
+        "item": "minecraft:nether_brick_stairs"
+      },
+      {
+        "item": "minecraft:nether_brick_slab"
+      },
+      {
+        "item": "minecraft:nether_brick_wall"
+      },
+      {
+        "item": "minecraft:nether_brick_fence"
+      },
+      {
+        "item": "minecraft:chiseled_nether_bricks"
+      },
+      {
+        "item": "minecraft:red_nether_bricks"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_slab"
+      },
+      {
+        "item": "minecraft:polished_blackstone_stairs"
+      },
+      {
+        "item": "minecraft:blackstone_stairs"
+      },
+      {
+        "item": "minecraft:blackstone_slab"
+      },
+      {
+        "item": "minecraft:red_nether_brick_slab"
+      },
+      {
+        "item": "minecraft:red_nether_brick_stairs"
+      },
+      {
+        "item": "minecraft:red_nether_brick_wall"
+      },
+      {
+        "item": "minecraft:polished_blackstone_button"
+      },
+      {
+        "item": "minecraft:polished_blackstone_bricks"
+      },
+      {
+        "item": "minecraft:blackstone"
+      },
+      {
+        "item": "minecraft:gilded_blackstone"
+      },
+      {
+        "item": "minecraft:blackstone_wall"
+      },
+      {
+        "item": "minecraft:chiseled_polished_blackstone"
+      },
+      {
+        "item": "minecraft:polished_blackstone_slab"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_wall"
+      },
+      {
+        "item": "minecraft:cracked_polished_blackstone_bricks"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_stairs"
+      },
+      {
+        "item": "minecraft:polished_blackstone_wall"
+      },
+      {
+        "item": "minecraft:polished_blackstone_pressure_plate"
+      },
+      {
+        "item": "minecraft:polished_blackstone"
+      },
+      {
+        "item": "minecraft:crimson_nylium"
+      },
+      {
+        "item": "minecraft:shroomlight"
+      },
+      {
+        "item": "minecraft:crimson_roots"
+      },
+      {
+        "item": "minecraft:warped_nylium"
+      },
+      {
+        "item": "minecraft:soul_sand"
+      },
+      {
+        "item": "minecraft:warped_roots"
+      },
+      {
+        "item": "minecraft:nether_sprouts"
+      },
+      {
+        "item": "minecraft:soul_soil"
+      },
+      {
+        "item": "minecraft:ancient_debris"
+      },
+      {
+        "item": "minecraft:weeping_vines"
+      },
+      {
+        "item": "minecraft:twisting_vines"
+      },
+      {
+        "item": "minecraft:crimson_fungus"
+      },
+      {
+        "item": "minecraft:warped_fungus"
+      },
+      {
+        "item": "minecraft:nether_wart_block"
+      },
+      {
+        "item": "minecraft:warped_wart_block"
+      },
+      {
+        "item": "minecraft:netherite_upgrade_smithing_template"
+      },
+      {
+        "item": "complicated_bees:twisting_frame"
+      },
+      {
+        "item": "complicated_bees:twisted_upgrade"
+      },
+      {
+        "item": "complicated_bees:hot_frame"
+      },
+      {
+        "item": "minecraft:redstone_lamp"
+      },
+      {
+        "item": "minecraft:brewing_stand"
+      },
+      {
+        "item": "minecraft:beacon"
+      },
+      {
+        "item": "minecraft:netherite_scrap"
+      },
+      {
+        "item": "minecraft:netherite_ingot"
+      },
+      {
+        "item": "minecraft:netherite_boots"
+      },
+      {
+        "item": "minecraft:netherite_shovel"
+      },
+      {
+        "item": "minecraft:netherite_pickaxe"
+      },
+      {
+        "item": "minecraft:netherite_axe"
+      },
+      {
+        "item": "minecraft:netherite_hoe"
+      },
+      {
+        "item": "minecraft:netherite_sword"
+      },
+      {
+        "item": "minecraft:netherite_helmet"
+      },
+      {
+        "item": "minecraft:netherite_chestplate"
+      },
+      {
+        "item": "minecraft:netherite_leggings"
+      },
+      {
+        "item": "complicated_bees:deadly_frame"
+      },
+      {
+        "item": "yo_hooks:netherite_grappling_hook"
+      },
+      {
+        "item": "yo_hooks:netherite_hook_head"
+      },
+      {
+        "item": "complicated_bees:withered_upgrade"
+      },
+      {
+        "item": "bhc:wither_bone"
+      },
+      {
+        "item": "quiver:netherite_quiver"
+      },
+      {
+        "item": "metalbarrels:diamond_to_netherite"
+      },
+      {
+        "item": "metalbarrels:obsidian_to_netherite"
+      },
+      {
+        "item": "metalbarrels:iron_to_netherite"
+      },
+      {
+        "item": "metalbarrels:gold_to_netherite"
+      },
+      {
+        "item": "metalbarrels:copper_to_netherite"
+      },
+      {
+        "item": "metalbarrels:wood_to_netherite"
+      },
+      {
+        "item": "metalbarrels:silver_to_netherite"
+      },
+      {
+        "item": "metalbarrels:netherite_barrel"
+      },
+      {
+        "item": "metalbundles:netherite_bundle"
+      },
+      {
+        "item": "bhc:canister"
+      },
+      {
+        "item": "bhc:blue_heartpulse_belt"
+      },
+      {
+        "item": "bhc:green_heartpulse_belt"
+      },
+      {
+        "item": "bhc:yellow_heartpulse_belt"
+      },
+      {
+        "item": "bhc:red_heartpulse_belt"
+      },
+      {
+        "item": "bhc:red_heart_canister"
+      },
+      {
+        "item": "bhc:yellow_heart_canister"
+      },
+      {
+        "item": "bhc:green_heart_canister"
+      },
+      {
+        "item": "bhc:blue_heart_canister"
+      },
+      {
+        "item": "bhc:soul_heart_canister"
+      },
+      {
+        "item": "bhc:heart_amulet"
+      },
+      {
+        "item": "bhc:soul_heart_amulet"
+      },
+      {
+        "item": "launchers_and_arrows:modular_bow"
+      },
+      {
+        "item": "launchers_and_arrows:quick_bolt_thrower"
+      },
+      {
+        "item": "farmersdelight:netherite_knife"
+      }
+    ],
+    "tagList": [
+      "c:storage_blocks/netherite",
+      "c:storage_blocks/sulfur",
+      "c:plates/netherite",
+      "c:rods/netherite",
+      "c:nuggets/netherite",
+      "c:dusts/netherite",
+      "c:dusts/sulfur"
+    ],
     "modList": [],
     "exceptionList": [],
     "name": "nether"
@@ -24,7 +392,7 @@
     "advancedTooltips": "ADVANCED",
     "itemsTitle": "",
     "itemsPickupDelay": 60,
-    "hideInJEI_REI": false,
+    "hideInJEI_REI": true,
     "canPickupItems": false,
     "dropItemsFromInventory": false,
     "dropArmorFromInventory": false,

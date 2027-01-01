@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "thaumaturge:chests/treasure_rare",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "pool0",
+      "entries": [
+        {
+          "weight": 40,
+          "type": "minecraft:empty"
+        },
+        {
+          "name": "thaumaturge:loot_bag_rare",
+          "weight": 3,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:thaumium_sword",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:thaumium_pickaxe",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:thaumium_axe",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:thaumium_hoe",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:amulet_fancy",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:ring_fancy",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:girdle_fancy",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:ring_apprentice",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:amulet_vis",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "thaumaturge:curio_ancient",
+          "weight": 2,
+          "type": "minecraft:item"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "pool1",
+      "conditions": [
+        {
+          "chance": 0.0005,
+          "condition": "minecraft:random_chance"
+        }
+      ],
+      "entries": [
+        {
+          "value": "thaumaturge:gameplay/lore_book",
+          "type": "minecraft:loot_table"
+        }
+      ]
+    }
+  ]
+}

@@ -7,636 +7,636 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/fuel_generator_block',
         output: 'oritech:fuel_generator_block',
-        pattern: ['#A#', '#B#', 'CCC'],
+        pattern: ['ABA', 'ACA', 'DDD'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:flux_gate',
-          B: 'techreborn:diesel_generator',
-          C: 'oritech:carbon_plating_block'
+          A: '#c:ingots/desh',
+          B: 'oritech:flux_gate',
+          C: 'techreborn:diesel_generator',
+          D: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/steam_engine_block',
         output: 'oritech:steam_engine_block',
-        pattern: ['###', '#A#', 'BCB'],
+        pattern: ['AAA', 'ABA', 'CDC'],
         key: {
-          '#': '#c:ingots/electrum',
-          A: 'oritech:magnetic_coil',
-          B: '#c:ingots/desh',
-          C: 'techreborn:solid_fuel_generator'
+          A: '#c:ingots/electrum',
+          B: 'oritech:magnetic_coil',
+          C: '#c:ingots/desh',
+          D: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/foundry_block',
         output: 'oritech:foundry_block',
-        pattern: ['###', 'ABC', 'DED'],
+        pattern: ['AAA', 'BCD', 'EFE'],
         key: {
-          '#': '#c:ingots/desh',
-          A: '#c:circuits/ultimate',
-          B: '#oritech:plating',
-          C: 'mekanism:laser',
-          D: '#c:ingots/electrum',
-          E: 'oritech:motor'
+          A: '#c:ingots/desh',
+          B: '#c:circuits/ultimate',
+          C: '#oritech:plating',
+          D: 'mekanism:laser',
+          E: '#c:ingots/electrum',
+          F: 'oritech:motor'
         }
       },
       {
         id: 'shaped/machine_plating_block',
         output: Item.of('oritech:machine_plating_block', 2),
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/constantan',
-          A: '#c:plates/advanced_alloy',
-          B: '#c:ingots/tungstensteel'
+          A: '#c:ingots/constantan',
+          B: '#c:plates/advanced_alloy',
+          C: '#c:ingots/tungstensteel'
         }
       },
       {
         id: 'shaped/nickel_plating_block',
         output: Item.of('oritech:nickel_plating_block', 2),
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/electrum',
-          A: '#c:plates/advanced_alloy',
-          B: 'emendatusenigmatica:tungstensteel_ingot'
+          A: '#c:ingots/electrum',
+          B: '#c:plates/advanced_alloy',
+          C: 'emendatusenigmatica:tungstensteel_ingot'
         }
       },
       {
         id: 'shaped/iron_plating_block',
         output: Item.of('oritech:iron_plating_block', 2),
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/invar',
-          A: '#c:plates/advanced_alloy',
-          B: '#c:ingots/tungstensteel'
+          A: '#c:ingots/invar',
+          B: '#c:plates/advanced_alloy',
+          C: '#c:ingots/tungstensteel'
         }
       },
       {
         id: 'shaped/jetpack',
         output: 'oritech:jetpack',
-        pattern: ['#A#', '#B#', 'C C'],
+        pattern: ['ABA', 'ACA', 'D D'],
         key: {
-          '#': '#c:ingots/refined_iron',
-          A: 'techreborn:advanced_circuit',
-          B: 'techreborn:low_voltage_su',
-          C: '#c:dusts/glowstone'
+          A: '#c:ingots/refined_iron',
+          B: 'techreborn:advanced_circuit',
+          C: 'techreborn:low_voltage_su',
+          D: '#c:dusts/glowstone'
         }
       },
       {
         id: 'shaped/exo_boots',
         output: 'oritech:exo_boots',
-        pattern: ['# #', 'A A'],
-        key: { '#': '#c:plates/carbon', A: 'techreborn:rubber' }
+        pattern: ['A A', 'B B'],
+        key: { A: '#c:plates/carbon', B: 'techreborn:rubber' }
       },
       {
         id: 'shaped/assembler_block',
         output: 'oritech:assembler_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'techreborn:auto_crafting_table',
-          B: '#c:ingots/adamant',
-          C: 'oritech:motor',
-          D: '#oritech:plating'
+          A: '#c:ingots/desh',
+          B: 'techreborn:auto_crafting_table',
+          C: '#c:ingots/adamant',
+          D: 'oritech:motor',
+          E: '#oritech:plating'
         }
       },
       {
         id: 'shaped/fragment_forge_block',
         output: 'oritech:fragment_forge_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/desh',
-          A: '#c:plates/plastic',
-          B: 'oritech:flux_gate',
-          C: 'oritech:motor',
-          D: 'oritech:carbon_plating_block'
+          A: '#c:ingots/desh',
+          B: '#c:plates/plastic',
+          C: 'oritech:flux_gate',
+          D: 'oritech:motor',
+          E: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/centrifuge_block',
         output: 'oritech:centrifuge_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:motor',
-          B: '#oritech:plating',
-          C: 'oritech:processing_unit',
-          D: 'techreborn:industrial_centrifuge'
+          A: '#c:ingots/desh',
+          B: 'oritech:motor',
+          C: '#oritech:plating',
+          D: 'oritech:processing_unit',
+          E: 'techreborn:industrial_centrifuge'
         }
       },
       {
         id: 'shaped/machine_core_1',
         output: 'oritech:machine_core_1',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#minecraft:planks',
-          A: '#c:glass',
-          B: 'mekanism:energy_tablet'
+          A: '#minecraft:planks',
+          B: '#c:glass',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/machine_core_2',
         output: 'oritech:machine_core_2',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: '#c:glass',
-          B: 'mekanism:energy_tablet'
+          A: '#c:ingots/adamant',
+          B: '#c:glass',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/machine_core_3',
         output: 'oritech:machine_core_3',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: '#c:carbon_fibre',
-          B: 'mekanism:energy_tablet'
+          A: '#c:ingots/adamant',
+          B: '#c:carbon_fibre',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/machine_core_4',
         output: 'oritech:machine_core_4',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: 'oritech:enderic_compound',
-          B: 'mekanism:energy_tablet'
+          A: '#c:ingots/adamant',
+          B: 'oritech:enderic_compound',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/machine_core_5',
         output: 'oritech:machine_core_5',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: 'oritech:advanced_computing_engine',
-          B: 'mekanism:energy_tablet'
+          A: '#c:ingots/adamant',
+          B: 'oritech:advanced_computing_engine',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/machine_core_6',
         output: 'oritech:machine_core_6',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/duratium',
-          A: 'oritech:dubios_container',
-          B: 'mekanism:energy_tablet'
+          A: '#c:ingots/duratium',
+          B: 'oritech:dubios_container',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/metal_beam_block',
         output: Item.of('oritech:metal_beam_block', 6),
-        pattern: ['#A#', '#A#', 'BAB'],
-        key: { '#': '#c:ingots/steel', A: '#c:carbon_fibre', B: '#c:ingots/desh' }
+        pattern: ['ABA', 'ABA', 'CBC'],
+        key: { A: '#c:ingots/steel', B: '#c:carbon_fibre', C: '#c:ingots/desh' }
       },
       {
         id: 'shaped/machine_core_7',
         output: 'oritech:machine_core_7',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': 'oritech:prometheum_ingot',
-          A: 'oritech:superconductor',
-          B: 'mekanism:energy_tablet'
+          A: 'oritech:prometheum_ingot',
+          B: 'oritech:superconductor',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/small_tank_block',
         output: 'oritech:small_tank_block',
-        pattern: ['###', 'ABA', '###'],
+        pattern: ['AAA', 'BCB', 'AAA'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:fluid_pipe',
-          B: '#c:glass_blocks'
+          A: '#c:ingots/desh',
+          B: 'oritech:fluid_pipe',
+          C: '#c:glass_blocks'
         }
       },
       {
         id: 'shaped/refinery_module_block',
         output: 'oritech:refinery_module_block',
-        pattern: ['##A', '#BA', 'CDC'],
+        pattern: ['AAB', 'ACB', 'DED'],
         key: {
-          '#': '#c:glass',
-          A: '#c:ingots/energite',
-          B: 'oritech:metal_beam_block',
-          C: '#c:silicon',
-          D: 'oritech:small_tank_block'
+          A: '#c:glass',
+          B: '#c:ingots/energite',
+          C: 'oritech:metal_beam_block',
+          D: '#c:silicon',
+          E: 'oritech:small_tank_block'
         }
       },
       {
         id: 'shaped/laser_arm_block',
         output: 'oritech:laser_arm_block',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': '#c:carbon_fibre',
-          A: 'oritech:enderic_lens',
-          B: 'oritech:processing_unit',
-          C: '#oritech:plating',
-          D: '#c:ingots/desh',
-          E: 'oritech:motor'
+          A: '#c:carbon_fibre',
+          B: 'oritech:enderic_lens',
+          C: 'oritech:processing_unit',
+          D: '#oritech:plating',
+          E: '#c:ingots/desh',
+          F: 'oritech:motor'
         }
       },
       {
         id: 'shaped/refinery_block',
         output: 'oritech:refinery_block',
-        pattern: ['###', 'ABA', 'CCC'],
+        pattern: ['AAA', 'BCB', 'DDD'],
         key: {
-          '#': '#c:ingots/energite',
-          A: 'oritech:motor',
-          B: '#oritech:plating',
-          C: 'oritech:refinery_module_block'
+          A: '#c:ingots/energite',
+          B: 'oritech:motor',
+          C: '#oritech:plating',
+          D: 'oritech:refinery_module_block'
         }
       },
       {
         id: 'shaped/reactor_wall',
         output: Item.of('oritech:reactor_wall', 4),
-        pattern: ['#A#', 'ABA', '#A#'],
-        key: { '#': '#c:ingots/lead', A: '#oritech:plating', B: '#c:ingots/nickel' }
+        pattern: ['ABA', 'BCB', 'ABA'],
+        key: { A: '#c:ingots/lead', B: '#oritech:plating', C: '#c:ingots/nickel' }
       },
       {
         id: 'shaped/augment_application_block',
         output: 'oritech:augment_application_block',
-        pattern: ['#A#', 'BCB', 'BDB'],
+        pattern: ['ABA', 'CDC', 'CEC'],
         key: {
-          '#': 'oritech:processing_unit',
-          A: 'oritech:advanced_computing_engine',
-          B: '#c:ingots/desh',
-          C: 'oritech:carbon_plating_block',
-          D: 'oritech:flux_gate'
+          A: 'oritech:processing_unit',
+          B: 'oritech:advanced_computing_engine',
+          C: '#c:ingots/desh',
+          D: 'oritech:carbon_plating_block',
+          E: 'oritech:flux_gate'
         }
       },
       {
         id: 'shaped/bio_generator_block',
         output: 'oritech:bio_generator_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/electrum',
-          A: '#c:ingots/desh',
-          B: '#c:chests/wooden',
-          C: 'oritech:magnetic_coil',
-          D: 'techreborn:solid_fuel_generator'
+          A: '#c:ingots/electrum',
+          B: '#c:ingots/desh',
+          C: '#c:chests/wooden',
+          D: 'oritech:magnetic_coil',
+          E: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/lava_generator_block',
         output: 'oritech:lava_generator_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/electrum',
-          A: '#c:ingots/desh',
-          B: 'oritech:small_tank_block',
-          C: 'oritech:magnetic_coil',
-          D: 'techreborn:solid_fuel_generator'
+          A: '#c:ingots/electrum',
+          B: '#c:ingots/desh',
+          C: 'oritech:small_tank_block',
+          D: 'oritech:magnetic_coil',
+          E: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/steam_boiler_addon',
         output: 'oritech:steam_boiler_addon',
-        pattern: ['###', '#A#', 'BCB'],
+        pattern: ['AAA', 'ABA', 'CDC'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:fluid_pipe',
-          B: '#c:ingots/adamant',
-          C: 'ae2:silicon'
+          A: '#c:ingots/desh',
+          B: 'oritech:fluid_pipe',
+          C: '#c:ingots/adamant',
+          D: 'ae2:silicon'
         }
       },
       {
         id: 'shaped/drone_port_block',
         output: 'oritech:drone_port_block',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'ad_astra:launch_pad',
-          B: 'oritech:advanced_computing_engine',
-          C: 'oritech:superconductor',
-          D: '#oritech:plating'
+          A: '#c:ingots/desh',
+          B: 'ad_astra:launch_pad',
+          C: 'oritech:advanced_computing_engine',
+          D: 'oritech:superconductor',
+          E: '#oritech:plating'
         }
       },
       {
         id: 'shaped/machine_extender',
         output: 'oritech:machine_extender',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:machine_core_2',
-          B: '#c:ingots/duratium'
+          A: '#c:ingots/desh',
+          B: 'oritech:machine_core_2',
+          C: '#c:ingots/duratium'
         }
       },
       {
         id: 'shaped/particle_collector_block',
         output: 'oritech:particle_collector_block',
-        pattern: ['###', 'ABA', 'CCC'],
+        pattern: ['AAA', 'BCB', 'DDD'],
         key: {
-          '#': 'oritech:superconductor',
-          A: 'oritech:heisenberg_compensator',
-          B: 'techreborn:quantum_solar_panel',
-          C: 'oritech:carbon_plating_block'
+          A: 'oritech:superconductor',
+          B: 'oritech:heisenberg_compensator',
+          C: 'techreborn:quantum_solar_panel',
+          D: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/unstable_container',
         output: 'oritech:unstable_container',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:ingots/duratium',
-          A: 'oritech:super_ai_chip',
-          B: 'oritech:flux_gate',
-          C: 'oritech:large_storage_block'
+          A: '#c:ingots/duratium',
+          B: 'oritech:super_ai_chip',
+          C: 'oritech:flux_gate',
+          D: 'oritech:large_storage_block'
         }
       },
       {
         id: 'shaped/transparent_item_pipe',
         output: Item.of('oritech:transparent_item_pipe', 6),
-        pattern: ['###', 'ABA', '###'],
+        pattern: ['AAA', 'BCB', 'AAA'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: '#c:glass_blocks',
-          B: '#c:ingots/nickel'
+          A: '#c:ingots/adamant',
+          B: '#c:glass_blocks',
+          C: '#c:ingots/nickel'
         }
       },
       {
         id: 'shaped/item_pipe',
         output: Item.of('oritech:item_pipe', 6),
-        pattern: ['###', 'AAA', '###'],
-        key: { '#': '#c:ingots/adamant', A: '#c:ingots/nickel' }
+        pattern: ['AAA', 'BBB', 'AAA'],
+        key: { A: '#c:ingots/adamant', B: '#c:ingots/nickel' }
       },
       {
         id: 'shaped/fluid_pipe_3',
         output: Item.of('oritech:fluid_pipe', 6),
-        pattern: ['###', 'AAA', '###'],
-        key: { '#': '#c:ingots/adamant', A: '#c:silicon' }
+        pattern: ['AAA', 'BBB', 'AAA'],
+        key: { A: '#c:ingots/adamant', B: '#c:silicon' }
       },
       {
         id: 'shaped/exo_leggings',
         output: 'oritech:exo_leggings',
-        pattern: ['###', 'A A', 'B B'],
+        pattern: ['AAA', 'B B', 'C C'],
         key: {
-          '#': '#c:plates/carbon',
-          A: 'immersiveengineering:toolupgrade_skyhook_slope',
-          B: 'techreborn:rubber'
+          A: '#c:plates/carbon',
+          B: 'immersiveengineering:toolupgrade_skyhook_slope',
+          C: 'techreborn:rubber'
         }
       },
       {
         id: 'shaped/exo_chestplate',
         output: 'oritech:exo_chestplate',
-        pattern: ['# #', 'ABA', 'ACA'],
+        pattern: ['A A', 'BCB', 'BDB'],
         key: {
-          '#': 'techreborn:rubber',
-          A: '#c:plates/carbon',
-          B: 'techreborn:lithium_ion_batpack',
-          C: 'techreborn:energy_crystal'
+          A: 'techreborn:rubber',
+          B: '#c:plates/carbon',
+          C: 'techreborn:lithium_ion_batpack',
+          D: 'techreborn:energy_crystal'
         }
       },
       {
         id: 'shaped/exo_helmet',
         output: 'oritech:exo_helmet',
-        pattern: ['###', 'A A'],
-        key: { '#': '#c:plates/carbon', A: 'astralsorcery:glass_lens' }
+        pattern: ['AAA', 'B B'],
+        key: { A: '#c:plates/carbon', B: 'astralsorcery:glass_lens' }
       },
       {
         id: 'shaped/exo_jetpack',
         output: 'oritech:exo_jetpack',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:plates/carbon',
-          A: 'oritech:exo_chestplate',
-          B: 'techreborn:energy_flow_chip',
-          C: 'techreborn:lapotron_crystal',
-          D: 'oritech:jetpack'
+          A: '#c:plates/carbon',
+          B: 'oritech:exo_chestplate',
+          C: 'techreborn:energy_flow_chip',
+          D: 'techreborn:lapotron_crystal',
+          E: 'oritech:jetpack'
         }
       },
       {
         id: 'shaped/carbon_plating_block',
         output: Item.of('oritech:carbon_plating_block', 2),
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': 'oritech:reinforced_carbon_sheet',
-          A: '#c:plates/advanced_alloy',
-          B: '#c:ingots/tungstensteel'
+          A: 'oritech:reinforced_carbon_sheet',
+          B: '#c:plates/advanced_alloy',
+          C: '#c:ingots/tungstensteel'
         }
       },
       {
         id: 'shaped/atomic_forge_block',
         output: 'oritech:atomic_forge_block',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': 'oritech:flux_gate',
-          A: '#c:ingots/duratium',
-          B: '#c:plates/plastic',
-          C: 'oritech:enderic_compound',
-          D: 'oritech:carbon_plating_block'
+          A: 'oritech:flux_gate',
+          B: '#c:ingots/duratium',
+          C: '#c:plates/plastic',
+          D: 'oritech:enderic_compound',
+          E: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/accelerator_controller',
         output: 'oritech:accelerator_controller',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/duratium',
-          A: 'oritech:flux_gate',
-          B: 'techreborn:block_placer',
-          C: 'oritech:accelerator_motor',
-          D: 'oritech:carbon_plating_block'
+          A: '#c:ingots/duratium',
+          B: 'oritech:flux_gate',
+          C: 'techreborn:block_placer',
+          D: 'oritech:accelerator_motor',
+          E: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/accelerator_ring',
         output: 'oritech:accelerator_ring',
-        pattern: [' # ', '#A#', 'BCC'],
+        pattern: [' A ', 'ABA', 'CDD'],
         key: {
-          '#': '#c:ingots/steel',
-          A: 'oritech:enderic_lens',
-          B: 'oritech:superconductor',
-          C: 'oritech:industrial_glass_block'
+          A: '#c:ingots/steel',
+          B: 'oritech:enderic_lens',
+          C: 'oritech:superconductor',
+          D: 'oritech:industrial_glass_block'
         }
       },
       {
         id: 'shaped/enchantment_catalyst_block',
         output: 'oritech:enchantment_catalyst_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': 'oritech:fluxite',
-          A: '#c:ingots/adamant',
-          B: 'oritech:super_ai_chip',
-          C: 'oritech:carbon_plating_block',
-          D: 'enderio:enchanter'
+          A: 'oritech:fluxite',
+          B: '#c:ingots/adamant',
+          C: 'oritech:super_ai_chip',
+          D: 'oritech:carbon_plating_block',
+          E: 'enderio:enchanter'
         }
       },
       {
         id: 'shaped/enchanter_block',
         output: 'oritech:enchanter_block',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': '#c:ingots/adamant',
-          A: 'minecraft:book',
-          B: '#c:ingots/energite',
-          C: 'oritech:enchantment_catalyst_block',
-          D: 'oritech:carbon_plating_block',
-          E: '#c:ingots/duratium'
+          A: '#c:ingots/adamant',
+          B: 'minecraft:book',
+          C: '#c:ingots/energite',
+          D: 'oritech:enchantment_catalyst_block',
+          E: 'oritech:carbon_plating_block',
+          F: '#c:ingots/duratium'
         }
       },
       {
         id: 'shaped/hand_drill',
         output: 'oritech:hand_drill',
-        pattern: [' #A', '#B#', 'CDD'],
+        pattern: [' AB', 'ACA', 'DEE'],
         key: {
-          '#': 'oritech:enderic_compound',
-          A: '#c:ingots/adamant',
-          B: 'oritech:basic_battery',
-          C: 'oritech:motor',
-          D: '#c:ingots/steel'
+          A: 'oritech:enderic_compound',
+          B: '#c:ingots/adamant',
+          C: 'oritech:basic_battery',
+          D: 'oritech:motor',
+          E: '#c:ingots/steel'
         }
       },
       {
         id: 'shaped/reactor_controller',
         output: 'oritech:reactor_controller',
-        pattern: ['###', 'ABA', '#C#'],
+        pattern: ['AAA', 'BCB', 'ADA'],
         key: {
-          '#': 'oritech:reactor_wall',
-          A: 'mekanism:ultimate_control_circuit',
-          B: 'ae2:terminal',
-          C: 'oritech:super_ai_chip'
+          A: 'oritech:reactor_wall',
+          B: 'mekanism:ultimate_control_circuit',
+          C: 'ae2:terminal',
+          D: 'oritech:super_ai_chip'
         }
       },
       {
         id: 'shaped/reactor_energy_port',
         output: 'oritech:reactor_energy_port',
-        pattern: ['#A#', '#B#', '#C#'],
+        pattern: ['ABA', 'ACA', 'ADA'],
         key: {
-          '#': 'oritech:reactor_wall',
-          A: 'mekanismgenerators:fission_reactor_port',
-          B: 'mekanismgenerators:electromagnetic_coil',
-          C: 'oritech:energy_pipe'
+          A: 'oritech:reactor_wall',
+          B: 'mekanismgenerators:fission_reactor_port',
+          C: 'mekanismgenerators:electromagnetic_coil',
+          D: 'oritech:energy_pipe'
         }
       },
       {
         id: 'shaped/reactor_redstone_port',
         output: 'oritech:reactor_redstone_port',
-        pattern: ['#A#', '#B#', '#C#'],
+        pattern: ['ABA', 'ACA', 'ADA'],
         key: {
-          '#': 'oritech:reactor_wall',
-          A: 'mekanismgenerators:fission_reactor_port',
-          B: 'immersiveengineering:rs_engineering',
-          C: 'integrateddynamics:cable'
+          A: 'oritech:reactor_wall',
+          B: 'mekanismgenerators:fission_reactor_port',
+          C: 'immersiveengineering:rs_engineering',
+          D: 'integrateddynamics:cable'
         }
       },
       {
         id: 'shaped/destroyer_block',
         output: 'oritech:destroyer_block',
-        pattern: ['#A#', '#B#', 'CCC'],
+        pattern: ['ABA', 'ACA', 'DDD'],
         key: {
-          '#': 'oritech:motor',
-          A: 'oritech:laser_arm_block',
-          B: 'techreborn:block_breaker',
-          C: 'oritech:carbon_plating_block'
+          A: 'oritech:motor',
+          B: 'oritech:laser_arm_block',
+          C: 'techreborn:block_breaker',
+          D: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/placer_block',
         output: 'oritech:placer_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:processing_unit',
-          B: 'techreborn:block_placer',
-          C: 'oritech:motor',
-          D: '#oritech:plating'
+          A: '#c:ingots/desh',
+          B: 'oritech:processing_unit',
+          C: 'techreborn:block_placer',
+          D: 'oritech:motor',
+          E: '#oritech:plating'
         }
       },
       {
         id: 'shaped/machine_frame_block',
         output: Item.of('oritech:machine_frame_block', 16),
-        pattern: [' # ', 'A#A', ' # '],
-        key: { '#': 'minecraft:iron_bars', A: '#c:ingots/desh' }
+        pattern: [' A ', 'BAB', ' A '],
+        key: { A: 'minecraft:iron_bars', B: '#c:ingots/desh' }
       },
       {
         id: 'shaped/cooler_block',
         output: 'oritech:cooler_block',
-        pattern: ['#AA', '#BA', 'CDC'],
+        pattern: ['ABB', 'ACB', 'DED'],
         key: {
-          '#': '#c:glass',
-          A: '#c:ingots/desh',
-          B: 'techreborn:vacuum_freezer',
-          C: '#oritech:plating',
-          D: 'oritech:motor'
+          A: '#c:glass',
+          B: '#c:ingots/desh',
+          C: 'techreborn:vacuum_freezer',
+          D: '#oritech:plating',
+          E: 'oritech:motor'
         }
       },
       {
         id: 'shaped/small_storage_block',
         output: 'oritech:small_storage_block',
-        pattern: ['###', 'ABA', 'CCC'],
+        pattern: ['AAA', 'BCB', 'DDD'],
         key: {
-          '#': '#c:ingots/desh',
-          A: '#c:silicon',
-          B: 'oritech:magnetic_coil',
-          C: 'oritech:basic_battery'
+          A: '#c:ingots/desh',
+          B: '#c:silicon',
+          C: 'oritech:magnetic_coil',
+          D: 'oritech:basic_battery'
         }
       },
       {
         id: 'shaped/deep_drill_block',
         output: 'oritech:deep_drill_block',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': '#c:ingots/duratium',
-          A: 'oritech:overcharged_crystal',
-          B: 'oritech:motor',
-          C: 'oritech:heisenberg_compensator',
-          D: 'oritech:carbon_plating_block'
+          A: '#c:ingots/duratium',
+          B: 'oritech:overcharged_crystal',
+          C: 'oritech:motor',
+          D: 'oritech:heisenberg_compensator',
+          E: 'oritech:carbon_plating_block'
         }
       },
       {
         id: 'shaped/powered_furnace_block',
         output: 'oritech:powered_furnace_block',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:magnetic_coil',
-          B: 'techreborn:iron_furnace',
-          C: '#c:silicon',
-          D: '#oritech:plating'
+          A: '#c:ingots/desh',
+          B: 'oritech:magnetic_coil',
+          C: 'techreborn:iron_furnace',
+          D: '#c:silicon',
+          E: '#oritech:plating'
         }
       },
       {
         id: 'shaped/pump_block',
         output: 'oritech:pump_block',
-        pattern: ['###', '#A#', 'BCB'],
+        pattern: ['AAA', 'ABA', 'CDC'],
         key: {
-          '#': '#c:ingots/desh',
-          A: 'oritech:motor',
-          B: '#c:silicon',
-          C: '#oritech:plating'
+          A: '#c:ingots/desh',
+          B: 'oritech:motor',
+          C: '#c:silicon',
+          D: '#oritech:plating'
         }
       },
       {
         id: 'shaped/charger_block',
         output: 'oritech:charger_block',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': '#c:chests/wooden',
-          A: 'mekanism:chargepad',
-          B: 'oritech:energy_pipe',
-          C: 'oritech:processing_unit',
-          D: '#oritech:plating'
+          A: '#c:chests/wooden',
+          B: 'mekanism:chargepad',
+          C: 'oritech:energy_pipe',
+          D: 'oritech:processing_unit',
+          E: '#oritech:plating'
         }
       },
       {
         id: 'shaped/reactor_heat_pipe',
         output: 'oritech:reactor_heat_pipe',
-        pattern: [' # ', '#A#', ' # '],
-        key: { '#': '#c:ingots/brass', A: '#c:ingots/electrum' }
+        pattern: [' A ', 'ABA', ' A '],
+        key: { A: '#c:ingots/brass', B: '#c:ingots/electrum' }
       },
       {
         id: 'shaped/reactor_condenser',
         output: 'oritech:reactor_condenser',
-        pattern: ['###', 'ABA', 'ABA'],
+        pattern: ['AAA', 'BCB', 'BCB'],
         key: {
-          '#': 'oritech:reactor_wall',
-          A: '#c:glass_blocks',
-          B: 'mekanismgenerators:saturating_condenser'
+          A: 'oritech:reactor_wall',
+          B: '#c:glass_blocks',
+          C: 'mekanismgenerators:saturating_condenser'
         }
       },
       {
         id: 'shaped/energite_ingot',
         output: 'oritech:energite_ingot',
-        pattern: ['###', '###', '###'],
-        key: { '#': '#c:nuggets/energite' }
+        pattern: ['AAA', 'AAA', 'AAA'],
+        key: { A: '#c:nuggets/energite' }
       }
     ]
 
@@ -983,12 +983,12 @@ ServerEvents.recipes(e => {
         json: {
           type: 'minecraft:crafting_shaped',
           category: 'misc',
-          pattern: ['#A#', '#B#', '#C#'],
+          pattern: ['ABA', 'ACA', 'ADA'],
           key: {
-            '#': { item: 'oritech:reactor_wall' },
-            A: { item: 'mekanismgenerators:fission_reactor_port' },
-            B: { item: 'mekanismgenerators:fission_fuel_assembly' },
-            C: [
+            A: { item: 'oritech:reactor_wall' },
+            B: { item: 'mekanismgenerators:fission_reactor_port' },
+            C: { item: 'mekanismgenerators:fission_fuel_assembly' },
+            D: [
               { item: 'oritech:item_pipe' },
               { item: 'oritech:transparent_item_pipe' }
             ]
@@ -1001,12 +1001,12 @@ ServerEvents.recipes(e => {
         json: {
           type: 'minecraft:crafting_shaped',
           category: 'misc',
-          pattern: ['#A#', '#B#', '#C#'],
+          pattern: ['ABA', 'ACA', 'ADA'],
           key: {
-            '#': { item: 'oritech:reactor_wall' },
-            A: { item: 'mekanismgenerators:fission_reactor_port' },
-            B: { item: 'mekanismgenerators:saturating_condenser' },
-            C: [
+            A: { item: 'oritech:reactor_wall' },
+            B: { item: 'mekanismgenerators:fission_reactor_port' },
+            C: { item: 'mekanismgenerators:saturating_condenser' },
+            D: [
               { item: 'oritech:item_pipe' },
               { item: 'oritech:transparent_item_pipe' }
             ]

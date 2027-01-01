@@ -1,0 +1,30 @@
+{
+  "key": "lead",
+  "category": "metal",
+  "primary": 4.2,
+  "secondary": 3.6,
+  "tertiary": 2.5,
+  "durability": 190,
+  "integrityCost": 2,
+  "integrityGain": 4,
+  "magicCapacity": 72,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 4.8,
+  "tints": {
+    "glyph": "575569",
+    "texture": "575569"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "tag": "c:ingots/lead"
+  },
+  "effects": {
+    "crushing": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:wood"
+  }
+}

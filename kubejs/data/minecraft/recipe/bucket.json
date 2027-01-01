@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:iron_ingot"
     }
   },
   "pattern": [
-    "# #",
-    " # "
+    "A A",
+    " A "
   ],
   "result": {
     "count": 1,

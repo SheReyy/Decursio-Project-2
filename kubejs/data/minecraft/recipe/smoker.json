@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "tag": "minecraft:logs"
     },
     "X": {
@@ -10,9 +10,9 @@
     }
   },
   "pattern": [
-    " # ",
-    "#X#",
-    " # "
+    " A ",
+    "AXA",
+    " A "
   ],
   "result": {
     "count": 1,

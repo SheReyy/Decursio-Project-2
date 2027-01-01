@@ -7,43 +7,43 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/steel_shears',
         output: 'railcraft:steel_shears',
-        pattern: [' # ', 'A #', 'AA '],
-        key: { A: 'emendatusenigmatica:steel_ingot', '#': '#c:plates/steel' }
+        pattern: [' A ', 'B A', 'BB '],
+        key: { B: 'emendatusenigmatica:steel_ingot', A: '#c:plates/steel' }
       },
       {
         id: 'shaped/locomotive_detector',
         output: 'railcraft:locomotive_detector',
-        pattern: ['###', '#A#', '###'],
-        key: { '#': 'embers:archaic_bricks', A: 'minecraft:stone_pressure_plate' }
+        pattern: ['AAA', 'ABA', 'AAA'],
+        key: { A: 'embers:archaic_bricks', B: 'minecraft:stone_pressure_plate' }
       },
       {
         id: 'shaped/steam_locomotive',
         output: 'railcraft:steam_locomotive',
-        pattern: ['##A', '##A', 'BCC'],
+        pattern: ['AAB', 'AAB', 'CDD'],
         key: {
-          '#': '#railcraft:iron_tank_wall',
-          A: 'embers:archaic_bricks',
-          B: 'minecraft:iron_bars',
-          C: 'minecraft:minecart'
+          A: '#railcraft:iron_tank_wall',
+          B: 'embers:archaic_bricks',
+          C: 'minecraft:iron_bars',
+          D: 'minecraft:minecart'
         }
       },
       {
         id: 'shaped/manual_rolling_machine',
         output: 'railcraft:manual_rolling_machine',
-        pattern: ['###', 'ABA', 'CDC'],
+        pattern: ['AAA', 'BCB', 'DED'],
         key: {
-          '#': 'minecraft:piston',
-          A: '#c:stripped_logs',
-          B: 'minecraft:crafting_table',
-          C: '#c:gears/brass',
-          D: 'immersiveengineering:component_iron'
+          A: 'minecraft:piston',
+          B: '#c:stripped_logs',
+          C: 'minecraft:crafting_table',
+          D: '#c:gears/brass',
+          E: 'immersiveengineering:component_iron'
         }
       },
       {
         id: 'shaped/water_tank_siding',
         output: Item.of('railcraft:water_tank_siding', 6),
-        pattern: ['###', 'ABA', '###'],
-        key: { '#': '#minecraft:planks', A: '#c:ingots/iron', B: '#c:slime_balls' }
+        pattern: ['AAA', 'BCB', 'AAA'],
+        key: { A: '#minecraft:planks', B: '#c:ingots/iron', C: '#c:slime_balls' }
       }
     ]
 
@@ -190,7 +190,927 @@ ServerEvents.recipes(e => {
           fluid_output: { amount: 1, id: 'railcraft:steam' }
         }
       }
-    ]
+        ,
+    {
+      id: 'fw_barrel/wooden_tie',
+      json: {"type":"firstworks:barrel_processing","ingredient":{"tag":"minecraft:wooden_slabs"},"input_count":2,"fluid":"immersiveengineering:creosote","fluid_amount":125,"result":{"id":"railcraft:wooden_tie","count":1},"duration":600,"sealed":true}
+    },
+
+  // === Continuity & Industrial Continuity ===
+  {
+    id: "industrial/tr_rolling_machine/rc_advanced_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:dusts/redstone"
+        },
+        "b": {
+          "tag": "c:ingots/gold"
+        }
+      },
+      "result": {
+        "id": "railcraft:advanced_rail",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_black_post",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a a",
+        "aaa",
+        "a a"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/iron"
+        }
+      },
+      "result": {
+        "id": "railcraft:black_post",
+        "count": 16
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_brass_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/brass"
+        }
+      },
+      "result": {
+        "id": "railcraft:brass_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_bronze_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/bronze"
+        }
+      },
+      "result": {
+        "id": "railcraft:bronze_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_bronze_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/bronze"
+        },
+        "b": {
+          "tag": "c:ingots/bronze"
+        }
+      },
+      "result": {
+        "id": "railcraft:standard_rail",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_bushing_gear_bronze",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "aa",
+        "aa"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/bronze"
+        }
+      },
+      "result": {
+        "id": "railcraft:bushing_gear",
+        "count": 4
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_carbon_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": [
+          {
+            "item": "minecraft:coal"
+          },
+          {
+            "item": "minecraft:charcoal"
+          }
+        ]
+      },
+      "result": {
+        "id": "railcraft:carbon_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_charge_spool_large",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:storage_blocks/copper"
+        }
+      },
+      "result": {
+        "id": "railcraft:charge_spool_large",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_charge_spool_small",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/copper"
+        }
+      },
+      "result": {
+        "id": "railcraft:charge_spool_small",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_copper_electric_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/copper"
+        },
+        "b": {
+          "tag": "c:ingots/copper"
+        }
+      },
+      "result": {
+        "id": "railcraft:electric_rail",
+        "count": 6
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_copper_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/copper"
+        }
+      },
+      "result": {
+        "id": "railcraft:copper_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_electric_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "abc",
+        "abc",
+        "abc"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/steel"
+        },
+        "b": {
+          "tag": "c:ingots/copper"
+        },
+        "c": {
+          "tag": "c:ingots/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:electric_rail",
+        "count": 12
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_gold_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/gold"
+        }
+      },
+      "result": {
+        "id": "railcraft:gold_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_invar_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/invar"
+        }
+      },
+      "result": {
+        "id": "railcraft:invar_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_invar_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/invar"
+        },
+        "b": {
+          "tag": "c:ingots/invar"
+        }
+      },
+      "result": {
+        "id": "railcraft:standard_rail",
+        "count": 12
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_invar_reinforced_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "abc",
+        "abc",
+        "abc"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/invar"
+        },
+        "b": {
+          "tag": "c:dusts/obsidian"
+        },
+        "c": {
+          "tag": "c:ingots/invar"
+        }
+      },
+      "result": {
+        "id": "railcraft:reinforced_rail",
+        "count": 4
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_iron_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/iron"
+        }
+      },
+      "result": {
+        "id": "railcraft:iron_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_lead_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/lead"
+        }
+      },
+      "result": {
+        "id": "railcraft:lead_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_nickel_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/nickel"
+        }
+      },
+      "result": {
+        "id": "railcraft:nickel_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_nickel_turbine_blade",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/nickel"
+        }
+      },
+      "result": {
+        "id": "railcraft:turbine_blade",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_rebar_bronze",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/bronze"
+        }
+      },
+      "result": {
+        "id": "railcraft:rebar",
+        "count": 4
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_rebar_invar",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/invar"
+        }
+      },
+      "result": {
+        "id": "railcraft:rebar",
+        "count": 6
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_rebar_iron",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/iron"
+        }
+      },
+      "result": {
+        "id": "railcraft:rebar",
+        "count": 4
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_rebar_steel",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:rebar",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_silver_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/silver"
+        }
+      },
+      "result": {
+        "id": "railcraft:silver_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_standard_high_speed_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "abc",
+        "abc",
+        "abc"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/steel"
+        },
+        "b": {
+          "item": "minecraft:blaze_powder"
+        },
+        "c": {
+          "tag": "c:ingots/gold"
+        }
+      },
+      "result": {
+        "id": "railcraft:high_speed_rail",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_standard_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/iron"
+        },
+        "b": {
+          "tag": "c:ingots/iron"
+        }
+      },
+      "result": {
+        "id": "railcraft:standard_rail",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_steel_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:steel_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_steel_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a b",
+        "a b",
+        "a b"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/steel"
+        },
+        "b": {
+          "tag": "c:ingots/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:standard_rail",
+        "count": 16
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_steel_reinforced_rail",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "abc",
+        "abc",
+        "abc"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/steel"
+        },
+        "b": {
+          "tag": "c:dusts/obsidian"
+        },
+        "c": {
+          "tag": "c:ingots/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:reinforced_rail",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_steel_turbine_blade",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "  a",
+        " a ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:turbine_blade",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_tin_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/tin"
+        }
+      },
+      "result": {
+        "id": "railcraft:tin_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_track_parts_bronze_nugget",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "aa ",
+        "a  "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:nuggets/bronze"
+        }
+      },
+      "result": {
+        "id": "railcraft:track_parts",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_track_parts_iron_nugget",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "aa"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:nuggets/iron"
+        }
+      },
+      "result": {
+        "id": "railcraft:track_parts",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_track_parts_steel_nugget",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "a"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:nuggets/steel"
+        }
+      },
+      "result": {
+        "id": "railcraft:track_parts",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_wire",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        "aba",
+        "bcb",
+        "aba"
+      ],
+      "key": {
+        "a": {
+          "tag": "c:ingots/lead"
+        },
+        "b": {
+          "item": "minecraft:paper"
+        },
+        "c": {
+          "item": "railcraft:charge_spool_large"
+        }
+      },
+      "result": {
+        "id": "railcraft:wire",
+        "count": 8
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_rolling_machine/rc_zinc_electrode",
+    json: {
+      "type": "techreborn:rolling_machine",
+      "category": "misc",
+      "pattern": [
+        " a ",
+        " a ",
+        " a "
+      ],
+      "key": {
+        "a": {
+          "tag": "c:plates/zinc"
+        }
+      },
+      "result": {
+        "id": "railcraft:zinc_electrode",
+        "count": 1
+      },
+      "power": 5,
+      "time": 200
+    }
+  },
+  {
+    id: "industrial/tr_wire_mill/railcraft_wire",
+    json: {
+      "type": "techreborn:wire_mill",
+      "ingredients": [
+        {
+          "tag": "c:rods/copper"
+        }
+      ],
+      "outputs": [
+        {
+          "id": "railcraft:wire",
+          "count": 4
+        }
+      ],
+      "power": 2,
+      "time": 180
+    }
+  }
+]
 
   SHAPED_RECIPES.forEach(r => {
     let rec = e

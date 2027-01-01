@@ -1,0 +1,29 @@
+{
+  "key": "greatwood",
+  "category": "wood",
+  "primary": 4,
+  "secondary": 2.4,
+  "tertiary": 6.6,
+  "durability": 165,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 126,
+  "toolLevel": "minecraft:stone",
+  "toolEfficiency": 3,
+  "tints": {
+    "glyph": "4a3525",
+    "texture": "4a3525"
+  },
+  "textures": [
+    "crude",
+    "wooden"
+  ],
+  "material": {
+    "items": [
+      "thaumaturge:plank_greatwood"
+    ]
+  },
+  "requiredTools": {
+    "axe_dig": "minecraft:stone"
+  }
+}

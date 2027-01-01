@@ -1,0 +1,56 @@
+{
+  "Restriction Data": {
+    "stage": "eternal_starlight",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [
+      "c:ores/deepsilver",
+      "c:ores/malarite",
+      "c:ores/starcore",
+      "c:ores/starlit_diamond"
+    ],
+    "modList": [
+      "eternal_starlight"
+    ],
+    "exceptionList": [],
+    "dimensionList": [
+      {
+        "dimension": "eternal_starlight:starlight",
+        "message": "I can't enter the Starlight realm yet!"
+      }
+    ],
+    "blockReplacementList": [
+      {
+        "replacement": "eternal_starlight:grimstone",
+        "tag": "c:ores/deepsilver"
+      },
+      {
+        "replacement": "eternal_starlight:grimstone",
+        "tag": "c:ores/malarite"
+      },
+      {
+        "replacement": "eternal_starlight:grimstone",
+        "tag": "c:ores/starcore"
+      },
+      {
+        "replacement": "eternal_starlight:grimstone",
+        "tag": "c:ores/starlit_diamond"
+      }
+    ],
+    "name": "eternal_starlight"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -7,20 +7,20 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/depthrock_bricks',
         output: Item.of('undergarden:depthrock_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'undergarden:polished_depthrock', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'undergarden:polished_depthrock', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/shiverstone_bricks',
         output: Item.of('undergarden:shiverstone_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'undergarden:shiverstone', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'undergarden:shiverstone', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/dreadrock_bricks',
         output: Item.of('undergarden:dreadrock_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'undergarden:dreadrock', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'undergarden:dreadrock', B: 'firstworks:mortar' }
       }
     ]
 
@@ -118,131 +118,6 @@ ServerEvents.recipes(e => {
           fluid: { id: 'undergarden:virulent_mix_source', amount: 250 },
           input: { item: 'undergarden:rotten_blisterberry' }
         }
-      },
-      {
-        id: 'immersiveengineering_sawmill/grongle_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:grongle_log' },
-          result: { id: 'undergarden:grongle_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_grongle_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/grongle_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:grongle_wood' },
-          result: { id: 'undergarden:grongle_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_grongle_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/grongle_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'undergarden:stripped_grongle_log' },
-            { item: 'undergarden:stripped_grongle_wood' }
-          ],
-          result: { id: 'undergarden:grongle_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/smogstem_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:smogstem_log' },
-          result: { id: 'undergarden:smogstem_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_smogstem_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/smogstem_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:smogstem_wood' },
-          result: { id: 'undergarden:smogstem_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_smogstem_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/smogstem_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'undergarden:stripped_smogstem_log' },
-            { item: 'undergarden:stripped_smogstem_wood' }
-          ],
-          result: { id: 'undergarden:smogstem_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/wigglewood_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:wigglewood_log' },
-          result: { id: 'undergarden:wigglewood_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_wigglewood_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/wigglewood_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'undergarden:wigglewood_wood' },
-          result: { id: 'undergarden:wigglewood_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'undergarden:stripped_wigglewood_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/wigglewood_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'undergarden:stripped_wigglewood_log' },
-            { item: 'undergarden:stripped_wigglewood_wood' }
-          ],
-          result: { id: 'undergarden:wigglewood_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/ancient_root_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: { item: 'undergarden:ancient_root' },
-          result: { id: 'undergarden:ancient_root_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
       }
     ]
 
@@ -272,53 +147,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'undergarden_ancient_root_planks_from_undergarden_ancient_root',
-      ingredient: { item: 'undergarden:ancient_root' },
-      result: 'undergarden:ancient_root_planks'
-    },
-    {
-      id: 'undergarden_grongle_planks_from_undergarden_grongle_logs',
-      ingredient: { tag: 'undergarden:grongle_logs' },
-      result: 'undergarden:grongle_planks'
-    },
-    {
-      id: 'undergarden_smogstem_planks_from_undergarden_smogstem_logs',
-      ingredient: { tag: 'undergarden:smogstem_logs' },
-      result: 'undergarden:smogstem_planks'
-    },
-    {
-      id: 'undergarden_wigglewood_planks_from_undergarden_wigglewood_logs',
-      ingredient: { tag: 'undergarden:wigglewood_logs' },
-      result: 'undergarden:wigglewood_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

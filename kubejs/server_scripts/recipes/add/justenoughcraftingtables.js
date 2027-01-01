@@ -7,12 +7,12 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/crafting_station',
         output: 'justenoughcraftingtables:crafting_station',
-        pattern: ['###', 'ABA', 'ACA'],
+        pattern: ['AAA', 'BCB', 'BDB'],
         key: {
-          '#': '#c:leathers',
-          A: '#minecraft:planks',
-          B: '#c:gears/iron',
-          C: 'minecraft:observer'
+          A: '#c:leathers',
+          B: '#minecraft:planks',
+          C: '#c:gears/iron',
+          D: 'minecraft:observer'
         }
       }
     ]

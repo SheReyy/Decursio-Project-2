@@ -3,7 +3,7 @@
   "category": "redstone",
   "group": "wooden_fence_gate",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:stick"
     },
     "W": {
@@ -11,8 +11,8 @@
     }
   },
   "pattern": [
-    "#W#",
-    "#W#"
+    "AWA",
+    "AWA"
   ],
   "result": {
     "count": 1,

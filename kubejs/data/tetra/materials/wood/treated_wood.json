@@ -1,0 +1,29 @@
+{
+  "key": "treated_wood",
+  "category": "wood",
+  "primary": 4.2,
+  "secondary": 2.5,
+  "tertiary": 6.5,
+  "durability": 220,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 84,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 3.4,
+  "tints": {
+    "glyph": "6e4726",
+    "texture": "6e4726"
+  },
+  "textures": [
+    "crude",
+    "wooden"
+  ],
+  "material": {
+    "items": [
+      "immersiveengineering:treated_wood_horizontal"
+    ]
+  },
+  "requiredTools": {
+    "axe_dig": "minecraft:stone"
+  }
+}

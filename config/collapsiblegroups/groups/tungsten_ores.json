@@ -155,6 +155,10 @@
       {
         "type": "item",
         "id": "emendatusenigmatica:tungsten_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:tungsten_chert_ore"
       }
     ]
   }

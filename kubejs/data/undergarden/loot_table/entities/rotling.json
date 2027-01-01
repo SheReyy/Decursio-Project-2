@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:entity",
+  "random_sequence": "undergarden:entities/rotling",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "main",
+      "entries": [
+        {
+          "conditions": [
+            {
+              "condition": "minecraft:killed_by_player"
+            }
+          ],
+          "functions": [
+            {
+              "count": {
+                "min": 0,
+                "max": 2,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_count"
+            },
+            {
+              "enchantment": "minecraft:looting",
+              "count": {
+                "min": 0,
+                "max": 1,
+                "type": "minecraft:uniform"
+              },
+              "function": "minecraft:enchanted_count_increase"
+            }
+          ],
+          "name": "embers:ember_shard",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

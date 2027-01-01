@@ -1,2 +1,5 @@
 [general]
 	enabled = true
+
+[spell]
+	trim_cache_enabled = true

@@ -1,0 +1,67 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_hard_mode",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityModID": "born_in_chaos_v1"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityModID": "creeperoverhaul"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityModID": "spider_overhaul"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityModID": "royalvariations"
+      }
+    ],
+    "name": "mobs_04_lock_hard_mode"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -1,0 +1,145 @@
+[misc]
+	#Multiplier for magic capacity gains, increasing this may be useful when having a large set enchantments added by other mods
+	# Default: 1.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	magic_cap_multiplier = 1.0
+
+#Allows tetra items to "level up" after being used a certain amount of times, allowing the player to choose from different ways to "hone" 1 module on the item. Major modules also settle after some time, increasing its integrity
+[module_progression]
+	enabled = true
+	#The base value for number of uses required for a module to settle
+	# Default: 270
+	# Range: > -2147483648
+	settle_base = 270
+	#Level multiplier for settling limit, a value of 3 would cause a module that has settled once to require 3x as many uses before it settles again
+	# Default: 3.0
+	# Range: 4.9E-324 ~ 1.7976931348623157E308
+	settle_level_multiplier = 3.0
+	#Durability multiplier for settling limit, a value of 1 would cause a module with 75 durability to require an additional 75 uses before it settles
+	# Default: 0.5
+	# Range: 4.9E-324 ~ 1.7976931348623157E308
+	settle_durability_multiplier = 0.5
+	#The base value for number of uses required before a sword can be honed
+	# Default: 110
+	# Range: > -2147483648
+	hone_sword_base = 110
+	#Integrity multiplier for sword honing, a value of 2 would cause a sword which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 65
+	# Range: > -2147483648
+	hone_sword_integrity_multiplier = 65
+	#The base value for number of uses required before a tool can be honed
+	# Default: 140
+	# Range: > -2147483648
+	hone_double_base = 140
+	#Integrity multiplier for tool honing, a value of 2 would cause a sword which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 75
+	# Range: > -2147483648
+	hone_double_integrity_multiplier = 75
+	#The base value for number of uses required before a bow can be honed
+	# Default: 48
+	# Range: > -2147483648
+	hone_bow_base = 48
+	#Integrity multiplier for bow honing, a value of 2 would cause a bow which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 32
+	# Range: > -2147483648
+	hone_bow_integrity_multiplier = 32
+	#The base value for number of uses required before a shield can be honed
+	# Default: 48
+	# Range: > -2147483648
+	hone_shield_base = 48
+	#Integrity multiplier for shield honing, a value of 2 would cause a shield which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 32
+	# Range: > -2147483648
+	hone_shield_integrity_multiplier = 32
+	#The base value for number of uses required before a crossbow can be honed
+	# Default: 48
+	# Range: > -2147483648
+	hone_crossbow_base = 48
+	#Integrity multiplier for crossbow honing, a value of 2 would cause a crossbow which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 32
+	# Range: > -2147483648
+	hone_crossbow_integrity_multiplier = 32
+	#The base value for number of uses required before a single headed implement can be honed
+	# Default: 120
+	# Range: > -2147483648
+	hone_single_headed_base = 120
+	#Integrity multiplier for single headed implement honing, a value of 2 would cause an implement which uses 3 integrity to require 2*3 times as many uses before it can be honed
+	# Default: 60
+	# Range: > -2147483648
+	hone_single_headed_integrity_multiplier = 60
+
+#Rates and capacities along the thermal energy chain, from seeping bedrock through core extractors and transfer units to thermal cells and the forge hammer
+[thermal_energy]
+
+	[thermal_energy.seeping_bedrock]
+		#The chance for seeping bedrock to spawn a lava source block above itself when randomly ticked
+		# Default: 0.16
+		# Range: 0.0 ~ 1.0
+		seep_chance = 0.16
+		#Whether an explosion activates inactive seeping bedrock within its blast radius
+		explosion_activation = true
+
+	[thermal_energy.cell]
+		#The charge a thermal cell holds when full
+		# Default: 4096
+		# Range: > 1
+		capacity = 4096
+		#The charge a connected cell pushes into the block it is plugged into each tick
+		# Default: 16
+		# Range: > 1
+		output_rate = 16
+		#Breaking a cell without disconnecting causes it to lose this amount of charge (as % of its total capacity)
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		break_charge_loss = 0.05
+
+	[thermal_energy.transfer_unit]
+		#The most charge a transfer unit moves per tick, applied both to what it sends and to what it accepts
+		# Default: 16
+		# Range: > 1
+		transfer_limit = 16
+		#The share of charge lost at a unit without an insulated plate. Each end of a handover takes its own cut, so two unplated units lose more than this between them
+		# Default: 0.1
+		# Range: 0.0 ~ 1.0
+		unplated_efficiency_penalty = 0.1
+
+	[thermal_energy.extractor]
+		#The charge a core extractor buffers between strokes, which is also what one piston stroke delivers
+		# Default: 825
+		# Range: > 1
+		capacity = 825
+		#The most charge a core extractor spends per tick. Lowering this spreads a stroke across the whole piston cycle instead of emptying the buffer in a burst
+		# Default: 4
+		# Range: > 1
+		send_limit = 4
+		#Increases the amount a core extractor sends when its buffer is full, to help it empty faster. The bonus decays as current capacity decreases. A value of 0 means no bonus, 1 means it sends twice as much at full capacity.
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		send_filled_bonus_multiplier = 1.0
+		#The charge a core extractor with nowhere to send loses every 20 ticks, 0 to let it hold its buffer indefinitely
+		# Default: 16
+		# Range: > 0
+		idle_decay = 16
+
+	#What a furnace, blast furnace or smoker gets out of the thermal energy a cell or an extractor feeds it, in place of fuel
+	[thermal_energy.furnace]
+		#Burn ticks gained per charge spent on a furnace. One item typically takes 200 ticks to smelt, one coal burns for 1600 ticks.
+		# Default: 12
+		# Range: > 1
+		burn_ticks = 12
+		#Only the blast furnace and smoker accepts thermal energy by default, set this to false to let the regular furnace accept it too
+		only_allow_advanced = true
+
+	[thermal_energy.hammer]
+		#The FE a forge hammer spends per craft, per side, before module costs. Doubles as the capacity of each side
+		# Default: 512
+		# Range: > 1
+		base_fuel_cost = 512
+		#The FE each power module adds to a forge hammer's cost per craft
+		# Default: 512
+		# Range: > 0
+		power_module_fuel_cost = 512
+		#The share each efficient module takes off a forge hammer's fuel cost
+		# Default: 0.4
+		# Range: 0.0 ~ 1.0
+		efficient_module_reduction = 0.4

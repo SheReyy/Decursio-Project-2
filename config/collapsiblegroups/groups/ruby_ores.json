@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "ruby_ores",
+  "name": {
+    "translate": "collapsible_groups.group.ruby_ores",
+    "fallback": "Ruby Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ruby_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

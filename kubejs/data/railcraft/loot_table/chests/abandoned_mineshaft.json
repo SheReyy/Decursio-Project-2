@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "railcraft:chests/abandoned_mineshaft",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "name": "railcraft_tools",
+      "entries": [
+        {
+          "name": "railcraft:overalls",
+          "weight": 5,
+          "type": "minecraft:item"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 1,
+        "max": 2,
+        "type": "minecraft:uniform"
+      },
+      "bonus_rolls": 0,
+      "name": "railcraft_carts",
+      "entries": [
+        {
+          "name": "minecraft:minecart",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:chest_minecart",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:hopper_minecart",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:tnt_minecart",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "minecraft:hopper_minecart",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "railcraft:cargo_minecart",
+          "weight": 5,
+          "type": "minecraft:item"
+        },
+        {
+          "name": "railcraft:tank_minecart",
+          "type": "minecraft:item"
+        },
+        {
+          "name": "railcraft:steam_locomotive",
+          "type": "minecraft:item"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 0,
+        "max": 2,
+        "type": "minecraft:uniform"
+      },
+      "bonus_rolls": 0,
+      "name": "railcraft_resources",
+      "entries": [
+        {
+          "functions": [
+            {
+              "count": {
+                "min": 3,
+                "max": 8,
+                "type": "minecraft:uniform"
+              },
+              "add": false,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "minecraft:coal",
+          "weight": 5,
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

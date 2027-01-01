@@ -7,95 +7,95 @@ ServerEvents.recipes(e => {
     {
       id: 'shaped/cursed_infuser',
       output: 'goety:cursed_infuser',
-      pattern: ['#A#', 'BCB'],
+      pattern: ['ABA', 'CDC'],
       key: {
-        '#': '#c:gems/lapis',
-        A: '#c:storage_blocks/coal',
-        B: '#goety:shade_stone',
-        C: 'minecraft:cauldron'
+        A: '#c:gems/lapis',
+        B: '#c:storage_blocks/coal',
+        C: '#goety:shade_stone',
+        D: 'minecraft:cauldron'
       }
     },
     {
       id: 'shaped/witch_cauldron',
       output: 'goety:witch_cauldron',
-      pattern: ['# #', '# #', '###'],
-      key: { '#': 'goety:pale_steel_ingot' }
+      pattern: ['A A', 'A A', 'AAA'],
+      key: { A: 'goety:pale_steel_ingot' }
     },
     {
       id: 'shaped/empty_soul_jar',
       output: 'goety:empty_soul_jar',
-      pattern: [' # ', '#A#', '###'],
-      key: { '#': 'goety:shade_stone', A: 'witchery:jar' }
+      pattern: [' A ', 'ABA', 'AAA'],
+      key: { A: 'goety:shade_stone', B: 'witchery:jar' }
     },
     {
       id: 'shaped/flame_capture',
       output: 'goety:flame_capture',
-      pattern: [' # ', '# #', ' # '],
-      key: { '#': 'goety:cursed_ingot' }
+      pattern: [' A ', 'A A', ' A '],
+      key: { A: 'goety:cursed_ingot' }
     },
     {
       id: 'shaped/forbidden_scroll',
       output: 'goety:forbidden_scroll',
-      pattern: ['#AA', 'ABA', 'AAC'],
+      pattern: ['ABB', 'BCB', 'BBD'],
       key: {
-        '#': 'thaumaturge:scribing_tools',
-        A: 'goety:forbidden_fragment',
-        B: 'goety:unholy_blood',
-        C: 'farmersdelight:canvas'
+        A: 'thaumaturge:scribing_tools',
+        B: 'goety:forbidden_fragment',
+        C: 'goety:unholy_blood',
+        D: 'farmersdelight:canvas'
       },
       mods: [['damageIngredient', ['thaumaturge:scribing_tools', 4]]]
     },
     {
       id: 'shaped/end_basalt_bricks',
       output: Item.of('goety:end_basalt_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:end_basalt', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:end_basalt', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/end_rock_bricks',
       output: Item.of('goety:end_rock_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:end_rock', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:end_rock', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/shade_stone_bricks',
       output: Item.of('goety:shade_stone_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:shade_stone_polished', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:shade_stone_polished', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/crag_bricks',
       output: Item.of('goety:crag_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:cragrocks', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:cragrocks', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/highrock_bricks',
       output: Item.of('goety:highrock_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:polished_highrock', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:polished_highrock', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/siltstone_bricks',
       output: Item.of('goety:siltstone_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:smooth_siltstone', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:smooth_siltstone', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/ominous_stone_bricks',
       output: Item.of('goety:ominous_stone_bricks', 10),
-      pattern: ['#A#', 'A#A', '#A#'],
-      key: { '#': 'goety:polished_ominous_stone', A: 'firstworks:mortar' }
+      pattern: ['ABA', 'BAB', 'ABA'],
+      key: { A: 'goety:polished_ominous_stone', B: 'firstworks:mortar' }
     },
     {
       id: 'shaped/snow_bricks',
       output: Item.of('goety:snow_bricks', 10),
-      pattern: ['#A#', 'ABA', 'CAC'],
+      pattern: ['ABA', 'BCB', 'DBD'],
       key: {
-        '#': '#c:stone',
-        A: 'firstworks:mortar',
-        B: ['#c:stone', 'minecraft:snow_block'],
-        C: 'minecraft:snow_block'
+        A: '#c:stone',
+        B: 'firstworks:mortar',
+        C: ['#c:stone', 'minecraft:snow_block'],
+        D: 'minecraft:snow_block'
       }
     }
   ]
@@ -1328,249 +1328,100 @@ ServerEvents.recipes(e => {
         result: { id: 'goety:ashen_unguent', count: 1 }
       }
     },
+
+    // === Continuity & Industrial Continuity ===
     {
-      id: 'immersiveengineering_sawmill/haunted_planks',
+      id: "industrial/tr_alloy_smelter/pale_steel_ingot",
       json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:haunted_log' },
-        result: { id: 'goety:haunted_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_haunted_log' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/haunted_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:haunted_wood' },
-        result: { id: 'goety:haunted_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_haunted_wood' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/haunted_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: [
-          { item: 'goety:stripped_haunted_log' },
-          { item: 'goety:stripped_haunted_wood' }
+        "type": "techreborn:alloy_smelter",
+        "ingredients": [
+          {
+            "count": 1,
+            "item": "goety:cursed_ingot"
+          },
+          {
+            "count": 1,
+            "tag": "c:ingots/steel"
+          }
         ],
-        result: { id: 'goety:haunted_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/marsh_planks',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:marsh_log' },
-        result: { id: 'goety:marsh_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_marsh_log' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/marsh_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:marsh_wood' },
-        result: { id: 'goety:marsh_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_marsh_wood' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/marsh_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: [
-          { item: 'goety:stripped_marsh_log' },
-          { item: 'goety:stripped_marsh_wood' }
+        "outputs": [
+          {
+            "id": "goety:pale_steel_ingot",
+            "count": 2
+          }
         ],
-        result: { id: 'goety:marsh_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
+        "power": 10,
+        "time": 200
       }
     },
     {
-      id: 'immersiveengineering_sawmill/pine_planks',
+      id: "industrial/eio_alloy_smelting/pale_steel_ingot",
       json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:pine_log' },
-        result: { id: 'goety:pine_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_pine_log' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/pine_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:pine_wood' },
-        result: { id: 'goety:pine_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_pine_wood' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/pine_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: [
-          { item: 'goety:stripped_pine_log' },
-          { item: 'goety:stripped_pine_wood' }
+        "type": "enderio:alloy_smelting",
+        "energy": 3200,
+        "experience": 0.3,
+        "inputs": [
+          {
+            "count": 1,
+            "item": "goety:cursed_ingot"
+          },
+          {
+            "count": 1,
+            "tag": "c:ingots/steel"
+          }
         ],
-        result: { id: 'goety:pine_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
+        "output": {
+          "id": "goety:pale_steel_ingot",
+          "count": 2
+        }
       }
     },
     {
-      id: 'immersiveengineering_sawmill/rotten_planks',
+      id: "industrial/oritech_foundry/pale_steel_ingot",
       json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:rotten_log' },
-        result: { id: 'goety:rotten_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_rotten_log' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/rotten_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:rotten_wood' },
-        result: { id: 'goety:rotten_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_rotten_wood' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/rotten_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: [
-          { item: 'goety:stripped_rotten_log' },
-          { item: 'goety:stripped_rotten_wood' }
+        "type": "oritech:foundry",
+        "ingredients": [
+          {
+            "item": "goety:cursed_ingot"
+          },
+          {
+            "tag": "c:ingots/steel"
+          }
         ],
-        result: { id: 'goety:rotten_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/windswept_planks',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:windswept_log' },
-        result: { id: 'goety:windswept_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_windswept_log' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/windswept_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 1600,
-        input: { item: 'goety:windswept_wood' },
-        result: { id: 'goety:windswept_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        stripped: { id: 'goety:stripped_windswept_wood' },
-        strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/windswept_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: [
-          { item: 'goety:stripped_windswept_log' },
-          { item: 'goety:stripped_windswept_wood' }
+        "results": [
+          {
+            "id": "goety:pale_steel_ingot",
+            "count": 2
+          }
         ],
-        result: { id: 'goety:windswept_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
+        "time": 80
       }
     },
     {
-      id: 'immersiveengineering_sawmill/chorus_planks_2',
+      id: "philosophers_stone",
       json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: { item: 'goety:chorus_log' },
-        result: { id: 'goety:chorus_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/chorus_planks_3',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: { item: 'goety:chorus_wood' },
-        result: { id: 'goety:chorus_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/corrupt_chorus_planks',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: { item: 'goety:corrupt_chorus_log' },
-        result: { id: 'goety:corrupt_chorus_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/corrupt_chorus_planks_2',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: { item: 'goety:corrupt_chorus_wood' },
-        result: { id: 'goety:corrupt_chorus_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
-      }
-    },
-    {
-      id: 'immersiveengineering_sawmill/steep_planks',
-      json: {
-        type: 'immersiveengineering:sawmill',
-        energy: 800,
-        input: { item: 'goety:steep_wood' },
-        result: { id: 'goety:steep_planks', count: 6 },
-        secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-        strippingSecondaries: []
+        type: 'goety:ritual',
+        ritual_type: 'goety:craft',
+        activation_item: { item: 'goety:empty_focus' },
+        craftType: 'magic',
+        soulCost: 5,
+        duration: 30,
+        ingredients: [
+          { item: 'minecraft:crying_obsidian' },
+          { item: 'minecraft:crying_obsidian' },
+          { item: 'goety:unholy_blood' },
+          { item: 'minecraft:crying_obsidian' },
+          { item: 'minecraft:crying_obsidian' },
+          {
+            type: 'neoforge:components',
+            items: 'thaumaturge:primordial_pearl',
+            components: { 'minecraft:damage': 0 },
+            strict: false
+          },
+          { tag: 'c:gunpowder' },
+          { item: 'minecraft:ender_eye' }
+        ],
+        result: { id: 'goety:philosophers_stone' }
       }
     }
   ]
@@ -1596,73 +1447,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'goety_chorus_planks_from_goety_chorus_logs',
-      ingredient: { tag: 'goety:chorus_logs' },
-      result: 'goety:chorus_planks'
-    },
-    {
-      id: 'goety_corrupt_chorus_planks_from_goety_corrupt_chorus_logs',
-      ingredient: { tag: 'goety:corrupt_chorus_logs' },
-      result: 'goety:corrupt_chorus_planks'
-    },
-    {
-      id: 'goety_haunted_planks_from_goety_haunted_logs',
-      ingredient: { tag: 'goety:haunted_logs' },
-      result: 'goety:haunted_planks'
-    },
-    {
-      id: 'goety_pine_planks_from_goety_pine_logs',
-      ingredient: { tag: 'goety:pine_logs' },
-      result: 'goety:pine_planks'
-    },
-    {
-      id: 'goety_rotten_planks_from_goety_rotten_logs',
-      ingredient: { tag: 'goety:rotten_logs' },
-      result: 'goety:rotten_planks'
-    },
-    {
-      id: 'goety_steep_planks_from_goety_steep_wood',
-      ingredient: { item: 'goety:steep_wood' },
-      result: 'goety:steep_planks'
-    },
-    {
-      id: 'goety_windswept_planks_from_goety_windswept_logs',
-      ingredient: { tag: 'goety:windswept_logs' },
-      result: 'goety:windswept_planks'
-    },
-    {
-      id: 'goety_windswept_planks_from_goety_marsh_logs',
-      ingredient: { tag: 'goety:marsh_logs' },
-      result: 'goety:marsh_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

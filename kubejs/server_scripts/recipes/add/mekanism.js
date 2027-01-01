@@ -7,21 +7,21 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/solar_neutron_activator',
         output: 'mekanism:solar_neutron_activator',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': '#mekanism:alloys/reinforced',
-          A: 'mekanism:hdpe_sheet',
-          B: '#c:circuits/elite',
-          C: 'mekanism:steel_casing',
-          D: '#c:ingots/osmiridium'
+          A: '#mekanism:alloys/reinforced',
+          B: 'mekanism:hdpe_sheet',
+          C: '#c:circuits/elite',
+          D: 'mekanism:steel_casing',
+          E: '#c:ingots/osmiridium'
         }
       },
       {
         id: 'shaped/enrichment_chamber',
         output: 'mekanism:enrichment_chamber',
-        pattern: ['#A#', 'DCD', '#E#'],
+        pattern: ['BAB', 'DCD', 'BEB'],
         key: {
-          '#': '#c:ingots/osmiridium',
+          B: '#c:ingots/osmiridium',
           A: '#c:circuits/basic',
           C: 'mekanism:steel_casing',
           D: 'mekanism:electrolytic_core',
@@ -31,439 +31,439 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/gauge_dropper',
         output: 'mekanism:gauge_dropper',
-        pattern: [' # ', 'A A', 'AAA'],
-        key: { '#': '#c:rods/iron', A: '#c:glass_panes' }
+        pattern: [' A ', 'B B', 'BBB'],
+        key: { A: '#c:rods/iron', B: '#c:glass_panes' }
       },
       {
         id: 'shaped/antiprotonic_nucleosynthesizer',
         output: 'mekanism:antiprotonic_nucleosynthesizer',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': 'mekanism:hdpe_sheet',
-          A: '#c:circuits/ultimate',
-          B: '#c:pellets/antimatter',
-          C: 'mekanism:steel_casing'
+          A: 'mekanism:hdpe_sheet',
+          B: '#c:circuits/ultimate',
+          C: '#c:pellets/antimatter',
+          D: 'mekanism:steel_casing'
         }
       },
       {
         id: 'shaped/basic_bin',
         output: 'mekanism:basic_bin',
-        pattern: ['#A#', 'B B', '###'],
+        pattern: ['ABA', 'C C', 'AAA'],
         key: {
-          '#': '#c:plates/iron',
-          A: '#c:circuits/basic',
-          B: '#mekanism:alloys/basic'
+          A: '#c:plates/iron',
+          B: '#c:circuits/basic',
+          C: '#mekanism:alloys/basic'
         }
       },
       {
         id: 'shaped/electric_pump',
         output: 'mekanism:electric_pump',
-        pattern: [' # ', 'ABA', 'CCC'],
+        pattern: [' A ', 'BCB', 'DDD'],
         key: {
-          '#': 'minecraft:bucket',
-          A: '#mekanism:alloys/infused',
-          B: 'mekanism:steel_casing',
-          C: '#c:ingots/osmiridium'
+          A: 'minecraft:bucket',
+          B: '#mekanism:alloys/infused',
+          C: 'mekanism:steel_casing',
+          D: '#c:ingots/osmiridium'
         }
       },
       {
         id: 'shaped/logistical_sorter',
         output: 'mekanism:logistical_sorter',
-        pattern: ['#A#', '#B#', '###'],
+        pattern: ['ABA', 'ACA', 'AAA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: 'minecraft:piston',
-          B: '#c:circuits/basic'
+          A: '#c:ingots/osmiridium',
+          B: 'minecraft:piston',
+          C: '#c:circuits/basic'
         }
       },
       {
         id: 'shaped/basic_mechanical_pipe',
         output: Item.of('mekanism:basic_mechanical_pipe', 8),
-        pattern: ['#A#'],
-        key: { '#': '#c:ingots/steel', A: 'techreborn:rubber' }
+        pattern: ['ABA'],
+        key: { A: '#c:ingots/steel', B: 'techreborn:rubber' }
       },
       {
         id: 'shaped/security_desk',
         output: 'mekanism:security_desk',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:glass_blocks/cheap',
-          B: '#c:circuits/elite',
-          C: 'mekanism:steel_casing',
-          D: 'mekanism:network_reader'
+          A: '#c:ingots/osmiridium',
+          B: '#c:glass_blocks/cheap',
+          C: '#c:circuits/elite',
+          D: 'mekanism:steel_casing',
+          E: 'mekanism:network_reader'
         }
       },
       {
         id: 'shaped/mekasuit_helmet',
         output: 'mekanism:mekasuit_helmet',
-        pattern: ['#A#', '#B#', 'CDC'],
+        pattern: ['ABA', 'ACA', 'DED'],
         key: {
-          '#': 'mekanism:hdpe_sheet',
-          A: '#c:circuits/ultimate',
-          B: 'techreborn:nano_helmet',
-          C: '#c:pellets/polonium',
-          D: 'mekanism:basic_induction_cell'
+          A: 'mekanism:hdpe_sheet',
+          B: '#c:circuits/ultimate',
+          C: 'techreborn:nano_helmet',
+          D: '#c:pellets/polonium',
+          E: 'mekanism:basic_induction_cell'
         }
       },
       {
         id: 'shaped/mekasuit_bodyarmor',
         output: 'mekanism:mekasuit_bodyarmor',
-        pattern: ['#A#', '#B#', 'CDC'],
+        pattern: ['ABA', 'ACA', 'DED'],
         key: {
-          '#': 'mekanism:hdpe_sheet',
-          A: '#c:circuits/ultimate',
-          B: 'techreborn:nano_chestplate',
-          C: '#c:pellets/polonium',
-          D: 'mekanism:basic_induction_cell'
+          A: 'mekanism:hdpe_sheet',
+          B: '#c:circuits/ultimate',
+          C: 'techreborn:nano_chestplate',
+          D: '#c:pellets/polonium',
+          E: 'mekanism:basic_induction_cell'
         }
       },
       {
         id: 'shaped/mekasuit_pants',
         output: 'mekanism:mekasuit_pants',
-        pattern: ['#A#', '#B#', 'CDC'],
+        pattern: ['ABA', 'ACA', 'DED'],
         key: {
-          '#': 'mekanism:hdpe_sheet',
-          A: '#c:circuits/ultimate',
-          B: 'techreborn:nano_leggings',
-          C: '#c:pellets/polonium',
-          D: 'mekanism:basic_induction_cell'
+          A: 'mekanism:hdpe_sheet',
+          B: '#c:circuits/ultimate',
+          C: 'techreborn:nano_leggings',
+          D: '#c:pellets/polonium',
+          E: 'mekanism:basic_induction_cell'
         }
       },
       {
         id: 'shaped/mekasuit_boots',
         output: 'mekanism:mekasuit_boots',
-        pattern: ['#A#', '#B#', 'CDC'],
+        pattern: ['ABA', 'ACA', 'DED'],
         key: {
-          '#': 'mekanism:hdpe_sheet',
-          A: '#c:circuits/ultimate',
-          B: 'techreborn:nano_boots',
-          C: '#c:pellets/polonium',
-          D: 'mekanism:basic_induction_cell'
+          A: 'mekanism:hdpe_sheet',
+          B: '#c:circuits/ultimate',
+          C: 'techreborn:nano_boots',
+          D: '#c:pellets/polonium',
+          E: 'mekanism:basic_induction_cell'
         }
       },
       {
         id: 'shaped/qio_drive_base',
         output: 'mekanism:qio_drive_base',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': '#c:ingots/steel',
-          A: 'mekanism:ultimate_control_circuit',
-          B: '#c:ender_pearls'
+          A: '#c:ingots/steel',
+          B: 'mekanism:ultimate_control_circuit',
+          C: '#c:ender_pearls'
         }
       },
       {
         id: 'shaped/steel_casing',
         output: 'mekanism:steel_casing',
-        pattern: ['###', '#A#', '###'],
-        key: { '#': '#c:ingots/osmiridium', A: 'enderio:dark_bimetal_gear' }
+        pattern: ['AAA', 'ABA', 'AAA'],
+        key: { A: '#c:ingots/osmiridium', B: 'enderio:dark_bimetal_gear' }
       },
       {
         id: 'shaped/metallurgic_infuser',
         output: 'mekanism:metallurgic_infuser',
-        pattern: ['###', 'ABA', '#C#'],
+        pattern: ['AAA', 'BCB', 'ADA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:dusts/redstone',
-          B: 'mekanism:steel_casing',
-          C: 'techreborn:chemical_reactor'
-        }
-      },
-      {
-        id: 'shaped/osmium_compressor',
-        output: 'mekanism:osmium_compressor',
-        pattern: ['#A#', 'BCB', '#D#'],
-        key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/advanced',
-          B: 'mekanism:basic_fluid_tank',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:compressor'
-        }
-      },
-      {
-        id: 'shaped/crusher',
-        output: 'mekanism:crusher',
-        pattern: ['#A#', 'BCB', '#D#'],
-        key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: 'minecraft:piston',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:grinder'
-        }
-      },
-      {
-        id: 'shaped/electrolytic_separator',
-        output: 'mekanism:electrolytic_separator',
-        pattern: ['#A#', 'BCB', '#D#'],
-        key: {
-          '#': '#c:ingots/osmiridium',
-          A: 'mekanism:advanced_control_circuit',
-          B: 'mekanism:electrolytic_core',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:industrial_centrifuge'
-        }
-      },
-      {
-        id: 'shaped/chemical_crystallizer',
-        output: 'mekanism:chemical_crystallizer',
-        pattern: ['#A#', 'BCB', '#D#'],
-        key: {
-          '#': '#c:ingots/refined_obsidian',
-          A: '#c:circuits/ultimate',
-          B: '#c:gems/fluorite',
+          A: '#c:ingots/osmiridium',
+          B: '#c:dusts/redstone',
           C: 'mekanism:steel_casing',
           D: 'techreborn:chemical_reactor'
         }
       },
       {
+        id: 'shaped/osmium_compressor',
+        output: 'mekanism:osmium_compressor',
+        pattern: ['ABA', 'CDC', 'AEA'],
+        key: {
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/advanced',
+          C: 'mekanism:basic_fluid_tank',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:compressor'
+        }
+      },
+      {
+        id: 'shaped/crusher',
+        output: 'mekanism:crusher',
+        pattern: ['ABA', 'CDC', 'AEA'],
+        key: {
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: 'minecraft:piston',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:grinder'
+        }
+      },
+      {
+        id: 'shaped/electrolytic_separator',
+        output: 'mekanism:electrolytic_separator',
+        pattern: ['ABA', 'CDC', 'AEA'],
+        key: {
+          A: '#c:ingots/osmiridium',
+          B: 'mekanism:advanced_control_circuit',
+          C: 'mekanism:electrolytic_core',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:industrial_centrifuge'
+        }
+      },
+      {
+        id: 'shaped/chemical_crystallizer',
+        output: 'mekanism:chemical_crystallizer',
+        pattern: ['ABA', 'CDC', 'AEA'],
+        key: {
+          A: '#c:ingots/refined_obsidian',
+          B: '#c:circuits/ultimate',
+          C: '#c:gems/fluorite',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:chemical_reactor'
+        }
+      },
+      {
         id: 'shaped/basic_chemical_tank',
         output: 'mekanism:basic_chemical_tank',
-        pattern: ['#A#', 'A A', '#A#'],
-        key: { '#': '#mekanism:alloys/basic', A: '#c:ingots/steel' }
+        pattern: ['ABA', 'B B', 'ABA'],
+        key: { A: '#mekanism:alloys/basic', B: '#c:ingots/steel' }
       },
       {
         id: 'shaped/combiner',
         output: 'mekanism:combiner',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/elite',
-          B: '#c:chests/wooden',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:assembly_machine'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/elite',
+          C: '#c:chests/wooden',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:assembly_machine'
         }
       },
       {
         id: 'shaped/energized_smelter',
         output: 'mekanism:energized_smelter',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: '#c:chests/wooden',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:iron_furnace'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: '#c:chests/wooden',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:iron_furnace'
         }
       },
       {
         id: 'shaped/precision_sawmill',
         output: 'mekanism:precision_sawmill',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/advanced',
-          B: 'immersiveengineering:sawblade',
-          C: 'mekanism:steel_casing'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/advanced',
+          C: 'immersiveengineering:sawblade',
+          D: 'mekanism:steel_casing'
         }
       },
       {
         id: 'shaped/seismic_vibrator',
         output: 'mekanism:seismic_vibrator',
-        pattern: ['#A#', '#B#', '#C#'],
+        pattern: ['ABA', 'ACA', 'ADA'],
         key: {
-          '#': 'emendatusenigmatica:titanium_ingot',
-          A: '#c:circuits/elite',
-          B: 'mekanism:steel_casing',
-          C: 'railcraft:charge_motor'
+          A: 'emendatusenigmatica:titanium_ingot',
+          B: '#c:circuits/elite',
+          C: 'mekanism:steel_casing',
+          D: 'railcraft:charge_motor'
         }
       },
       {
         id: 'shaped/nutritional_liquifier',
         output: 'mekanism:nutritional_liquifier',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: 'minecraft:bowl',
-          C: 'mekanism:steel_casing',
-          D: '#mekanism:colorable/glass',
-          E: 'techreborn:grinder'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: 'minecraft:bowl',
+          D: 'mekanism:steel_casing',
+          E: '#mekanism:colorable/glass',
+          F: 'techreborn:grinder'
         }
       },
       {
         id: 'shaped/formulaic_assemblicator',
         output: 'mekanism:formulaic_assemblicator',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: 'mekanism:crafting_formula',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:auto_crafting_table'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: 'mekanism:crafting_formula',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:auto_crafting_table'
         }
       },
       {
         id: 'shaped/pigment_extractor',
         output: 'mekanism:pigment_extractor',
-        pattern: ['#A#', 'BCD', '#E#'],
+        pattern: ['ABA', 'CDE', 'AFA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: '#c:chests/wooden',
-          C: 'mekanism:steel_casing',
-          D: 'mekanism:basic_fluid_tank',
-          E: 'techreborn:extractor'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: '#c:chests/wooden',
+          D: 'mekanism:steel_casing',
+          E: 'mekanism:basic_fluid_tank',
+          F: 'techreborn:extractor'
         }
       },
       {
         id: 'shaped/pigment_mixer',
         output: 'mekanism:pigment_mixer',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/elite',
-          B: 'mekanism:hdpe_rod',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:industrial_centrifuge'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/elite',
+          C: 'mekanism:hdpe_rod',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:industrial_centrifuge'
         }
       },
       {
         id: 'shaped/painting_machine_2',
         output: 'mekanism:painting_machine',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/advanced',
-          B: 'mekanism:dye_base',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:painting_tool'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/advanced',
+          C: 'mekanism:dye_base',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:painting_tool'
         }
       },
       {
         id: 'shaped/oredictionificator',
         output: 'mekanism:oredictionificator',
-        pattern: ['#A#', 'BCB', '###'],
+        pattern: ['ABA', 'CDC', 'AAA'],
         key: {
-          '#': '#c:ingots/steel',
-          A: '#c:circuits/basic',
-          B: '#c:chests/wooden',
-          C: 'mekanism:dictionary'
+          A: '#c:ingots/steel',
+          B: '#c:circuits/basic',
+          C: '#c:chests/wooden',
+          D: 'mekanism:dictionary'
         }
       },
       {
         id: 'shaped/fuelwood_heater',
         output: 'mekanism:fuelwood_heater',
-        pattern: ['#A#', 'BCB', 'DDD'],
+        pattern: ['ABA', 'CDC', 'EEE'],
         key: {
-          '#': 'techreborn:cupronickel_heating_coil',
-          A: '#c:circuits/basic',
-          B: 'techreborn:iron_furnace',
-          C: 'mekanism:steel_casing',
-          D: '#c:ingots/steel'
+          A: 'techreborn:cupronickel_heating_coil',
+          B: '#c:circuits/basic',
+          C: 'techreborn:iron_furnace',
+          D: 'mekanism:steel_casing',
+          E: '#c:ingots/steel'
         }
       },
       {
         id: 'shaped/modification_station',
         output: 'mekanism:modification_station',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/ultimate',
-          B: '#c:pellets/polonium',
-          C: 'mekanism:steel_casing',
-          D: '#c:chests/wooden'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/ultimate',
+          C: '#c:pellets/polonium',
+          D: 'mekanism:steel_casing',
+          E: '#c:chests/wooden'
         }
       },
       {
         id: 'shaped/qio_dashboard',
         output: 'mekanism:qio_dashboard',
-        pattern: ['#A#', 'ABA', '#C#'],
+        pattern: ['ABA', 'BCB', 'ADA'],
         key: {
-          '#': '#c:ingots/lead',
-          A: '#c:ender_pearls',
-          B: 'techreborn:digital_display',
-          C: 'mekanism:teleportation_core'
+          A: '#c:ingots/lead',
+          B: '#c:ender_pearls',
+          C: 'techreborn:digital_display',
+          D: 'mekanism:teleportation_core'
         }
       },
       {
         id: 'shaped/qio_exporter',
         output: 'mekanism:qio_exporter',
-        pattern: [' # ', 'ABA', 'CDC'],
+        pattern: [' A ', 'BCB', 'DED'],
         key: {
-          '#': 'mekanism:teleportation_core',
-          A: '#c:ender_pearls',
-          B: '#c:circuits/ultimate',
-          C: '#c:ingots/osmiridium',
-          D: 'minecraft:piston'
+          A: 'mekanism:teleportation_core',
+          B: '#c:ender_pearls',
+          C: '#c:circuits/ultimate',
+          D: '#c:ingots/osmiridium',
+          E: 'minecraft:piston'
         }
       },
       {
         id: 'shaped/qio_importer',
         output: 'mekanism:qio_importer',
-        pattern: [' # ', 'ABA', 'CDC'],
+        pattern: [' A ', 'BCB', 'DED'],
         key: {
-          '#': 'mekanism:teleportation_core',
-          A: '#c:ender_pearls',
-          B: '#c:circuits/ultimate',
-          C: '#c:ingots/osmiridium',
-          D: 'minecraft:sticky_piston'
+          A: 'mekanism:teleportation_core',
+          B: '#c:ender_pearls',
+          C: '#c:circuits/ultimate',
+          D: '#c:ingots/osmiridium',
+          E: 'minecraft:sticky_piston'
         }
       },
       {
         id: 'shaped/industrial_alarm',
         output: 'mekanism:industrial_alarm',
-        pattern: ['#A#', 'BBB'],
+        pattern: ['ABA', 'CCC'],
         key: {
-          '#': '#c:circuits/basic',
-          A: 'minecraft:redstone_lamp',
-          B: '#c:ingots/iron'
+          A: '#c:circuits/basic',
+          B: 'minecraft:redstone_lamp',
+          C: '#c:ingots/iron'
         }
       },
       {
         id: 'shaped/induction_casing',
         output: Item.of('mekanism:induction_casing', 4),
-        pattern: [' # ', '#A#', ' # '],
-        key: { '#': '#c:ingots/refined_iron', A: 'mekanism:energy_tablet' }
+        pattern: [' A ', 'ABA', ' A '],
+        key: { A: '#c:ingots/refined_iron', B: 'mekanism:energy_tablet' }
       },
       {
         id: 'shaped/configurator',
         output: 'mekanism:configurator',
-        pattern: [' # ', ' A#', 'A  '],
-        key: { '#': '#c:ingots/iron', A: '#c:ingots/osmiridium' }
+        pattern: [' A ', ' BA', 'B  '],
+        key: { A: '#c:ingots/iron', B: '#c:ingots/osmiridium' }
       },
       {
         id: 'shaped/dosimeter',
         output: 'mekanism:dosimeter',
-        pattern: ['###', '#A#', 'BBB'],
+        pattern: ['AAA', 'ABA', 'CCC'],
         key: {
-          '#': '#c:ingots/bronze',
-          A: '#c:dusts/redstone',
-          B: '#c:ingots/lead'
+          A: '#c:ingots/bronze',
+          B: '#c:dusts/redstone',
+          C: '#c:ingots/lead'
         }
       },
       {
         id: 'shaped/geiger_counter',
         output: 'mekanism:geiger_counter',
-        pattern: ['###', '#A#', ' # '],
-        key: { '#': '#c:ingots/electrum', A: '#c:circuits/basic' }
+        pattern: ['AAA', 'ABA', ' A '],
+        key: { A: '#c:ingots/electrum', B: '#c:circuits/basic' }
       },
       {
         id: 'shaped/scuba_mask',
         output: 'mekanism:scuba_mask',
-        pattern: ['#A#', 'BCB', 'A#A'],
+        pattern: ['ABA', 'CDC', 'BAB'],
         key: {
-          '#': '#c:ingots/brass',
-          A: '#c:ingots/steel',
-          B: '#c:glass_blocks/cheap',
-          C: '#c:circuits/basic'
+          A: '#c:ingots/brass',
+          B: '#c:ingots/steel',
+          C: '#c:glass_blocks/cheap',
+          D: '#c:circuits/basic'
         }
       },
       {
         id: 'shaped/cardboard_box',
         output: 'mekanism:cardboard_box',
-        pattern: ['###', '#A#', '###'],
-        key: { '#': 'natures_spirit:paper_panel', A: 'immersiveengineering:crate' }
+        pattern: ['AAA', 'ABA', 'AAA'],
+        key: { A: 'natures_spirit:paper_panel', B: 'immersiveengineering:crate' }
       },
       {
         id: 'shaped/canteen',
         output: 'mekanism:canteen',
-        pattern: [' # ', 'ABA', 'AAA'],
+        pattern: [' A ', 'BCB', 'BBB'],
         key: {
-          '#': '#c:ingots/tin',
-          A: 'emendatusenigmatica:steel_ingot',
-          B: 'minecraft:bowl'
+          A: '#c:ingots/tin',
+          B: 'emendatusenigmatica:steel_ingot',
+          C: 'minecraft:bowl'
         }
       }
     ]
@@ -818,13 +818,13 @@ ServerEvents.recipes(e => {
           type: 'mekanism:mek_data',
           category: 'misc',
           key: {
-            '#': { tag: 'mekanism:personal_storage' },
+            A: { tag: 'mekanism:personal_storage' },
             C: { tag: 'c:circuits/ultimate' },
             G: { item: 'techreborn:digital_display' },
             I: { item: 'mekanism:hdpe_sheet' },
             T: { item: 'mekanism:teleportation_core' }
           },
-          pattern: ['IGI', 'C#C', 'ITI'],
+          pattern: ['IGI', 'CAC', 'ITI'],
           result: { count: 1, id: 'mekanism:qio_drive_array' }
         }
       },

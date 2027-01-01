@@ -1,0 +1,32 @@
+{
+  "key": "prometheum",
+  "category": "metal",
+  "primary": 9.2,
+  "secondary": 5.6,
+  "tertiary": 4.8,
+  "durability": 3100,
+  "integrityCost": 3,
+  "integrityGain": 9,
+  "magicCapacity": 144,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 11.5,
+  "tints": {
+    "glyph": "47a875",
+    "texture": "47a875"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "oritech:prometheum_ingot"
+    ]
+  },
+  "effects": {
+    "unbreaking": 2
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:netherite"
+  }
+}

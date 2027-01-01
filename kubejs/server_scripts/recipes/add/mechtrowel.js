@@ -7,11 +7,11 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/mech_trowel',
         output: 'mechtrowel:mech_trowel',
-        pattern: ['  #', ' A ', 'B  '],
+        pattern: ['  A', ' B ', 'C  '],
         key: {
-          '#': 'minecraft:stick',
-          A: 'embers:winding_gears',
-          B: '#c:ingots/iron'
+          A: 'minecraft:stick',
+          B: 'embers:winding_gears',
+          C: '#c:ingots/iron'
         }
       }
     ]

@@ -19,5 +19,5 @@ ServerEvents.recipes(e => {
         id: 'tiab:time_in_a_bottle'
       }
     ]
-  })
+  }).id('decursio_companion:lychee_block_crushing/time_in_a_bottle')
 })

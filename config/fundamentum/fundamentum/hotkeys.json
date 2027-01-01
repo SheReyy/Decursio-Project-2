@@ -6,5 +6,5 @@
   "key.fundamentum.mount": "key.keyboard.unknown",
   "key.fundamentum.mount_ability": "key.keyboard.unknown",
   "key.fundamentum.party": "key.keyboard.unknown",
-  "key.fundamentum.summons": "player"
+  "key.fundamentum.summons": "key.keyboard.unknown"
 }

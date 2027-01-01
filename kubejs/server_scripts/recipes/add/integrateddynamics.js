@@ -7,85 +7,35 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/mechanical_squeezer',
         output: 'integrateddynamics:mechanical_squeezer',
-        pattern: ['###', '#A#', 'BCB'],
+        pattern: ['AAA', 'ABA', 'CDC'],
         key: {
-          '#': '#c:plates/carbon',
-          A: 'techreborn:advanced_machine_frame',
-          B: 'techreborn:electronic_circuit',
-          C: 'techreborn:compressor'
+          A: '#c:plates/carbon',
+          B: 'techreborn:advanced_machine_frame',
+          C: 'techreborn:electronic_circuit',
+          D: 'techreborn:compressor'
         }
       },
       {
         id: 'shaped/crystalized_menril_brick',
         output: Item.of('integrateddynamics:crystalized_menril_brick', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
+        pattern: ['ABA', 'BAB', 'ABA'],
         key: {
-          '#': 'integrateddynamics:crystalized_menril_block',
-          A: 'firstworks:mortar'
+          A: 'integrateddynamics:crystalized_menril_block',
+          B: 'firstworks:mortar'
         }
       },
       {
         id: 'shaped/crystalized_chorus_brick',
         output: Item.of('integrateddynamics:crystalized_chorus_brick', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
+        pattern: ['ABA', 'BAB', 'ABA'],
         key: {
-          '#': 'integrateddynamics:crystalized_chorus_block',
-          A: 'firstworks:mortar'
+          A: 'integrateddynamics:crystalized_chorus_block',
+          B: 'firstworks:mortar'
         }
       }
     ]
 
     const CUSTOM_RECIPES = [
-      {
-        id: 'immersiveengineering_sawmill/menril_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'integrateddynamics:menril_log' },
-          result: { id: 'integrateddynamics:menril_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'integrateddynamics:menril_log_stripped' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/menril_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'integrateddynamics:menril_log_filled' },
-          result: { id: 'integrateddynamics:menril_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'integrateddynamics:menril_log_stripped' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/menril_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'integrateddynamics:menril_wood' },
-          result: { id: 'integrateddynamics:menril_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'integrateddynamics:menril_wood_stripped' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/menril_planks_4',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'integrateddynamics:menril_log_stripped' },
-            { item: 'integrateddynamics:menril_wood_stripped' }
-          ],
-          result: { id: 'integrateddynamics:menril_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
       {
         id: 'techreborn_chemical_reactor/crystalized_chorus_chunk',
         json: {
@@ -138,38 +88,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'integrateddynamics_menril_planks_from_integrateddynamics_menril_logs',
-      ingredient: { tag: 'integrateddynamics:menril_logs' },
-      result: 'integrateddynamics:menril_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

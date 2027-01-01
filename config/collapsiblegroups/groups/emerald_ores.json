@@ -155,6 +155,10 @@
       {
         "type": "item",
         "id": "emendatusenigmatica:emerald_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:emerald_travertine_ore"
       }
     ]
   }

@@ -7,63 +7,63 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/press',
         output: 'horsepowered:press',
-        pattern: ['###', 'ABA', 'CCC'],
+        pattern: ['AAA', 'BCB', 'DDD'],
         key: {
-          A: '#c:gears/copper',
-          B: '#minecraft:logs',
-          '#': '#c:fences/wooden',
-          C: '#minecraft:planks'
+          B: '#c:gears/copper',
+          C: '#minecraft:logs',
+          A: '#c:fences/wooden',
+          D: '#minecraft:planks'
         }
       },
       {
         id: 'shaped/wooden_hopper',
         output: 'horsepowered:wooden_hopper',
-        pattern: ['# #', '#A#', ' # '],
-        key: { '#': '#minecraft:planks', A: '#ytech:wooden_boxes' }
+        pattern: ['A A', 'ABA', ' A '],
+        key: { A: '#minecraft:planks', B: '#ytech:wooden_boxes' }
       },
       {
         id: 'shaped/wooden_hopper_2',
         output: 'horsepowered:wooden_hopper',
-        pattern: ['# #', '#A#', ' # '],
-        key: { '#': '#minecraft:planks', A: '#c:chests/wooden' }
+        pattern: ['A A', 'ABA', ' A '],
+        key: { A: '#minecraft:planks', B: '#c:chests/wooden' }
       },
       {
         id: 'shaped/grindstone',
         output: 'horsepowered:grindstone',
-        pattern: ['#A#', '#C#', 'BBB'],
+        pattern: ['ABA', 'ADA', 'CCC'],
         key: {
-          A: '#c:fences/wooden',
-          B: '#c:cobblestones',
-          C: '#c:gears/copper',
-          '#': '#c:stones'
+          B: '#c:fences/wooden',
+          C: '#c:cobblestones',
+          D: '#c:gears/copper',
+          A: '#c:stones'
         }
       },
       {
         id: 'shaped/flint_and_tinder',
         output: 'horsepowered:flint_and_tinder',
-        pattern: ['#B', 'A '],
+        pattern: ['AC', 'B '],
         key: {
-          A: 'minecraft:flint',
-          B: 'overgeared:knappable_rock',
-          '#': 'farmersdelight:straw'
+          B: 'minecraft:flint',
+          C: 'overgeared:knappable_rock',
+          A: 'farmersdelight:straw'
         }
       },
       {
         id: 'shaped/chopper',
         output: 'horsepowered:chopper',
-        pattern: ['#C#', '#A#', 'BBB'],
+        pattern: ['ADA', 'ABA', 'CCC'],
         key: {
-          '#': '#c:fences/wooden',
-          A: ['#c:plates/copper', '#c:plates/lead', '#c:plates/silver'],
-          B: '#minecraft:logs',
-          C: '#c:gears/wood'
+          A: '#c:fences/wooden',
+          B: ['#c:plates/copper', '#c:plates/lead', '#c:plates/silver'],
+          C: '#minecraft:logs',
+          D: '#c:gears/wood'
         }
       },
       {
         id: 'shaped/animal_trap',
         output: 'horsepowered:animal_trap',
-        pattern: ['#A#', 'A A', '#A#'],
-        key: { '#': '#minecraft:planks', A: '#c:fences/wooden' }
+        pattern: ['ABA', 'B B', 'ABA'],
+        key: { A: '#minecraft:planks', B: '#c:fences/wooden' }
       }
     ]
 

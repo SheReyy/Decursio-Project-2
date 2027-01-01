@@ -1,0 +1,29 @@
+{
+  "key": "cloggrum",
+  "category": "metal",
+  "primary": 5.8,
+  "secondary": 4.4,
+  "tertiary": 3.2,
+  "durability": 460,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 96,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6.8,
+  "tints": {
+    "glyph": "776251",
+    "texture": "776251"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "undergarden:cloggrum_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  }
+}

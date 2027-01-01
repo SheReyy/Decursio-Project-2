@@ -1,0 +1,16 @@
+[misc]
+	#Enables the enchantment glint rendering on modular items
+	glint = true
+
+[booster_bar]
+	#Screen point the booster charge bar hangs from
+	#Allowed Values: topLeft, topCenter, topRight, middleLeft, middleCenter, middleRight, bottomLeft, bottomCenter, bottomRight
+	anchor = "middleCenter"
+	#Horizontal offset in gui pixels from the anchor
+	# Default: 0
+	# Range: > -2147483648
+	offset_x = 0
+	#Vertical offset in gui pixels from the anchor
+	# Default: 48
+	# Range: > -2147483648
+	offset_y = 48

@@ -1,0 +1,35 @@
+{
+  "key": "thermal_springstone",
+  "category": "metal",
+  "primary": 7.4,
+  "secondary": 4.6,
+  "tertiary": 3.8,
+  "durability": 1550,
+  "integrityCost": 2,
+  "integrityGain": 7,
+  "magicCapacity": 120,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 8.8,
+  "tints": {
+    "glyph": "d45d2a",
+    "texture": "d45d2a"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "eternal_starlight:thermal_springstone_ingot"
+    ]
+  },
+  "effects": {
+    "fierySelf": [
+      3,
+      0.1
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "key": "void_metal",
+  "category": "metal",
+  "primary": 7.4,
+  "secondary": 4.5,
+  "tertiary": 4,
+  "durability": 1100,
+  "integrityCost": 2,
+  "integrityGain": 7,
+  "magicCapacity": 156,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 8.6,
+  "tints": {
+    "glyph": "432469",
+    "texture": "432469"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "tag": "c:ingots/void_metal"
+  },
+  "effects": {
+    "unstable": 10
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

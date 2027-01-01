@@ -1,0 +1,86 @@
+{
+  "Restriction Data": {
+    "stage": "astralsorcery",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [
+      "c:ores/aquamarine",
+      "c:gems/aquamarine",
+      "c:storage_blocks/aquamarine",
+      "c:ores/rock_crystal",
+      "c:ores/starmetal"
+    ],
+    "modList": [
+      "astralsorcery",
+      "mechtrowel",
+      "inkbound"
+    ],
+    "exceptionList": [
+      {
+        "item": "astralsorcery:marble_arch"
+      },
+      {
+        "item": "astralsorcery:marble_bricks"
+      },
+      {
+        "item": "astralsorcery:marble_chiseled"
+      },
+      {
+        "item": "astralsorcery:marble_engraved"
+      },
+      {
+        "item": "astralsorcery:marble_pillar"
+      },
+      {
+        "item": "astralsorcery:marble_raw"
+      },
+      {
+        "item": "astralsorcery:marble_runed"
+      },
+      {
+        "item": "astralsorcery:marble_slab"
+      },
+      {
+        "item": "astralsorcery:marble_stairs"
+      },
+      {
+        "item": "mechtrowel:mech_trowel"
+      }
+    ],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:sand",
+        "tag": "c:ores/aquamarine"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/rock_crystal"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/starmetal"
+      }
+    ],
+    "recipeList": [],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "name": "astralsorcery"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -7,54 +7,54 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/wooden_astrolabe',
         output: 'decursio_companion:wooden_astrolabe',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:rods/wooden',
-          A: 'minecraft:flint',
-          B: '#c:glass',
-          C: '#c:gears/wood'
+          A: '#c:rods/wooden',
+          B: 'minecraft:flint',
+          C: '#c:glass',
+          D: '#c:gears/wood'
         }
       },
       {
         id: 'shaped/plumb_line',
         output: 'decursio_companion:plumb_line',
-        pattern: ['###', 'A #', ' ##'],
-        key: { '#': '#c:strings', A: '#c:nuggets/lead' }
+        pattern: ['AAA', 'B A', ' AA'],
+        key: { A: '#c:strings', B: '#c:nuggets/lead' }
       },
       {
         id: 'shaped/gps',
         output: 'decursio_companion:gps',
-        pattern: ['#A#', '#B#', '#C#'],
+        pattern: ['ABA', 'ACA', 'ADA'],
         key: {
-          '#': '#immersiveengineering:treated_wood',
-          A: 'thaumaturge:dioptra',
-          B: 'minecraft:compass',
-          C: 'immersiveengineering:component_electronic_adv'
+          A: '#immersiveengineering:treated_wood',
+          B: 'thaumaturge:dioptra',
+          C: 'minecraft:compass',
+          D: 'immersiveengineering:component_electronic_adv'
         }
       },
       {
         id: 'shaped/skeletal_helmet',
         output: 'decursio_companion:skeletal_helmet',
-        pattern: ['###', '# #'],
-        key: { '#': 'born_in_chaos_v1:fused_bone' }
+        pattern: ['AAA', 'A A'],
+        key: { A: 'born_in_chaos_v1:fused_bone' }
       },
       {
         id: 'shaped/skeletal_chestplate',
         output: 'decursio_companion:skeletal_chestplate',
-        pattern: ['# #', 'A#A', 'A#A'],
-        key: { '#': 'born_in_chaos_v1:fused_bone', A: 'totemic:buffalo_hide' }
+        pattern: ['A A', 'BAB', 'BAB'],
+        key: { A: 'born_in_chaos_v1:fused_bone', B: 'totemic:buffalo_hide' }
       },
       {
         id: 'shaped/skeletal_leggings',
         output: 'decursio_companion:skeletal_leggings',
-        pattern: ['###', 'A A', 'A A'],
-        key: { '#': 'born_in_chaos_v1:fused_bone', A: 'totemic:buffalo_hide' }
+        pattern: ['AAA', 'B B', 'B B'],
+        key: { A: 'born_in_chaos_v1:fused_bone', B: 'totemic:buffalo_hide' }
       },
       {
         id: 'shaped/skeletal_boots',
         output: 'decursio_companion:skeletal_boots',
-        pattern: ['# #', 'A A'],
-        key: { '#': 'totemic:buffalo_hide', A: 'born_in_chaos_v1:fused_bone' }
+        pattern: ['A A', 'B B'],
+        key: { A: 'totemic:buffalo_hide', B: 'born_in_chaos_v1:fused_bone' }
       }
     ]
 
@@ -72,12 +72,12 @@ ServerEvents.recipes(e => {
           ],
           grid: {
             key: {
-              A: { type: 'item', ingredient: { item: 'astralsorcery:astrolabe' } },
-              B: { type: 'item', ingredient: { tag: 'c:gears/brass' } },
-              '#': { type: 'item', ingredient: { tag: 'c:ingots/brass' } },
-              C: { type: 'item', ingredient: { item: 'thaumaturge:dioptra' } }
+              B: { type: 'item', ingredient: { item: 'astralsorcery:astrolabe' } },
+              C: { type: 'item', ingredient: { tag: 'c:gears/brass' } },
+              A: { type: 'item', ingredient: { tag: 'c:ingots/brass' } },
+              D: { type: 'item', ingredient: { item: 'thaumaturge:dioptra' } }
             },
-            pattern: ['#A#', 'BCB', ' # '],
+            pattern: ['ABA', 'CDC', ' A '],
             relay_pattern: ['     ', '     ', '     ', '     ', '     ']
           },
           may_chain: true,

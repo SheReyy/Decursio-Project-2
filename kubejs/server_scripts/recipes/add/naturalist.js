@@ -7,8 +7,8 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/shellstone_bricks',
         output: Item.of('naturalist:shellstone_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'naturalist:shellstone', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'naturalist:shellstone', B: 'firstworks:mortar' }
       }
     ]
 

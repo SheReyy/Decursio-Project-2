@@ -7,12 +7,12 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/homeward_seal',
         output: 'inkbound:homeward_seal',
-        pattern: ['#A#', '#B#', '#C#'],
+        pattern: ['ABA', 'ACA', 'ADA'],
         key: {
-          '#': '#c:ingots/brass',
-          A: '#minecraft:beds',
-          B: 'minecraft:compass',
-          C: '#c:ender_pearls'
+          A: '#c:ingots/brass',
+          B: '#minecraft:beds',
+          C: 'minecraft:compass',
+          D: '#c:ender_pearls'
         }
       }
     ]

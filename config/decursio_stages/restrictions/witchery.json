@@ -1,0 +1,306 @@
+{
+  "Restriction Data": {
+    "stage": "witchery",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "minecraft:pitcher_plant"
+      },
+      {
+        "item": "minecraft:pitcher_pod"
+      },
+      {
+        "item": "goety:totem_of_roots"
+      },
+      {
+        "item": "minecraft:respawn_anchor"
+      },
+      {
+        "item": "goety:ectoplasm"
+      },
+      {
+        "item": "minecraft:cartography_table"
+      },
+      {
+        "item": "minecraft:fletching_table"
+      },
+      {
+        "item": "minecraft:smithing_table"
+      },
+      {
+        "item": "minecraft:loom"
+      },
+      {
+        "item": "minecraft:furnace"
+      },
+      {
+        "item": "minecraft:smoker"
+      },
+      {
+        "item": "minecraft:blast_furnace"
+      },
+      {
+        "item": "complicated_bees:apiarist_helmet"
+      },
+      {
+        "item": "complicated_bees:apiarist_chestplate"
+      },
+      {
+        "item": "complicated_bees:apiarist_leggings"
+      },
+      {
+        "item": "complicated_bees:apiarist_boots"
+      },
+      {
+        "item": "crafting_on_a_stick:loom"
+      },
+      {
+        "item": "crafting_on_a_stick:cartography_table"
+      },
+      {
+        "item": "crafting_on_a_stick:smithing_table"
+      },
+      {
+        "item": "decursio_companion:nether_demonic_pass"
+      }
+    ],
+    "tagList": [],
+    "modList": [
+      "witchery",
+      "naturescompass",
+      "backpacked",
+      "torchmaster",
+      "botanypots",
+      "cataclysm",
+      "takesapillage"
+    ],
+    "exceptionList": [
+      {
+        "item": "botanypots:terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:stone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:mossy_stone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:deepslate_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:tuff_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:mud_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:prismarine_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:nether_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_nether_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:polished_blackstone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:quartz_bricks_hopper_botany_pot"
+      }
+    ],
+    "recipeList": [
+      {
+        "output": "minecraft:furnace"
+      },
+      {
+        "output": "minecraft:cartography_table"
+      },
+      {
+        "output": "minecraft:fletching_table"
+      },
+      {
+        "output": "minecraft:smithing_table"
+      },
+      {
+        "output": "minecraft:loom"
+      },
+      {
+        "output": "minecraft:smoker"
+      },
+      {
+        "output": "minecraft:blast_furnace"
+      },
+      "decursio_companion:shaped/white_wool",
+      "decursio_companion:shaped/string"
+    ],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [],
+    "name": "witchery"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

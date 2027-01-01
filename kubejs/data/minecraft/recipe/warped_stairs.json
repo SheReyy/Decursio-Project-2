@@ -3,14 +3,14 @@
   "category": "building",
   "group": "wooden_stairs",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:warped_planks"
     }
   },
   "pattern": [
-    "#  ",
-    "## ",
-    "###"
+    "A  ",
+    "AA ",
+    "AAA"
   ],
   "result": {
     "count": 4,

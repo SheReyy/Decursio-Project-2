@@ -7,23 +7,23 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/fluid_pipe_2',
         output: Item.of('ppfluids:fluid_pipe', 8),
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:dusts/redstone',
-          A: '#c:plates/silver',
-          B: '#c:ingots/bronze',
-          C: '#c:glass'
+          A: '#c:dusts/redstone',
+          B: '#c:plates/silver',
+          C: '#c:ingots/bronze',
+          D: '#c:glass'
         }
       },
       {
         id: 'shaped/fluid_pipe_5',
         output: Item.of('ppfluids:fluid_pipe', 16),
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:dusts/redstone',
-          A: '#c:plates/silver',
-          B: '#c:ingots/iron',
-          C: '#c:glass'
+          A: '#c:dusts/redstone',
+          B: '#c:plates/silver',
+          C: '#c:ingots/iron',
+          D: '#c:glass'
         }
       }
     ]

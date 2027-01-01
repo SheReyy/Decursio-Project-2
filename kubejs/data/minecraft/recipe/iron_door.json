@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:iron_ingot"
     }
   },
   "pattern": [
-    "##",
-    "##",
-    "##"
+    "AA",
+    "AA",
+    "AA"
   ],
   "result": {
     "count": 3,

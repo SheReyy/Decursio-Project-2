@@ -1,9 +1,19 @@
 #When true and FTB Teams is loaded, shop teams can sync with FTB team membership.
 ftbTeamsSyncEnabled = true
-#When false (default), Library progressive explosions do not break blocks in FTB Chunks claimed chunks.
-#Entity damage still applies. When true, claimed chunks can be griefed by those explosions.
-#No effect if FTB Chunks is not loaded.
+#Legacy alias of explosionGriefExternalClaims. When true, Library explosions may grief external claims.
+#Kept so existing configs do not break. Prefer explosionGriefExternalClaims.
 explosionGriefFtbClaims = false
+#Ordered team-provider ids. Sync walks this list and uses only the first loaded provider
+#that has a team to synchronize. If that provider has no team for the player, the next
+#entry is tried. Never syncs two external providers at once. Internal shop teams stay
+#subordinate to the chosen provider. Known ids: ftbteams, openpartiesandclaims,
+#embersteamsandclaims. Unknown ids are ignored.
+teamProviderPriority = ["ftbteams", "openpartiesandclaims", "embersteamsandclaims"]
+#When false (default), Library progressive explosions do not break blocks or damage entities
+#inside external claims (FTB Chunks, OPAC, Ember's Teams and Claims, YAWP local regions).
+#When true, those explosions may grief external claims. Admin claims still use their own flags.
+#Per-explosion bypass is available on /iska_lib_explosion and createExplosion(..., bypassClaims).
+explosionGriefExternalClaims = false
 
 #Stage-related gates used by Library integrations
 [stages]
@@ -45,3 +55,18 @@ explosionGriefFtbClaims = false
 [logging]
 	#Enable extra ActiveTransfer (push/pull) debug logging (dev).
 	enableTransferDebug = false
+
+#Admin-only internal claims. Player claims do not exist.
+#Disabled by default. Used by Library explosions, admin chunkload, and map overlays.
+[claims]
+	#When false (default), admin internal claims are stored but not enforced.
+	internalClaimsEnabled = false
+	#When false (default), admin claims never force-load chunks.
+	adminChunkloadEnabled = false
+	#Maximum force-loaded chunks across all admin claims when adminChunkloadEnabled is true.
+	# Default: 0
+	# Range: 0 ~ 4096
+	maxAdminChunkloads = 0
+	#When true (default), clients draw Library admin claims on JourneyMap, Xaero, FTB Chunks, and Ember's Atlas maps.
+	#External claim mods are never redrawn on other maps. Xaero and Atlas mixins honour this flag.
+	mapOverlaysEnabled = true

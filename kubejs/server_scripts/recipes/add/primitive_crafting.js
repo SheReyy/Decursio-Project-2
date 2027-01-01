@@ -7,8 +7,8 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/primitive_table',
         output: 'primitive_crafting:primitive_table',
-        pattern: ['##', 'AA'],
-        key: { '#': 'farmersdelight:canvas', A: 'minecraft:cobblestone' }
+        pattern: ['AA', 'BB'],
+        key: { A: 'farmersdelight:canvas', B: 'minecraft:cobblestone' }
       }
     ]
 

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "desh_ores",
+  "name": {
+    "translate": "collapsible_groups.group.desh_ores",
+    "fallback": "Desh Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:desh_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

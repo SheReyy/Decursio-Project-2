@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:brick"
     }
   },
   "pattern": [
-    "# #",
-    " # "
+    "A A",
+    " A "
   ],
   "result": {
     "count": 1,

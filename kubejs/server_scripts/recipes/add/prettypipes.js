@@ -7,45 +7,45 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/crafting_terminal',
         output: 'prettypipes:crafting_terminal',
-        pattern: [' # ', 'ABA', ' A '],
+        pattern: [' A ', 'BCB', ' B '],
         key: {
-          '#': 'justenoughcraftingtables:crafting_station',
-          A: '#c:dusts/redstone',
-          B: 'prettypipes:item_terminal'
+          A: 'justenoughcraftingtables:crafting_station',
+          B: '#c:dusts/redstone',
+          C: 'prettypipes:item_terminal'
         }
       },
       {
         id: 'shaped/pressurizer',
         output: 'prettypipes:pressurizer',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': 'techreborn:rubber',
-          A: 'prettypipes:high_speed_module',
-          B: 'immersiveengineering:pipe_valve',
-          C: 'immersiveengineering:capacitor_mv',
-          D: 'thaumaturge:mechanism_complex'
+          A: 'techreborn:rubber',
+          B: 'prettypipes:high_speed_module',
+          C: 'immersiveengineering:pipe_valve',
+          D: 'immersiveengineering:capacitor_mv',
+          E: 'thaumaturge:mechanism_complex'
         }
       },
       {
         id: 'shaped/pipe',
         output: Item.of('prettypipes:pipe', 8),
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:dusts/redstone',
-          A: '#c:plates/lead',
-          B: '#c:ingots/bronze',
-          C: '#c:glass'
+          A: '#c:dusts/redstone',
+          B: '#c:plates/lead',
+          C: '#c:ingots/bronze',
+          D: '#c:glass'
         }
       },
       {
         id: 'shaped/pipe_2',
         output: Item.of('prettypipes:pipe', 16),
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:dusts/redstone',
-          A: '#c:plates/lead',
-          B: '#c:ingots/iron',
-          C: '#c:glass'
+          A: '#c:dusts/redstone',
+          B: '#c:plates/lead',
+          C: '#c:ingots/iron',
+          D: '#c:glass'
         }
       }
     ]

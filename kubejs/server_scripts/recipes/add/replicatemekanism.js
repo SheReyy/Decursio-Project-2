@@ -7,37 +7,37 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/imaginator',
         output: 'replicatemekanism:imaginator',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': 'replicatemekanism:replica_alloy',
-          A: 'replicatemekanism:replica_control_circuit',
-          B: '#c:ingots/refined_glowstone',
-          C: 'mekanism:steel_casing',
-          D: 'ae2:inscriber'
+          A: 'replicatemekanism:replica_alloy',
+          B: 'replicatemekanism:replica_control_circuit',
+          C: '#c:ingots/refined_glowstone',
+          D: 'mekanism:steel_casing',
+          E: 'ae2:inscriber'
         }
       },
       {
         id: 'shaped/collapser',
         output: 'replicatemekanism:collapser',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': 'replicatemekanism:replica_alloy',
-          A: 'replicatemekanism:replica_control_circuit',
-          B: '#c:ingots/refined_glowstone',
-          C: 'mekanism:steel_casing',
-          D: 'mekanism:laser'
+          A: 'replicatemekanism:replica_alloy',
+          B: 'replicatemekanism:replica_control_circuit',
+          C: '#c:ingots/refined_glowstone',
+          D: 'mekanism:steel_casing',
+          E: 'mekanism:laser'
         }
       },
       {
         id: 'shaped/forensic_chamber',
         output: 'replicatemekanism:forensic_chamber',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': 'replicatemekanism:replica_alloy',
-          A: 'replicatemekanism:replica_control_circuit',
-          B: '#c:ingots/refined_glowstone',
-          C: 'mekanism:steel_casing',
-          D: 'mekanism:oredictionificator'
+          A: 'replicatemekanism:replica_alloy',
+          B: 'replicatemekanism:replica_control_circuit',
+          C: '#c:ingots/refined_glowstone',
+          D: 'mekanism:steel_casing',
+          E: 'mekanism:oredictionificator'
         }
       }
     ]

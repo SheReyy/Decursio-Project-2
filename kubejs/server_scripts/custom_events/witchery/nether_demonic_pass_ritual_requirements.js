@@ -70,7 +70,7 @@ BlockEvents.rightClicked('witchery:golden_ritual_chalk', e => {
     if (e.level.isClientSide()) return
     if (!matchesNetherPassPattern(e.level, e.block.pos)) return
 
-    let inUndergarden = e.level.dimension == 'undergarden:undergarden'
+    let inUndergarden = String(e.level.dimension) === 'undergarden:undergarden'
     let inDreadrockLayer = e.block.y <= 0
 
     if (!inUndergarden) {

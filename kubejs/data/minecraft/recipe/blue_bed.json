@@ -3,7 +3,7 @@
   "category": "misc",
   "group": "bed",
   "key": {
-    "#": {
+    "A": {
       "item": "minecraft:blue_wool"
     },
     "X": {
@@ -11,7 +11,7 @@
     }
   },
   "pattern": [
-    "###",
+    "AAA",
     "XXX"
   ],
   "result": {

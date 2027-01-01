@@ -1,0 +1,63 @@
+{
+  "Restriction Data": {
+    "stage": "oritech",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "avaritia:neutron_pile"
+      }
+    ],
+    "tagList": [
+      "c:ingots/biosteel",
+      "c:ingots/duratium",
+      "c:ingots/adamant",
+      "c:ingots/energite",
+      "c:storage_blocks/duratium",
+      "c:storage_blocks/adamant",
+      "c:storage_blocks/energite",
+      "c:storage_blocks/biosteel",
+      "c:nuggets/adamant",
+      "c:dusts/adamant",
+      "c:nuggets/biosteel",
+      "c:dusts/biosteel",
+      "c:nuggets/duratium",
+      "c:dusts/duratium",
+      "c:nuggets/energite",
+      "c:dusts/energite"
+    ],
+    "modList": [
+      "oritech",
+      "fluxnetworks"
+    ],
+    "exceptionList": [
+      {
+        "item": "oritech:still_oil_bucket"
+      },
+      {
+        "item": "oritech:still_heavy_oil_bucket"
+      },
+      {
+        "item": "oritech:still_diesel_bucket"
+      },
+      {
+        "item": "oritech:still_sulfuric_acid_bucket"
+      }
+    ],
+    "blockReplacementList": [],
+    "name": "oritech"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

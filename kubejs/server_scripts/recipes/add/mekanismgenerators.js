@@ -7,74 +7,74 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/heat_generator',
         output: 'mekanismgenerators:heat_generator',
-        pattern: ['##A', '#BC', 'ACD'],
+        pattern: ['AAB', 'ACD', 'BDE'],
         key: {
-          '#': 'techreborn:cupronickel_heating_coil',
-          A: '#c:ingots/osmiridium',
-          B: 'mekanism:steel_casing',
-          C: 'mekanism:basic_control_circuit',
-          D: 'techreborn:solid_fuel_generator'
+          A: 'techreborn:cupronickel_heating_coil',
+          B: '#c:ingots/osmiridium',
+          C: 'mekanism:steel_casing',
+          D: 'mekanism:basic_control_circuit',
+          E: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/solar_generator',
         output: 'mekanismgenerators:solar_generator',
-        pattern: ['###', 'ABA', ' A '],
+        pattern: ['AAA', 'BCB', ' B '],
         key: {
-          '#': 'mekanismgenerators:solar_panel',
-          A: '#c:ingots/osmiridium',
-          B: 'mekanism:energy_tablet'
+          A: 'mekanismgenerators:solar_panel',
+          B: '#c:ingots/osmiridium',
+          C: 'mekanism:energy_tablet'
         }
       },
       {
         id: 'shaped/advanced_solar_generator',
         output: 'mekanismgenerators:advanced_solar_generator',
-        pattern: ['#A#', '#A#', ' B '],
+        pattern: ['ABA', 'ABA', ' C '],
         key: {
-          '#': 'mekanismgenerators:solar_generator',
-          A: '#c:rods/iron',
-          B: '#c:ingots/iron'
+          A: 'mekanismgenerators:solar_generator',
+          B: '#c:rods/iron',
+          C: '#c:ingots/iron'
         }
       },
       {
         id: 'shaped/bio_generator',
         output: 'mekanismgenerators:bio_generator',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/basic',
-          B: '#c:fuels/bio',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:solid_fuel_generator'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/basic',
+          C: '#c:fuels/bio',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/gas_burning_generator',
         output: 'mekanismgenerators:gas_burning_generator',
-        pattern: ['#A#', 'BCB', '#D#'],
+        pattern: ['ABA', 'CDC', 'AEA'],
         key: {
-          '#': '#c:ingots/osmiridium',
-          A: '#c:circuits/advanced',
-          B: 'mekanism:basic_chemical_tank',
-          C: 'mekanism:steel_casing',
-          D: 'techreborn:solid_fuel_generator'
+          A: '#c:ingots/osmiridium',
+          B: '#c:circuits/advanced',
+          C: 'mekanism:basic_chemical_tank',
+          D: 'mekanism:steel_casing',
+          E: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/turbine_blade',
         output: 'mekanismgenerators:turbine_blade',
-        pattern: [' # ', '#A#', ' # '],
-        key: { '#': '#c:ingots/steel', A: '#c:gears/steel' }
+        pattern: [' A ', 'ABA', ' A '],
+        key: { A: '#c:ingots/steel', B: '#c:gears/steel' }
       },
       {
         id: 'shaped/solar_panel',
         output: 'mekanismgenerators:solar_panel',
-        pattern: ['###', 'ABA', 'CCC'],
+        pattern: ['AAA', 'BCB', 'DDD'],
         key: {
-          '#': 'techreborn:reinforced_glass',
-          A: 'enderio:photovoltaic_plate',
-          B: '#c:alloys/ultimate',
-          C: '#c:ingots/osmiridium'
+          A: 'techreborn:reinforced_glass',
+          B: 'enderio:photovoltaic_plate',
+          C: '#c:alloys/ultimate',
+          D: '#c:ingots/osmiridium'
         }
       }
     ]

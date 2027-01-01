@@ -1,0 +1,326 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_goety",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:warlock"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:reaper"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:wraith"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:muck_wraith"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:frayed"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:rattled"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:necromancer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:heretic"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:maverick"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:reprobate"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:wight"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:wither_necromancer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:mossy_necromancer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:cairn_necromancer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:drowned_necromancer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:piker"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:ripper"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:crusher"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:storm_caster"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:cryologer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:preacher"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:conquillager"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:inquillager"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:envioker"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:sorcerer"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:minister"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:hostile_redstone_golem"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:hostile_redstone_monstrosity"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:vizier"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:apostle"
+      }
+    ],
+    "name": "mobs_03_lock_goety"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "key": "cursed_metal",
+  "category": "metal",
+  "primary": 6.6,
+  "secondary": 4.2,
+  "tertiary": 3.4,
+  "durability": 880,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 126,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.8,
+  "tints": {
+    "glyph": "2b454f",
+    "texture": "2b454f"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "goety:cursed_ingot"
+    ]
+  },
+  "effects": {
+    "bleeding": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

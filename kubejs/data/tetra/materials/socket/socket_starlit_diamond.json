@@ -1,0 +1,33 @@
+{
+  "key": "socket_starlit_diamond",
+  "hidden": true,
+  "category": "socket",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 96,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "effects": {
+    "criticalStrike": [
+      25,
+      2
+    ]
+  },
+  "tints": {
+    "glyph": "a599e0",
+    "texture": "a599e0"
+  },
+  "textures": [
+    "default"
+  ],
+  "experienceCost": 4,
+  "material": {
+    "items": [
+      "eternal_starlight:starlit_diamond"
+    ]
+  }
+}

@@ -16,8 +16,8 @@ const werewolfResourceLocation = Java.loadClass('net.minecraft.resources.Resourc
 const werewolfBlockTags = Java.loadClass('net.minecraft.tags.BlockTags')
 
 // Claw mining speeds in WEREWOLF form (level 3+): Diamond Shovel = 8.0, Stone Pickaxe = 4.0
-const WEREWOLF_SHOVEL_SPEED = 4.0
-const WEREWOLF_PICKAXE_SPEED = 8.0
+const WEREWOLF_SHOVEL_SPEED = 8.0
+const WEREWOLF_PICKAXE_SPEED = 4.0
 const WEREWOLF_CLAW_DIGGING_LEVEL = 3 // The Werewolf level, not the tool harvest level
 const WEREWOLF_CLAW_MINING_LEVEL = 5 // The Werewolf level, not the tool harvest level
 

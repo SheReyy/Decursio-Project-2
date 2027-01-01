@@ -60,13 +60,14 @@
 			y: 2.5d
 		}
 		{
-			height: 2.7222222222222094d
+			click_action: "none:"
+			height: 2.0141463310646075d
 			id: "73163B0764F5DBD9"
 			image: "horsepowered:item/flint_and_tinder"
 			rotation: -15.0d
-			width: 2.7222222222222094d
-			x: 18.5d
-			y: -2.5d
+			width: 2.0141463310646075d
+			x: 15.0d
+			y: -3.5d
 		}
 		{
 			click_action: "none:"
@@ -77,16 +78,16 @@
 			rotation: 0.0d
 			width: 1.977178032718655d
 			x: 4.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			click_action: "none:"
-			height: 1.2797308878985936d
+			height: 1.1097092320009945d
 			id: "3903F6C597419072"
 			image: "minecraft:block/campfire_fire"
 			order: 1
 			rotation: 0.0d
-			width: 1.602819657922635d
+			width: 1.3898732838668235d
 			x: 15.0d
 			y: 4.5d
 		}
@@ -109,7 +110,7 @@
 			rotation: 45.0d
 			width: 1.7353411628201703d
 			x: 20.5d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			click_action: "none:"
@@ -119,19 +120,19 @@
 			image: "minecraft:block/grindstone_side"
 			rotation: 45.0d
 			width: 1.5931634340895449d
-			x: 17.000157181748918d
-			y: 1.2526602035921641d
+			x: 15.000157181748918d
+			y: -1.7473397964078359d
 		}
 		{
 			click_action: "none:"
-			height: 1.592125204728701d
+			height: 1.4137476790085268d
 			id: "398B09F50FE0EA34"
-			image: "immersiveengineering:item/material_stick_netherite"
+			image: "minecraft:item/campfire"
 			order: 1
-			rotation: -135.0d
-			width: 1.592125204728701d
-			x: 15.0d
-			y: 5.0d
+			rotation: 0.0d
+			width: 1.4137476790085268d
+			x: 14.994429923723281d
+			y: 4.74069059457527d
 		}
 		{
 			click_action: "none:"
@@ -192,7 +193,7 @@
 			rotation: 0.0d
 			width: 1.943292295161579d
 			x: 4.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			height: 1.4103853408789437d
@@ -200,8 +201,8 @@
 			image: "minecraft:block/dandelion"
 			rotation: 45.0d
 			width: 1.4103853408789437d
-			x: 22.63238210549131d
-			y: 4.7086213530688354d
+			x: 21.583994759934015d
+			y: 4.846355162754854d
 		}
 		{
 			height: 1.4154932430640013d
@@ -209,8 +210,8 @@
 			image: "minecraft:block/red_tulip"
 			rotation: -15.0d
 			width: 1.4154932430640013d
-			x: 20.548387345557295d
-			y: 4.282034204299428d
+			x: 19.5d
+			y: 4.419768013985447d
 		}
 		{
 			height: 1.0d
@@ -218,8 +219,8 @@
 			image: "minecraft:block/cornflower"
 			rotation: 0.0d
 			width: 1.0d
-			x: 20.932667253787834d
-			y: 3.8622661903139814d
+			x: 19.88427990823054d
+			y: 4.0d
 		}
 		{
 			click_action: "none:"
@@ -229,8 +230,8 @@
 			order: 1
 			rotation: -45.0d
 			width: 2.1377154652862296d
-			x: 20.638345540647485d
-			y: 5.528758826489792d
+			x: 19.58995819509019d
+			y: 5.666492636175811d
 		}
 		{
 			click_action: "none:"
@@ -240,8 +241,8 @@
 			order: 1
 			rotation: 45.0d
 			width: 2.082159909730668d
-			x: 21.762673059843017d
-			y: 5.282034204299421d
+			x: 20.714285714285722d
+			y: 5.41976801398544d
 		}
 		{
 			click_action: "none:"
@@ -251,8 +252,8 @@
 			order: 1
 			rotation: -45.0d
 			width: 2.1377154652862296d
-			x: 20.920062251746835d
-			y: 4.9724240304572405d
+			x: 19.87167490618954d
+			y: 5.110157840143259d
 		}
 		{
 			click_action: "none:"
@@ -263,8 +264,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 1.9919135655481455d
-			x: 20.90553020270015d
-			y: 5.945117634174949d
+			x: 19.857142857142854d
+			y: 6.082851443860967d
 		}
 		{
 			click_action: "none:"
@@ -274,8 +275,8 @@
 			order: 2
 			rotation: 15.0d
 			width: 2.1543232212752788d
-			x: 21.432667253787834d
-			y: 4.362266190313981d
+			x: 20.38427990823054d
+			y: 4.5d
 		}
 		{
 			click_action: "none:"
@@ -286,8 +287,8 @@
 			order: 3
 			rotation: 15.0d
 			width: 1.340815719263913d
-			x: 21.26267305984301d
-			y: 5.118218571266368d
+			x: 20.214285714285715d
+			y: 5.255952380952387d
 		}
 		{
 			click_action: "none:"
@@ -298,8 +299,8 @@
 			order: 4
 			rotation: 15.0d
 			width: 2.7488265763973345d
-			x: 21.940009651826806d
-			y: 5.844409047456843d
+			x: 20.89162230626951d
+			y: 5.982142857142861d
 		}
 		{
 			click_action: "none:"
@@ -340,6 +341,98 @@
 			x: 12.0d
 			y: 6.5d
 		}
+		{
+			click_action: "none:"
+			height: 3.5473995009307715d
+			id: "71174352BFA25935"
+			image: "immersiveengineering:item/material_stick_treated"
+			rotation: -30.0d
+			width: 3.5473995009307715d
+			x: 20.5d
+			y: -3.5d
+		}
+		{
+			click_action: "none:"
+			color: 13355979
+			height: 1.870740179221636d
+			id: "5F532EBA2C9A89E3"
+			image: "born_in_chaos_v1:item/shattered_skull"
+			order: 3
+			rotation: -15.0d
+			width: 1.870740179221636d
+			x: 20.483623399259592d
+			y: -4.865849690738404d
+		}
+		{
+			click_action: "none:"
+			height: 3.5473995009307715d
+			id: "355305AF214D1110"
+			image: "immersiveengineering:item/material_stick_treated"
+			rotation: 0.0d
+			width: 3.5473995009307715d
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			height: 1.8422542362477923d
+			id: "772B16313D54F456"
+			image: "minecraft:item/bone"
+			rotation: 45.0d
+			width: 1.8422542362477923d
+			x: 20.5d
+			y: -2.0d
+		}
+		{
+			height: 1.8422542362477923d
+			id: "0F848694B68F9C5A"
+			image: "minecraft:item/bone"
+			rotation: 30.0d
+			width: 1.8422542362477923d
+			x: 19.818635331419166d
+			y: -2.069527360697343d
+		}
+		{
+			height: 2.1687892791553645d
+			id: "03A600C2A94634E7"
+			image: "minecraft:item/bone"
+			rotation: 75.0d
+			width: 2.1687892791553645d
+			x: 19.961492474276312d
+			y: -2.2480987892687665d
+		}
+		{
+			click_action: "none:"
+			height: 1.8971538458518202d
+			id: "729A9982B8F5828A"
+			image: "minecraft:block/campfire_fire"
+			order: 1
+			rotation: 0.0d
+			width: 1.0983522265457906d
+			x: 22.15713869438246d
+			y: -4.775177788447547d
+		}
+		{
+			click_action: "none:"
+			height: 1.2984272087957314d
+			id: "30519C7B5AE5F3B7"
+			image: "thaumaturge:item/tallow"
+			order: 1
+			rotation: 0.0d
+			width: 1.2984272087957314d
+			x: 22.16164015462231d
+			y: -4.05125742778738d
+		}
+		{
+			click_action: "none:"
+			color: 8105339
+			height: 1.0d
+			id: "751138B4A5255889"
+			image: "firstworks:block/resin_tap_drop"
+			rotation: 0.0d
+			width: 1.0d
+			x: 22.370567984396736d
+			y: -3.2968750232095445d
+		}
 	]
 	order_index: 0
 	quest_links: [ ]
@@ -354,7 +447,7 @@
 				type: "item"
 			}]
 			x: 6.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2EDBC2051CC36A6E"]
@@ -375,7 +468,7 @@
 				}
 			]
 			x: 4.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["2F1A1081A81A4AEC"]
@@ -413,21 +506,21 @@
 				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(decursio_companion:first_pickaxe)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 6.0d
+			x: 16.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["218D57FBE58A90D7"]
 			id: "6EB676E658C0E81D"
-			shape: "diamond"
+			shape: "square"
 			size: 1.5d
 			tasks: [{
 				id: "49D6E895C7EC0AD3"
 				item: { count: 1, id: "overgeared:stone_smithing_anvil" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 4.5d
+			x: 18.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -448,22 +541,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["496086BE04B3FD57"]
-			id: "70E8365356CB906E"
-			shape: "square"
-			tasks: [{
-				id: "329FDEC28584B04C"
-				item: { count: 1, id: "embers:caminite_blend" }
-				type: "item"
-			}]
-			x: 15.0d
-			y: -0.5d
-		}
-		{
 			dependencies: [
 				"7EB532981A7D6EB8"
 				"53B4A01D8B2FF3CC"
-				"70E8365356CB906E"
+				"496086BE04B3FD57"
 			]
 			id: "4D6048CCAFC79075"
 			size: 1.0d
@@ -569,8 +650,8 @@
 				item: { count: 1, id: "firstworks:bellows" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 1.0d
+			x: 15.0d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -636,7 +717,7 @@
 				type: "item"
 			}]
 			x: 17.0d
-			y: 2.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["2F1A1081A81A4AEC"]
@@ -649,7 +730,7 @@
 				type: "item"
 			}]
 			x: 13.0d
-			y: -1.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["05FEE3B72058927A"]
@@ -763,12 +844,11 @@
 				item: { count: 1, id: "overgeared:copper_smithing_hammer" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: 4.5d
+			x: 18.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6EB676E658C0E81D"]
-			hide_dependency_lines: true
 			hide_lock_icon: true
 			id: "108415105DAEBFB0"
 			shape: "none"
@@ -779,7 +859,7 @@
 				type: "item"
 			}]
 			x: 20.5d
-			y: 2.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2EDBC2051CC36A6E"]
@@ -797,8 +877,8 @@
 				to_interact: "minecraft:villager"
 				type: "interaction"
 			}]
-			x: 16.0d
-			y: -0.5d
+			x: 11.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6EB676E658C0E81D"]
@@ -809,8 +889,8 @@
 				item: { count: 1, id: "ytech:aqueduct_fertilizer" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 6.0d
+			x: 16.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5074F174040E6829"]
@@ -898,7 +978,7 @@
 				}
 			]
 			x: 9.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["5F22D43AB84DAE8C"]
@@ -921,8 +1001,8 @@
 				item: { count: 1, id: "firstworks:raw_hide" }
 				type: "item"
 			}]
-			x: 17.0d
-			y: -0.5d
+			x: 13.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["38B229C52B0CD065"]
@@ -932,8 +1012,8 @@
 				item: { count: 1, id: "firstworks:soaked_hide" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 0.0d
+			x: 14.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["73066BCAB68587FB"]
@@ -943,8 +1023,8 @@
 				item: { count: 1, id: "firstworks:scraped_hide" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 2.0d
+			x: 16.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["158A1425143A0BAA"]
@@ -1039,8 +1119,8 @@
 				item: { count: 1, id: "overgeared:iron_tongs" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 3.0d
+			x: 19.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5074F174040E6829"]
@@ -1089,8 +1169,8 @@
 				item: { count: 1, id: "quiver:leather_quiver" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 2.5d
+			x: 18.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5074F174040E6829"]
@@ -1103,8 +1183,8 @@
 				item: { count: 1, id: "ytech:aqueduct_valve" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 6.5d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1120,8 +1200,8 @@
 				item: { count: 1, id: "ytech:aqueduct_hydrator" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 5.5d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1460,7 +1540,178 @@
 				id: "4880DB3179D510C4"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			icon: {
+				id: "astikorcartsredux:oak_plow"
+			}
+			id: "217EADA1EC9E354D"
+			optional: true
+			shape: "gear"
+			tasks: [
+				{
+					id: "10866C038FD7BFAD"
+					item: { count: 1, id: "astikorcartsredux:oak_animal_cart" }
+					type: "item"
+				}
+				{
+					id: "6132234DF6614975"
+					item: { count: 1, id: "astikorcartsredux:oak_plow" }
+					type: "item"
+				}
+				{
+					id: "01AC32D8F056358F"
+					item: { count: 1, id: "astikorcartsredux:oak_seed_drill" }
+					type: "item"
+				}
+				{
+					id: "6430303FBF4152B2"
+					item: { count: 1, id: "astikorcartsredux:oak_reaper" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			id: "53BF6421D3AE6282"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "5AE2FCD3DCD8A258"
+				item: { count: 1, id: "horsepowered:grindstone" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "5A32F83B5E6984E7"
+			shape: "gear"
+			tasks: [{
+				id: "46F499266B3DC83A"
+				item: { count: 1, id: "horsepowered:wooden_hopper" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "00B49D2112A4F61C"
+			shape: "gear"
+			tasks: [{
+				id: "0BA0BF210DEA250B"
+				item: { count: 1, id: "horsepowered:animal_trap" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			id: "7046BD7241388442"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "22774AD5F2591CAB"
+				item: { count: 1, id: "horsepowered:chopper" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5074F174040E6829"]
+			hide_dependency_lines: true
+			id: "0201B178389283A7"
+			shape: "gear"
+			tasks: [{
+				id: "36CE61A27A0632BD"
+				item: { count: 1, id: "horsepowered:drying_rack" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["53B4A01D8B2FF3CC"]
+			id: "0954C55E11ECAE64"
+			shape: "gear"
+			tasks: [{
+				id: "615E3B97586F7A51"
+				item: { count: 1, id: "firstworks:quern" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			icon: {
+				id: "horsepowered:press"
+			}
+			id: "665BA9C032B0CB62"
+			tasks: [
+				{
+					id: "74AB8B48E07D538F"
+					item: { count: 1, id: "horsepowered:press" }
+					type: "item"
+				}
+				{
+					id: "0654B6AB60BA1012"
+					item: { count: 1, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6EB676E658C0E81D"]
+			id: "77B35AEDEAC43E71"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "7AC7D4D2E6609B5D"
+				item: { count: 1, id: "launchers_and_arrows:slingshot" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["59592019FDDF0CC0"]
+			hide_dependency_lines: true
+			icon: {
+				id: "via_romana:charting_map"
+			}
+			id: "3E48E950CE280D9E"
+			optional: true
+			repeat_cooldown: 2
+			rewards: [{
+				id: "55E2CDDA891FFAF9"
+				item: {
+					count: 1
+					id: "via_romana:charting_map"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "3C33F5B0367CF502"
+				type: "checkmark"
+			}]
+			x: 4.0d
 			y: -3.5d
 		}
 	]

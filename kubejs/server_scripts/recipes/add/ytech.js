@@ -31,138 +31,138 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/unfired_flower_pot',
         output: 'ytech:unfired_flower_pot',
-        pattern: ['# #', ' # '],
-        key: { '#': 'firstworks:unfired_clay_brick' }
+        pattern: ['A A', ' A '],
+        key: { A: 'firstworks:unfired_clay_brick' }
       },
       {
         id: 'shaped/well_pulley',
         output: 'ytech:well_pulley',
-        pattern: ['#A#', '#B#', 'CDC'],
+        pattern: ['ABA', 'ACA', 'DED'],
         key: {
-          '#': '#minecraft:logs',
-          A: '#c:gears/wood',
-          B: '#c:ropes',
-          C: '#ytech:terracotta_bricks',
-          D: 'ytech:aqueduct_valve'
+          A: '#minecraft:logs',
+          B: '#c:gears/wood',
+          C: '#c:ropes',
+          D: '#ytech:terracotta_bricks',
+          E: 'ytech:aqueduct_valve'
         }
       },
       {
         id: 'shaped/aqueduct_hydrator',
         output: 'ytech:aqueduct_hydrator',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#ytech:terracotta_bricks',
-          A: '#c:gears/wood',
-          B: 'farmersdelight:safety_net',
-          C: 'ytech:aqueduct_valve'
+          A: '#ytech:terracotta_bricks',
+          B: '#c:gears/wood',
+          C: 'farmersdelight:safety_net',
+          D: 'ytech:aqueduct_valve'
         }
       },
       {
         id: 'shaped/aqueduct_valve',
         output: 'ytech:aqueduct_valve',
-        pattern: ['###', 'A A', '###'],
-        key: { '#': '#ytech:terracotta_bricks', A: '#c:gears/wood' }
+        pattern: ['AAA', 'B B', 'AAA'],
+        key: { A: '#ytech:terracotta_bricks', B: '#c:gears/wood' }
       },
       {
         id: 'shaped/aqueduct_fertilizer',
         output: 'ytech:aqueduct_fertilizer',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:rods/copper',
-          A: '#ytech:terracotta_bricks',
-          B: '#c:plates/copper',
-          C: 'ytech:aqueduct_hydrator'
+          A: '#c:ingots/copper',
+          B: '#ytech:terracotta_bricks',
+          C: '#c:plates/copper',
+          D: 'ytech:aqueduct_hydrator'
         }
       },
       {
         id: 'shaped/tree_stump',
         output: 'ytech:tree_stump',
-        pattern: ['###', '###', 'AAA'],
-        key: { '#': '#minecraft:logs', A: '#c:cobblestones' }
+        pattern: ['AAA', 'AAA', 'BBB'],
+        key: { A: '#minecraft:logs', B: '#c:cobblestones' }
       },
       {
         id: 'shaped/copper_mesh',
         output: 'ytech:copper_mesh',
-        pattern: ['###', '###', '###'],
-        key: { '#': '#c:rods/copper' }
+        pattern: ['BAB', 'ABA', 'BAB'],
+        key: { A: '#c:nuggets/copper', B: '#c:ingots/copper' }
       },
       {
         id: 'shaped/bronze_mesh',
         output: 'ytech:bronze_mesh',
-        pattern: ['###', '###', '###'],
-        key: { '#': '#c:rods/bronze' }
+        pattern: ['AAA', 'AAA', 'AAA'],
+        key: { A: '#c:rods/bronze' }
       },
       {
         id: 'shaped/copper_shears',
         output: 'ytech:copper_shears',
-        pattern: [' # ', 'A #', 'AA '],
-        key: { '#': '#c:plates/copper', A: '#c:ingots/copper' }
+        pattern: [' A ', 'B A', 'BB '],
+        key: { A: '#c:plates/copper', B: '#c:ingots/copper' }
       },
       {
         id: 'shaped/bronze_shears',
         output: 'ytech:bronze_shears',
-        pattern: [' # ', 'A #', 'AA '],
-        key: { '#': '#c:plates/bronze', A: 'emendatusenigmatica:bronze_ingot' }
+        pattern: [' A ', 'B A', 'BB '],
+        key: { A: '#c:plates/bronze', B: 'emendatusenigmatica:bronze_ingot' }
       },
       {
         id: 'shaped/copper_knife',
         output: 'ytech:copper_knife',
-        pattern: ['#', 'A'],
-        key: { '#': '#c:ingots/copper', A: '#c:rods/wooden' }
+        pattern: ['A', 'B'],
+        key: { A: '#c:ingots/copper', B: '#c:rods/wooden' }
       },
       {
         id: 'shaped/basket_2',
         output: 'ytech:basket',
-        pattern: [' # ', '# #', '###'],
-        key: { '#': '#c:straws' }
+        pattern: [' A ', 'A A', 'AAA'],
+        key: { A: '#c:straws' }
       },
       {
         id: 'shaped/divining_rod',
         output: 'ytech:divining_rod',
-        pattern: ['# #', '###', ' # '],
-        key: { '#': '#c:rods/wooden' }
+        pattern: ['A A', 'AAA', ' A '],
+        key: { A: '#c:rods/wooden' }
       },
       {
         id: 'shaped/strainer',
         output: 'ytech:strainer',
-        pattern: ['# #', '#A#', '###'],
-        key: { '#': '#minecraft:logs', A: 'ytech:wooden_box' }
+        pattern: ['A A', 'ABA', 'AAA'],
+        key: { A: '#minecraft:logs', B: 'ytech:wooden_box' }
       },
       {
         id: 'shaped/tool_rack',
         output: 'ytech:tool_rack',
-        pattern: ['###', '###', '###'],
-        key: { '#': '#minecraft:wooden_slabs' }
+        pattern: ['AAA', 'AAA', 'AAA'],
+        key: { A: '#minecraft:wooden_slabs' }
       },
       {
         id: 'shaped/twine_mesh',
         output: 'ytech:twine_mesh',
-        pattern: ['###', '###', '###'],
-        key: { '#': 'farmersdelight:safety_net' }
+        pattern: ['AAA', 'AAA', 'AAA'],
+        key: { A: 'farmersdelight:safety_net' }
       },
       {
         id: 'shaped/flint_spear',
         output: 'ytech:flint_spear',
-        pattern: ['  #', ' A ', 'A  '],
-        key: { '#': 'minecraft:flint', A: '#c:rods/wooden' }
+        pattern: ['  A', ' B ', 'B  '],
+        key: { A: 'minecraft:flint', B: '#c:rods/wooden' }
       },
       {
         id: 'shaped/terracotta_bricks',
         output: Item.of('ytech:terracotta_bricks', 4),
-        pattern: ['##', '##'],
-        key: { '#': 'minecraft:terracotta' }
+        pattern: ['AA', 'AA'],
+        key: { A: 'minecraft:terracotta' }
       },
       {
         id: 'shaped/terracotta_bricks_2',
         output: Item.of('ytech:terracotta_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'minecraft:terracotta', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'minecraft:terracotta', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/grass_bed',
         output: 'ytech:grass_bed',
-        pattern: ['###', 'AAA'],
-        key: { '#': 'firstworks:cloth', A: '#c:storage_blocks/straw' }
+        pattern: ['AAA', 'BBB'],
+        key: { A: 'firstworks:cloth', B: '#c:storage_blocks/straw' }
       }
     ]
 

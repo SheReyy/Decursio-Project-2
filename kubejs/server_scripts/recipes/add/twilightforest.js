@@ -7,119 +7,119 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/twilight_oak_trapped_chest',
         output: 'twilightforest:twilight_oak_trapped_chest',
-        pattern: ['#A'],
+        pattern: ['AB'],
         key: {
-          '#': 'twilightforest:twilight_oak_chest',
-          A: 'minecraft:tripwire_hook'
+          A: 'twilightforest:twilight_oak_chest',
+          B: 'minecraft:tripwire_hook'
         },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/canopy_trapped_chest',
         output: 'twilightforest:canopy_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:canopy_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:canopy_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/mangrove_trapped_chest',
         output: 'twilightforest:mangrove_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:mangrove_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:mangrove_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/dark_trapped_chest',
         output: 'twilightforest:dark_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:dark_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:dark_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/time_trapped_chest',
         output: 'twilightforest:time_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:time_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:time_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/transformation_trapped_chest',
         output: 'twilightforest:transformation_trapped_chest',
-        pattern: ['#A'],
+        pattern: ['AB'],
         key: {
-          '#': 'twilightforest:transformation_chest',
-          A: 'minecraft:tripwire_hook'
+          A: 'twilightforest:transformation_chest',
+          B: 'minecraft:tripwire_hook'
         },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/mining_trapped_chest',
         output: 'twilightforest:mining_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:mining_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:mining_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/sorting_trapped_chest',
         output: 'twilightforest:sorting_trapped_chest',
-        pattern: ['#A'],
-        key: { '#': 'twilightforest:sorting_chest', A: 'minecraft:tripwire_hook' },
+        pattern: ['AB'],
+        key: { A: 'twilightforest:sorting_chest', B: 'minecraft:tripwire_hook' },
         group: 'trapped_chest'
       },
       {
         id: 'shaped/twilight_oak_chest',
         output: 'twilightforest:twilight_oak_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:twilight_oak_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:twilight_oak_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/canopy_chest',
         output: 'twilightforest:canopy_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:canopy_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:canopy_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/mangrove_chest',
         output: 'twilightforest:mangrove_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:mangrove_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:mangrove_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/dark_chest',
         output: 'twilightforest:dark_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:dark_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:dark_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/time_chest',
         output: 'twilightforest:time_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:time_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:time_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/transformation_chest',
         output: 'twilightforest:transformation_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:transformation_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:transformation_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/mining_chest',
         output: 'twilightforest:mining_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:mining_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:mining_planks' },
         group: 'chest'
       },
       {
         id: 'shaped/sorting_chest',
         output: 'twilightforest:sorting_chest',
-        pattern: ['###', '# #', '###'],
-        key: { '#': 'twilightforest:sorting_planks' },
+        pattern: ['AAA', 'A A', 'AAA'],
+        key: { A: 'twilightforest:sorting_planks' },
         group: 'chest'
       }
     ]
@@ -150,310 +150,6 @@ ServerEvents.recipes(e => {
           cookingtime: 300,
           min_temperature: 600
         }
-      },
-      {
-        id: 'immersiveengineering_sawmill/canopy_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:canopy_log' },
-          result: { id: 'twilightforest:canopy_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_canopy_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/canopy_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:canopy_wood' },
-          result: { id: 'twilightforest:canopy_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_canopy_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/canopy_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_canopy_log' },
-            { item: 'twilightforest:stripped_canopy_wood' }
-          ],
-          result: { id: 'twilightforest:canopy_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/dark_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:dark_log' },
-          result: { id: 'twilightforest:dark_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_dark_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/dark_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:dark_wood' },
-          result: { id: 'twilightforest:dark_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_dark_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/dark_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_dark_log' },
-            { item: 'twilightforest:stripped_dark_wood' }
-          ],
-          result: { id: 'twilightforest:dark_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mangrove_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:mangrove_log' },
-          result: { id: 'twilightforest:mangrove_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_mangrove_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mangrove_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:mangrove_wood' },
-          result: { id: 'twilightforest:mangrove_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_mangrove_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mangrove_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_mangrove_log' },
-            { item: 'twilightforest:stripped_mangrove_wood' }
-          ],
-          result: { id: 'twilightforest:mangrove_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mining_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:mining_log' },
-          result: { id: 'twilightforest:mining_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_mining_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mining_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:mining_wood' },
-          result: { id: 'twilightforest:mining_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_mining_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/mining_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_mining_log' },
-            { item: 'twilightforest:stripped_mining_wood' }
-          ],
-          result: { id: 'twilightforest:mining_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/sorting_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:sorting_log' },
-          result: { id: 'twilightforest:sorting_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_sorting_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/sorting_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:sorting_wood' },
-          result: { id: 'twilightforest:sorting_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_sorting_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/sorting_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_sorting_log' },
-            { item: 'twilightforest:stripped_sorting_wood' }
-          ],
-          result: { id: 'twilightforest:sorting_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/time_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:time_log' },
-          result: { id: 'twilightforest:time_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_time_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/time_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:time_wood' },
-          result: { id: 'twilightforest:time_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_time_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/time_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_time_log' },
-            { item: 'twilightforest:stripped_time_wood' }
-          ],
-          result: { id: 'twilightforest:time_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/transformation_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:transformation_log' },
-          result: { id: 'twilightforest:transformation_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_transformation_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/transformation_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:transformation_wood' },
-          result: { id: 'twilightforest:transformation_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_transformation_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/transformation_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_transformation_log' },
-            { item: 'twilightforest:stripped_transformation_wood' }
-          ],
-          result: { id: 'twilightforest:transformation_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/twilight_oak_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:twilight_oak_log' },
-          result: { id: 'twilightforest:twilight_oak_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_twilight_oak_log' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/twilight_oak_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'twilightforest:twilight_oak_wood' },
-          result: { id: 'twilightforest:twilight_oak_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'twilightforest:stripped_twilight_oak_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/twilight_oak_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: [
-            { item: 'twilightforest:stripped_twilight_oak_log' },
-            { item: 'twilightforest:stripped_twilight_oak_wood' }
-          ],
-          result: { id: 'twilightforest:twilight_oak_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
       }
     ]
 
@@ -477,73 +173,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'twilightforest_canopy_planks_from_twilightforest_canopy_logs',
-      ingredient: { tag: 'twilightforest:canopy_logs' },
-      result: 'twilightforest:canopy_planks'
-    },
-    {
-      id: 'twilightforest_dark_planks_from_twilightforest_darkwood_logs',
-      ingredient: { tag: 'twilightforest:darkwood_logs' },
-      result: 'twilightforest:dark_planks'
-    },
-    {
-      id: 'twilightforest_mangrove_planks_from_twilightforest_mangrove_logs',
-      ingredient: { tag: 'twilightforest:mangrove_logs' },
-      result: 'twilightforest:mangrove_planks'
-    },
-    {
-      id: 'twilightforest_mining_planks_from_twilightforest_mining_logs',
-      ingredient: { tag: 'twilightforest:mining_logs' },
-      result: 'twilightforest:mining_planks'
-    },
-    {
-      id: 'twilightforest_sorting_planks_from_twilightforest_sortwood_logs',
-      ingredient: { tag: 'twilightforest:sortwood_logs' },
-      result: 'twilightforest:sorting_planks'
-    },
-    {
-      id: 'twilightforest_time_planks_from_twilightforest_timewood_logs',
-      ingredient: { tag: 'twilightforest:timewood_logs' },
-      result: 'twilightforest:time_planks'
-    },
-    {
-      id: 'twilightforest_transformation_planks_from_twilightforest_transwood_logs',
-      ingredient: { tag: 'twilightforest:transwood_logs' },
-      result: 'twilightforest:transformation_planks'
-    },
-    {
-      id: 'twilightforest_twilight_oak_planks_from_twilightforest_twilight_oak_logs',
-      ingredient: { tag: 'twilightforest:twilight_oak_logs' },
-      result: 'twilightforest:twilight_oak_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

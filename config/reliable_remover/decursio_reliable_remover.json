@@ -77,6 +77,18 @@
     "embers:dawnstone_axe",
     "embers:dawnstone_hoe",
     "minecraft:honeycomb",
-    "minecraft:honeycomb_block"
+    "minecraft:honeycomb_block",
+    "culturaldelights:salt_block",
+    "culturaldelights:salt_spike",
+    "railcraft:gold_gear",
+    "railcraft:lead_gear",
+    "railcraft:nickel_gear",
+    "railcraft:silver_gear",
+    "railcraft:tin_gear",
+    "railcraft:bronze_gear",
+    "railcraft:invar_gear",
+    "ytech:copper_rod",
+    "ytech:golden_rod",
+    "ytech:bronze_rod"
   ]
 }

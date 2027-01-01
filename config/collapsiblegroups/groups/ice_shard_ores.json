@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "ice_shard_ores",
+  "name": {
+    "translate": "collapsible_groups.group.ice_shard_ores",
+    "fallback": "Ice Shard Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:ice_shard_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

@@ -7,12 +7,12 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/chip_storage',
         output: 'replication:chip_storage',
-        pattern: ['##A', 'BC#', 'BBB'],
+        pattern: ['AAB', 'CDA', 'CCC'],
         key: {
-          '#': 'replicatemekanism:replica_alloy',
-          A: 'replicatemekanism:replica_control_circuit',
-          B: '#c:ingots/replica',
-          C: '#c:chests/wooden'
+          A: 'replicatemekanism:replica_alloy',
+          B: 'replicatemekanism:replica_control_circuit',
+          C: '#c:ingots/replica',
+          D: '#c:chests/wooden'
         }
       },
       {

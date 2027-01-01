@@ -1,0 +1,29 @@
+{
+  "key": "deepsilver",
+  "category": "metal",
+  "primary": 8.4,
+  "secondary": 5,
+  "tertiary": 4.4,
+  "durability": 2150,
+  "integrityCost": 2,
+  "integrityGain": 8,
+  "magicCapacity": 138,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 10,
+  "tints": {
+    "glyph": "696b9a",
+    "texture": "696b9a"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "eternal_starlight:deepsilver_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

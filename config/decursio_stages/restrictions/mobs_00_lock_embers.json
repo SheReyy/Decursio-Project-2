@@ -1,0 +1,127 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_embers",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:enderman"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:spider"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "minecraft:cave_spider"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:web_spider"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:icy_spider"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "goety:bone_spider"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "PATROL",
+          "EVENT",
+          "REINFORCEMENT"
+        ],
+        "whitelist_blacklist": "BLACKLIST",
+        "entityID": "embers:ancient_golem"
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "CHUNK_GENERATION",
+          "SPAWNER",
+          "STRUCTURE",
+          "BREEDING",
+          "MOB_SUMMONED",
+          "JOCKEY",
+          "EVENT",
+          "CONVERSION",
+          "REINFORCEMENT",
+          "TRIGGERED",
+          "BUCKET",
+          "SPAWN_EGG",
+          "COMMAND",
+          "DISPENSER",
+          "PATROL",
+          "TRIAL_SPAWNER"
+        ],
+        "whitelist_blacklist": "WHITELIST",
+        "entityID": "minecraft:skeleton",
+        "loadout": [
+          {
+            "item": "minecraft:air",
+            "slot": "MAINHAND",
+            "chance": 100
+          }
+        ]
+      }
+    ],
+    "name": "mobs_00_lock_embers"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -5,7 +5,6 @@
 		# Colors recently selected in the color selector
 		# Default: []
 		recents: [I;
-			-12255341
 			-13238392
 			-14352491
 			-11731168
@@ -21,6 +20,7 @@
 			-6998529
 			-7329025
 			-5635926
+			-8671877
 		]
 	}
 	sidebar: {

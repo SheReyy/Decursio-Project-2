@@ -2,14 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "#": {
+    "A": {
       "tag": "minecraft:wooden_slabs"
     }
   },
   "pattern": [
-    "# #",
-    "# #",
-    "###"
+    "A A",
+    "A A",
+    "AAA"
   ],
   "result": {
     "count": 1,

@@ -2,13 +2,376 @@
   "Restriction Data": {
     "stage": "techreborn",
     "fluidList": [],
-    "itemList": [],
-    "tagList": [],
+    "itemList": [
+      {
+        "item": "complicated_bees:meter"
+      },
+      {
+        "item": "complicated_bees:analyzer"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_panel"
+      },
+      {
+        "item": "complicated_bees:centrifuge"
+      },
+      {
+        "item": "complicated_bees:honey_generator"
+      },
+      {
+        "item": "complicated_bees:bee_sorter"
+      },
+      {
+        "item": "complicated_bees:autolyzer"
+      },
+      {
+        "item": "complicated_bees:mellarium_temp_unit"
+      },
+      {
+        "item": "complicated_bees:mellarium_rain_shield"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_1"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_2"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_3"
+      },
+      {
+        "item": "complicated_bees:mellarium_mutator"
+      },
+      {
+        "item": "complicated_bees:mellarium_hydroregulator"
+      },
+      {
+        "item": "complicated_bees:mellarium_energy_cell"
+      },
+      {
+        "item": "complicated_bees:mellarium_skybox"
+      },
+      {
+        "item": "complicated_bees:mellarium_temporal_simulator"
+      },
+      {
+        "item": "complicated_bees:mellarium_output_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_base"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_energy_cell"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_output_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_input_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:apid_library"
+      },
+      {
+        "item": "botanypots:terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_glazed_terracotta_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:white_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:orange_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:magenta_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_blue_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:yellow_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:lime_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:pink_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:gray_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:light_gray_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:cyan_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:purple_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:blue_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:brown_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:green_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:black_concrete_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:stone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:mossy_stone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:deepslate_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:tuff_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:mud_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:prismarine_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:nether_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:red_nether_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:polished_blackstone_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "botanypots:quartz_bricks_hopper_botany_pot"
+      },
+      {
+        "item": "oritech:still_oil_bucket"
+      },
+      {
+        "item": "oritech:still_heavy_oil_bucket"
+      },
+      {
+        "item": "oritech:still_diesel_bucket"
+      },
+      {
+        "item": "oritech:still_sulfuric_acid_bucket"
+      },
+      {
+        "item": "shrink:shrinking_device"
+      },
+      {
+        "item": "shrink:shrink_bottle"
+      }
+    ],
+    "tagList": [
+      "c:ores/tungsten",
+      "c:raw_materials/tungsten",
+      "c:nuggets/tungsten",
+      "c:ingots/tungsten",
+      "c:storage_blocks/tungsten",
+      "c:storage_blocks/raw_tungsten",
+      "c:dusts/tungsten",
+      "c:plates/tungsten",
+      "c:ores/platinum",
+      "c:raw_materials/platinum",
+      "c:nuggets/platinum",
+      "c:ingots/platinum",
+      "c:storage_blocks/platinum",
+      "c:storage_blocks/raw_platinum",
+      "c:dusts/platinum",
+      "c:plates/platinum",
+      "c:storage_blocks/refined_iron",
+      "c:storage_blocks/hot_tungstensteel",
+      "c:storage_blocks/tungstensteel",
+      "c:storage_blocks/iridium",
+      "c:storage_blocks/titanium",
+      "c:storage_blocks/advanced_alloy",
+      "c:storage_blocks/chromium",
+      "c:storage_blocks/raw_iridium",
+      "c:raw_materials/iridium",
+      "c:ingots/titanium",
+      "c:ingots/iridium",
+      "c:ingots/advanced_alloy",
+      "c:ingots/nickel",
+      "c:ingots/refined_iron",
+      "c:ingots/hot_tungstensteel",
+      "c:ingots/tungstensteel",
+      "c:ingots/chromium",
+      "c:ingots/black_steel",
+      "c:nuggets/black_steel",
+      "c:nuggets/chromium",
+      "c:dusts/chromium",
+      "c:plates/chromium",
+      "c:nuggets/hot_tungstensteel",
+      "c:nuggets/iridium",
+      "c:dusts/iridium",
+      "c:plates/iridium",
+      "c:nuggets/refined_iron",
+      "c:nuggets/titanium",
+      "c:dusts/titanium",
+      "c:plates/titanium",
+      "c:nuggets/tungstensteel",
+      "c:plates/tungstensteel",
+      "c:dusts/menril"
+    ],
     "modList": [
       "integrateddynamics",
       "integratedmekanism",
       "integratedtunnels",
-      "integratedterminals"
+      "integratedterminals",
+      "techreborn",
+      "integratednbt",
+      "buildinggadgets2",
+      "cookingforblockheads",
+      "trashcans",
+      "elevatorid",
+      "modularrouters",
+      "scannable",
+      "comforts"
     ],
     "exceptionList": [],
     "recipeList": [],
@@ -25,12 +388,24 @@
       {
         "replacement": "minecraft:dark_oak_log",
         "block": "integrateddynamics:menril_log_filled"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/tungsten"
+      },
+      {
+        "replacement": "minecraft:deepslate",
+        "tag": "c:ores/platinum"
+      },
+      {
+        "replacement": "goety:pine_log",
+        "tag": "techreborn:rubber_logs"
       }
     ],
     "name": "techreborn"
   },
   "Settings": {
-    "advancedTooltips": "ADVANCED",
+    "advancedTooltips": "ALWAYS",
     "itemsTitle": "Unfamiliar Item",
     "itemsPickupDelay": 60,
     "hideInJEI_REI": true,

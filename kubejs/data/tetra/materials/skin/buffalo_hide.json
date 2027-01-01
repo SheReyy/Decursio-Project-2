@@ -1,0 +1,30 @@
+{
+  "key": "buffalo_hide",
+  "category": "skin",
+  "primary": 3.6,
+  "secondary": 2.4,
+  "tertiary": 5,
+  "durability": 260,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 96,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "6b4832",
+    "texture": "785139"
+  },
+  "textures": [
+    "skin",
+    "crude",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "totemic:buffalo_hide"
+    ]
+  },
+  "requiredTools": {
+    "cut": "minecraft:gold"
+  }
+}

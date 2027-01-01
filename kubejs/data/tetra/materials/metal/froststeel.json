@@ -1,0 +1,29 @@
+{
+  "key": "froststeel",
+  "category": "metal",
+  "primary": 6.2,
+  "secondary": 4,
+  "tertiary": 3.5,
+  "durability": 580,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 108,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.5,
+  "tints": {
+    "glyph": "8096b8",
+    "texture": "8096b8"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "undergarden:froststeel_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

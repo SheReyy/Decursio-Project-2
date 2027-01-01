@@ -1,0 +1,2452 @@
+{
+  "Restriction Data": {
+    "stage": "stone_age",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "natures_delight:coconut_bread"
+      },
+      {
+        "item": "natures_delight:desert_turnip_crate"
+      },
+      {
+        "item": "natures_delight:coconut_sauce"
+      },
+      {
+        "item": "natures_delight:shiitake_mushroom_colony"
+      },
+      {
+        "item": "embers:caminite_blend"
+      },
+      {
+        "item": "embers:caminite_brick"
+      },
+      {
+        "item": "embers:unfired_caminite_brick"
+      },
+      {
+        "item": "embers:lead_sword_blade"
+      },
+      {
+        "item": "embers:silver_sword_blade"
+      },
+      {
+        "item": "embers:lead_pickaxe_head"
+      },
+      {
+        "item": "embers:silver_pickaxe_head"
+      },
+      {
+        "item": "embers:lead_axe_head"
+      },
+      {
+        "item": "embers:silver_axe_head"
+      },
+      {
+        "item": "embers:lead_shovel_head"
+      },
+      {
+        "item": "embers:silver_shovel_head"
+      },
+      {
+        "item": "embers:lead_hoe_head"
+      },
+      {
+        "item": "embers:silver_hoe_head"
+      },
+      {
+        "item": "witchery:guidebook"
+      },
+      {
+        "item": "ae2:guide"
+      },
+      {
+        "item": "astralsorcery:tome"
+      },
+      {
+        "item": "immersiveengineering:manual"
+      },
+      {
+        "item": "inkbound:field_guide"
+      },
+      {
+        "item": "chococraft:chocopedia"
+      },
+      {
+        "item": "integrateddynamics:on_the_dynamics_of_integration"
+      },
+      {
+        "item": "techreborn:manual"
+      },
+      {
+        "item": "penchant:tome_of_penchant"
+      },
+      {
+        "item": "embers:ancient_codex"
+      },
+      {
+        "item": "eternal_starlight:book"
+      },
+      {
+        "item": "launchers_and_arrows:long_bow"
+      },
+      {
+        "item": "witchery:koboldite_dust"
+      },
+      {
+        "item": "witchery:koboldite_nugget"
+      },
+      {
+        "item": "witchery:koboldite_ingot"
+      },
+      {
+        "item": "witchery:koboldite_pickaxe"
+      },
+      {
+        "item": "launchers_and_arrows:slingshot"
+      },
+      {
+        "item": "decursio_companion:wooden_astrolabe"
+      },
+      {
+        "item": "decursio_companion:plumb_line"
+      },
+      {
+        "item": "undergarden:cloggrum_bucket"
+      },
+      {
+        "item": "born_in_chaos_v1:river_mint"
+      },
+      {
+        "item": "thaumaturge:shimmerleaf"
+      },
+      {
+        "item": "thaumaturge:cinderpearl"
+      },
+      {
+        "item": "thaumaturge:vishroom"
+      },
+      {
+        "item": "thaumaturge:leaves_greatwood"
+      },
+      {
+        "item": "thaumaturge:leaves_silverwood"
+      },
+      {
+        "item": "thaumaturge:plank_greatwood"
+      },
+      {
+        "item": "thaumaturge:plank_silverwood"
+      },
+      {
+        "item": "thaumaturge:plank_silverwood_chiseled"
+      },
+      {
+        "item": "thaumaturge:stripped_silverwood"
+      },
+      {
+        "item": "thaumaturge:stripped_log_silverwood"
+      },
+      {
+        "item": "thaumaturge:sapling_greatwood"
+      },
+      {
+        "item": "thaumaturge:silverwood"
+      },
+      {
+        "item": "thaumaturge:log_silverwood"
+      },
+      {
+        "item": "thaumaturge:stripped_greatwood"
+      },
+      {
+        "item": "thaumaturge:stripped_log_greatwood"
+      },
+      {
+        "item": "thaumaturge:greatwood"
+      },
+      {
+        "item": "thaumaturge:log_greatwood"
+      },
+      {
+        "item": "thaumaturge:sapling_silverwood"
+      },
+      {
+        "item": "astralsorcery:marble_arch"
+      },
+      {
+        "item": "astralsorcery:marble_bricks"
+      },
+      {
+        "item": "astralsorcery:marble_chiseled"
+      },
+      {
+        "item": "astralsorcery:marble_engraved"
+      },
+      {
+        "item": "astralsorcery:marble_pillar"
+      },
+      {
+        "item": "astralsorcery:marble_raw"
+      },
+      {
+        "item": "astralsorcery:marble_runed"
+      },
+      {
+        "item": "astralsorcery:marble_slab"
+      },
+      {
+        "item": "astralsorcery:marble_stairs"
+      },
+      {
+        "item": "arcanelocomotion:runed_quarried_bricks"
+      },
+      {
+        "item": "arcanelocomotion:runed_quarried_bricks_slab"
+      },
+      {
+        "item": "arcanelocomotion:runed_quarried_bricks_stairs"
+      },
+      {
+        "item": "arcanelocomotion:runed_quarried_bricks_wall"
+      },
+      {
+        "item": "railcraft:quarried_stone"
+      },
+      {
+        "item": "railcraft:quarried_cobblestone"
+      },
+      {
+        "item": "railcraft:polished_quarried_stone"
+      },
+      {
+        "item": "railcraft:chiseled_quarried_stone"
+      },
+      {
+        "item": "railcraft:etched_quarried_stone"
+      },
+      {
+        "item": "railcraft:quarried_bricks"
+      },
+      {
+        "item": "railcraft:quarried_brick_stairs"
+      },
+      {
+        "item": "railcraft:quarried_brick_slab"
+      },
+      {
+        "item": "railcraft:quarried_paver"
+      },
+      {
+        "item": "railcraft:quarried_paver_stairs"
+      },
+      {
+        "item": "railcraft:quarried_paver_slab"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_stairs"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_slab"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_wall"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillitepressureplate"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_button"
+      },
+      {
+        "item": "born_in_chaos_v1:fired_black_argillite"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_brick"
+      },
+      {
+        "item": "born_in_chaos_v1:mossy_black_argillite_brick"
+      },
+      {
+        "item": "born_in_chaos_v1:stained_black_argillite_brick"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_brick_stairs"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_brick_slab"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_brick_wall"
+      },
+      {
+        "item": "born_in_chaos_v1:chipped_black_argillite_brick"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_column"
+      },
+      {
+        "item": "born_in_chaos_v1:black_argillite_column_slab"
+      },
+      {
+        "item": "born_in_chaos_v1:carved_black_argillite"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_log"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_wood"
+      },
+      {
+        "item": "born_in_chaos_v1:smoldering_scorched_log"
+      },
+      {
+        "item": "born_in_chaos_v1:smoldering_scorched_wood"
+      },
+      {
+        "item": "born_in_chaos_v1:stripped_scorched_log"
+      },
+      {
+        "item": "born_in_chaos_v1:stripped_scorched_wood"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_stairs"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_slab"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_fence"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_fence_gate"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_pressure_plates"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_button"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_trapdoor"
+      },
+      {
+        "item": "born_in_chaos_v1:scorched_planks_door"
+      },
+      {
+        "item": "goety:highrock"
+      },
+      {
+        "item": "goety:polished_highrock"
+      },
+      {
+        "item": "goety:highrock_bricks"
+      },
+      {
+        "item": "goety:highrock_indented_bricks"
+      },
+      {
+        "item": "goety:snowy_highrock_bricks_slight"
+      },
+      {
+        "item": "goety:snowy_highrock_bricks"
+      },
+      {
+        "item": "goety:gold_indented_highrock_bricks"
+      },
+      {
+        "item": "goety:gold_chiseled_highrock_bricks"
+      },
+      {
+        "item": "goety:silt_highrock"
+      },
+      {
+        "item": "goety:red_moss_highrock"
+      },
+      {
+        "item": "goety:highrock_slab"
+      },
+      {
+        "item": "goety:polished_highrock_slab"
+      },
+      {
+        "item": "goety:highrock_brick_slab"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_slight_slab"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_slab"
+      },
+      {
+        "item": "goety:silt_highrock_slab"
+      },
+      {
+        "item": "goety:highrock_stairs"
+      },
+      {
+        "item": "goety:polished_highrock_stairs"
+      },
+      {
+        "item": "goety:highrock_brick_stairs"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_slight_stairs"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_stairs"
+      },
+      {
+        "item": "goety:highrock_wall"
+      },
+      {
+        "item": "goety:polished_highrock_wall"
+      },
+      {
+        "item": "goety:highrock_brick_wall"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_slight_wall"
+      },
+      {
+        "item": "goety:snowy_highrock_brick_wall"
+      },
+      {
+        "item": "goety:cragrocks"
+      },
+      {
+        "item": "goety:mossy_cragrocks_slight"
+      },
+      {
+        "item": "goety:mossy_cragrocks"
+      },
+      {
+        "item": "goety:mossy_cragrocks_heavy"
+      },
+      {
+        "item": "goety:crag_tiles"
+      },
+      {
+        "item": "goety:mossy_crag_tiles_slight"
+      },
+      {
+        "item": "goety:mossy_crag_tiles"
+      },
+      {
+        "item": "goety:crag_bricks"
+      },
+      {
+        "item": "goety:snowy_crag_bricks"
+      },
+      {
+        "item": "goety:crag_pavement"
+      },
+      {
+        "item": "goety:cracked_crag_pavement"
+      },
+      {
+        "item": "goety:snowy_crag_pavement"
+      },
+      {
+        "item": "goety:mossy_crag_pavement"
+      },
+      {
+        "item": "goety:mossy_crag_pavement_heavy"
+      },
+      {
+        "item": "goety:silt_studded_crag_tiles"
+      },
+      {
+        "item": "goety:braced_crag_tile_pillar"
+      },
+      {
+        "item": "goety:cragrocks_slab"
+      },
+      {
+        "item": "goety:mossy_cragrocks_slight_slab"
+      },
+      {
+        "item": "goety:mossy_cragrocks_slab"
+      },
+      {
+        "item": "goety:mossy_cragrocks_heavy_slab"
+      },
+      {
+        "item": "goety:crag_tile_slab"
+      },
+      {
+        "item": "goety:crag_brick_slab"
+      },
+      {
+        "item": "goety:snowy_crag_brick_slab"
+      },
+      {
+        "item": "goety:crag_pavement_slab"
+      },
+      {
+        "item": "goety:cracked_crag_pavement_slab"
+      },
+      {
+        "item": "goety:cragrocks_stairs"
+      },
+      {
+        "item": "goety:crag_tile_stairs"
+      },
+      {
+        "item": "goety:crag_brick_stairs"
+      },
+      {
+        "item": "goety:snowy_crag_brick_stairs"
+      },
+      {
+        "item": "goety:cragrocks_wall"
+      },
+      {
+        "item": "goety:crag_tile_wall"
+      },
+      {
+        "item": "goety:crag_brick_wall"
+      },
+      {
+        "item": "goety:snowy_crag_brick_wall"
+      },
+      {
+        "item": "goety:cragrocks_fence"
+      },
+      {
+        "item": "goety:marble"
+      },
+      {
+        "item": "goety:cracked_marble"
+      },
+      {
+        "item": "goety:gold_arch_marble"
+      },
+      {
+        "item": "goety:gold_banded_marble"
+      },
+      {
+        "item": "goety:gold_holder_marble"
+      },
+      {
+        "item": "goety:gold_covered_marble"
+      },
+      {
+        "item": "goety:gold_plated_marble"
+      },
+      {
+        "item": "goety:slate_marble"
+      },
+      {
+        "item": "goety:worn_slate_marble"
+      },
+      {
+        "item": "goety:silt_marble_heavy"
+      },
+      {
+        "item": "goety:silt_marble"
+      },
+      {
+        "item": "goety:silt_marble_slight"
+      },
+      {
+        "item": "goety:slate_marble_stairs"
+      },
+      {
+        "item": "goety:marble_stairs"
+      },
+      {
+        "item": "goety:slate_glazed_marble"
+      },
+      {
+        "item": "goety:slate_cornered_marble"
+      },
+      {
+        "item": "goety:slate_marble_slab"
+      },
+      {
+        "item": "goety:smooth_marble_slab"
+      },
+      {
+        "item": "goety:slate_patterned_marble"
+      },
+      {
+        "item": "goety:slate_connected_marble"
+      },
+      {
+        "item": "goety:cracked_marble_slab"
+      },
+      {
+        "item": "goety:marble_slab"
+      },
+      {
+        "item": "goety:washed_slate_marble"
+      },
+      {
+        "item": "goety:weathered_slate_marble"
+      },
+      {
+        "item": "goety:silt_slate_marble"
+      },
+      {
+        "item": "primitive_crafting:primitive_table"
+      },
+      {
+        "item": "ae2:sky_stone_block"
+      },
+      {
+        "item": "bhc:red_heart"
+      },
+      {
+        "item": "bhc:yellow_heart"
+      },
+      {
+        "item": "bhc:green_heart"
+      },
+      {
+        "item": "bhc:blue_heart"
+      },
+      {
+        "item": "bhc:soul_heart_crystal"
+      },
+      {
+        "item": "via_romana:charting_map"
+      },
+      {
+        "item": "toolbelt:belt"
+      },
+      {
+        "item": "toolbelt:pouch"
+      },
+      {
+        "item": "tinycoal:tinycoal"
+      },
+      {
+        "item": "tinycoal:tinycharcoal"
+      },
+      {
+        "item": "quiver:leather_quiver"
+      },
+      {
+        "item": "naturalistfeast:mounted_antlers"
+      },
+      {
+        "item": "naturalistfeast:tooth_tipped_arrow"
+      },
+      {
+        "item": "naturalistfeast:fur_rug"
+      },
+      {
+        "item": "dummmmmmy:target_dummy"
+      },
+      {
+        "item": "morphtool:tool"
+      },
+      {
+        "item": "bhc:red_heart_patch"
+      },
+      {
+        "item": "bhc:yellow_heart_patch"
+      },
+      {
+        "item": "bhc:green_heart_patch"
+      },
+      {
+        "item": "bhc:blue_heart_patch"
+      },
+      {
+        "item": "labels:label"
+      },
+      {
+        "item": "naturalistfeast:raw_bushmeat_skewers"
+      },
+      {
+        "item": "naturalistfeast:bushmeat_burger"
+      },
+      {
+        "item": "naturalistfeast:raw_mammoth_ribs"
+      },
+      {
+        "item": "naturalistfeast:bushmeat_skewers"
+      },
+      {
+        "item": "naturalistfeast:raw_venison_skewers"
+      },
+      {
+        "item": "naturalistfeast:roasted_mammoth_meat"
+      },
+      {
+        "item": "naturalistfeast:roasted_duck"
+      },
+      {
+        "item": "naturalistfeast:venison_skewers"
+      },
+      {
+        "item": "naturalistfeast:raw_venison_shank"
+      },
+      {
+        "item": "naturalistfeast:cooked_venison_shank"
+      },
+      {
+        "item": "naturalistfeast:fish_tacos"
+      },
+      {
+        "item": "naturalistfeast:roasted_venison_shank"
+      },
+      {
+        "item": "naturalistfeast:venison_shank_portion"
+      },
+      {
+        "item": "naturalistfeast:roasted_mammoth"
+      },
+      {
+        "item": "naturalistfeast:crab_cakes"
+      },
+      {
+        "item": "naturalistfeast:grand_souffle_portion"
+      },
+      {
+        "item": "naturalistfeast:plate_of_roasted_mammoth"
+      },
+      {
+        "item": "naturalistfeast:venison_pie"
+      },
+      {
+        "item": "naturalistfeast:peking_duck"
+      },
+      {
+        "item": "naturalistfeast:peking_duck_portion"
+      }
+    ],
+    "tagList": [
+      "c:ores/salt",
+      "c:ores/copper",
+      "c:ores/lead",
+      "c:ores/silver",
+      "c:nuggets/copper",
+      "c:nuggets/lead",
+      "c:nuggets/silver",
+      "c:ingots/copper",
+      "c:ingots/lead",
+      "c:ingots/silver",
+      "c:storage_blocks/copper",
+      "c:storage_blocks/lead",
+      "c:storage_blocks/silver",
+      "c:gears/copper",
+      "c:gears/lead",
+      "c:gears/silver",
+      "c:gears/wood",
+      "c:plates/copper",
+      "c:plates/lead",
+      "c:plates/silver",
+      "c:raw_materials/copper",
+      "c:raw_materials/lead",
+      "c:raw_materials/silver",
+      "c:storage_blocks/raw_copper",
+      "c:storage_blocks/raw_lead",
+      "c:storage_blocks/raw_silver",
+      "c:ores/coal",
+      "c:dusts/salt"
+    ],
+    "modList": [
+      "minecraft",
+      "nomowanderer",
+      "astikorcartsredux",
+      "horsepowered",
+      "firstworks",
+      "artifacts",
+      "overgeared",
+      "farmersdelight",
+      "culturaldelights",
+      "ytech",
+      "natures_spirit",
+      "naturalist",
+      "mazusfurnaces",
+      "eccentrictome",
+      "patchouli",
+      "chococraft",
+      "legendary_monsters",
+      "bosses_of_mass_destruction",
+      "mowziesmobs",
+      "simplybows",
+      "framedblocks"
+    ],
+    "exceptionList": [
+      {
+        "item": "farmersdelight:stove"
+      },
+      {
+        "item": "farmersdelight:cooking_pot"
+      },
+      {
+        "item": "farmersdelight:skillet"
+      },
+      {
+        "item": "farmersdelight:oak_cabinet"
+      },
+      {
+        "item": "farmersdelight:spruce_cabinet"
+      },
+      {
+        "item": "farmersdelight:birch_cabinet"
+      },
+      {
+        "item": "farmersdelight:jungle_cabinet"
+      },
+      {
+        "item": "farmersdelight:acacia_cabinet"
+      },
+      {
+        "item": "farmersdelight:dark_oak_cabinet"
+      },
+      {
+        "item": "farmersdelight:mangrove_cabinet"
+      },
+      {
+        "item": "farmersdelight:cherry_cabinet"
+      },
+      {
+        "item": "farmersdelight:bamboo_cabinet"
+      },
+      {
+        "item": "farmersdelight:crimson_cabinet"
+      },
+      {
+        "item": "farmersdelight:warped_cabinet"
+      },
+      {
+        "item": "farmersdelight:hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:white_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:light_gray_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:gray_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:black_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:brown_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:red_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:orange_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:yellow_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:lime_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:green_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:cyan_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:light_blue_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:blue_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:purple_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:magenta_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:pink_hanging_canvas_sign"
+      },
+      {
+        "item": "farmersdelight:iron_knife"
+      },
+      {
+        "item": "farmersdelight:diamond_knife"
+      },
+      {
+        "item": "farmersdelight:netherite_knife"
+      },
+      {
+        "item": "farmersdelight:golden_knife"
+      },
+      {
+        "item": "farmersdelight:hot_cocoa"
+      },
+      {
+        "item": "farmersdelight:apple_cider"
+      },
+      {
+        "item": "farmersdelight:melon_juice"
+      },
+      {
+        "item": "farmersdelight:apple_pie"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cheesecake"
+      },
+      {
+        "item": "farmersdelight:chocolate_pie"
+      },
+      {
+        "item": "farmersdelight:cake_slice"
+      },
+      {
+        "item": "farmersdelight:pumpkin_pie_slice"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cookie"
+      },
+      {
+        "item": "farmersdelight:honey_cookie"
+      },
+      {
+        "item": "farmersdelight:melon_popsicle"
+      },
+      {
+        "item": "farmersdelight:glow_berry_custard"
+      },
+      {
+        "item": "farmersdelight:fruit_salad"
+      },
+      {
+        "item": "farmersdelight:mixed_salad"
+      },
+      {
+        "item": "farmersdelight:nether_salad"
+      },
+      {
+        "item": "farmersdelight:barbecue_stick"
+      },
+      {
+        "item": "farmersdelight:egg_sandwich"
+      },
+      {
+        "item": "farmersdelight:chicken_sandwich"
+      },
+      {
+        "item": "farmersdelight:hamburger"
+      },
+      {
+        "item": "farmersdelight:bacon_sandwich"
+      },
+      {
+        "item": "farmersdelight:mutton_wrap"
+      },
+      {
+        "item": "farmersdelight:dumplings"
+      },
+      {
+        "item": "farmersdelight:stuffed_potato"
+      },
+      {
+        "item": "farmersdelight:cabbage_rolls"
+      },
+      {
+        "item": "farmersdelight:salmon_roll"
+      },
+      {
+        "item": "farmersdelight:cod_roll"
+      },
+      {
+        "item": "farmersdelight:kelp_roll"
+      },
+      {
+        "item": "farmersdelight:kelp_roll_slice"
+      },
+      {
+        "item": "farmersdelight:beef_stew"
+      },
+      {
+        "item": "farmersdelight:chicken_soup"
+      },
+      {
+        "item": "farmersdelight:vegetable_soup"
+      },
+      {
+        "item": "farmersdelight:fish_stew"
+      },
+      {
+        "item": "farmersdelight:fried_rice"
+      },
+      {
+        "item": "farmersdelight:pumpkin_soup"
+      },
+      {
+        "item": "farmersdelight:baked_cod_stew"
+      },
+      {
+        "item": "farmersdelight:noodle_soup"
+      },
+      {
+        "item": "farmersdelight:onion_soup"
+      },
+      {
+        "item": "farmersdelight:bacon_and_eggs"
+      },
+      {
+        "item": "farmersdelight:pasta_with_meatballs"
+      },
+      {
+        "item": "farmersdelight:pasta_with_mutton_chop"
+      },
+      {
+        "item": "farmersdelight:mushroom_rice"
+      },
+      {
+        "item": "farmersdelight:roasted_mutton_chops"
+      },
+      {
+        "item": "farmersdelight:vegetable_noodles"
+      },
+      {
+        "item": "farmersdelight:steak_and_potatoes"
+      },
+      {
+        "item": "farmersdelight:ratatouille"
+      },
+      {
+        "item": "farmersdelight:squid_ink_pasta"
+      },
+      {
+        "item": "farmersdelight:grilled_salmon"
+      },
+      {
+        "item": "farmersdelight:roast_chicken_block"
+      },
+      {
+        "item": "farmersdelight:roast_chicken"
+      },
+      {
+        "item": "farmersdelight:stuffed_pumpkin_block"
+      },
+      {
+        "item": "farmersdelight:stuffed_pumpkin"
+      },
+      {
+        "item": "farmersdelight:honey_glazed_ham_block"
+      },
+      {
+        "item": "farmersdelight:honey_glazed_ham"
+      },
+      {
+        "item": "farmersdelight:shepherds_pie_block"
+      },
+      {
+        "item": "farmersdelight:shepherds_pie"
+      },
+      {
+        "item": "farmersdelight:gleaming_salad_block"
+      },
+      {
+        "item": "farmersdelight:gleaming_salad"
+      },
+      {
+        "item": "farmersdelight:rice_roll_medley_block"
+      },
+      {
+        "item": "farmersdelight:dog_food"
+      },
+      {
+        "item": "farmersdelight:horse_feed"
+      },
+      {
+        "item": "culturaldelights:sausages_and_mash"
+      },
+      {
+        "item": "culturaldelights:popcorn_bucket"
+      },
+      {
+        "item": "culturaldelights:buttered_toast"
+      },
+      {
+        "item": "culturaldelights:beer"
+      },
+      {
+        "item": "culturaldelights:wine"
+      },
+      {
+        "item": "culturaldelights:glow_wine"
+      },
+      {
+        "item": "culturaldelights:ginger_beer"
+      },
+      {
+        "item": "culturaldelights:mead"
+      },
+      {
+        "item": "culturaldelights:apple_cider"
+      },
+      {
+        "item": "culturaldelights:mojito"
+      },
+      {
+        "item": "culturaldelights:margarita"
+      },
+      {
+        "item": "culturaldelights:bloody_mary"
+      },
+      {
+        "item": "culturaldelights:lemon_liqueur"
+      },
+      {
+        "item": "culturaldelights:butterbeer"
+      },
+      {
+        "item": "culturaldelights:cola"
+      },
+      {
+        "item": "culturaldelights:tequila"
+      },
+      {
+        "item": "culturaldelights:gin"
+      },
+      {
+        "item": "culturaldelights:brandy"
+      },
+      {
+        "item": "culturaldelights:vodka"
+      },
+      {
+        "item": "culturaldelights:whiskey"
+      },
+      {
+        "item": "culturaldelights:rum"
+      },
+      {
+        "item": "culturaldelights:acid"
+      },
+      {
+        "item": "culturaldelights:vinegar"
+      },
+      {
+        "item": "culturaldelights:pickled_egg"
+      },
+      {
+        "item": "culturaldelights:cheese_wedge"
+      },
+      {
+        "item": "culturaldelights:corn_dog"
+      },
+      {
+        "item": "culturaldelights:hot_dog"
+      },
+      {
+        "item": "culturaldelights:cheesy_chip_wrap"
+      },
+      {
+        "item": "culturaldelights:cheese_cracker"
+      },
+      {
+        "item": "culturaldelights:chips_with_cheese"
+      },
+      {
+        "item": "culturaldelights:cinnamon"
+      },
+      {
+        "item": "culturaldelights:cinnamon_mint_curry"
+      },
+      {
+        "item": "culturaldelights:cinnamon_cracker"
+      },
+      {
+        "item": "culturaldelights:butterscotch_cinnamon_pie_slice"
+      },
+      {
+        "item": "culturaldelights:popcorn"
+      },
+      {
+        "item": "culturaldelights:tortilla"
+      },
+      {
+        "item": "culturaldelights:tortilla_chips"
+      },
+      {
+        "item": "culturaldelights:elote"
+      },
+      {
+        "item": "culturaldelights:empanada"
+      },
+      {
+        "item": "culturaldelights:hearty_salad"
+      },
+      {
+        "item": "culturaldelights:beef_burrito"
+      },
+      {
+        "item": "culturaldelights:mutton_sandwich"
+      },
+      {
+        "item": "culturaldelights:eggplant_parmesan"
+      },
+      {
+        "item": "culturaldelights:poached_eggplants"
+      },
+      {
+        "item": "culturaldelights:eggplant_burger"
+      },
+      {
+        "item": "culturaldelights:avocado_toast"
+      },
+      {
+        "item": "culturaldelights:creamed_corn"
+      },
+      {
+        "item": "culturaldelights:chicken_taco"
+      },
+      {
+        "item": "culturaldelights:spicy_curry"
+      },
+      {
+        "item": "culturaldelights:pork_wrap"
+      },
+      {
+        "item": "culturaldelights:fish_taco"
+      },
+      {
+        "item": "culturaldelights:midori_roll"
+      },
+      {
+        "item": "culturaldelights:midori_roll_slice"
+      },
+      {
+        "item": "culturaldelights:egg_roll"
+      },
+      {
+        "item": "culturaldelights:chicken_roll"
+      },
+      {
+        "item": "culturaldelights:chicken_roll_slice"
+      },
+      {
+        "item": "culturaldelights:pufferfish_roll"
+      },
+      {
+        "item": "culturaldelights:tropical_roll"
+      },
+      {
+        "item": "culturaldelights:rice_ball"
+      },
+      {
+        "item": "culturaldelights:calamari_roll"
+      },
+      {
+        "item": "culturaldelights:chocolate_muffin"
+      },
+      {
+        "item": "culturaldelights:lemon_muffin"
+      },
+      {
+        "item": "culturaldelights:wafer"
+      },
+      {
+        "item": "culturaldelights:ice_cream"
+      },
+      {
+        "item": "culturaldelights:fried_potato"
+      },
+      {
+        "item": "culturaldelights:lemonade"
+      },
+      {
+        "item": "culturaldelights:fish_and_chips"
+      },
+      {
+        "item": "culturaldelights:beanstalk"
+      },
+      {
+        "item": "culturaldelights:beanstalk_leaf"
+      },
+      {
+        "item": "culturaldelights:magic_beans"
+      },
+      {
+        "item": "culturaldelights:beanstalk_sign"
+      },
+      {
+        "item": "culturaldelights:beanstalk_hanging_sign"
+      },
+      {
+        "item": "culturaldelights:beanstalk_raft"
+      },
+      {
+        "item": "culturaldelights:beanstalk_chest_raft"
+      },
+      {
+        "item": "culturaldelights:stripped_beanstalk"
+      },
+      {
+        "item": "culturaldelights:beanstalk_planks"
+      },
+      {
+        "item": "culturaldelights:beanstalk_stairs"
+      },
+      {
+        "item": "culturaldelights:beanstalk_slab"
+      },
+      {
+        "item": "culturaldelights:beanstalk_fence"
+      },
+      {
+        "item": "culturaldelights:beanstalk_fence_gate"
+      },
+      {
+        "item": "culturaldelights:beanstalk_door"
+      },
+      {
+        "item": "culturaldelights:beanstalk_trapdoor"
+      },
+      {
+        "item": "culturaldelights:beanstalk_pressure_plate"
+      },
+      {
+        "item": "culturaldelights:beanstalk_button"
+      },
+      {
+        "item": "culturaldelights:beanstalk_cabinet"
+      },
+      {
+        "item": "culturaldelights:cheese_block"
+      },
+      {
+        "item": "culturaldelights:cheese_wheel"
+      },
+      {
+        "item": "culturaldelights:eggplant_parmesan_block"
+      },
+      {
+        "item": "culturaldelights:butterscotch_cinnamon_pie"
+      },
+      {
+        "item": "culturaldelights:brick_counter"
+      },
+      {
+        "item": "culturaldelights:oven"
+      },
+      {
+        "item": "minecraft:netherite_upgrade_smithing_template"
+      },
+      {
+        "item": "minecraft:netherite_scrap"
+      },
+      {
+        "item": "minecraft:netherite_ingot"
+      },
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:gold_ingot"
+      },
+      {
+        "item": "minecraft:raw_gold"
+      },
+      {
+        "item": "minecraft:raw_iron"
+      },
+      {
+        "item": "minecraft:crossbow"
+      },
+      {
+        "item": "minecraft:chainmail_helmet"
+      },
+      {
+        "item": "minecraft:chainmail_chestplate"
+      },
+      {
+        "item": "minecraft:chainmail_leggings"
+      },
+      {
+        "item": "minecraft:chainmail_boots"
+      },
+      {
+        "item": "minecraft:iron_helmet"
+      },
+      {
+        "item": "minecraft:iron_chestplate"
+      },
+      {
+        "item": "minecraft:iron_leggings"
+      },
+      {
+        "item": "minecraft:iron_boots"
+      },
+      {
+        "item": "minecraft:golden_helmet"
+      },
+      {
+        "item": "minecraft:golden_chestplate"
+      },
+      {
+        "item": "minecraft:golden_leggings"
+      },
+      {
+        "item": "minecraft:golden_boots"
+      },
+      {
+        "item": "minecraft:diamond_helmet"
+      },
+      {
+        "item": "minecraft:diamond_chestplate"
+      },
+      {
+        "item": "minecraft:diamond_leggings"
+      },
+      {
+        "item": "minecraft:diamond_boots"
+      },
+      {
+        "item": "minecraft:iron_horse_armor"
+      },
+      {
+        "item": "minecraft:golden_horse_armor"
+      },
+      {
+        "item": "minecraft:diamond_horse_armor"
+      },
+      {
+        "item": "minecraft:netherite_helmet"
+      },
+      {
+        "item": "minecraft:netherite_chestplate"
+      },
+      {
+        "item": "minecraft:netherite_leggings"
+      },
+      {
+        "item": "minecraft:netherite_boots"
+      },
+      {
+        "item": "minecraft:shield"
+      },
+      {
+        "item": "minecraft:iron_sword"
+      },
+      {
+        "item": "minecraft:golden_sword"
+      },
+      {
+        "item": "minecraft:diamond_sword"
+      },
+      {
+        "item": "minecraft:netherite_sword"
+      },
+      {
+        "item": "minecraft:spyglass"
+      },
+      {
+        "item": "minecraft:shears"
+      },
+      {
+        "item": "minecraft:compass"
+      },
+      {
+        "item": "minecraft:clock"
+      },
+      {
+        "item": "minecraft:recovery_compass"
+      },
+      {
+        "item": "minecraft:flint_and_steel"
+      },
+      {
+        "item": "minecraft:iron_pickaxe"
+      },
+      {
+        "item": "minecraft:iron_shovel"
+      },
+      {
+        "item": "minecraft:iron_axe"
+      },
+      {
+        "item": "minecraft:iron_hoe"
+      },
+      {
+        "item": "minecraft:stone_pickaxe"
+      },
+      {
+        "item": "minecraft:golden_shovel"
+      },
+      {
+        "item": "minecraft:golden_pickaxe"
+      },
+      {
+        "item": "minecraft:golden_axe"
+      },
+      {
+        "item": "minecraft:netherite_hoe"
+      },
+      {
+        "item": "minecraft:netherite_axe"
+      },
+      {
+        "item": "minecraft:netherite_pickaxe"
+      },
+      {
+        "item": "minecraft:netherite_shovel"
+      },
+      {
+        "item": "minecraft:diamond_hoe"
+      },
+      {
+        "item": "minecraft:diamond_axe"
+      },
+      {
+        "item": "minecraft:diamond_pickaxe"
+      },
+      {
+        "item": "minecraft:diamond_shovel"
+      },
+      {
+        "item": "minecraft:golden_hoe"
+      },
+      {
+        "item": "minecraft:hopper"
+      },
+      {
+        "item": "minecraft:tripwire_hook"
+      },
+      {
+        "item": "minecraft:trapped_chest"
+      },
+      {
+        "item": "minecraft:observer"
+      },
+      {
+        "item": "minecraft:rail"
+      },
+      {
+        "item": "minecraft:powered_rail"
+      },
+      {
+        "item": "minecraft:detector_rail"
+      },
+      {
+        "item": "minecraft:activator_rail"
+      },
+      {
+        "item": "minecraft:minecart"
+      },
+      {
+        "item": "minecraft:hopper_minecart"
+      },
+      {
+        "item": "minecraft:chest_minecart"
+      },
+      {
+        "item": "minecraft:furnace_minecart"
+      },
+      {
+        "item": "minecraft:tnt_minecart"
+      },
+      {
+        "item": "minecraft:tnt"
+      },
+      {
+        "item": "minecraft:crafter"
+      },
+      {
+        "item": "minecraft:dropper"
+      },
+      {
+        "item": "minecraft:dispenser"
+      },
+      {
+        "item": "minecraft:daylight_detector"
+      },
+      {
+        "item": "minecraft:piston"
+      },
+      {
+        "item": "minecraft:sticky_piston"
+      },
+      {
+        "item": "minecraft:calibrated_sculk_sensor"
+      },
+      {
+        "item": "minecraft:repeater"
+      },
+      {
+        "item": "minecraft:comparator"
+      },
+      {
+        "item": "minecraft:enchanting_table"
+      },
+      {
+        "item": "minecraft:beacon"
+      },
+      {
+        "item": "minecraft:cauldron"
+      },
+      {
+        "item": "minecraft:brewing_stand"
+      },
+      {
+        "item": "minecraft:bell"
+      },
+      {
+        "item": "minecraft:anvil"
+      },
+      {
+        "item": "minecraft:chipped_anvil"
+      },
+      {
+        "item": "minecraft:damaged_anvil"
+      },
+      {
+        "item": "minecraft:smoker"
+      },
+      {
+        "item": "minecraft:blast_furnace"
+      },
+      {
+        "item": "minecraft:furnace"
+      },
+      {
+        "item": "minecraft:loom"
+      },
+      {
+        "item": "minecraft:smithing_table"
+      },
+      {
+        "item": "minecraft:fletching_table"
+      },
+      {
+        "item": "minecraft:cartography_table"
+      },
+      {
+        "item": "minecraft:stonecutter"
+      },
+      {
+        "item": "minecraft:redstone_lamp"
+      },
+      {
+        "item": "minecraft:iron_bars"
+      },
+      {
+        "item": "minecraft:iron_door"
+      },
+      {
+        "item": "minecraft:iron_trapdoor"
+      },
+      {
+        "item": "minecraft:heavy_weighted_pressure_plate"
+      },
+      {
+        "item": "minecraft:chain"
+      },
+      {
+        "item": "minecraft:light_weighted_pressure_plate"
+      },
+      {
+        "item": "minecraft:redstone_block"
+      },
+      {
+        "item": "minecraft:diamond"
+      },
+      {
+        "item": "minecraft:quartz"
+      },
+      {
+        "item": "minecraft:lapis_lazuli"
+      },
+      {
+        "item": "minecraft:amethyst_shard"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "natures_spirit:redwood_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:sugi_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:wisteria_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:fir_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:willow_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:aspen_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:maple_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:cypress_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:olive_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:joshua_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:ghaf_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:palo_verde_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:coconut_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:cedar_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:larch_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:mahogany_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:saxaul_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:paper_hanging_sign"
+      },
+      {
+        "item": "natures_spirit:whole_pizza"
+      },
+      {
+        "item": "natures_spirit:three_quarters_pizza"
+      },
+      {
+        "item": "natures_spirit:half_pizza"
+      },
+      {
+        "item": "natures_spirit:quarter_pizza"
+      },
+      {
+        "item": "natures_spirit:redwood_chest_boat"
+      },
+      {
+        "item": "natures_spirit:sugi_chest_boat"
+      },
+      {
+        "item": "natures_spirit:wisteria_chest_boat"
+      },
+      {
+        "item": "natures_spirit:fir_chest_boat"
+      },
+      {
+        "item": "natures_spirit:willow_chest_boat"
+      },
+      {
+        "item": "natures_spirit:aspen_chest_boat"
+      },
+      {
+        "item": "natures_spirit:maple_chest_boat"
+      },
+      {
+        "item": "natures_spirit:cypress_chest_boat"
+      },
+      {
+        "item": "natures_spirit:olive_chest_boat"
+      },
+      {
+        "item": "natures_spirit:joshua_chest_boat"
+      },
+      {
+        "item": "natures_spirit:ghaf_chest_boat"
+      },
+      {
+        "item": "natures_spirit:palo_verde_chest_boat"
+      },
+      {
+        "item": "natures_spirit:coconut_chest_boat"
+      },
+      {
+        "item": "natures_spirit:cedar_chest_boat"
+      },
+      {
+        "item": "natures_spirit:larch_chest_boat"
+      },
+      {
+        "item": "natures_spirit:mahogany_chest_boat"
+      },
+      {
+        "item": "natures_spirit:saxaul_chest_boat"
+      },
+      {
+        "item": "minecraft:oak_chest_boat"
+      },
+      {
+        "item": "minecraft:spruce_chest_boat"
+      },
+      {
+        "item": "minecraft:birch_chest_boat"
+      },
+      {
+        "item": "minecraft:jungle_chest_boat"
+      },
+      {
+        "item": "minecraft:acacia_chest_boat"
+      },
+      {
+        "item": "minecraft:dark_oak_chest_boat"
+      },
+      {
+        "item": "minecraft:mangrove_chest_boat"
+      },
+      {
+        "item": "minecraft:cherry_chest_boat"
+      },
+      {
+        "item": "mazusfurnaces:iron_furnace"
+      },
+      {
+        "item": "firstworks:basket"
+      },
+      {
+        "item": "overgeared:heated_bronze_ingot"
+      },
+      {
+        "item": "overgeared:iron_arrow_head"
+      },
+      {
+        "item": "overgeared:steel_arrow_head"
+      },
+      {
+        "item": "overgeared:diamond_shard"
+      },
+      {
+        "item": "overgeared:iron_arrow"
+      },
+      {
+        "item": "overgeared:steel_arrow"
+      },
+      {
+        "item": "overgeared:diamond_arrow"
+      },
+      {
+        "item": "overgeared:steel_tongs"
+      },
+      {
+        "item": "overgeared:steel_hammer_head"
+      },
+      {
+        "item": "overgeared:smithing_hammer"
+      },
+      {
+        "item": "overgeared:diamond_upgrade_smithing_template"
+      },
+      {
+        "item": "overgeared:golden_sword_blade"
+      },
+      {
+        "item": "overgeared:golden_pickaxe_head"
+      },
+      {
+        "item": "overgeared:golden_axe_head"
+      },
+      {
+        "item": "overgeared:golden_shovel_head"
+      },
+      {
+        "item": "overgeared:golden_hoe_head"
+      },
+      {
+        "item": "overgeared:iron_smithing_anvil"
+      },
+      {
+        "item": "overgeared:iron_sword_blade"
+      },
+      {
+        "item": "overgeared:iron_pickaxe_head"
+      },
+      {
+        "item": "overgeared:iron_axe_head"
+      },
+      {
+        "item": "overgeared:iron_shovel_head"
+      },
+      {
+        "item": "overgeared:iron_hoe_head"
+      },
+      {
+        "item": "overgeared:steel_tong"
+      },
+      {
+        "item": "minecraft:chest"
+      },
+      {
+        "item": "minecraft:ender_chest"
+      },
+      {
+        "item": "minecraft:bamboo_chest_raft"
+      },
+      {
+        "item": "minecraft:bucket"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      },
+      {
+        "item": "minecraft:amethyst_cluster"
+      },
+      {
+        "item": "minecraft:large_amethyst_bud"
+      },
+      {
+        "item": "minecraft:medium_amethyst_bud"
+      },
+      {
+        "item": "minecraft:small_amethyst_bud"
+      },
+      {
+        "item": "minecraft:budding_amethyst"
+      },
+      {
+        "item": "minecraft:amethyst_block"
+      },
+      {
+        "item": "minecraft:pitcher_pod"
+      },
+      {
+        "item": "minecraft:pitcher_plant"
+      },
+      {
+        "item": "minecraft:barrel"
+      },
+      {
+        "item": "minecraft:respawn_anchor"
+      },
+      {
+        "item": "culturaldelights:vat"
+      },
+      {
+        "item": "legendary_monsters:molten_metal_ingot"
+      },
+      {
+        "item": "legendary_monsters:knights_sword_blade_half"
+      },
+      {
+        "item": "legendary_monsters:axe_of_lightning"
+      },
+      {
+        "item": "legendary_monsters:anchor_handle"
+      },
+      {
+        "item": "legendary_monsters:monstrous_anchor"
+      },
+      {
+        "item": "legendary_monsters:knights_sword"
+      },
+      {
+        "item": "legendary_monsters:resurrected_javelin"
+      },
+      {
+        "item": "legendary_monsters:shattered_greatsword"
+      },
+      {
+        "item": "legendary_monsters:spiky_shield"
+      },
+      {
+        "item": "legendary_monsters:metal_debris"
+      },
+      {
+        "item": "minecraft:crimson_stem"
+      },
+      {
+        "item": "minecraft:crimson_hyphae"
+      },
+      {
+        "item": "minecraft:stripped_crimson_stem"
+      },
+      {
+        "item": "minecraft:stripped_crimson_hyphae"
+      },
+      {
+        "item": "minecraft:crimson_planks"
+      },
+      {
+        "item": "minecraft:crimson_stairs"
+      },
+      {
+        "item": "minecraft:crimson_slab"
+      },
+      {
+        "item": "minecraft:crimson_fence"
+      },
+      {
+        "item": "minecraft:crimson_fence_gate"
+      },
+      {
+        "item": "minecraft:crimson_door"
+      },
+      {
+        "item": "minecraft:crimson_trapdoor"
+      },
+      {
+        "item": "minecraft:crimson_pressure_plate"
+      },
+      {
+        "item": "minecraft:crimson_button"
+      },
+      {
+        "item": "minecraft:warped_stem"
+      },
+      {
+        "item": "minecraft:warped_hyphae"
+      },
+      {
+        "item": "minecraft:stripped_warped_stem"
+      },
+      {
+        "item": "minecraft:stripped_warped_hyphae"
+      },
+      {
+        "item": "minecraft:warped_planks"
+      },
+      {
+        "item": "minecraft:warped_stairs"
+      },
+      {
+        "item": "minecraft:warped_slab"
+      },
+      {
+        "item": "minecraft:warped_fence"
+      },
+      {
+        "item": "minecraft:warped_fence_gate"
+      },
+      {
+        "item": "minecraft:warped_door"
+      },
+      {
+        "item": "minecraft:warped_trapdoor"
+      },
+      {
+        "item": "minecraft:warped_pressure_plate"
+      },
+      {
+        "item": "minecraft:warped_button"
+      },
+      {
+        "item": "minecraft:netherrack"
+      },
+      {
+        "item": "minecraft:nether_bricks"
+      },
+      {
+        "item": "minecraft:cracked_nether_bricks"
+      },
+      {
+        "item": "minecraft:nether_brick_stairs"
+      },
+      {
+        "item": "minecraft:nether_brick_slab"
+      },
+      {
+        "item": "minecraft:nether_brick_wall"
+      },
+      {
+        "item": "minecraft:nether_brick_fence"
+      },
+      {
+        "item": "minecraft:chiseled_nether_bricks"
+      },
+      {
+        "item": "minecraft:red_nether_bricks"
+      },
+      {
+        "item": "minecraft:red_nether_brick_stairs"
+      },
+      {
+        "item": "minecraft:red_nether_brick_slab"
+      },
+      {
+        "item": "minecraft:red_nether_brick_wall"
+      },
+      {
+        "item": "minecraft:blackstone"
+      },
+      {
+        "item": "minecraft:gilded_blackstone"
+      },
+      {
+        "item": "minecraft:polished_blackstone_slab"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_wall"
+      },
+      {
+        "item": "minecraft:polished_blackstone_wall"
+      },
+      {
+        "item": "minecraft:polished_blackstone_pressure_plate"
+      },
+      {
+        "item": "minecraft:blackstone_stairs"
+      },
+      {
+        "item": "minecraft:blackstone_slab"
+      },
+      {
+        "item": "minecraft:polished_blackstone_stairs"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_slab"
+      },
+      {
+        "item": "minecraft:polished_blackstone_button"
+      },
+      {
+        "item": "minecraft:polished_blackstone_bricks"
+      },
+      {
+        "item": "minecraft:blackstone_wall"
+      },
+      {
+        "item": "minecraft:chiseled_polished_blackstone"
+      },
+      {
+        "item": "minecraft:cracked_polished_blackstone_bricks"
+      },
+      {
+        "item": "minecraft:polished_blackstone_brick_stairs"
+      },
+      {
+        "item": "minecraft:polished_blackstone"
+      },
+      {
+        "item": "minecraft:end_stone"
+      },
+      {
+        "item": "minecraft:end_stone_bricks"
+      },
+      {
+        "item": "minecraft:end_stone_brick_stairs"
+      },
+      {
+        "item": "minecraft:end_stone_brick_slab"
+      },
+      {
+        "item": "minecraft:end_stone_brick_wall"
+      },
+      {
+        "item": "minecraft:purpur_block"
+      },
+      {
+        "item": "minecraft:purpur_pillar"
+      },
+      {
+        "item": "minecraft:purpur_stairs"
+      },
+      {
+        "item": "minecraft:purpur_slab"
+      },
+      {
+        "item": "minecraft:crimson_nylium"
+      },
+      {
+        "item": "minecraft:shroomlight"
+      },
+      {
+        "item": "minecraft:crimson_roots"
+      },
+      {
+        "item": "minecraft:warped_nylium"
+      },
+      {
+        "item": "minecraft:soul_sand"
+      },
+      {
+        "item": "minecraft:warped_roots"
+      },
+      {
+        "item": "minecraft:nether_sprouts"
+      },
+      {
+        "item": "minecraft:soul_soil"
+      },
+      {
+        "item": "minecraft:ancient_debris"
+      },
+      {
+        "item": "minecraft:weeping_vines"
+      },
+      {
+        "item": "minecraft:twisting_vines"
+      },
+      {
+        "item": "minecraft:crimson_fungus"
+      },
+      {
+        "item": "minecraft:warped_fungus"
+      },
+      {
+        "item": "minecraft:nether_wart_block"
+      },
+      {
+        "item": "minecraft:warped_wart_block"
+      },
+      {
+        "item": "astikorcartsredux:oak_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:spruce_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:birch_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:acacia_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:cherry_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:jungle_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:dark_oak_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:crimson_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:warped_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:mangrove_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:bamboo_supply_cart"
+      },
+      {
+        "item": "astikorcartsredux:oak_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:spruce_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:birch_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:acacia_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:cherry_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:jungle_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:dark_oak_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:crimson_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:warped_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:mangrove_hand_cart"
+      },
+      {
+        "item": "astikorcartsredux:bamboo_hand_cart"
+      },
+      {
+        "item": "minecraft:dragon_breath"
+      },
+      {
+        "item": "legendary_monsters:enderstone"
+      },
+      {
+        "item": "legendary_monsters:enderstone_slab"
+      },
+      {
+        "item": "legendary_monsters:enderstone_stairs"
+      },
+      {
+        "item": "legendary_monsters:enderstone_wall"
+      },
+      {
+        "item": "legendary_monsters:enderstone_pillar"
+      },
+      {
+        "item": "legendary_monsters:chiseled_enderstone_pillar"
+      },
+      {
+        "item": "legendary_monsters:cobbled_enderstone"
+      },
+      {
+        "item": "legendary_monsters:cobbled_enderstone_slab"
+      },
+      {
+        "item": "legendary_monsters:cobbled_enderstone_stairs"
+      },
+      {
+        "item": "legendary_monsters:cobbled_enderstone_wall"
+      },
+      {
+        "item": "legendary_monsters:enderstone_bricks"
+      },
+      {
+        "item": "legendary_monsters:chiseled_enderstone_bricks"
+      },
+      {
+        "item": "legendary_monsters:enderstone_brick_stairs"
+      },
+      {
+        "item": "legendary_monsters:enderstone_brick_slab"
+      },
+      {
+        "item": "legendary_monsters:enderstone_brick_wall"
+      },
+      {
+        "item": "legendary_monsters:smooth_enderstone"
+      },
+      {
+        "item": "legendary_monsters:smooth_enderstone_stairs"
+      },
+      {
+        "item": "legendary_monsters:smooth_enderstone_slab"
+      },
+      {
+        "item": "legendary_monsters:smooth_enderstone_wall"
+      },
+      {
+        "item": "mowziesmobs:wrought_axe"
+      },
+      {
+        "item": "mowziesmobs:wrought_helmet"
+      },
+      {
+        "item": "framedblocks:framed_gold_pressure_plate"
+      },
+      {
+        "item": "framedblocks:framed_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_powered_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_detector_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_activator_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_iron_trapdoor"
+      },
+      {
+        "item": "framedblocks:framed_iron_pressure_plate"
+      },
+      {
+        "item": "framedblocks:framed_iron_door"
+      },
+      {
+        "item": "framedblocks:framed_hanging_sign"
+      },
+      {
+        "item": "framedblocks:framed_layered_cube"
+      },
+      {
+        "item": "framedblocks:framing_saw"
+      },
+      {
+        "item": "framedblocks:framed_fancy_powered_rail"
+      },
+      {
+        "item": "framedblocks:framed_fancy_rail"
+      },
+      {
+        "item": "framedblocks:framed_fancy_detector_rail"
+      },
+      {
+        "item": "framedblocks:framed_key"
+      },
+      {
+        "item": "framedblocks:framed_screwdriver"
+      },
+      {
+        "item": "framedblocks:framed_fancy_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_axe"
+      },
+      {
+        "item": "framedblocks:framed_fancy_activator_rail"
+      },
+      {
+        "item": "framedblocks:framed_fancy_powered_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_fancy_detector_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_fancy_activator_rail_slope"
+      },
+      {
+        "item": "framedblocks:framed_hopper"
+      },
+      {
+        "item": "framedblocks:framed_redstone_block"
+      }
+    ],
+    "recipeList": [],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/coal"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/copper"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/lead"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/silver"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/salt"
+      }
+    ],
+    "name": "stone_age"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

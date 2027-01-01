@@ -1,0 +1,113 @@
+{
+  "Restriction Data": {
+    "stage": "mobs_lock_oritech",
+    "fluidList": [],
+    "itemList": [],
+    "tagList": [],
+    "modList": [],
+    "exceptionList": [],
+    "mobList": [
+      {
+        "spawnType": [
+          "NATURAL",
+          "CHUNK_GENERATION",
+          "SPAWNER",
+          "STRUCTURE",
+          "BREEDING",
+          "MOB_SUMMONED",
+          "JOCKEY",
+          "EVENT",
+          "CONVERSION",
+          "REINFORCEMENT",
+          "TRIGGERED",
+          "BUCKET",
+          "SPAWN_EGG",
+          "COMMAND",
+          "DISPENSER",
+          "PATROL",
+          "TRIAL_SPAWNER"
+        ],
+        "whitelist_blacklist": "WHITELIST",
+        "entityModID": "born_in_chaos_v1",
+        "effects": [
+          {
+            "effect": "minecraft:absorption",
+            "amplifier": 2,
+            "duration": 0,
+            "chance": 100
+          },
+          {
+            "effect": "minecraft:strength",
+            "amplifier": 1,
+            "duration": 0,
+            "chance": 100
+          },
+          {
+            "effect": "minecraft:speed",
+            "amplifier": 0,
+            "duration": 0,
+            "chance": 35
+          }
+        ]
+      },
+      {
+        "spawnType": [
+          "NATURAL",
+          "CHUNK_GENERATION",
+          "SPAWNER",
+          "STRUCTURE",
+          "BREEDING",
+          "MOB_SUMMONED",
+          "JOCKEY",
+          "EVENT",
+          "CONVERSION",
+          "REINFORCEMENT",
+          "TRIGGERED",
+          "BUCKET",
+          "SPAWN_EGG",
+          "COMMAND",
+          "DISPENSER",
+          "PATROL",
+          "TRIAL_SPAWNER"
+        ],
+        "whitelist_blacklist": "WHITELIST",
+        "mobCategory": "monster",
+        "effects": [
+          {
+            "effect": "minecraft:absorption",
+            "amplifier": 0,
+            "duration": 0,
+            "chance": 100
+          },
+          {
+            "effect": "minecraft:strength",
+            "amplifier": 0,
+            "duration": 0,
+            "chance": 100
+          },
+          {
+            "effect": "minecraft:speed",
+            "amplifier": 0,
+            "duration": 0,
+            "chance": 35
+          }
+        ]
+      }
+    ],
+    "name": "mobs_30_oritech"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": false,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

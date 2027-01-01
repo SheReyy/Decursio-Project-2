@@ -1,0 +1,29 @@
+{
+  "key": "cedar",
+  "category": "wood",
+  "primary": 3.4,
+  "secondary": 2,
+  "tertiary": 6.2,
+  "durability": 95,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 102,
+  "toolLevel": "minecraft:wood",
+  "toolEfficiency": 2.4,
+  "tints": {
+    "glyph": "9e5b3b",
+    "texture": "9e5b3b"
+  },
+  "textures": [
+    "crude",
+    "wooden"
+  ],
+  "material": {
+    "items": [
+      "totemic:cedar_planks"
+    ]
+  },
+  "requiredTools": {
+    "axe_dig": "minecraft:wood"
+  }
+}

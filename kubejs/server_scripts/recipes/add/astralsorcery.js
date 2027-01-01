@@ -7,24 +7,24 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/astrolabe',
             output: 'astralsorcery:astrolabe',
-            pattern: ['#A#', 'BCD', '#A#'],
+            pattern: ['ABA', 'CDE', 'ABA'],
             key: {
-                '#': '#c:ingots/brass',
-                A: '#c:gems/aquamarine',
-                B: 'thaumaturge:thaumometer',
-                C: 'thaumaturge:mechanism_simple',
-                D: 'minecraft:spyglass'
+                A: '#c:ingots/brass',
+                B: '#c:gems/aquamarine',
+                C: 'thaumaturge:thaumometer',
+                D: 'thaumaturge:mechanism_simple',
+                E: 'minecraft:spyglass'
             }
         },
         {
             id: 'shaped/constellation_paper',
             output: 'astralsorcery:constellation_paper',
-            pattern: ['#A ', 'ABA', ' AC'],
+            pattern: ['AB ', 'BCB', ' BD'],
             key: {
-                '#': 'thaumaturge:thaumometer',
-                A: 'thaumaturge:celestial_notes',
-                B: 'astralsorcery:parchment',
-                C: 'thaumaturge:scribing_tools'
+                A: 'thaumaturge:thaumometer',
+                B: 'thaumaturge:celestial_notes',
+                C: 'astralsorcery:parchment',
+                D: 'thaumaturge:scribing_tools'
             },
             mods: [
                 ['keepIngredient', ['thaumaturge:thaumometer']],
@@ -35,14 +35,14 @@ ServerEvents.recipes(e => {
         {
             id: 'shaped/marble_bricks',
             output: Item.of('astralsorcery:marble_bricks', 10),
-            pattern: ['#A#', 'A#A', '#A#'],
-            key: { '#': 'astralsorcery:marble_raw', A: 'firstworks:mortar' }
+            pattern: ['ABA', 'BAB', 'ABA'],
+            key: { A: 'astralsorcery:marble_raw', B: 'firstworks:mortar' }
         },
         {
             id: 'shaped/sooty_marble_bricks',
             output: Item.of('astralsorcery:sooty_marble_bricks', 10),
-            pattern: ['#A#', 'A#A', '#A#'],
-            key: { '#': 'astralsorcery:sooty_marble_raw', A: 'firstworks:mortar' }
+            pattern: ['ABA', 'BAB', 'ABA'],
+            key: { A: 'astralsorcery:sooty_marble_raw', B: 'firstworks:mortar' }
         }
     ]
 
@@ -56,17 +56,6 @@ ServerEvents.recipes(e => {
 
     const CUSTOM_RECIPES = [
         {
-            id: 'immersiveengineering_sawmill/infused_wood_planks',
-            json: {
-                type: 'immersiveengineering:sawmill',
-                energy: 800,
-                input: { item: 'astralsorcery:infused_wood' },
-                result: { id: 'astralsorcery:infused_wood_planks', count: 6 },
-                secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-                strippingSecondaries: []
-            }
-        },
-        {
             id: 'astralsorcery_altar_crafting/astrolabe',
             json: {
                 type: 'astralsorcery:altar_crafting',
@@ -79,16 +68,16 @@ ServerEvents.recipes(e => {
                 ],
                 grid: {
                     key: {
-                        '#': { type: 'item', ingredient: { tag: 'c:ingots/brass' } },
-                        A: { type: 'item', ingredient: { tag: 'c:gems/aquamarine' } },
-                        B: { type: 'item', ingredient: { item: 'thaumaturge:thaumometer' } },
-                        C: {
+                        A: { type: 'item', ingredient: { tag: 'c:ingots/brass' } },
+                        B: { type: 'item', ingredient: { tag: 'c:gems/aquamarine' } },
+                        C: { type: 'item', ingredient: { item: 'thaumaturge:thaumometer' } },
+                        D: {
                             type: 'item',
                             ingredient: { item: 'thaumaturge:mechanism_simple' }
                         },
-                        D: { type: 'item', ingredient: { item: 'minecraft:spyglass' } }
+                        E: { type: 'item', ingredient: { item: 'minecraft:spyglass' } }
                     },
-                    pattern: ['#A#', 'BCD', '#A#'],
+                    pattern: ['ABA', 'CDE', 'ABA'],
                     relay_pattern: ['     ', '     ', '     ', '     ', '     ']
                 },
                 may_chain: true,
@@ -193,38 +182,6 @@ ServerEvents.recipes(e => {
     })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-    let recipes = [
-        {
-            id: 'astralsorcery_infused_wood_planks_from_astralsorcery_infused_wood',
-            ingredient: { item: 'astralsorcery:infused_wood' },
-            result: 'astralsorcery:infused_wood_planks'
-        }
-    ]
-
-    recipes.forEach(recipe => {
-        e.custom({
-            type: 'ytech:chopping',
-            ingredient: recipe.ingredient,
-            tool: { tag: 'minecraft:axes' },
-            hitCount: 8,
-            result: { id: recipe.result, count: 2 }
-        }).id('decursio_companion:chopping/' + recipe.id)
-    })
-
-    recipes.forEach(recipe => {
-        e.custom({
-            type: 'horsepowered:chopping',
-            ingredient: recipe.ingredient,
-            result: { id: recipe.result, count: 2 },
-            time: 1,
-            tier: 'horse_only'
-        }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-    })
-})
 
 ServerEvents.recipes(e => {
     let slabs = [

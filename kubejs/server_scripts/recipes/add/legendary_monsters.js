@@ -7,17 +7,17 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/ancient_dripstone_bricks',
         output: Item.of('legendary_monsters:ancient_dripstone_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
+        pattern: ['ABA', 'BAB', 'ABA'],
         key: {
-          '#': 'legendary_monsters:ancient_dripstone_block',
-          A: 'firstworks:mortar'
+          A: 'legendary_monsters:ancient_dripstone_block',
+          B: 'firstworks:mortar'
         }
       },
       {
         id: 'shaped/enderstone_bricks',
         output: Item.of('legendary_monsters:enderstone_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'legendary_monsters:enderstone', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'legendary_monsters:enderstone', B: 'firstworks:mortar' }
       }
     ]
 

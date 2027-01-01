@@ -7,8 +7,8 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/framed_chest',
         output: 'framedblocks:framed_chest',
-        pattern: ['###', '#A#', '###'],
-        key: { '#': 'framedblocks:framed_cube', A: '#c:chests/wooden' }
+        pattern: ['AAA', 'ABA', 'AAA'],
+        key: { A: 'framedblocks:framed_cube', B: '#c:chests/wooden' }
       }
     ]
 

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "uranium_ores",
+  "name": {
+    "translate": "collapsible_groups.group.uranium_ores",
+    "fallback": "Uranium Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:uranium_haze_ice_ore"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "Restriction Data": {
+    "stage": "ae2",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "cataclysm:black_steel_sword"
+      },
+      {
+        "item": "cataclysm:black_steel_shovel"
+      },
+      {
+        "item": "cataclysm:black_steel_pickaxe"
+      },
+      {
+        "item": "cataclysm:black_steel_axe"
+      },
+      {
+        "item": "cataclysm:black_steel_hoe"
+      },
+      {
+        "item": "cataclysm:black_steel_targe"
+      }
+    ],
+    "tagList": [
+      "c:storage_blocks/black_steel",
+      "c:storage_blocks/silicon",
+      "c:plates/silicon"
+    ],
+    "modList": [
+      "ae2",
+      "extendedae",
+      "appliedas",
+      "applieddelight",
+      "appliedthaumaturge",
+      "polyeng",
+      "tiab",
+      "ae2wtlib"
+    ],
+    "exceptionList": [
+      {
+        "item": "ae2:sky_stone_block"
+      }
+    ],
+    "blockReplacementList": [
+      {
+        "replacement": "ae2:sky_stone_block",
+        "block": "minecraft:basalt"
+      }
+    ],
+    "name": "ae2"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "Restriction Data": {
+    "stage": "thaumaturge",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "decursio_companion:portable_dioptra"
+      },
+      {
+        "item": "explorerscompass:explorerscompass"
+      },
+      {
+        "item": "goety:philosophers_stone"
+      },
+      {
+        "item": "goety:philosophers_mace"
+      }
+    ],
+    "tagList": [
+      "c:ingots/brass",
+      "c:nuggets/brass",
+      "c:gears/brass",
+      "c:storage_blocks/brass",
+      "c:dusts/brass",
+      "c:ores/zinc",
+      "c:ores/cinnabar",
+      "c:ores/amber",
+      "c:gems/amber",
+      "c:nuggets/zinc",
+      "c:ingots/zinc",
+      "c:raw_materials/zinc",
+      "c:storage_blocks/zinc",
+      "c:storage_blocks/raw_zinc",
+      "c:dusts/zinc",
+      "c:storage_blocks/thaumium",
+      "c:storage_blocks/void_metal",
+      "c:ingots/void_metal",
+      "c:plates/void_metal",
+      "c:plates/thaumium",
+      "c:plates/brass",
+      "c:ingots/thaumium",
+      "c:nuggets/thaumium",
+      "c:nuggets/void_metal",
+      "c:plates/zinc"
+    ],
+    "modList": [
+      "thaumaturge",
+      "thaumictinkerer",
+      "thaumaturgeadditions",
+      "casters_gauntlet",
+      "arcanelocomotion",
+      "entangled"
+    ],
+    "exceptionList": [
+      {
+        "item": "thaumaturge:sapling_silverwood"
+      },
+      {
+        "item": "thaumaturge:shimmerleaf"
+      },
+      {
+        "item": "thaumaturge:leaves_greatwood"
+      },
+      {
+        "item": "thaumaturge:log_greatwood"
+      },
+      {
+        "item": "thaumaturge:greatwood"
+      },
+      {
+        "item": "thaumaturge:leaves_silverwood"
+      },
+      {
+        "item": "thaumaturge:plank_greatwood"
+      },
+      {
+        "item": "thaumaturge:stripped_log_greatwood"
+      },
+      {
+        "item": "thaumaturge:stripped_greatwood"
+      },
+      {
+        "item": "thaumaturge:plank_silverwood"
+      },
+      {
+        "item": "thaumaturge:plank_silverwood_chiseled"
+      },
+      {
+        "item": "thaumaturge:log_silverwood"
+      },
+      {
+        "item": "thaumaturge:silverwood"
+      },
+      {
+        "item": "thaumaturge:stripped_silverwood"
+      },
+      {
+        "item": "thaumaturge:stripped_log_silverwood"
+      },
+      {
+        "item": "thaumaturge:sapling_greatwood"
+      },
+      {
+        "item": "thaumaturge:vishroom"
+      },
+      {
+        "item": "thaumaturge:cinderpearl"
+      },
+      {
+        "item": "thaumaturge:essentia_crystal"
+      },
+      {
+        "item": "thaumaturge:thaumonomicon"
+      }
+    ],
+    "blockReplacementList": [
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/zinc"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/cinnabar"
+      },
+      {
+        "replacement": "minecraft:stone",
+        "tag": "c:ores/amber"
+      }
+    ],
+    "name": "thaumaturge"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}

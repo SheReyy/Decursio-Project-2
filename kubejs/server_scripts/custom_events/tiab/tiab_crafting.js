@@ -1,4 +1,3 @@
-const BlockTags = Java.loadClass('net.minecraft.tags.BlockTags')
 const AnvilBlock = Java.loadClass('net.minecraft.world.level.block.AnvilBlock')
 
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent', e => {
@@ -32,7 +31,8 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent'
 
     level.server.scheduleInTicks(2, () => {
         let dropBlock = level.getBlock(belowPos)
-        global.refillTiab(Item.of('tiab:time_in_a_bottle')) // otherwise it goes BOOM -_- and raises my blood pressure
-        dropBlock.popItem(Item.of('tiab:time_in_a_bottle'))
+        let bottle = Item.of('tiab:time_in_a_bottle')
+        global.refillTiab(bottle) // otherwise it goes BOOM -_- and raises my blood pressure
+        dropBlock.popItem(bottle)
     })
 })

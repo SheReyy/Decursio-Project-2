@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "salt_ores",
+  "name": {
+    "translate": "collapsible_groups.group.salt_ores",
+    "fallback": "Salt Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_nighfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_loose_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_dripstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:salt_kaolin_ore"
+      }
+    ]
+  }
+}

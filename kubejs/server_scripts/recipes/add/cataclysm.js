@@ -7,29 +7,18 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/obsidian_bricks',
         output: Item.of('cataclysm:obsidian_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'minecraft:obsidian', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'minecraft:obsidian', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/azure_seastone_bricks',
         output: Item.of('cataclysm:azure_seastone_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'cataclysm:polished_azure_seastone', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'cataclysm:polished_azure_seastone', B: 'firstworks:mortar' }
       }
     ]
 
     const CUSTOM_RECIPES = [
-      {
-        id: 'immersiveengineering_sawmill/chorus_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: { item: 'cataclysm:chorus_stem' },
-          result: { id: 'cataclysm:chorus_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      }
     ]
 
   SHAPED_RECIPES.forEach(r => {
@@ -52,38 +41,6 @@ ServerEvents.recipes(e => {
   })
 })
 
-// ============================================================================
-// Existing hand-written recipes (preserved)
-// ============================================================================
-ServerEvents.recipes(e => {
-  let recipes = [
-    {
-      id: 'cataclysm_chorus_planks_from_cataclysm_chorus_stem',
-      ingredient: { item: 'cataclysm:chorus_stem' },
-      result: 'cataclysm:chorus_planks'
-    }
-  ]
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'ytech:chopping',
-      ingredient: recipe.ingredient,
-      tool: { tag: 'minecraft:axes' },
-      hitCount: 8,
-      result: { id: recipe.result, count: 2 }
-    }).id('decursio_companion:chopping/' + recipe.id)
-  })
-
-  recipes.forEach(recipe => {
-    e.custom({
-      type: 'horsepowered:chopping',
-      ingredient: recipe.ingredient,
-      result: { id: recipe.result, count: 2 },
-      time: 1,
-      tier: 'horse_only'
-    }).id('decursio_companion:horsepowered/chopping/' + recipe.id)
-  })
-})
 
 ServerEvents.recipes(e => {
   let slabs = [

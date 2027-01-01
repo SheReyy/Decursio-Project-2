@@ -7,423 +7,423 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/fluid_pipe',
         output: Item.of('embers:fluid_pipe', 16),
-        pattern: ['#A#'],
-        key: { '#': '#c:ingots/iron', A: '#c:plates/silver' }
+        pattern: ['ABA'],
+        key: { A: '#c:ingots/iron', B: '#c:plates/silver' }
       },
       {
         id: 'shaped/char_instiller',
         output: 'embers:char_instiller',
-        pattern: ['###', 'A A', '###'],
-        key: { '#': 'embers:sealed_planks', A: '#c:plates/bronze' }
+        pattern: ['AAA', 'B B', 'AAA'],
+        key: { A: 'embers:sealed_planks', B: '#c:plates/bronze' }
       },
       {
         id: 'shaped/fluid_vessel',
         output: 'embers:fluid_vessel',
-        pattern: ['# #', 'A A', '#B#'],
+        pattern: ['A A', 'B B', 'ACA'],
         key: {
-          '#': 'embers:caminite_brick',
-          A: '#c:plates/silver',
-          B: '#c:ingots/silver'
+          A: 'embers:caminite_brick',
+          B: '#c:plates/silver',
+          C: '#c:ingots/silver'
         }
       },
       {
         id: 'shaped/pressure_refinery',
         output: 'embers:pressure_refinery',
-        pattern: ['###', 'ABA', 'ACA'],
+        pattern: ['AAA', 'BCB', 'BDB'],
         key: {
-          '#': '#c:ingots/copper',
-          A: '#c:ingots/bronze',
-          B: '#c:ingots/dawnstone',
-          C: '#c:storage_blocks/copper'
+          A: '#c:ingots/copper',
+          B: '#c:ingots/bronze',
+          C: '#c:ingots/dawnstone',
+          D: '#c:storage_blocks/copper'
         }
       },
       {
         id: 'shaped/mechanical_pump',
         output: 'embers:mechanical_pump',
-        pattern: ['#A#', 'AAA', 'BCB'],
+        pattern: ['ABA', 'BBB', 'CDC'],
         key: {
-          '#': 'embers:fluid_pipe',
-          A: '#c:plates/silver',
-          B: 'embers:caminite_brick',
-          C: 'embers:fluid_extractor'
+          A: 'embers:fluid_pipe',
+          B: '#c:plates/silver',
+          C: 'embers:caminite_brick',
+          D: 'embers:fluid_extractor'
         }
       },
       {
         id: 'shaped/mini_boiler',
         output: 'embers:mini_boiler',
-        pattern: ['###', 'A #', '###'],
-        key: { '#': '#c:plates/bronze', A: '#c:ingots/copper' }
+        pattern: ['AAA', 'B A', 'AAA'],
+        key: { A: '#c:plates/bronze', B: '#c:ingots/copper' }
       },
       {
         id: 'shaped/copper_charger',
         output: 'embers:copper_charger',
-        pattern: [' # ', 'ABA', 'CDC'],
+        pattern: [' A ', 'BCB', 'DED'],
         key: {
-          '#': '#c:plates/bronze',
-          A: '#c:ingots/dawnstone',
-          B: '#c:ingots/copper',
-          C: '#c:ingots/bronze',
-          D: '#c:plates/copper'
+          A: '#c:plates/bronze',
+          B: '#c:ingots/dawnstone',
+          C: '#c:ingots/copper',
+          D: '#c:ingots/bronze',
+          E: '#c:plates/copper'
         }
       },
       {
         id: 'shaped/copper_cell',
         output: 'embers:copper_cell',
-        pattern: ['#A#', 'ABA', '#A#'],
+        pattern: ['ABA', 'BCB', 'ABA'],
         key: {
-          '#': 'embers:caminite_bricks',
-          A: '#c:ingots/silver',
-          B: '#c:storage_blocks/copper'
+          A: 'embers:caminite_bricks',
+          B: '#c:ingots/silver',
+          C: '#c:storage_blocks/copper'
         }
       },
       {
         id: 'shaped/ember_ejector',
         output: 'embers:ember_ejector',
-        pattern: ['#', 'A', 'B'],
+        pattern: ['A', 'B', 'C'],
         key: {
-          '#': '#c:plates/dawnstone',
-          A: 'embers:ember_emitter',
-          B: '#c:ingots/bronze'
+          A: '#c:plates/dawnstone',
+          B: 'embers:ember_emitter',
+          C: '#c:ingots/bronze'
         }
       },
       {
         id: 'shaped/beam_splitter',
         output: 'embers:beam_splitter',
-        pattern: [' # ', 'ABA', ' C '],
+        pattern: [' A ', 'BCB', ' D '],
         key: {
-          '#': '#c:ingots/dawnstone',
-          A: '#c:ingots/copper',
-          B: '#c:plates/bronze',
-          C: '#c:ingots/bronze'
+          A: '#c:ingots/dawnstone',
+          B: '#c:ingots/copper',
+          C: '#c:plates/bronze',
+          D: '#c:ingots/bronze'
         }
       },
       {
         id: 'shaped/ember_jar',
         output: 'embers:ember_jar',
-        pattern: [' # ', 'ABA', ' C '],
+        pattern: [' A ', 'BCB', ' D '],
         key: {
-          '#': '#c:ingots/copper',
-          A: '#c:ingots/bronze',
-          B: 'embers:ember_shard',
-          C: '#c:glass/silica'
+          A: '#c:ingots/copper',
+          B: '#c:ingots/bronze',
+          C: 'embers:ember_shard',
+          D: '#c:glass/silica'
         }
       },
       {
         id: 'shaped/ember_cartridge',
         output: 'embers:ember_cartridge',
-        pattern: ['#A#', 'BCB', ' B '],
+        pattern: ['ABA', 'CDC', ' C '],
         key: {
-          '#': '#c:ingots/bronze',
-          A: '#c:ingots/copper',
-          B: '#c:glass/silica',
-          C: 'embers:ember_crystal'
+          A: '#c:ingots/bronze',
+          B: '#c:ingots/copper',
+          C: '#c:glass/silica',
+          D: 'embers:ember_crystal'
         }
       },
       {
         id: 'shaped/tinker_lens',
         output: 'embers:tinker_lens',
-        pattern: ['#A ', 'BCA', '#A '],
+        pattern: ['AB ', 'CDB', 'AB '],
         key: {
-          '#': '#c:ingots/lead',
-          A: '#c:nuggets/lead',
-          B: '#c:plates/lead',
-          C: '#c:glass/silica'
+          A: '#c:ingots/lead',
+          B: '#c:nuggets/lead',
+          C: '#c:plates/lead',
+          D: '#c:glass/silica'
         }
       },
       {
         id: 'shaped/atmospheric_gauge',
         output: 'embers:atmospheric_gauge',
-        pattern: [' # ', 'ABA', 'A#A'],
+        pattern: [' A ', 'BCB', 'BAB'],
         key: {
-          '#': '#c:ingots/bronze',
-          A: '#c:ingots/copper',
-          B: '#c:dusts/redstone'
+          A: '#c:ingots/bronze',
+          B: '#c:ingots/copper',
+          C: '#c:dusts/redstone'
         }
       },
       {
         id: 'shaped/blazing_ray',
         output: 'embers:blazing_ray',
-        pattern: [' #A', '#AB', 'CD '],
+        pattern: [' AB', 'ABC', 'DE '],
         key: {
-          '#': '#c:ingots/dawnstone',
-          A: '#c:plates/dawnstone',
-          B: '#c:ingots/silver',
-          C: 'embers:ember_shard',
-          D: '#c:rods/wooden'
+          A: '#c:ingots/dawnstone',
+          B: '#c:plates/dawnstone',
+          C: '#c:ingots/silver',
+          D: 'embers:ember_shard',
+          E: '#c:rods/wooden'
         }
       },
       {
         id: 'shaped/glimmer_lamp',
         output: 'embers:glimmer_lamp',
-        pattern: [' # ', 'ABA', ' # '],
+        pattern: [' A ', 'BCB', ' A '],
         key: {
-          '#': '#c:plates/silver',
-          A: '#c:ingots/silver',
-          B: 'embers:glimmer_crystal'
+          A: '#c:plates/silver',
+          B: '#c:ingots/silver',
+          C: 'embers:glimmer_crystal'
         }
       },
       {
         id: 'shaped/fluid_dial',
         output: 'embers:fluid_dial',
-        pattern: ['#', 'A'],
-        key: { '#': 'minecraft:paper', A: '#c:plates/silver' }
+        pattern: ['A', 'B'],
+        key: { A: 'minecraft:paper', B: '#c:plates/silver' }
       },
       {
         id: 'shaped/fluid_transfer',
         output: Item.of('embers:fluid_transfer', 3),
-        pattern: ['#A#', 'BAB', 'B B'],
+        pattern: ['ABA', 'CBC', 'C C'],
         key: {
-          '#': '#c:plates/silver',
-          A: 'embers:fluid_pipe',
-          B: '#c:ingots/silver'
+          A: '#c:plates/silver',
+          B: 'embers:fluid_pipe',
+          C: '#c:ingots/silver'
         }
       },
       {
         id: 'shaped/automatic_hammer',
         output: 'embers:automatic_hammer',
-        pattern: ['## ', 'ABC', '## '],
+        pattern: ['AA ', 'BCD', 'AA '],
         key: {
-          '#': 'embers:caminite_bricks',
-          A: '#c:storage_blocks/copper',
-          B: '#c:ingots/lead',
-          C: '#c:storage_blocks/lead'
+          A: 'embers:caminite_bricks',
+          B: '#c:storage_blocks/copper',
+          C: '#c:ingots/lead',
+          D: '#c:storage_blocks/lead'
         }
       },
       {
         id: 'shaped/inferno_forge',
         output: 'embers:inferno_forge',
-        pattern: ['#A#', 'BCB', 'DED'],
+        pattern: ['ABA', 'CDC', 'EFE'],
         key: {
-          '#': '#c:storage_blocks/dawnstone',
-          A: '#c:plates/silver',
-          B: '#c:ingots/dawnstone',
-          C: '#c:storage_blocks/copper',
-          D: 'embers:caminite_bricks',
-          E: 'embers:wildfire_core'
+          A: '#c:storage_blocks/dawnstone',
+          B: '#c:plates/silver',
+          C: '#c:ingots/dawnstone',
+          D: '#c:storage_blocks/copper',
+          E: 'embers:caminite_bricks',
+          F: 'embers:wildfire_core'
         }
       },
       {
         id: 'shaped/excavation_buckets',
         output: 'embers:excavation_buckets',
-        pattern: ['###', 'AB#', '###'],
+        pattern: ['AAA', 'BCA', 'AAA'],
         key: {
-          '#': '#c:plates/lead',
-          A: '#c:storage_blocks/lead',
-          B: '#c:ingots/silver'
+          A: '#c:plates/lead',
+          B: '#c:storage_blocks/lead',
+          C: '#c:ingots/silver'
         }
       },
       {
         id: 'shaped/cinder_jet',
         output: 'embers:cinder_jet',
-        pattern: ['## ', 'ABC', '## '],
+        pattern: ['AA ', 'BCD', 'AA '],
         key: {
-          '#': '#c:plates/dawnstone',
-          A: '#c:ingots/silver',
-          B: 'embers:ember_shard',
-          C: '#c:ingots/dawnstone'
+          A: '#c:plates/dawnstone',
+          B: '#c:ingots/silver',
+          C: 'embers:ember_shard',
+          D: '#c:ingots/dawnstone'
         }
       },
       {
         id: 'shaped/diffraction_barrel',
         output: 'embers:diffraction_barrel',
-        pattern: ['#AB'],
+        pattern: ['ABC'],
         key: {
-          '#': '#c:ingots/silver',
-          A: '#c:plates/silver',
-          B: 'embers:superheater'
+          A: '#c:ingots/silver',
+          B: '#c:plates/silver',
+          C: 'embers:superheater'
         }
       },
       {
         id: 'shaped/resonating_bell',
         output: 'embers:resonating_bell',
-        pattern: ['##A', ' B#', 'C #'],
+        pattern: ['AAB', ' CA', 'D A'],
         key: {
-          '#': '#c:ingots/lead',
-          A: '#c:plates/lead',
-          B: '#c:ingots/silver',
-          C: '#c:plates/silver'
+          A: '#c:ingots/lead',
+          B: '#c:plates/lead',
+          C: '#c:ingots/silver',
+          D: '#c:plates/silver'
         }
       },
       {
         id: 'shaped/tinker_hammer',
         output: 'embers:tinker_hammer',
-        pattern: [' # ', ' A#', 'A  '],
-        key: { '#': '#c:ingots/lead', A: '#c:rods/wooden' }
+        pattern: [' A ', ' BA', 'B  '],
+        key: { A: '#c:ingots/lead', B: '#c:rods/wooden' }
       },
       {
         id: 'shaped/reservoir',
         output: 'embers:reservoir',
-        pattern: ['# #', 'A A', '#B#'],
+        pattern: ['A A', 'B B', 'ACA'],
         key: {
-          '#': 'embers:caminite_bricks',
-          A: '#c:ingots/bronze',
-          B: 'embers:fluid_vessel'
+          A: 'embers:caminite_bricks',
+          B: '#c:ingots/bronze',
+          C: 'embers:fluid_vessel'
         }
       },
       {
         id: 'shaped/heat_exchanger',
         output: 'embers:heat_exchanger',
-        pattern: ['# #', 'ABA', 'ABA'],
+        pattern: ['A A', 'BCB', 'BCB'],
         key: {
-          '#': '#c:ingots/copper',
-          A: '#c:ingots/bronze',
-          B: '#c:plates/copper'
+          A: '#c:ingots/copper',
+          B: '#c:ingots/bronze',
+          C: '#c:plates/copper'
         }
       },
       {
         id: 'shaped/stamp_base',
         output: 'embers:stamp_base',
-        pattern: ['# #', 'ABA'],
+        pattern: ['A A', 'BCB'],
         key: {
-          '#': '#c:ingots/bronze',
-          A: 'embers:caminite_brick',
-          B: '#c:plates/bronze'
+          A: '#c:ingots/bronze',
+          B: 'embers:caminite_brick',
+          C: '#c:plates/bronze'
         }
       },
       {
         id: 'shaped/stamper',
         output: 'embers:stamper',
-        pattern: ['#A#', '#B#', '# #'],
+        pattern: ['ABA', 'ACA', 'A A'],
         key: {
-          '#': 'embers:caminite_brick',
-          A: '#c:ingots/copper',
-          B: '#c:storage_blocks/bronze'
+          A: 'embers:caminite_brick',
+          B: '#c:ingots/copper',
+          C: '#c:storage_blocks/bronze'
         }
       },
       {
         id: 'shaped/ember_emitter',
         output: Item.of('embers:ember_emitter', 4),
-        pattern: [' # ', ' # ', 'ABA'],
+        pattern: [' A ', ' A ', 'BCB'],
         key: {
-          '#': '#c:ingots/copper',
-          A: '#c:ingots/bronze',
-          B: 'embers:caminite_plate'
+          A: '#c:ingots/copper',
+          B: '#c:ingots/bronze',
+          C: 'embers:caminite_plate'
         }
       },
       {
         id: 'shaped/ember_receiver',
         output: Item.of('embers:ember_receiver', 4),
-        pattern: ['# #', 'ABA'],
+        pattern: ['A A', 'BCB'],
         key: {
-          '#': '#c:ingots/bronze',
-          A: '#c:ingots/copper',
-          B: 'embers:caminite_plate'
+          A: '#c:ingots/bronze',
+          B: '#c:ingots/copper',
+          C: 'embers:caminite_plate'
         }
       },
       {
         id: 'shaped/hearth_coil',
         output: 'embers:hearth_coil',
-        pattern: ['###', 'ABA', ' C '],
+        pattern: ['AAA', 'BCB', ' D '],
         key: {
-          '#': '#c:plates/copper',
-          A: '#c:ingots/bronze',
-          B: '#c:storage_blocks/copper',
-          C: 'embers:mechanical_core'
+          A: '#c:plates/copper',
+          B: '#c:ingots/bronze',
+          C: '#c:storage_blocks/copper',
+          D: 'embers:mechanical_core'
         }
       },
       {
         id: 'shaped/mixer_centrifuge',
         output: 'embers:mixer_centrifuge',
-        pattern: ['###', '#A#', 'BCB'],
+        pattern: ['AAA', 'ABA', 'CDC'],
         key: {
-          '#': '#c:plates/bronze',
-          A: '#c:ingots/copper',
-          B: '#c:ingots/bronze',
-          C: 'embers:mechanical_core'
+          A: '#c:plates/bronze',
+          B: '#c:ingots/copper',
+          C: '#c:ingots/bronze',
+          D: 'embers:mechanical_core'
         }
       },
       {
         id: 'shaped/clockwork_attenuator',
         output: 'embers:clockwork_attenuator',
-        pattern: ['#', 'A', 'B'],
+        pattern: ['A', 'B', 'C'],
         key: {
-          '#': 'minecraft:lapis_lazuli',
-          A: 'minecraft:paper',
-          B: '#c:plates/silver'
+          A: 'minecraft:lapis_lazuli',
+          B: 'minecraft:paper',
+          C: '#c:plates/silver'
         }
       },
       {
         id: 'shaped/dawnstone_anvil',
         output: 'embers:dawnstone_anvil',
-        pattern: ['###', ' A ', 'BBB'],
+        pattern: ['AAA', ' B ', 'CCC'],
         key: {
-          '#': '#c:storage_blocks/dawnstone',
-          A: 'embers:wildfire_core',
-          B: 'embers:caminite_bricks'
+          A: '#c:storage_blocks/dawnstone',
+          B: 'embers:wildfire_core',
+          C: 'embers:caminite_bricks'
         }
       },
       {
         id: 'shaped/fluid_pipe_4',
         output: Item.of('embers:fluid_pipe', 8),
-        pattern: ['#A#'],
-        key: { '#': '#c:ingots/silver', A: '#c:plates/silver' }
+        pattern: ['ABA'],
+        key: { A: '#c:ingots/silver', B: '#c:plates/silver' }
       },
       {
         id: 'shaped/item_pipe_2',
         output: Item.of('embers:item_pipe', 16),
-        pattern: ['#A#'],
-        key: { '#': '#c:ingots/iron', A: '#c:plates/lead' }
+        pattern: ['ABA'],
+        key: { A: '#c:ingots/iron', B: '#c:plates/lead' }
       },
       {
         id: 'shaped/raw_caminite_block',
         output: 'embers:raw_caminite_block',
-        pattern: ['##', '##'],
-        key: { '#': 'embers:caminite_blend' }
+        pattern: ['AA', 'AA'],
+        key: { A: 'embers:caminite_blend' }
       },
       {
         id: 'shaped/raw_caminite_plate',
         output: 'embers:raw_caminite_plate',
-        pattern: ['###', '###', '###'],
-        key: { '#': 'embers:caminite_blend' }
+        pattern: ['AAA', 'AAA', 'AAA'],
+        key: { A: 'embers:caminite_blend' }
       },
       {
         id: 'shaped/mechanical_core',
         output: 'embers:mechanical_core',
-        pattern: ['#A#', ' B ', '# #'],
+        pattern: ['ABA', ' C ', 'A A'],
         key: {
-          '#': '#c:ingots/bronze',
-          A: 'embers:caminite_bricks',
-          B: '#c:plates/bronze'
+          A: '#c:ingots/bronze',
+          B: 'embers:caminite_bricks',
+          C: '#c:plates/bronze'
         }
       },
       {
         id: 'shaped/ember_bore',
         output: 'embers:ember_bore',
-        pattern: ['#A#', '#B#', 'CCC'],
+        pattern: ['ABA', 'ACA', 'DDD'],
         key: {
-          '#': 'embers:caminite_bricks',
-          A: '#c:ingots/copper',
-          B: 'embers:mechanical_core',
-          C: '#c:ingots/bronze'
+          A: 'embers:caminite_bricks',
+          B: '#c:ingots/copper',
+          C: 'embers:mechanical_core',
+          D: '#c:ingots/bronze'
         }
       },
       {
         id: 'shaped/ember_activator',
         output: 'embers:ember_activator',
-        pattern: ['###', '#B#', 'AAA'],
+        pattern: ['AAA', 'ACA', 'BBB'],
         key: {
-          '#': '#c:ingots/copper',
-          A: '#c:plates/bronze',
-          B: 'embers:ancient_motive_core'
+          A: '#c:ingots/copper',
+          B: '#c:plates/bronze',
+          C: 'embers:ancient_motive_core'
         }
       },
       {
         id: 'shaped/caminite_bricks',
         output: Item.of('embers:caminite_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'embers:caminite_brick', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'embers:caminite_brick', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/archaic_bricks',
         output: Item.of('embers:archaic_bricks', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'embers:archaic_brick', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'embers:archaic_brick', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/ashen_brick',
         output: Item.of('embers:ashen_brick', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'embers:ashen_stone', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'embers:ashen_stone', B: 'firstworks:mortar' }
       }
     ]
 
@@ -604,9 +604,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_lead_ingot' } },
+          key: { A: { item: 'overgeared:heated_lead_ingot' } },
           need_quenching: false,
-          pattern: ['##', '# '],
+          pattern: ['AA', 'A '],
           result: { count: 1, id: 'embers:lead_axe_head' },
           show_notification: false,
           tier: 'stone'
@@ -618,9 +618,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_lead_ingot' } },
+          key: { A: { item: 'overgeared:heated_lead_ingot' } },
           need_quenching: false,
-          pattern: ['##'],
+          pattern: ['AA'],
           result: { count: 1, id: 'embers:lead_hoe_head' },
           show_notification: false,
           tier: 'stone'
@@ -632,9 +632,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_lead_ingot' } },
+          key: { A: { item: 'overgeared:heated_lead_ingot' } },
           need_quenching: false,
-          pattern: ['###'],
+          pattern: ['AAA'],
           result: { count: 1, id: 'embers:lead_pickaxe_head' },
           show_notification: false,
           tier: 'stone'
@@ -646,9 +646,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_lead_ingot' } },
+          key: { A: { item: 'overgeared:heated_lead_ingot' } },
           need_quenching: false,
-          pattern: ['#'],
+          pattern: ['A'],
           result: { count: 1, id: 'embers:lead_shovel_head' },
           show_notification: false,
           tier: 'stone'
@@ -660,9 +660,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_lead_ingot' } },
+          key: { A: { item: 'overgeared:heated_lead_ingot' } },
           need_quenching: false,
-          pattern: ['#', '#'],
+          pattern: ['A', 'A'],
           result: { count: 1, id: 'embers:lead_sword_blade' },
           show_notification: false,
           tier: 'stone'
@@ -674,9 +674,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_silver_ingot' } },
+          key: { A: { item: 'overgeared:heated_silver_ingot' } },
           need_quenching: false,
-          pattern: ['##', '# '],
+          pattern: ['AA', 'A '],
           result: { count: 1, id: 'embers:silver_axe_head' },
           show_notification: false,
           tier: 'stone'
@@ -688,9 +688,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_silver_ingot' } },
+          key: { A: { item: 'overgeared:heated_silver_ingot' } },
           need_quenching: false,
-          pattern: ['##'],
+          pattern: ['AA'],
           result: { count: 1, id: 'embers:silver_hoe_head' },
           show_notification: false,
           tier: 'stone'
@@ -702,9 +702,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_silver_ingot' } },
+          key: { A: { item: 'overgeared:heated_silver_ingot' } },
           need_quenching: false,
-          pattern: ['###'],
+          pattern: ['AAA'],
           result: { count: 1, id: 'embers:silver_pickaxe_head' },
           show_notification: false,
           tier: 'stone'
@@ -716,9 +716,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_silver_ingot' } },
+          key: { A: { item: 'overgeared:heated_silver_ingot' } },
           need_quenching: false,
-          pattern: ['#'],
+          pattern: ['A'],
           result: { count: 1, id: 'embers:silver_shovel_head' },
           show_notification: false,
           tier: 'stone'
@@ -730,9 +730,9 @@ ServerEvents.recipes(e => {
           type: 'overgeared:forging',
           category: 'TOOL_HEADS',
           hammering: 3,
-          key: { '#': { item: 'overgeared:heated_silver_ingot' } },
+          key: { A: { item: 'overgeared:heated_silver_ingot' } },
           need_quenching: false,
-          pattern: ['#', '#'],
+          pattern: ['A', 'A'],
           result: { count: 1, id: 'embers:silver_sword_blade' },
           show_notification: false,
           tier: 'stone'
@@ -882,15 +882,15 @@ ServerEvents.recipes(e => {
         json: {
           type: 'minecraft:crafting_shaped',
           category: 'misc',
-          pattern: ['#A#', '#B#', 'CCC'],
+          pattern: ['ABA', 'ACA', 'DDD'],
           key: {
-            '#': { item: 'embers:caminite_bricks' },
-            A: { item: 'embers:caminite_plate' },
-            B: [
+            A: { item: 'embers:caminite_bricks' },
+            B: { item: 'embers:caminite_plate' },
+            C: [
               { tag: 'c:storage_blocks/charcoal' },
               { tag: 'c:storage_blocks/coal' }
             ],
-            C: { tag: 'c:ingots/bronze' }
+            D: { tag: 'c:ingots/bronze' }
           },
           result: { id: 'embers:melter', count: 1 }
         }
@@ -900,15 +900,15 @@ ServerEvents.recipes(e => {
         json: {
           type: 'minecraft:crafting_shaped',
           category: 'misc',
-          pattern: [' # ', 'ABA', '#C#'],
+          pattern: [' A ', 'BCB', 'ADA'],
           key: {
-            '#': { tag: 'c:plates/lead' },
-            A: { tag: 'c:ingots/silver' },
-            B: [
+            A: { tag: 'c:plates/lead' },
+            B: { tag: 'c:ingots/silver' },
+            C: [
               { tag: 'c:storage_blocks/charcoal' },
               { tag: 'c:storage_blocks/coal' }
             ],
-            C: { item: 'embers:caminite_bricks' }
+            D: { item: 'embers:caminite_bricks' }
           },
           result: { id: 'embers:cinder_plinth', count: 1 }
         }

@@ -1,0 +1,32 @@
+{
+  "key": "knightmetal",
+  "category": "metal",
+  "primary": 6.8,
+  "secondary": 4.6,
+  "tertiary": 3.5,
+  "durability": 860,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 96,
+  "toolLevel": "minecraft:diamond",
+  "toolEfficiency": 7.8,
+  "tints": {
+    "glyph": "b5c4b1",
+    "texture": "b5c4b1"
+  },
+  "textures": [
+    "heavy",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "twilightforest:knightmetal_ingot"
+    ]
+  },
+  "effects": {
+    "armorPenetration": 15
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}

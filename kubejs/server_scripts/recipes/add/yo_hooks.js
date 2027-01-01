@@ -7,24 +7,24 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/copper_hook_head',
         output: 'yo_hooks:copper_hook_head',
-        pattern: ['##', 'A#'],
-        key: { '#': '#c:ingots/copper', A: '#c:nuggets/copper' }
+        pattern: ['AA', 'BA'],
+        key: { A: '#c:ingots/copper', B: '#c:nuggets/copper' }
       },
       {
         id: 'shaped/copper_grappling_hook',
         output: 'yo_hooks:copper_grappling_hook',
-        pattern: ['  #', ' A ', 'B  '],
+        pattern: ['  A', ' B ', 'C  '],
         key: {
-          '#': 'yo_hooks:copper_hook_head',
-          A: 'minecraft:chain',
-          B: 'minecraft:stick'
+          A: 'yo_hooks:copper_hook_head',
+          B: 'minecraft:chain',
+          C: 'minecraft:stick'
         }
       },
       {
         id: 'shaped/gold_hook_head',
         output: 'yo_hooks:gold_hook_head',
-        pattern: ['##', 'A#'],
-        key: { '#': '#c:ingots/bronze', A: '#c:nuggets/bronze' }
+        pattern: ['AA', 'BA'],
+        key: { A: '#c:ingots/bronze', B: '#c:nuggets/bronze' }
       }
     ]
 

@@ -7,146 +7,146 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/resin_basin',
         output: 'techreborn:resin_basin',
-        pattern: ['# #', '#A#', '#B#'],
+        pattern: ['A A', 'ABA', 'ACA'],
         key: {
-          '#': 'techreborn:rubber_planks',
-          A: 'techreborn:treetap',
-          B: 'techreborn:rubber_trapdoor'
+          A: 'techreborn:rubber_planks',
+          B: 'techreborn:treetap',
+          C: 'techreborn:rubber_trapdoor'
         }
       },
       {
         id: 'shaped/iridium_neutron_reflector',
         output: 'techreborn:iridium_neutron_reflector',
-        pattern: ['###', '#A#', '###'],
+        pattern: ['AAA', 'ABA', 'AAA'],
         key: {
-          '#': 'techreborn:thick_neutron_reflector',
-          A: 'techreborn:iridium_alloy_plate'
+          A: 'techreborn:thick_neutron_reflector',
+          B: 'techreborn:iridium_alloy_plate'
         }
       },
       {
         id: 'shaped/alloy_smelter_2',
         output: 'techreborn:alloy_smelter',
-        pattern: ['#A#', 'BCB', 'ADA'],
+        pattern: ['ABA', 'CDC', 'BEB'],
         key: {
-          '#': 'techreborn:electric_furnace',
-          A: '#c:ingots/refined_iron',
-          B: 'techreborn:cupronickel_heating_coil',
-          C: 'techreborn:basic_machine_frame',
-          D: 'techreborn:electronic_circuit'
+          A: 'techreborn:electric_furnace',
+          B: '#c:ingots/refined_iron',
+          C: 'techreborn:cupronickel_heating_coil',
+          D: 'techreborn:basic_machine_frame',
+          E: 'techreborn:electronic_circuit'
         }
       },
       {
         id: 'shaped/advanced_solar_panel',
         output: 'techreborn:advanced_solar_panel',
-        pattern: ['###', 'AAA', 'BCB'],
+        pattern: ['AAA', 'BBB', 'CDC'],
         key: {
-          '#': '#enderio:fused_quartz',
-          A: 'enderio:photovoltaic_plate',
-          B: 'techreborn:electronic_circuit',
-          C: 'techreborn:basic_solar_panel'
+          A: '#enderio:fused_quartz',
+          B: 'enderio:photovoltaic_plate',
+          C: 'techreborn:electronic_circuit',
+          D: 'techreborn:basic_solar_panel'
         }
       },
       {
         id: 'shaped/industrial_solar_panel',
         output: 'techreborn:industrial_solar_panel',
-        pattern: ['###', 'AAA', 'BCB'],
+        pattern: ['AAA', 'BBB', 'CDC'],
         key: {
-          '#': '#enderio:fused_quartz',
-          A: 'enderio:photovoltaic_plate',
-          B: 'techreborn:advanced_circuit',
-          C: 'techreborn:advanced_solar_panel'
+          A: '#enderio:fused_quartz',
+          B: 'enderio:photovoltaic_plate',
+          C: 'techreborn:advanced_circuit',
+          D: 'techreborn:advanced_solar_panel'
         }
       },
       {
         id: 'shaped/ultimate_solar_panel',
         output: 'techreborn:ultimate_solar_panel',
-        pattern: ['###', 'AAA', 'BCB'],
+        pattern: ['AAA', 'BBB', 'CDC'],
         key: {
-          '#': '#enderio:fused_quartz',
-          A: 'enderio:photovoltaic_plate',
-          B: 'techreborn:industrial_circuit',
-          C: 'techreborn:industrial_solar_panel'
+          A: '#enderio:fused_quartz',
+          B: 'enderio:photovoltaic_plate',
+          C: 'techreborn:industrial_circuit',
+          D: 'techreborn:industrial_solar_panel'
         }
       },
       {
         id: 'shaped/gas_turbine',
         output: 'techreborn:gas_turbine',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:plates/invar',
-          A: 'techreborn:advanced_circuit',
-          B: 'mekanismgenerators:turbine_blade',
-          C: 'techreborn:reinforced_glass'
+          A: '#c:plates/invar',
+          B: 'techreborn:advanced_circuit',
+          C: 'mekanismgenerators:turbine_blade',
+          D: 'techreborn:reinforced_glass'
         },
         group: 'gas_turbine'
       },
       {
         id: 'shaped/gas_turbine_2',
         output: 'techreborn:gas_turbine',
-        pattern: ['#A#', 'BCB', '#A#'],
+        pattern: ['ABA', 'CDC', 'ABA'],
         key: {
-          '#': '#c:plates/aluminum',
-          A: 'techreborn:advanced_circuit',
-          B: 'mekanismgenerators:turbine_blade',
-          C: 'techreborn:reinforced_glass'
+          A: '#c:plates/aluminum',
+          B: 'techreborn:advanced_circuit',
+          C: 'mekanismgenerators:turbine_blade',
+          D: 'techreborn:reinforced_glass'
         },
         group: 'gas_turbine'
       },
       {
         id: 'shaped/quantum_solar_panel',
         output: 'techreborn:quantum_solar_panel',
-        pattern: ['###', 'AAA', 'BCB'],
+        pattern: ['AAA', 'BBB', 'CDC'],
         key: {
-          '#': 'extendedae:assembler_matrix_glass',
-          A: 'mekanism:pellet_antimatter',
-          B: 'oritech:prometheum_ingot',
-          C: 'techreborn:ultimate_solar_panel'
+          A: 'extendedae:assembler_matrix_glass',
+          B: 'mekanism:pellet_antimatter',
+          C: 'oritech:prometheum_ingot',
+          D: 'techreborn:ultimate_solar_panel'
         }
       },
       {
         id: 'shaped/basic_solar_panel',
         output: 'techreborn:basic_solar_panel',
-        pattern: ['###', 'AAA', 'BCB'],
+        pattern: ['AAA', 'BBB', 'CDC'],
         key: {
-          '#': '#c:glass',
-          A: '#c:dusts/coal',
-          B: 'techreborn:electronic_circuit',
-          C: 'techreborn:solid_fuel_generator'
+          A: '#c:glass',
+          B: '#c:dusts/coal',
+          C: 'techreborn:electronic_circuit',
+          D: 'techreborn:solid_fuel_generator'
         }
       },
       {
         id: 'shaped/quantum_chestplate',
         output: 'techreborn:quantum_chestplate',
-        pattern: ['# #', 'ABA', 'CDC'],
+        pattern: ['A A', 'BCB', 'DED'],
         key: {
-          '#': '#c:plates/tungstensteel',
-          A: 'techreborn:superconductor',
-          B: 'oritech:exo_jetpack',
-          C: 'techreborn:data_storage_chip',
-          D: 'techreborn:iridium_neutron_reflector'
+          A: '#c:plates/tungstensteel',
+          B: 'techreborn:superconductor',
+          C: 'oritech:exo_jetpack',
+          D: 'techreborn:data_storage_chip',
+          E: 'techreborn:iridium_neutron_reflector'
         }
       },
       {
         id: 'shaped/chunk_loader',
         output: 'techreborn:chunk_loader',
-        pattern: ['#AB', 'CDE', 'FGH'],
+        pattern: ['ABC', 'DEF', 'GHI'],
         key: {
-          '#': '#c:plates/ruby',
-          A: 'railcraft:personal_world_spike',
-          B: '#c:plates/emerald',
-          C: '#c:plates/lapis',
-          D: 'techreborn:industrial_machine_frame',
-          E: '#c:plates/redstone',
-          F: '#c:plates/obsidian',
-          G: '#c:plates/quartz',
-          H: '#c:plates/coal'
+          A: '#c:plates/ruby',
+          B: 'railcraft:personal_world_spike',
+          C: '#c:plates/emerald',
+          D: '#c:plates/lapis',
+          E: 'techreborn:industrial_machine_frame',
+          F: '#c:plates/redstone',
+          G: '#c:plates/obsidian',
+          H: '#c:plates/quartz',
+          I: '#c:plates/coal'
         }
       },
       {
         id: 'shaped/ev_transformer',
         output: 'techreborn:ev_transformer',
-        pattern: ['#', 'A', '#'],
-        key: { '#': 'techreborn:glassfiber_cable', A: 'techreborn:hv_transformer' }
+        pattern: ['A', 'B', 'A'],
+        key: { A: 'techreborn:glassfiber_cable', B: 'techreborn:hv_transformer' }
       },
       {
         id: 'shaped/creative_solar_panel',
@@ -170,8 +170,8 @@ ServerEvents.recipes(e => {
           hammering: 3,
           has_polishing: false,
           need_quenching: false,
-          key: { '#': { item: 'overgeared:heated_bronze_ingot' } },
-          pattern: ['###', '# #'],
+          key: { A: { item: 'overgeared:heated_bronze_ingot' } },
+          pattern: ['AAA', 'A A'],
           result: { id: 'techreborn:bronze_helmet', count: 1 },
           show_notification: false,
           tier: 'iron'
@@ -185,8 +185,8 @@ ServerEvents.recipes(e => {
           hammering: 5,
           has_polishing: false,
           need_quenching: false,
-          key: { '#': { item: 'overgeared:heated_bronze_ingot' } },
-          pattern: ['# #', '###', '###'],
+          key: { A: { item: 'overgeared:heated_bronze_ingot' } },
+          pattern: ['A A', 'AAA', 'AAA'],
           result: { id: 'techreborn:bronze_chestplate', count: 1 },
           show_notification: false,
           tier: 'iron'
@@ -200,8 +200,8 @@ ServerEvents.recipes(e => {
           hammering: 4,
           has_polishing: false,
           need_quenching: false,
-          key: { '#': { item: 'overgeared:heated_bronze_ingot' } },
-          pattern: ['###', '# #', '# #'],
+          key: { A: { item: 'overgeared:heated_bronze_ingot' } },
+          pattern: ['AAA', 'A A', 'A A'],
           result: { id: 'techreborn:bronze_leggings', count: 1 },
           show_notification: false,
           tier: 'iron'
@@ -215,8 +215,8 @@ ServerEvents.recipes(e => {
           hammering: 3,
           has_polishing: false,
           need_quenching: false,
-          key: { '#': { item: 'overgeared:heated_bronze_ingot' } },
-          pattern: ['# #', '# #'],
+          key: { A: { item: 'overgeared:heated_bronze_ingot' } },
+          pattern: ['A A', 'A A'],
           result: { id: 'techreborn:bronze_boots', count: 1 },
           show_notification: false,
           tier: 'iron'
@@ -292,52 +292,6 @@ ServerEvents.recipes(e => {
           energy: 2400,
           input: { tag: 'techreborn:limestone_dust_material' },
           result: { item: 'techreborn:limestone_dust' }
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/rubber_planks',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'techreborn:rubber_log' },
-          result: { id: 'techreborn:rubber_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'techreborn:rubber_log_stripped' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/rubber_planks_2',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: { item: 'techreborn:rubber_log_stripped' },
-          result: { id: 'techreborn:rubber_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/rubber_planks_3',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 1600,
-          input: { item: 'techreborn:rubber_wood' },
-          result: { id: 'techreborn:rubber_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          stripped: { id: 'techreborn:stripped_rubber_wood' },
-          strippingSecondaries: [{ tag: 'c:dusts/wood' }]
-        }
-      },
-      {
-        id: 'immersiveengineering_sawmill/rubber_planks_4',
-        json: {
-          type: 'immersiveengineering:sawmill',
-          energy: 800,
-          input: { item: 'techreborn:stripped_rubber_wood' },
-          result: { id: 'techreborn:rubber_planks', count: 6 },
-          secondaryOutputs: [{ tag: 'c:dusts/wood' }],
-          strippingSecondaries: []
         }
       },
       {

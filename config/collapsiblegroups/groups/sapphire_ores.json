@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "sapphire_ores",
+  "name": {
+    "translate": "collapsible_groups.group.sapphire_ores",
+    "fallback": "Sapphire Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:sapphire_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

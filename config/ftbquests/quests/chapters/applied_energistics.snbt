@@ -23,8 +23,8 @@
 				item: { count: 1, id: "ae2:energy_acceptor" }
 				type: "item"
 			}]
-			x: -0.25d
-			y: 0.25d
+			x: 0.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5A10000000000009"]
@@ -35,8 +35,8 @@
 				item: { count: 1, id: "ae2:fluix_smart_cable" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 0.25d
+			x: 1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -50,8 +50,8 @@
 				item: { count: 1, id: "ae2:drive" }
 				type: "item"
 			}]
-			x: -0.25d
-			y: -1.0d
+			x: -1.5d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -75,8 +75,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: -1.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -91,7 +91,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: -1.25d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -157,8 +157,8 @@
 					type: "item"
 				}
 			]
-			x: 2.25d
-			y: 0.25d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -182,8 +182,8 @@
 					type: "item"
 				}
 			]
-			x: 2.25d
-			y: -1.0d
+			x: 1.5d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -213,7 +213,7 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
+			x: 0.0d
 			y: -1.0d
 		}
 		{
@@ -225,8 +225,8 @@
 				item: { count: 1, id: "extendedae:ex_pattern_provider" }
 				type: "item"
 			}]
-			x: 4.75d
-			y: -1.0d
+			x: 1.5d
+			y: -0.5d
 		}
 		{
 			dependencies: [
@@ -240,8 +240,8 @@
 				item: { count: 1, id: "extendedae:crystal_assembler" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5A10000000000015"]
@@ -252,8 +252,8 @@
 				item: { count: 1, id: "extendedae:ex_inscriber" }
 				type: "item"
 			}]
-			x: -7.0d
-			y: 0.0d
+			x: -1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5A1000000000000D"]
@@ -264,8 +264,8 @@
 				item: { count: 1, id: "ae2:speed_card" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: 1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["25AF41B09E7542C1"]
@@ -293,7 +293,7 @@
 				}
 			]
 			x: -1.5d
-			y: 0.0d
+			y: 0.5d
 		}
 	]
 }

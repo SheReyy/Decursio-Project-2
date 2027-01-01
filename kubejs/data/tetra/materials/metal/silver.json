@@ -1,0 +1,30 @@
+{
+  "key": "silver",
+  "category": "metal",
+  "primary": 4.4,
+  "secondary": 3.4,
+  "tertiary": 2.6,
+  "durability": 170,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 128,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6,
+  "tints": {
+    "glyph": "8f96a2",
+    "texture": "8f96a2"
+  },
+  "textures": [
+    "metal",
+    "default"
+  ],
+  "material": {
+    "tag": "c:ingots/silver"
+  },
+  "effects": {
+    "stabilizing": 10
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:wood"
+  }
+}

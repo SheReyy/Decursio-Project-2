@@ -7,14 +7,14 @@ ServerEvents.recipes(e => {
       {
         id: 'shaped/stone_arcane_brick',
         output: Item.of('thaumaturge:stone_arcane_brick', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': 'thaumaturge:stone_arcane', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: 'thaumaturge:stone_arcane', B: 'firstworks:mortar' }
       },
       {
         id: 'shaped/amber_brick',
         output: Item.of('thaumaturge:amber_brick', 10),
-        pattern: ['#A#', 'A#A', '#A#'],
-        key: { '#': '#c:storage_blocks/amber', A: 'firstworks:mortar' }
+        pattern: ['ABA', 'BAB', 'ABA'],
+        key: { A: '#c:storage_blocks/amber', B: 'firstworks:mortar' }
       }
     ]
 

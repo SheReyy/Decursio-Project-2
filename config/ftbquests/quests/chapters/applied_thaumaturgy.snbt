@@ -1,67 +1,17 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "gear"
 	filename: "applied_thaumaturgy"
 	group: "0E539F282522AFEA"
 	icon: {
 		id: "appliedthaumaturge:essentia_cell_housing"
 	}
 	id: "3C761177C75A2377"
-	images: [
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "54FB5E3D8096B50A"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 1.75d
-			x: 21.63d
-			y: 3.5d
-		}
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "3AEF7015E197BE2D"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 1.75d
-			x: 21.63d
-			y: 5.25d
-		}
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "150AA0B955CD940F"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 1.75d
-			x: 12.38d
-			y: 5.25d
-		}
-		{
-			alpha: 120
-			color: 13411235
-			height: 0.255d
-			id: "70C2A0BF5778F783"
-			image: "ftbquests:textures/gui/dependency.png"
-			order: -2
-			rotation: 0.0d
-			width: 3.5d
-			x: 13.25d
-			y: 3.5d
-		}
-	]
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "2D24220043B67582"
 			rewards: [{
 				id: "6F9891217B866AC7"
@@ -73,8 +23,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_cell_housing" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.5d
+			x: 3.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2D24220043B67582"]
@@ -89,8 +39,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_cell_1k" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 5.25d
+			x: 5.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2D24220043B67582"]
@@ -105,11 +55,10 @@
 				item: { count: 1, id: "appliedthaumaturge:portable_essentia_cell_1k" }
 				type: "item"
 			}]
-			x: 5.25d
-			y: 5.25d
+			x: 5.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "0F4361C4C0293BE8"
 			rewards: [{
 				id: "22AB8ADE66E618CD"
@@ -121,8 +70,8 @@
 				item: { count: 1, id: "appliedthaumaturge:diffusion_core" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 3.5d
+			x: 3.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["50BB4ADE4D0179AF"]
@@ -137,11 +86,10 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_cell_4k" }
 				type: "item"
 			}]
-			x: 16.75d
-			y: 7.0d
+			x: 12.0d
+			y: 4.5d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "31F18BCEF7B32194"
 			rewards: [{
 				id: "29409271C10BC728"
@@ -153,8 +101,8 @@
 				item: { count: 1, id: "appliedthaumaturge:coalescence_core" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 3.5d
+			x: 3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -172,8 +120,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_cell_16k" }
 				type: "item"
 			}]
-			x: 16.75d
-			y: 8.75d
+			x: 13.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["50BB4ADE4D0179AF"]
@@ -188,8 +136,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_component_16k" }
 				type: "item"
 			}]
-			x: 18.75d
-			y: 7.0d
+			x: 12.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3354683F495852E6"]
@@ -204,11 +152,10 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_component_64k" }
 				type: "item"
 			}]
-			x: 18.75d
-			y: 8.75d
+			x: 13.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "1231766766E25FEC"
 			rewards: [{
 				id: "4F7DCC2E8C667CBE"
@@ -220,8 +167,8 @@
 				item: { count: 1, id: "appliedthaumaturge:arcane_terminal" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.5d
+			x: 3.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["31F18BCEF7B32194"]
@@ -236,8 +183,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_terminal" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.25d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["000F7053F25ECD20"]
@@ -252,11 +199,10 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_component_4k" }
 				type: "item"
 			}]
-			x: 17.75d
-			y: 5.25d
+			x: 10.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "5D48656F0E819A63"
 			rewards: [{
@@ -269,11 +215,10 @@
 				item: { count: 1, id: "appliedthaumaturge:arcane_assembler" }
 				type: "item"
 			}]
-			x: 13.25d
-			y: 3.5d
+			x: 9.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "41DAC7736AEB51BE"
 			rewards: [{
@@ -286,11 +231,10 @@
 				item: { count: 1, id: "appliedthaumaturge:arcane_inscriber" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 3.5d
+			x: 11.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "3CF6581E42542D9F"
 			rewards: [{
 				id: "6638EAF7DC6BFA00"
@@ -302,8 +246,8 @@
 				item: { count: 1, id: "appliedthaumaturge:blank_knowledge_core" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 5.25d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -324,17 +268,16 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.0d
 			tasks: [{
 				id: "023390D94FE6A10B"
 				item: { count: 1, id: "appliedthaumaturge:essentia_cell_64k" }
 				type: "item"
 			}]
-			x: 16.75d
-			y: 10.5d
+			x: 14.75d
+			y: 3.75d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			hide_dependency_lines: true
 			id: "3EE71D325EA82C08"
 			rewards: [{
@@ -347,11 +290,10 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_interface" }
 				type: "item"
 			}]
-			x: 13.25d
-			y: 5.25d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
-			dependencies: ["2791EC35CFC33F74"]
 			id: "3743D72A1AB7D7B5"
 			rewards: [{
 				id: "1776A7C1825B217E"
@@ -363,8 +305,8 @@
 				item: { count: 1, id: "appliedthaumaturge:vis_relay_interface" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: 3.5d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1231766766E25FEC"]
@@ -382,14 +324,14 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.0d
 			tasks: [{
 				id: "039B41B8BA3ED793"
 				item: { count: 1, id: "appliedthaumaturge:wireless_arcane_terminal" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 5.25d
+			x: 5.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["1EAE4E3980FAF603"]
@@ -404,11 +346,10 @@
 				item: { count: 1, id: "appliedthaumaturge:wireless_essentia_terminal" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.0d
+			x: 5.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1B30A0C15AA9CC59"]
 			id: "3CD7EE0152B89006"
 			rewards: [{
 				id: "5E563EB042850337"
@@ -420,11 +361,10 @@
 				item: { count: 1, id: "appliedthaumaturge:entangled_wand_core" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: 1.75d
+			x: 9.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["6A6DA49F250FE763"]
 			id: "000F7053F25ECD20"
 			rewards: [{
 				id: "48C8BE215C569695"
@@ -436,8 +376,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_component_1k" }
 				type: "item"
 			}]
-			x: 17.75d
-			y: 3.5d
+			x: 9.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["31F18BCEF7B32194"]
@@ -452,11 +392,10 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_export_bus" }
 				type: "item"
 			}]
-			x: 1.75d
-			y: 5.25d
+			x: 5.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["6A6DA49F250FE763"]
 			hide_dependency_lines: true
 			id: "3AB92663F6CFB4DB"
 			rewards: [{
@@ -469,11 +408,10 @@
 				item: { count: 1, id: "appliedthaumaturge:infusion_provider" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: 5.25d
+			x: 10.0d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6A6DA49F250FE763"]
 			id: "3CE3EEC93B179C18"
 			rewards: [{
 				id: "4BC5D67D67FB5242"
@@ -485,11 +423,10 @@
 				item: { count: 1, id: "appliedthaumaturge:upgrade_alchemy" }
 				type: "item"
 			}]
-			x: 20.75d
-			y: 3.5d
+			x: 9.0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["6A6DA49F250FE763"]
 			id: "341E23E7B3461C9F"
 			rewards: [{
 				id: "6EDE2DBEE2A8108D"
@@ -501,11 +438,10 @@
 				item: { count: 1, id: "appliedthaumaturge:upgrade_arcane" }
 				type: "item"
 			}]
-			x: 20.75d
-			y: 5.25d
+			x: 9.0d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6A6DA49F250FE763"]
 			hide_dependency_lines: true
 			id: "63B1FC51A41837B3"
 			rewards: [{
@@ -518,67 +454,8 @@
 				item: { count: 1, id: "appliedthaumaturge:upgrade_node" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: 3.5d
-		}
-		{
-			icon: {
-				id: "appliedthaumaturge:essentia_cell_housing"
-			}
-			id: "1B30A0C15AA9CC59"
-			rewards: [{
-				id: "1714E92E4E05BB39"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [{
-				id: "260B0AF0CC9AE823"
-				type: "checkmark"
-			}]
-			x: 14.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1B30A0C15AA9CC59"]
-			icon: {
-				id: "appliedthaumaturge:essentia_cell_housing"
-			}
-			id: "2791EC35CFC33F74"
-			rewards: [{
-				id: "51EB7E02994DACC8"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.25d
-			tasks: [{
-				id: "7ED77D8969EA215D"
-				type: "checkmark"
-			}]
-			x: 5.0d
-			y: 1.75d
-		}
-		{
-			dependencies: ["1B30A0C15AA9CC59"]
-			icon: {
-				id: "appliedthaumaturge:essentia_component_1k"
-			}
-			id: "6A6DA49F250FE763"
-			rewards: [{
-				id: "03FC58DAC4C4C4D0"
-				type: "xp"
-				xp: 10
-			}]
-			shape: "rsquare"
-			size: 1.25d
-			tasks: [{
-				id: "68EE98AADA8C5019"
-				type: "checkmark"
-			}]
-			x: 17.75d
-			y: 1.75d
+			x: 10.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0F4361C4C0293BE8"]
@@ -593,8 +470,8 @@
 				item: { count: 1, id: "appliedthaumaturge:essentia_import_bus" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 5.25d
+			x: 5.5d
+			y: 6.5d
 		}
 	]
 }

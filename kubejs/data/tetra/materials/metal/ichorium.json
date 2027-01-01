@@ -1,0 +1,32 @@
+{
+  "key": "ichorium",
+  "category": "metal",
+  "primary": 9,
+  "secondary": 5.6,
+  "tertiary": 4.6,
+  "durability": 2800,
+  "integrityCost": 2,
+  "integrityGain": 9,
+  "magicCapacity": 180,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 11.2,
+  "tints": {
+    "glyph": "d96c2b",
+    "texture": "d96c2b"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "thaumictinkerer:ichorium_ingot"
+    ]
+  },
+  "effects": {
+    "unbreaking": 3
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:diamond"
+  }
+}

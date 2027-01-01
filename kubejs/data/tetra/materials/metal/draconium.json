@@ -1,0 +1,29 @@
+{
+  "key": "draconium",
+  "category": "metal",
+  "primary": 11,
+  "secondary": 6.6,
+  "tertiary": 5.4,
+  "durability": 4800,
+  "integrityCost": 3,
+  "integrityGain": 10,
+  "magicCapacity": 168,
+  "toolLevel": "minecraft:netherite",
+  "toolEfficiency": 13.5,
+  "tints": {
+    "glyph": "481d82",
+    "texture": "481d82"
+  },
+  "textures": [
+    "shiny",
+    "metal"
+  ],
+  "material": {
+    "items": [
+      "draconicevolution:draconium_ingot"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:netherite"
+  }
+}

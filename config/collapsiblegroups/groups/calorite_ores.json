@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "calorite_ores",
+  "name": {
+    "translate": "collapsible_groups.group.calorite_ores",
+    "fallback": "Calorite Ores"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_deepslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_pink_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_chert_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_haze_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_white_chalk_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_eternal_ice_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_red_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_depthrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_glacio_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_gravel_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_shiverstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_diorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_voidstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_tremblecrust_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_dreadrock_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_venus_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_packed_nightfall_mud_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_mars_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_marble_raw_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_pink_sandstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_granite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_sand_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_mercury_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_basalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_tuff_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_travertine_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_end_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_radianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_cryobysslate_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_blackstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_netherrack_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_grimstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_andesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_kaolin_ore"
+      },
+      {
+        "type": "item",
+        "id": "emendatusenigmatica:calorite_loose_tremblecrust_ore"
+      }
+    ]
+  }
+}

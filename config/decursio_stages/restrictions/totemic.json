@@ -1,0 +1,303 @@
+{
+  "Restriction Data": {
+    "stage": "totemic",
+    "fluidList": [],
+    "itemList": [
+      {
+        "item": "launchers_and_arrows:multishot_bow"
+      },
+      {
+        "item": "decursio_companion:red_parrot_egg"
+      },
+      {
+        "item": "decursio_companion:blue_parrot_egg"
+      },
+      {
+        "item": "decursio_companion:lime_parrot_egg"
+      },
+      {
+        "item": "decursio_companion:aqua_parrot_egg"
+      },
+      {
+        "item": "decursio_companion:skeletal_boots"
+      },
+      {
+        "item": "decursio_companion:skeletal_leggings"
+      },
+      {
+        "item": "decursio_companion:skeletal_chestplate"
+      },
+      {
+        "item": "decursio_companion:skeletal_helmet"
+      },
+      {
+        "item": "firstworks:basket"
+      },
+      {
+        "item": "embers:ancient_motive_core"
+      },
+      {
+        "item": "decursio_companion:gray_parrot_egg"
+      }
+    ],
+    "tagList": [],
+    "modList": [
+      "totemic",
+      "antique_atlas_reborn",
+      "complicated_bees"
+    ],
+    "exceptionList": [
+      {
+        "item": "complicated_bees:meter"
+      },
+      {
+        "item": "complicated_bees:analyzer"
+      },
+      {
+        "item": "complicated_bees:exp_drop"
+      },
+      {
+        "item": "complicated_bees:pearl_shard"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_panel"
+      },
+      {
+        "item": "complicated_bees:twisted_upgrade"
+      },
+      {
+        "item": "complicated_bees:endenic_upgrade"
+      },
+      {
+        "item": "complicated_bees:withered_upgrade"
+      },
+      {
+        "item": "complicated_bees:twisting_frame"
+      },
+      {
+        "item": "complicated_bees:hot_frame"
+      },
+      {
+        "item": "complicated_bees:wet_frame"
+      },
+      {
+        "item": "complicated_bees:deadly_frame"
+      },
+      {
+        "item": "complicated_bees:restrictive_frame"
+      },
+      {
+        "item": "complicated_bees:apiarist_helmet"
+      },
+      {
+        "item": "complicated_bees:apiarist_chestplate"
+      },
+      {
+        "item": "complicated_bees:apiarist_leggings"
+      },
+      {
+        "item": "complicated_bees:apiarist_boots"
+      },
+      {
+        "item": "complicated_bees:centrifuge"
+      },
+      {
+        "item": "complicated_bees:honey_generator"
+      },
+      {
+        "item": "complicated_bees:microscope"
+      },
+      {
+        "item": "complicated_bees:bee_sorter"
+      },
+      {
+        "item": "complicated_bees:autolyzer"
+      },
+      {
+        "item": "complicated_bees:mellarium_temp_unit"
+      },
+      {
+        "item": "complicated_bees:mellarium_rain_shield"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_1"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_2"
+      },
+      {
+        "item": "complicated_bees:mellarium_frame_housing_3"
+      },
+      {
+        "item": "complicated_bees:mellarium_mutator"
+      },
+      {
+        "item": "complicated_bees:mellarium_hydroregulator"
+      },
+      {
+        "item": "complicated_bees:mellarium_energy_cell"
+      },
+      {
+        "item": "complicated_bees:mellarium_skybox"
+      },
+      {
+        "item": "complicated_bees:mellarium_temporal_simulator"
+      },
+      {
+        "item": "complicated_bees:mellarium_output_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_base"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_energy_cell"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_processing_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_output_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_input_hatch"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_speed_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_basic_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
+      },
+      {
+        "item": "complicated_bees:apid_library"
+      },
+      {
+        "item": "complicated_bees:honeyed_hanging_sign"
+      }
+    ],
+    "recipeList": [
+      "ad_astra:aeronos_planks",
+      "ad_astra:glacian_planks",
+      "ad_astra:strophar_planks",
+      "astralsorcery:infused_woodinfused_wood_planks",
+      "betterchaosguardian:draconium_planks",
+      "born_in_chaos_v1:scorched_planks_k",
+      "culturaldelights:beanstalk_planks",
+      "culturaldelights:jungle_planks",
+      "eternal_starlight:banyin_planks",
+      "eternal_starlight:cradlewood_planks",
+      "eternal_starlight:jinglestem_planks",
+      "eternal_starlight:lunar_planks",
+      "eternal_starlight:northland_planks",
+      "eternal_starlight:scarlet_planks",
+      "eternal_starlight:torreya_planks",
+      "goety:chorus/chorus_planks",
+      "goety:corrupt_chorus/corrupt_chorus_planks",
+      "goety:haunted/haunted_planks",
+      "goety:marsh/marsh_planks",
+      "goety:pine/pine_planks",
+      "goety:rotten/rotten_planks",
+      "goety:steep/steep_planks",
+      "goety:windswept/windswept_planks",
+      "integrateddynamics:crafting/menril_planks",
+      "minecraft:acacia_planks",
+      "minecraft:bamboo_planks",
+      "minecraft:birch_planks",
+      "minecraft:cherry_planks",
+      "minecraft:crimson_planks",
+      "minecraft:dark_oak_planks",
+      "minecraft:jungle_planks",
+      "minecraft:mangrove_planks",
+      "minecraft:oak_planks",
+      "minecraft:spruce_planks",
+      "minecraft:warped_planks",
+      "mowziesmobs:jungle_planks_from_clawed_log",
+      "natures_spirit:aspen_planks",
+      "natures_spirit:cedar_planks",
+      "natures_spirit:coconut_planks",
+      "natures_spirit:cypress_planks",
+      "natures_spirit:fir_planks",
+      "natures_spirit:ghaf_planks",
+      "natures_spirit:joshua_planks",
+      "natures_spirit:joshua_planks_from_joshua_bundle",
+      "natures_spirit:joshua_planks_from_stripped_joshua_bundle",
+      "natures_spirit:larch_planks",
+      "natures_spirit:mahogany_planks",
+      "natures_spirit:maple_planks",
+      "natures_spirit:olive_planks",
+      "natures_spirit:palo_verde_planks",
+      "natures_spirit:redwood_planks",
+      "natures_spirit:saxaul_planks",
+      "natures_spirit:sugi_planks",
+      "natures_spirit:willow_planks",
+      "natures_spirit:wisteria_planks",
+      "techreborn:crafting_table/misc_block/rubber_planks",
+      "thaumaturge:plank_greatwood",
+      "thaumaturge:plank_silverwood",
+      "totemic:cedar_planks",
+      "twilightforest:wood/canopy_planks",
+      "twilightforest:wood/dark_planks",
+      "twilightforest:wood/mangrove_planks",
+      "twilightforest:wood/mining_planks",
+      "twilightforest:wood/sorting_planks",
+      "twilightforest:wood/time_planks",
+      "twilightforest:wood/transformation_planks",
+      "twilightforest:wood/twilight_oak_planks",
+      "undergarden:ancient_root_planks",
+      "undergarden:grongle_planks",
+      "undergarden:smogstem_planks",
+      "undergarden:wigglewood_planks",
+      "witchery:alder_planks",
+      "witchery:hawthorn_planks",
+      "witchery:rowan_planks",
+      "decursio_companion:shaped/rope"
+    ],
+    "recipeExceptionList": [],
+    "structureList": [],
+    "dimensionList": [],
+    "mobList": [],
+    "containerList": [],
+    "blockReplacementList": [],
+    "name": "totemic"
+  },
+  "Settings": {
+    "advancedTooltips": "ALWAYS",
+    "itemsTitle": "Unfamiliar Item",
+    "itemsPickupDelay": 60,
+    "hideInJEI_REI": true,
+    "canPickupItems": true,
+    "dropItemsFromInventory": false,
+    "dropArmorFromInventory": false,
+    "canUseItems": false,
+    "canRightClickBlocks": false,
+    "canBreakBlocks": true,
+    "containerListWhitelist": false,
+    "applyToFakePlayers": true
+  }
+}
