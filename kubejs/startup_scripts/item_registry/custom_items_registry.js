@@ -92,12 +92,25 @@ StartupEvents.registry('item', e => {
     })
   e.create('decursio_companion:plumb_line')
     .displayName('Plumb Line')
-.texture('decursio_companion:item/plumb_line')
+    .texture('decursio_companion:item/plumb_line')
     .maxStackSize(1)
     .rarity('common')
     .use((level, player, hand) => true)
     .useDuration(item => 1)
     .finishUsing((itemstack, level, entity) => {
       return global.handleCoordinatesDisplay(itemstack, level, entity)
+    })
+  e.create('decursio_companion:sharp_stone', 'pickaxe')
+    .displayName('Sharp Stone')
+    .texture('overgeared:item/stone_spear_head')
+    .tier('wood')
+    .maxDamage(63)
+    .modifyTier(tier => {
+      tier.uses = 63
+      tier.speed = 0.5
+      tier.attackDamageBonus = 0
+      tier.enchantmentValue = 1
+      tier.incorrectBlocksForDropsTag = 'decursio_companion:incorrect_for_sharp_stone_tool'
+      tier.repairIngredient = 'overgeared:knappable_rock'
     })
 })

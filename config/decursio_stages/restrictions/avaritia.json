@@ -1,38 +1,73 @@
 {
-  "Restriction Data": {
-    "stage": "avaritia",
-    "fluidList": [],
-    "itemList": [],
-    "tagList": [],
-    "modList": [
-      "avaritia"
-    ],
-    "exceptionList": [
-      {
-        "item": "avaritia:infinity_catalyst"
-      },
-      {
-        "item": "avaritia:neutron_pile"
-      },
-      {
-        "item": "avaritia:neutron_nugget"
-      }
-    ],
-    "blockReplacementList": [],
-    "name": "avaritia"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "avaritia",
+        "fluidList": [],
+        "itemList": [],
+        "tagList": [],
+        "modList": [
+            "avaritia"
+        ],
+        "exceptionList": [
+            {
+                "item": "avaritia:infinity_catalyst"
+            },
+            {
+                "item": "avaritia:neutron_pile"
+            },
+            {
+                "item": "avaritia:neutron_nugget"
+            }
+        ],
+        "blockReplacementList": [],
+        "name": "avaritia",
+        "recipeList": [
+            "avaritia:compressed_chest",
+            "avaritia:crystal_matrix_ingot_normal",
+            "avaritia:diamond_lattice_normal",
+            "avaritia:neutron_gear",
+            "avaritia:sculk_crafting_table",
+            "decursio_companion:shaped/extreme_smithing_table",
+            "decursio_companion:shaped/infinity_boots",
+            "decursio_companion:shaped/infinity_chestplate",
+            "decursio_companion:shaped/infinity_helmet",
+            "decursio_companion:shaped/infinity_pants",
+            "decursio_companion:shaped/neutron_collector",
+            "decursio_companion:shaped/tesseract",
+            "decursio_companion:shaped/upgrade_smithing_template",
+            "minecraft:blaze_cube",
+            "minecraft:blaze_cube_block",
+            "minecraft:compressed_crafting_table",
+            "minecraft:compressed_crafting_table_from_double_compressed_crafting_table",
+            "minecraft:crystal_matrix",
+            "minecraft:crystal_matrix_ingot",
+            "minecraft:diamond_lattice",
+            "minecraft:diamond_lattice_block",
+            "minecraft:double_compressed_crafting_table",
+            "minecraft:infinity_block_from_infinity_ingot",
+            "minecraft:infinity_ingot",
+            "minecraft:infinity_ingot_from_infinity_nugget",
+            "minecraft:infinity_nugget",
+            "minecraft:neutron",
+            "minecraft:neutron_ingot_from_neutron_block",
+            "minecraft:neutron_ingot_from_nuggets",
+            "minecraft:refined_coal",
+            "minecraft:refined_coal_block",
+            "minecraft:star_fuel",
+            "minecraft:star_fuel_block"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

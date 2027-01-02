@@ -42,6 +42,15 @@ ServerEvents.recipes(e => {
     }
   ]
 
+  const SHAPELESS_RECIPES = [
+    {
+      id: 'shapeless/farmersdelight_straw',
+      output: Item.of('farmersdelight:straw', 2),
+      ingredients: ['minecraft:wheat', '#c:knives'],
+      mods: [['damageIngredient', ['#c:knives']]]
+    }
+  ]
+
   const CUSTOM_RECIPES = [
     {
       id: 'firstworks_loom_weaving/canvas',
@@ -225,383 +234,383 @@ ServerEvents.recipes(e => {
       }
     },
 
-  // === Continuity & Industrial Continuity ===
-  {
-    id: "continuity/fw_spinning/string_from_vine",
-    json: {
-      "type": "firstworks:spinning",
-      "ingredient": {
-        "item": "minecraft:vine"
-      },
-      "input_count": 3,
-      "result": {
-        "id": "farmersdelight:rope",
-        "count": 1
-      },
-      "duration": 40
+    // === Continuity & Industrial Continuity ===
+    {
+      id: "fw_spinning/string_from_vine",
+      json: {
+        "type": "firstworks:spinning",
+        "ingredient": {
+          "item": "minecraft:vine"
+        },
+        "input_count": 3,
+        "result": {
+          "id": "farmersdelight:rope",
+          "count": 1
+        },
+        "duration": 40
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_apple_pie_to_farmersdelight_apple_pie_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:apple_pie"
+        },
+        "result": {
+          "id": "farmersdelight:apple_pie_slice",
+          "count": 4
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_bamboo_basket_to_farmersdelight_canvas",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:bamboo_basket"
+        },
+        "result": {
+          "id": "farmersdelight:canvas",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_beef_to_farmersdelight_minced_beef",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:beef"
+        },
+        "result": {
+          "id": "farmersdelight:minced_beef",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cake_to_farmersdelight_cake_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cake"
+        },
+        "result": {
+          "id": "farmersdelight:cake_slice",
+          "count": 7
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_chicken_to_farmersdelight_chicken_cuts",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:chicken"
+        },
+        "result": {
+          "id": "farmersdelight:chicken_cuts",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_chocolate_pie_to_farmersdelight_chocolate_pie_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:chocolate_pie"
+        },
+        "result": {
+          "id": "farmersdelight:chocolate_pie_slice",
+          "count": 4
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cod_to_farmersdelight_cod_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cod"
+        },
+        "result": {
+          "id": "farmersdelight:cod_slice",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cooked_chicken_to_farmersdelight_cooked_chicken_cuts",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cooked_chicken"
+        },
+        "result": {
+          "id": "farmersdelight:cooked_chicken_cuts",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cooked_cod_to_farmersdelight_cooked_cod_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cooked_cod"
+        },
+        "result": {
+          "id": "farmersdelight:cooked_cod_slice",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cooked_mutton_to_farmersdelight_cooked_mutton_chops",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cooked_mutton"
+        },
+        "result": {
+          "id": "farmersdelight:cooked_mutton_chops",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_cooked_salmon_to_farmersdelight_cooked_salmon_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:cooked_salmon"
+        },
+        "result": {
+          "id": "farmersdelight:cooked_salmon_slice",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_kelp_roll_to_farmersdelight_kelp_roll_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:kelp_roll"
+        },
+        "result": {
+          "id": "farmersdelight:kelp_roll_slice",
+          "count": 3
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_mutton_to_farmersdelight_mutton_chops",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:mutton"
+        },
+        "result": {
+          "id": "farmersdelight:mutton_chops",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_porkchop_to_farmersdelight_bacon",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:porkchop"
+        },
+        "result": {
+          "id": "farmersdelight:bacon",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_pumpkin_pie_to_farmersdelight_pumpkin_pie_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:pumpkin_pie"
+        },
+        "result": {
+          "id": "farmersdelight:pumpkin_pie_slice",
+          "count": 4
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_rice_panicle_to_farmersdelight_rice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:rice_panicle"
+        },
+        "result": {
+          "id": "farmersdelight:rice",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/minecraft_salmon_to_farmersdelight_salmon_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "minecraft:salmon"
+        },
+        "result": {
+          "id": "farmersdelight:salmon_slice",
+          "count": 2
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_sweet_berry_cheesecake_to_farmersdelight_sweet_berry_cheesecake_slice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:sweet_berry_cheesecake"
+        },
+        "result": {
+          "id": "farmersdelight:sweet_berry_cheesecake_slice",
+          "count": 4
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/c_foods_dough_to_farmersdelight_raw_pasta",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "tag": "c:foods/dough"
+        },
+        "result": {
+          "id": "farmersdelight:raw_pasta",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_wild_cabbages_to_farmersdelight_cabbage_seeds",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:wild_cabbages"
+        },
+        "result": {
+          "id": "farmersdelight:cabbage_seeds",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_wild_onions_to_farmersdelight_onion",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:wild_onions"
+        },
+        "result": {
+          "id": "farmersdelight:onion",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_wild_rice_to_farmersdelight_rice",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:wild_rice"
+        },
+        "result": {
+          "id": "farmersdelight:rice",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_wild_tomatoes_to_farmersdelight_tomato_seeds",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:wild_tomatoes"
+        },
+        "result": {
+          "id": "farmersdelight:tomato_seeds",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
+    },
+    {
+      id: "hp_chopping/farmersdelight_wooden_basket_to_farmersdelight_canvas",
+      json: {
+        "type": "horsepowered:chopping",
+        "ingredient": {
+          "item": "farmersdelight:wooden_basket"
+        },
+        "result": {
+          "id": "farmersdelight:canvas",
+          "count": 1
+        },
+        "time": 1,
+        "tier": "horse_only"
+      }
     }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_apple_pie_to_farmersdelight_apple_pie_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:apple_pie"
-      },
-      "result": {
-        "id": "farmersdelight:apple_pie_slice",
-        "count": 4
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_bamboo_basket_to_farmersdelight_canvas",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:bamboo_basket"
-      },
-      "result": {
-        "id": "farmersdelight:canvas",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_beef_to_farmersdelight_minced_beef",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:beef"
-      },
-      "result": {
-        "id": "farmersdelight:minced_beef",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cake_to_farmersdelight_cake_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cake"
-      },
-      "result": {
-        "id": "farmersdelight:cake_slice",
-        "count": 7
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_chicken_to_farmersdelight_chicken_cuts",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:chicken"
-      },
-      "result": {
-        "id": "farmersdelight:chicken_cuts",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_chocolate_pie_to_farmersdelight_chocolate_pie_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:chocolate_pie"
-      },
-      "result": {
-        "id": "farmersdelight:chocolate_pie_slice",
-        "count": 4
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cod_to_farmersdelight_cod_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cod"
-      },
-      "result": {
-        "id": "farmersdelight:cod_slice",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cooked_chicken_to_farmersdelight_cooked_chicken_cuts",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cooked_chicken"
-      },
-      "result": {
-        "id": "farmersdelight:cooked_chicken_cuts",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cooked_cod_to_farmersdelight_cooked_cod_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cooked_cod"
-      },
-      "result": {
-        "id": "farmersdelight:cooked_cod_slice",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cooked_mutton_to_farmersdelight_cooked_mutton_chops",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cooked_mutton"
-      },
-      "result": {
-        "id": "farmersdelight:cooked_mutton_chops",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_cooked_salmon_to_farmersdelight_cooked_salmon_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:cooked_salmon"
-      },
-      "result": {
-        "id": "farmersdelight:cooked_salmon_slice",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_kelp_roll_to_farmersdelight_kelp_roll_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:kelp_roll"
-      },
-      "result": {
-        "id": "farmersdelight:kelp_roll_slice",
-        "count": 3
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_mutton_to_farmersdelight_mutton_chops",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:mutton"
-      },
-      "result": {
-        "id": "farmersdelight:mutton_chops",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_porkchop_to_farmersdelight_bacon",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:porkchop"
-      },
-      "result": {
-        "id": "farmersdelight:bacon",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_pumpkin_pie_to_farmersdelight_pumpkin_pie_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:pumpkin_pie"
-      },
-      "result": {
-        "id": "farmersdelight:pumpkin_pie_slice",
-        "count": 4
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_rice_panicle_to_farmersdelight_rice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:rice_panicle"
-      },
-      "result": {
-        "id": "farmersdelight:rice",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/minecraft_salmon_to_farmersdelight_salmon_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "minecraft:salmon"
-      },
-      "result": {
-        "id": "farmersdelight:salmon_slice",
-        "count": 2
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_sweet_berry_cheesecake_to_farmersdelight_sweet_berry_cheesecake_slice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:sweet_berry_cheesecake"
-      },
-      "result": {
-        "id": "farmersdelight:sweet_berry_cheesecake_slice",
-        "count": 4
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/c_foods_dough_to_farmersdelight_raw_pasta",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "tag": "c:foods/dough"
-      },
-      "result": {
-        "id": "farmersdelight:raw_pasta",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_wild_cabbages_to_farmersdelight_cabbage_seeds",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:wild_cabbages"
-      },
-      "result": {
-        "id": "farmersdelight:cabbage_seeds",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_wild_onions_to_farmersdelight_onion",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:wild_onions"
-      },
-      "result": {
-        "id": "farmersdelight:onion",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_wild_rice_to_farmersdelight_rice",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:wild_rice"
-      },
-      "result": {
-        "id": "farmersdelight:rice",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_wild_tomatoes_to_farmersdelight_tomato_seeds",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:wild_tomatoes"
-      },
-      "result": {
-        "id": "farmersdelight:tomato_seeds",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  },
-  {
-    id: "continuity/hp_chopping/farmersdelight_wooden_basket_to_farmersdelight_canvas",
-    json: {
-      "type": "horsepowered:chopping",
-      "ingredient": {
-        "item": "farmersdelight:wooden_basket"
-      },
-      "result": {
-        "id": "farmersdelight:canvas",
-        "count": 1
-      },
-      "time": 1,
-      "tier": "horse_only"
-    }
-  }
-]
+  ]
 
   SHAPED_RECIPES.forEach(r => {
     let rec = e
@@ -623,6 +632,28 @@ ServerEvents.recipes(e => {
         else if (m == 'cookingTime') rec.cookingTime(a[0])
       })
   })
+
+  SHAPELESS_RECIPES.forEach(r => {
+    let rec = e
+      .shapeless(r.output, r.ingredients)
+      .id(`decursio_companion:${r.id}`)
+    if (r.group) rec.group(r.group)
+    if (r.mods)
+      r.mods.forEach(mod => {
+        let m = mod[0],
+          a = mod[1]
+        if (m == 'keepIngredient') rec.keepIngredient(a[0])
+        else if (m == 'damageIngredient')
+          a.length > 1
+            ? rec.damageIngredient(a[0], a[1])
+            : rec.damageIngredient(a[0])
+        else if (m == 'replaceIngredient') rec.replaceIngredient(a[0], a[1])
+        else if (m == 'modifyResult') rec.modifyResult(a[0])
+        else if (m == 'xp') rec.xp(a[0])
+        else if (m == 'cookingTime') rec.cookingTime(a[0])
+      })
+  })
+
   CUSTOM_RECIPES.forEach(r => {
     e.custom(r.json).id(`decursio_companion:${r.id}`)
   })

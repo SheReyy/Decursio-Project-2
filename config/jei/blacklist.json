@@ -799,5 +799,6 @@
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"emendatusenigmatica:shield_upgrade_template"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"irons_lib:transmog_table"},"type":"item_stack"}},
   {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"irons_lib:player_statue"},"type":"item_stack"}},
-  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"lootr:trophy"},"type":"item_stack"}}
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"lootr:trophy"},"type":"item_stack"}},
+  {"hide_mode":"WILDCARD","ingredient":{"ingredient":{"id":"mekanism:block_charcoal"},"type":"item_stack"}}
 ]

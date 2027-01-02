@@ -1,867 +1,1132 @@
 {
-  "Restriction Data": {
-    "stage": "the_end",
-    "fluidList": [],
-    "itemList": [
-      {
-        "item": "arcanelocomotion:pearlized_bricks"
-      },
-      {
-        "item": "artifacts:chorus_totem"
-      },
-      {
-        "item": "bhc:green_heart_canister"
-      },
-      {
-        "item": "born_in_chaos_v1:transmuting_elixir"
-      },
-      {
-        "item": "bosses_of_mass_destruction:brimstone_nectar"
-      },
-      {
-        "item": "botanypots:end_stone_bricks_botany_pot"
-      },
-      {
-        "item": "botanypots:end_stone_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:end_stone_bricks_waxed_botany_pot"
-      },
-      {
-        "item": "cataclysm:chiseled_end_stone_bricks"
-      },
-      {
-        "item": "cataclysm:chiseled_purpur_block"
-      },
-      {
-        "item": "cataclysm:chorus_fence"
-      },
-      {
-        "item": "cataclysm:chorus_planks"
-      },
-      {
-        "item": "cataclysm:chorus_slab"
-      },
-      {
-        "item": "cataclysm:chorus_stairs"
-      },
-      {
-        "item": "cataclysm:chorus_stem"
-      },
-      {
-        "item": "cataclysm:chorus_trapdoor"
-      },
-      {
-        "item": "cataclysm:end_stone_pillar"
-      },
-      {
-        "item": "cataclysm:end_stone_teleport_trap_bricks"
-      },
-      {
-        "item": "cataclysm:ender_golem_spawn_egg"
-      },
-      {
-        "item": "cataclysm:ender_guardian_spawn_egg"
-      },
-      {
-        "item": "cataclysm:ignitium_elytra_chestplate"
-      },
-      {
-        "item": "cataclysm:music_disc_ender_guardian"
-      },
-      {
-        "item": "cataclysm:polished_end_stone"
-      },
-      {
-        "item": "cataclysm:polished_end_stone_slab"
-      },
-      {
-        "item": "cataclysm:polished_end_stone_stairs"
-      },
-      {
-        "item": "cataclysm:purpur_tile_pillar"
-      },
-      {
-        "item": "cataclysm:purpur_tile_slab"
-      },
-      {
-        "item": "cataclysm:purpur_tile_stairs"
-      },
-      {
-        "item": "cataclysm:purpur_tile_wall"
-      },
-      {
-        "item": "cataclysm:purpur_tiles"
-      },
-      {
-        "item": "cataclysm:purpur_void_rune_trap_block"
-      },
-      {
-        "item": "cataclysm:purpur_wall"
-      },
-      {
-        "item": "cataclysm:void_assault_shoulder_weapon"
-      },
-      {
-        "item": "cataclysm:void_core"
-      },
-      {
-        "item": "cataclysm:void_eye"
-      },
-      {
-        "item": "cataclysm:void_forge"
-      },
-      {
-        "item": "cataclysm:void_infused_end_stone_bricks"
-      },
-      {
-        "item": "cataclysm:void_purpur_tiles"
-      },
-      {
-        "item": "cataclysm:void_scatter_arrow"
-      },
-      {
-        "item": "complicated_bees:endenic_upgrade"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
-      },
-      {
-        "item": "complicated_bees:pearl_shard"
-      },
-      {
-        "item": "emendatusenigmatica:chorus_dust"
-      },
-      {
-        "item": "enderio:big_advanced_item_filter"
-      },
-      {
-        "item": "framedblocks:phantom_paste"
-      },
-      {
-        "item": "goety:banish_focus"
-      },
-      {
-        "item": "goety:big_end_stone_bricks"
-      },
-      {
-        "item": "goety:blade_of_ender"
-      },
-      {
-        "item": "goety:blasting_focus"
-      },
-      {
-        "item": "goety:blink_focus"
-      },
-      {
-        "item": "goety:blooming_chorus_wood"
-      },
-      {
-        "item": "goety:blossoming_chorus_wood"
-      },
-      {
-        "item": "goety:chiseled_end_stone"
-      },
-      {
-        "item": "goety:chiseled_end_stone_bricks"
-      },
-      {
-        "item": "goety:chorus_blossom_leaves"
-      },
-      {
-        "item": "goety:chorus_blossom_vines"
-      },
-      {
-        "item": "goety:chorus_boat"
-      },
-      {
-        "item": "goety:chorus_bookshelf"
-      },
-      {
-        "item": "goety:chorus_button"
-      },
-      {
-        "item": "goety:chorus_chest"
-      },
-      {
-        "item": "goety:chorus_chest_boat"
-      },
-      {
-        "item": "goety:chorus_door"
-      },
-      {
-        "item": "goety:chorus_end_stone_pillar"
-      },
-      {
-        "item": "goety:chorus_fence"
-      },
-      {
-        "item": "goety:chorus_fence_gate"
-      },
-      {
-        "item": "goety:chorus_fern"
-      },
-      {
-        "item": "goety:chorus_fern_sprout"
-      },
-      {
-        "item": "goety:chorus_grass_block"
-      },
-      {
-        "item": "goety:chorus_grass_block_slab"
-      },
-      {
-        "item": "goety:chorus_grass_dirt"
-      },
-      {
-        "item": "goety:chorus_grass_slab"
-      },
-      {
-        "item": "goety:chorus_growth"
-      },
-      {
-        "item": "goety:chorus_hanging_sign"
-      },
-      {
-        "item": "goety:chorus_leaves"
-      },
-      {
-        "item": "goety:chorus_log"
-      },
-      {
-        "item": "goety:chorus_planks"
-      },
-      {
-        "item": "goety:chorus_planks_path"
-      },
-      {
-        "item": "goety:chorus_pressure_plate"
-      },
-      {
-        "item": "goety:chorus_sapling"
-      },
-      {
-        "item": "goety:chorus_sign"
-      },
-      {
-        "item": "goety:chorus_slab"
-      },
-      {
-        "item": "goety:chorus_sprout"
-      },
-      {
-        "item": "goety:chorus_stairs"
-      },
-      {
-        "item": "goety:chorus_stalk"
-      },
-      {
-        "item": "goety:chorus_tall_grass"
-      },
-      {
-        "item": "goety:chorus_trapdoor"
-      },
-      {
-        "item": "goety:chorus_vine"
-      },
-      {
-        "item": "goety:chorus_wood"
-      },
-      {
-        "item": "goety:chorus_wood_slab"
-      },
-      {
-        "item": "goety:chorus_wood_stairs"
-      },
-      {
-        "item": "goety:cobbled_chorus_grass_block"
-      },
-      {
-        "item": "goety:cobbled_end_stone"
-      },
-      {
-        "item": "goety:cobbled_end_stone_slab"
-      },
-      {
-        "item": "goety:cobbled_end_stone_stairs"
-      },
-      {
-        "item": "goety:cobbled_end_stone_wall"
-      },
-      {
-        "item": "goety:corrupt_chorus_boat"
-      },
-      {
-        "item": "goety:corrupt_chorus_bookshelf"
-      },
-      {
-        "item": "goety:corrupt_chorus_button"
-      },
-      {
-        "item": "goety:corrupt_chorus_chest"
-      },
-      {
-        "item": "goety:corrupt_chorus_chest_boat"
-      },
-      {
-        "item": "goety:corrupt_chorus_door"
-      },
-      {
-        "item": "goety:corrupt_chorus_fence"
-      },
-      {
-        "item": "goety:corrupt_chorus_fence_gate"
-      },
-      {
-        "item": "goety:corrupt_chorus_hanging_sign"
-      },
-      {
-        "item": "goety:corrupt_chorus_log"
-      },
-      {
-        "item": "goety:corrupt_chorus_planks"
-      },
-      {
-        "item": "goety:corrupt_chorus_pressure_plate"
-      },
-      {
-        "item": "goety:corrupt_chorus_sign"
-      },
-      {
-        "item": "goety:corrupt_chorus_slab"
-      },
-      {
-        "item": "goety:corrupt_chorus_stairs"
-      },
-      {
-        "item": "goety:corrupt_chorus_trapdoor"
-      },
-      {
-        "item": "goety:corrupt_chorus_wood"
-      },
-      {
-        "item": "goety:dark_altar_end_stone"
-      },
-      {
-        "item": "goety:death_scythe"
-      },
-      {
-        "item": "goety:dirty_cobbled_end_stone"
-      },
-      {
-        "item": "goety:dirty_cobbled_end_stone_heavy"
-      },
-      {
-        "item": "goety:end_rod_block"
-      },
-      {
-        "item": "goety:end_stone_pillar"
-      },
-      {
-        "item": "goety:end_stone_slab"
-      },
-      {
-        "item": "goety:end_stone_slate"
-      },
-      {
-        "item": "goety:end_stone_slate_rock"
-      },
-      {
-        "item": "goety:end_stone_tile_slab"
-      },
-      {
-        "item": "goety:end_stone_tile_stairs"
-      },
-      {
-        "item": "goety:end_stone_tiles"
-      },
-      {
-        "item": "goety:flying_focus"
-      },
-      {
-        "item": "goety:grassy_cobbled_end_stone"
-      },
-      {
-        "item": "goety:grassy_end_stone_bricks"
-      },
-      {
-        "item": "goety:grassy_end_stone_bricks_heavy"
-      },
-      {
-        "item": "goety:grassy_end_stone_tiles"
-      },
-      {
-        "item": "goety:grassy_purpur_block"
-      },
-      {
-        "item": "goety:grassy_smooth_end_stone"
-      },
-      {
-        "item": "goety:grassy_smooth_end_stone_heavy"
-      },
-      {
-        "item": "goety:grown_cobbled_end_stone"
-      },
-      {
-        "item": "goety:infused_end_stone_pillar"
-      },
-      {
-        "item": "goety:large_chorus_fern"
-      },
-      {
-        "item": "goety:large_chorus_stalk"
-      },
-      {
-        "item": "goety:messy_end_stone_bricks"
-      },
-      {
-        "item": "goety:mixed_end_stone"
-      },
-      {
-        "item": "goety:muddy_smooth_end_stone"
-      },
-      {
-        "item": "goety:pedestal_end_stone"
-      },
-      {
-        "item": "goety:philosophers_stone"
-      },
-      {
-        "item": "goety:plinth_end_stone"
-      },
-      {
-        "item": "goety:purpur_end_rod_block"
-      },
-      {
-        "item": "goety:purpur_lamp"
-      },
-      {
-        "item": "goety:purpur_wall"
-      },
-      {
-        "item": "goety:resilience_lotion"
-      },
-      {
-        "item": "goety:ring_of_the_dragon"
-      },
-      {
-        "item": "goety:rupture_focus"
-      },
-      {
-        "item": "goety:smooth_end_basalt_bricks"
-      },
-      {
-        "item": "goety:smooth_end_stone"
-      },
-      {
-        "item": "goety:smooth_end_stone_fence"
-      },
-      {
-        "item": "goety:smooth_end_stone_slab"
-      },
-      {
-        "item": "goety:smooth_end_stone_stairs"
-      },
-      {
-        "item": "goety:smooth_end_stone_wall"
-      },
-      {
-        "item": "goety:snaring_focus"
-      },
-      {
-        "item": "goety:soiled_chorus_planks"
-      },
-      {
-        "item": "goety:soiled_chorus_planks_heavy"
-      },
-      {
-        "item": "goety:soiled_cobbled_end_stone"
-      },
-      {
-        "item": "goety:soiled_cobbled_end_stone_heavy"
-      },
-      {
-        "item": "goety:soiled_cobbled_end_stone_slight"
-      },
-      {
-        "item": "goety:soiled_corrupt_chorus_planks"
-      },
-      {
-        "item": "goety:soiled_end_stone_bricks"
-      },
-      {
-        "item": "goety:soiled_end_stone_bricks_heavy"
-      },
-      {
-        "item": "goety:soiled_end_stone_bricks_slight"
-      },
-      {
-        "item": "goety:soiled_end_stone_tiles"
-      },
-      {
-        "item": "goety:soiled_purpur_block"
-      },
-      {
-        "item": "goety:studded_chorus_wood"
-      },
-      {
-        "item": "goety:thatched_chorus_planks"
-      },
-      {
-        "item": "goety:trapped_chorus_chest"
-      },
-      {
-        "item": "goety:trapped_corrupt_chorus_chest"
-      },
-      {
-        "item": "goety:void_robe"
-      },
-      {
-        "item": "goety:void_staff"
-      },
-      {
-        "item": "goety:watching_focus"
-      },
-      {
-        "item": "integrateddynamics:block_liquid_chorus"
-      },
-      {
-        "item": "integrateddynamics:bucket_liquid_chorus"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_block"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_block_slab"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_block_stairs"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_brick"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_brick_slab"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_brick_stairs"
-      },
-      {
-        "item": "integrateddynamics:crystalized_chorus_chunk"
-      },
-      {
-        "item": "integrateddynamics:proto_chorus"
-      },
-      {
-        "item": "integratedterminals:chorus_glass"
-      },
-      {
-        "item": "legendary_monsters:annihilator_upgrade_smithing_template"
-      },
-      {
-        "item": "legendary_monsters:atom_splitter"
-      },
-      {
-        "item": "legendary_monsters:buckler_of_annihilation"
-      },
-      {
-        "item": "legendary_monsters:chiseled_enderstone_bricks"
-      },
-      {
-        "item": "legendary_monsters:chiseled_enderstone_pillar"
-      },
-      {
-        "item": "legendary_monsters:chorus_blade"
-      },
-      {
-        "item": "legendary_monsters:chorus_cannon"
-      },
-      {
-        "item": "legendary_monsters:chorus_crystal"
-      },
-      {
-        "item": "legendary_monsters:chorus_mask"
-      },
-      {
-        "item": "legendary_monsters:chorusling_spawn_egg"
-      },
-      {
-        "item": "legendary_monsters:cobbled_enderstone"
-      },
-      {
-        "item": "legendary_monsters:cobbled_enderstone_slab"
-      },
-      {
-        "item": "legendary_monsters:cobbled_enderstone_stairs"
-      },
-      {
-        "item": "legendary_monsters:cobbled_enderstone_wall"
-      },
-      {
-        "item": "legendary_monsters:ender_anchor"
-      },
-      {
-        "item": "legendary_monsters:enderstone"
-      },
-      {
-        "item": "legendary_monsters:enderstone_brick_slab"
-      },
-      {
-        "item": "legendary_monsters:enderstone_brick_stairs"
-      },
-      {
-        "item": "legendary_monsters:enderstone_brick_wall"
-      },
-      {
-        "item": "legendary_monsters:enderstone_bricks"
-      },
-      {
-        "item": "legendary_monsters:enderstone_pillar"
-      },
-      {
-        "item": "legendary_monsters:enderstone_slab"
-      },
-      {
-        "item": "legendary_monsters:enderstone_stairs"
-      },
-      {
-        "item": "legendary_monsters:enderstone_wall"
-      },
-      {
-        "item": "legendary_monsters:eye_of_chorus"
-      },
-      {
-        "item": "legendary_monsters:eye_of_shulker"
-      },
-      {
-        "item": "legendary_monsters:infected_chorus_fruit"
-      },
-      {
-        "item": "legendary_monsters:large_shulker_shell"
-      },
-      {
-        "item": "legendary_monsters:shulker_helmet"
-      },
-      {
-        "item": "legendary_monsters:shulker_mimic_spawn_egg"
-      },
-      {
-        "item": "legendary_monsters:shulker_shield"
-      },
-      {
-        "item": "legendary_monsters:smooth_enderstone"
-      },
-      {
-        "item": "legendary_monsters:smooth_enderstone_slab"
-      },
-      {
-        "item": "legendary_monsters:smooth_enderstone_stairs"
-      },
-      {
-        "item": "legendary_monsters:smooth_enderstone_wall"
-      },
-      {
-        "item": "mekanism:hdpe_elytra"
-      },
-      {
-        "item": "mekanism:module_elytra_unit"
-      },
-      {
-        "item": "minecraft:black_shulker_box"
-      },
-      {
-        "item": "minecraft:blue_shulker_box"
-      },
-      {
-        "item": "minecraft:brown_shulker_box"
-      },
-      {
-        "item": "minecraft:chorus_flower"
-      },
-      {
-        "item": "minecraft:chorus_fruit"
-      },
-      {
-        "item": "minecraft:cyan_shulker_box"
-      },
-      {
-        "item": "minecraft:dragon_breath"
-      },
-      {
-        "item": "minecraft:dragon_egg"
-      },
-      {
-        "item": "minecraft:dragon_head"
-      },
-      {
-        "item": "minecraft:elytra"
-      },
-      {
-        "item": "minecraft:end_rod"
-      },
-      {
-        "item": "minecraft:end_stone"
-      },
-      {
-        "item": "minecraft:end_stone_brick_slab"
-      },
-      {
-        "item": "minecraft:end_stone_brick_stairs"
-      },
-      {
-        "item": "minecraft:end_stone_brick_wall"
-      },
-      {
-        "item": "minecraft:end_stone_bricks"
-      },
-      {
-        "item": "minecraft:ender_dragon_spawn_egg"
-      },
-      {
-        "item": "minecraft:gray_shulker_box"
-      },
-      {
-        "item": "minecraft:green_shulker_box"
-      },
-      {
-        "item": "minecraft:light_blue_shulker_box"
-      },
-      {
-        "item": "minecraft:light_gray_shulker_box"
-      },
-      {
-        "item": "minecraft:lime_shulker_box"
-      },
-      {
-        "item": "minecraft:lingering_potion"
-      },
-      {
-        "item": "minecraft:magenta_shulker_box"
-      },
-      {
-        "item": "minecraft:orange_shulker_box"
-      },
-      {
-        "item": "minecraft:pink_shulker_box"
-      },
-      {
-        "item": "minecraft:popped_chorus_fruit"
-      },
-      {
-        "item": "minecraft:purple_shulker_box"
-      },
-      {
-        "item": "minecraft:purpur_block"
-      },
-      {
-        "item": "minecraft:purpur_pillar"
-      },
-      {
-        "item": "minecraft:purpur_slab"
-      },
-      {
-        "item": "minecraft:purpur_stairs"
-      },
-      {
-        "item": "minecraft:red_shulker_box"
-      },
-      {
-        "item": "minecraft:shulker_box"
-      },
-      {
-        "item": "minecraft:shulker_shell"
-      },
-      {
-        "item": "minecraft:shulker_spawn_egg"
-      },
-      {
-        "item": "minecraft:spire_armor_trim_smithing_template"
-      },
-      {
-        "item": "minecraft:tipped_arrow"
-      },
-      {
-        "item": "minecraft:white_shulker_box"
-      },
-      {
-        "item": "minecraft:yellow_shulker_box"
-      },
-      {
-        "item": "modularrouters:sender_module_3"
-      },
-      {
-        "item": "omnicomp:end_stone_1x"
-      },
-      {
-        "item": "omnicomp:end_stone_2x"
-      },
-      {
-        "item": "omnicomp:end_stone_3x"
-      },
-      {
-        "item": "oritech:endstone_platinum_ore"
-      },
-      {
-        "item": "oritech:jetpack_elytra"
-      },
-      {
-        "item": "oritech:jetpack_exo_elytra"
-      },
-      {
-        "item": "techreborn:dragon_egg_syphon"
-      },
-      {
-        "item": "techreborn:endstone_dust"
-      },
-      {
-        "item": "techreborn:endstone_small_dust"
-      },
-      {
-        "item": "complicated_bees:exp_drop"
-      }
-    ],
-    "tagList": [
-      "c:dusts/chorus"
-    ],
-    "modList": [
-      "betterchaosguardian",
-      "enderdragonplus"
-    ],
-    "exceptionList": [],
-    "recipeList": [],
-    "recipeExceptionList": [],
-    "structureList": [],
-    "dimensionList": [
-      {
-        "dimension": "minecraft:the_end",
-        "message": "I can't enter yet, something is pulling me away!"
-      }
-    ],
-    "mobList": [],
-    "containerList": [],
-    "blockReplacementList": [
-      {
-        "replacement": "minecraft:end_stone",
-        "block": "oritech:endstone_platinum_ore"
-      }
-    ],
-    "name": "the_end"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "the_end",
+        "fluidList": [],
+        "itemList": [
+            {
+                "item": "arcanelocomotion:pearlized_bricks"
+            },
+            {
+                "item": "artifacts:chorus_totem"
+            },
+            {
+                "item": "bhc:green_heart_canister"
+            },
+            {
+                "item": "born_in_chaos_v1:transmuting_elixir"
+            },
+            {
+                "item": "bosses_of_mass_destruction:brimstone_nectar"
+            },
+            {
+                "item": "botanypots:end_stone_bricks_botany_pot"
+            },
+            {
+                "item": "botanypots:end_stone_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:end_stone_bricks_waxed_botany_pot"
+            },
+            {
+                "item": "cataclysm:chiseled_end_stone_bricks"
+            },
+            {
+                "item": "cataclysm:chiseled_purpur_block"
+            },
+            {
+                "item": "cataclysm:chorus_fence"
+            },
+            {
+                "item": "cataclysm:chorus_planks"
+            },
+            {
+                "item": "cataclysm:chorus_slab"
+            },
+            {
+                "item": "cataclysm:chorus_stairs"
+            },
+            {
+                "item": "cataclysm:chorus_stem"
+            },
+            {
+                "item": "cataclysm:chorus_trapdoor"
+            },
+            {
+                "item": "cataclysm:end_stone_pillar"
+            },
+            {
+                "item": "cataclysm:end_stone_teleport_trap_bricks"
+            },
+            {
+                "item": "cataclysm:ender_golem_spawn_egg"
+            },
+            {
+                "item": "cataclysm:ender_guardian_spawn_egg"
+            },
+            {
+                "item": "cataclysm:ignitium_elytra_chestplate"
+            },
+            {
+                "item": "cataclysm:music_disc_ender_guardian"
+            },
+            {
+                "item": "cataclysm:polished_end_stone"
+            },
+            {
+                "item": "cataclysm:polished_end_stone_slab"
+            },
+            {
+                "item": "cataclysm:polished_end_stone_stairs"
+            },
+            {
+                "item": "cataclysm:purpur_tile_pillar"
+            },
+            {
+                "item": "cataclysm:purpur_tile_slab"
+            },
+            {
+                "item": "cataclysm:purpur_tile_stairs"
+            },
+            {
+                "item": "cataclysm:purpur_tile_wall"
+            },
+            {
+                "item": "cataclysm:purpur_tiles"
+            },
+            {
+                "item": "cataclysm:purpur_void_rune_trap_block"
+            },
+            {
+                "item": "cataclysm:purpur_wall"
+            },
+            {
+                "item": "cataclysm:void_assault_shoulder_weapon"
+            },
+            {
+                "item": "cataclysm:void_core"
+            },
+            {
+                "item": "cataclysm:void_eye"
+            },
+            {
+                "item": "cataclysm:void_forge"
+            },
+            {
+                "item": "cataclysm:void_infused_end_stone_bricks"
+            },
+            {
+                "item": "cataclysm:void_purpur_tiles"
+            },
+            {
+                "item": "cataclysm:void_scatter_arrow"
+            },
+            {
+                "item": "complicated_bees:endenic_upgrade"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
+            },
+            {
+                "item": "complicated_bees:pearl_shard"
+            },
+            {
+                "item": "emendatusenigmatica:chorus_dust"
+            },
+            {
+                "item": "enderio:big_advanced_item_filter"
+            },
+            {
+                "item": "framedblocks:phantom_paste"
+            },
+            {
+                "item": "goety:banish_focus"
+            },
+            {
+                "item": "goety:big_end_stone_bricks"
+            },
+            {
+                "item": "goety:blade_of_ender"
+            },
+            {
+                "item": "goety:blasting_focus"
+            },
+            {
+                "item": "goety:blink_focus"
+            },
+            {
+                "item": "goety:blooming_chorus_wood"
+            },
+            {
+                "item": "goety:blossoming_chorus_wood"
+            },
+            {
+                "item": "goety:chiseled_end_stone"
+            },
+            {
+                "item": "goety:chiseled_end_stone_bricks"
+            },
+            {
+                "item": "goety:chorus_blossom_leaves"
+            },
+            {
+                "item": "goety:chorus_blossom_vines"
+            },
+            {
+                "item": "goety:chorus_boat"
+            },
+            {
+                "item": "goety:chorus_bookshelf"
+            },
+            {
+                "item": "goety:chorus_button"
+            },
+            {
+                "item": "goety:chorus_chest"
+            },
+            {
+                "item": "goety:chorus_chest_boat"
+            },
+            {
+                "item": "goety:chorus_door"
+            },
+            {
+                "item": "goety:chorus_end_stone_pillar"
+            },
+            {
+                "item": "goety:chorus_fence"
+            },
+            {
+                "item": "goety:chorus_fence_gate"
+            },
+            {
+                "item": "goety:chorus_fern"
+            },
+            {
+                "item": "goety:chorus_fern_sprout"
+            },
+            {
+                "item": "goety:chorus_grass_block"
+            },
+            {
+                "item": "goety:chorus_grass_block_slab"
+            },
+            {
+                "item": "goety:chorus_grass_dirt"
+            },
+            {
+                "item": "goety:chorus_grass_slab"
+            },
+            {
+                "item": "goety:chorus_growth"
+            },
+            {
+                "item": "goety:chorus_hanging_sign"
+            },
+            {
+                "item": "goety:chorus_leaves"
+            },
+            {
+                "item": "goety:chorus_log"
+            },
+            {
+                "item": "goety:chorus_planks"
+            },
+            {
+                "item": "goety:chorus_planks_path"
+            },
+            {
+                "item": "goety:chorus_pressure_plate"
+            },
+            {
+                "item": "goety:chorus_sapling"
+            },
+            {
+                "item": "goety:chorus_sign"
+            },
+            {
+                "item": "goety:chorus_slab"
+            },
+            {
+                "item": "goety:chorus_sprout"
+            },
+            {
+                "item": "goety:chorus_stairs"
+            },
+            {
+                "item": "goety:chorus_stalk"
+            },
+            {
+                "item": "goety:chorus_tall_grass"
+            },
+            {
+                "item": "goety:chorus_trapdoor"
+            },
+            {
+                "item": "goety:chorus_vine"
+            },
+            {
+                "item": "goety:chorus_wood"
+            },
+            {
+                "item": "goety:chorus_wood_slab"
+            },
+            {
+                "item": "goety:chorus_wood_stairs"
+            },
+            {
+                "item": "goety:cobbled_chorus_grass_block"
+            },
+            {
+                "item": "goety:cobbled_end_stone"
+            },
+            {
+                "item": "goety:cobbled_end_stone_slab"
+            },
+            {
+                "item": "goety:cobbled_end_stone_stairs"
+            },
+            {
+                "item": "goety:cobbled_end_stone_wall"
+            },
+            {
+                "item": "goety:corrupt_chorus_boat"
+            },
+            {
+                "item": "goety:corrupt_chorus_bookshelf"
+            },
+            {
+                "item": "goety:corrupt_chorus_button"
+            },
+            {
+                "item": "goety:corrupt_chorus_chest"
+            },
+            {
+                "item": "goety:corrupt_chorus_chest_boat"
+            },
+            {
+                "item": "goety:corrupt_chorus_door"
+            },
+            {
+                "item": "goety:corrupt_chorus_fence"
+            },
+            {
+                "item": "goety:corrupt_chorus_fence_gate"
+            },
+            {
+                "item": "goety:corrupt_chorus_hanging_sign"
+            },
+            {
+                "item": "goety:corrupt_chorus_log"
+            },
+            {
+                "item": "goety:corrupt_chorus_planks"
+            },
+            {
+                "item": "goety:corrupt_chorus_pressure_plate"
+            },
+            {
+                "item": "goety:corrupt_chorus_sign"
+            },
+            {
+                "item": "goety:corrupt_chorus_slab"
+            },
+            {
+                "item": "goety:corrupt_chorus_stairs"
+            },
+            {
+                "item": "goety:corrupt_chorus_trapdoor"
+            },
+            {
+                "item": "goety:corrupt_chorus_wood"
+            },
+            {
+                "item": "goety:dark_altar_end_stone"
+            },
+            {
+                "item": "goety:death_scythe"
+            },
+            {
+                "item": "goety:dirty_cobbled_end_stone"
+            },
+            {
+                "item": "goety:dirty_cobbled_end_stone_heavy"
+            },
+            {
+                "item": "goety:end_rod_block"
+            },
+            {
+                "item": "goety:end_stone_pillar"
+            },
+            {
+                "item": "goety:end_stone_slab"
+            },
+            {
+                "item": "goety:end_stone_slate"
+            },
+            {
+                "item": "goety:end_stone_slate_rock"
+            },
+            {
+                "item": "goety:end_stone_tile_slab"
+            },
+            {
+                "item": "goety:end_stone_tile_stairs"
+            },
+            {
+                "item": "goety:end_stone_tiles"
+            },
+            {
+                "item": "goety:flying_focus"
+            },
+            {
+                "item": "goety:grassy_cobbled_end_stone"
+            },
+            {
+                "item": "goety:grassy_end_stone_bricks"
+            },
+            {
+                "item": "goety:grassy_end_stone_bricks_heavy"
+            },
+            {
+                "item": "goety:grassy_end_stone_tiles"
+            },
+            {
+                "item": "goety:grassy_purpur_block"
+            },
+            {
+                "item": "goety:grassy_smooth_end_stone"
+            },
+            {
+                "item": "goety:grassy_smooth_end_stone_heavy"
+            },
+            {
+                "item": "goety:grown_cobbled_end_stone"
+            },
+            {
+                "item": "goety:infused_end_stone_pillar"
+            },
+            {
+                "item": "goety:large_chorus_fern"
+            },
+            {
+                "item": "goety:large_chorus_stalk"
+            },
+            {
+                "item": "goety:messy_end_stone_bricks"
+            },
+            {
+                "item": "goety:mixed_end_stone"
+            },
+            {
+                "item": "goety:muddy_smooth_end_stone"
+            },
+            {
+                "item": "goety:pedestal_end_stone"
+            },
+            {
+                "item": "goety:philosophers_stone"
+            },
+            {
+                "item": "goety:plinth_end_stone"
+            },
+            {
+                "item": "goety:purpur_end_rod_block"
+            },
+            {
+                "item": "goety:purpur_lamp"
+            },
+            {
+                "item": "goety:purpur_wall"
+            },
+            {
+                "item": "goety:resilience_lotion"
+            },
+            {
+                "item": "goety:ring_of_the_dragon"
+            },
+            {
+                "item": "goety:rupture_focus"
+            },
+            {
+                "item": "goety:smooth_end_basalt_bricks"
+            },
+            {
+                "item": "goety:smooth_end_stone"
+            },
+            {
+                "item": "goety:smooth_end_stone_fence"
+            },
+            {
+                "item": "goety:smooth_end_stone_slab"
+            },
+            {
+                "item": "goety:smooth_end_stone_stairs"
+            },
+            {
+                "item": "goety:smooth_end_stone_wall"
+            },
+            {
+                "item": "goety:snaring_focus"
+            },
+            {
+                "item": "goety:soiled_chorus_planks"
+            },
+            {
+                "item": "goety:soiled_chorus_planks_heavy"
+            },
+            {
+                "item": "goety:soiled_cobbled_end_stone"
+            },
+            {
+                "item": "goety:soiled_cobbled_end_stone_heavy"
+            },
+            {
+                "item": "goety:soiled_cobbled_end_stone_slight"
+            },
+            {
+                "item": "goety:soiled_corrupt_chorus_planks"
+            },
+            {
+                "item": "goety:soiled_end_stone_bricks"
+            },
+            {
+                "item": "goety:soiled_end_stone_bricks_heavy"
+            },
+            {
+                "item": "goety:soiled_end_stone_bricks_slight"
+            },
+            {
+                "item": "goety:soiled_end_stone_tiles"
+            },
+            {
+                "item": "goety:soiled_purpur_block"
+            },
+            {
+                "item": "goety:studded_chorus_wood"
+            },
+            {
+                "item": "goety:thatched_chorus_planks"
+            },
+            {
+                "item": "goety:trapped_chorus_chest"
+            },
+            {
+                "item": "goety:trapped_corrupt_chorus_chest"
+            },
+            {
+                "item": "goety:void_robe"
+            },
+            {
+                "item": "goety:void_staff"
+            },
+            {
+                "item": "goety:watching_focus"
+            },
+            {
+                "item": "integrateddynamics:block_liquid_chorus"
+            },
+            {
+                "item": "integrateddynamics:bucket_liquid_chorus"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_block"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_block_slab"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_block_stairs"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_brick"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_brick_slab"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_brick_stairs"
+            },
+            {
+                "item": "integrateddynamics:crystalized_chorus_chunk"
+            },
+            {
+                "item": "integrateddynamics:proto_chorus"
+            },
+            {
+                "item": "integratedterminals:chorus_glass"
+            },
+            {
+                "item": "legendary_monsters:annihilator_upgrade_smithing_template"
+            },
+            {
+                "item": "legendary_monsters:atom_splitter"
+            },
+            {
+                "item": "legendary_monsters:buckler_of_annihilation"
+            },
+            {
+                "item": "legendary_monsters:chiseled_enderstone_bricks"
+            },
+            {
+                "item": "legendary_monsters:chiseled_enderstone_pillar"
+            },
+            {
+                "item": "legendary_monsters:chorus_blade"
+            },
+            {
+                "item": "legendary_monsters:chorus_cannon"
+            },
+            {
+                "item": "legendary_monsters:chorus_crystal"
+            },
+            {
+                "item": "legendary_monsters:chorus_mask"
+            },
+            {
+                "item": "legendary_monsters:chorusling_spawn_egg"
+            },
+            {
+                "item": "legendary_monsters:cobbled_enderstone"
+            },
+            {
+                "item": "legendary_monsters:cobbled_enderstone_slab"
+            },
+            {
+                "item": "legendary_monsters:cobbled_enderstone_stairs"
+            },
+            {
+                "item": "legendary_monsters:cobbled_enderstone_wall"
+            },
+            {
+                "item": "legendary_monsters:ender_anchor"
+            },
+            {
+                "item": "legendary_monsters:enderstone"
+            },
+            {
+                "item": "legendary_monsters:enderstone_brick_slab"
+            },
+            {
+                "item": "legendary_monsters:enderstone_brick_stairs"
+            },
+            {
+                "item": "legendary_monsters:enderstone_brick_wall"
+            },
+            {
+                "item": "legendary_monsters:enderstone_bricks"
+            },
+            {
+                "item": "legendary_monsters:enderstone_pillar"
+            },
+            {
+                "item": "legendary_monsters:enderstone_slab"
+            },
+            {
+                "item": "legendary_monsters:enderstone_stairs"
+            },
+            {
+                "item": "legendary_monsters:enderstone_wall"
+            },
+            {
+                "item": "legendary_monsters:eye_of_chorus"
+            },
+            {
+                "item": "legendary_monsters:eye_of_shulker"
+            },
+            {
+                "item": "legendary_monsters:infected_chorus_fruit"
+            },
+            {
+                "item": "legendary_monsters:large_shulker_shell"
+            },
+            {
+                "item": "legendary_monsters:shulker_helmet"
+            },
+            {
+                "item": "legendary_monsters:shulker_mimic_spawn_egg"
+            },
+            {
+                "item": "legendary_monsters:shulker_shield"
+            },
+            {
+                "item": "legendary_monsters:smooth_enderstone"
+            },
+            {
+                "item": "legendary_monsters:smooth_enderstone_slab"
+            },
+            {
+                "item": "legendary_monsters:smooth_enderstone_stairs"
+            },
+            {
+                "item": "legendary_monsters:smooth_enderstone_wall"
+            },
+            {
+                "item": "mekanism:hdpe_elytra"
+            },
+            {
+                "item": "mekanism:module_elytra_unit"
+            },
+            {
+                "item": "minecraft:black_shulker_box"
+            },
+            {
+                "item": "minecraft:blue_shulker_box"
+            },
+            {
+                "item": "minecraft:brown_shulker_box"
+            },
+            {
+                "item": "minecraft:chorus_flower"
+            },
+            {
+                "item": "minecraft:chorus_fruit"
+            },
+            {
+                "item": "minecraft:cyan_shulker_box"
+            },
+            {
+                "item": "minecraft:dragon_breath"
+            },
+            {
+                "item": "minecraft:dragon_egg"
+            },
+            {
+                "item": "minecraft:dragon_head"
+            },
+            {
+                "item": "minecraft:elytra"
+            },
+            {
+                "item": "minecraft:end_rod"
+            },
+            {
+                "item": "minecraft:end_stone"
+            },
+            {
+                "item": "minecraft:end_stone_brick_slab"
+            },
+            {
+                "item": "minecraft:end_stone_brick_stairs"
+            },
+            {
+                "item": "minecraft:end_stone_brick_wall"
+            },
+            {
+                "item": "minecraft:end_stone_bricks"
+            },
+            {
+                "item": "minecraft:ender_dragon_spawn_egg"
+            },
+            {
+                "item": "minecraft:gray_shulker_box"
+            },
+            {
+                "item": "minecraft:green_shulker_box"
+            },
+            {
+                "item": "minecraft:light_blue_shulker_box"
+            },
+            {
+                "item": "minecraft:light_gray_shulker_box"
+            },
+            {
+                "item": "minecraft:lime_shulker_box"
+            },
+            {
+                "item": "minecraft:lingering_potion"
+            },
+            {
+                "item": "minecraft:magenta_shulker_box"
+            },
+            {
+                "item": "minecraft:orange_shulker_box"
+            },
+            {
+                "item": "minecraft:pink_shulker_box"
+            },
+            {
+                "item": "minecraft:popped_chorus_fruit"
+            },
+            {
+                "item": "minecraft:purple_shulker_box"
+            },
+            {
+                "item": "minecraft:purpur_block"
+            },
+            {
+                "item": "minecraft:purpur_pillar"
+            },
+            {
+                "item": "minecraft:purpur_slab"
+            },
+            {
+                "item": "minecraft:purpur_stairs"
+            },
+            {
+                "item": "minecraft:red_shulker_box"
+            },
+            {
+                "item": "minecraft:shulker_box"
+            },
+            {
+                "item": "minecraft:shulker_shell"
+            },
+            {
+                "item": "minecraft:shulker_spawn_egg"
+            },
+            {
+                "item": "minecraft:spire_armor_trim_smithing_template"
+            },
+            {
+                "item": "minecraft:tipped_arrow"
+            },
+            {
+                "item": "minecraft:white_shulker_box"
+            },
+            {
+                "item": "minecraft:yellow_shulker_box"
+            },
+            {
+                "item": "modularrouters:sender_module_3"
+            },
+            {
+                "item": "omnicomp:end_stone_1x"
+            },
+            {
+                "item": "omnicomp:end_stone_2x"
+            },
+            {
+                "item": "omnicomp:end_stone_3x"
+            },
+            {
+                "item": "oritech:endstone_platinum_ore"
+            },
+            {
+                "item": "oritech:jetpack_elytra"
+            },
+            {
+                "item": "oritech:jetpack_exo_elytra"
+            },
+            {
+                "item": "techreborn:dragon_egg_syphon"
+            },
+            {
+                "item": "techreborn:endstone_dust"
+            },
+            {
+                "item": "techreborn:endstone_small_dust"
+            },
+            {
+                "item": "complicated_bees:exp_drop"
+            }
+        ],
+        "tagList": [
+            "c:dusts/chorus"
+        ],
+        "modList": [
+            "betterchaosguardian",
+            "enderdragonplus"
+        ],
+        "exceptionList": [],
+        "recipeExceptionList": [],
+        "structureList": [],
+        "dimensionList": [
+            {
+                "dimension": "minecraft:the_end",
+                "message": "I can\u0027t enter yet, something is pulling me away!"
+            }
+        ],
+        "mobList": [],
+        "containerList": [],
+        "blockReplacementList": [
+            {
+                "replacement": "minecraft:end_stone",
+                "block": "oritech:endstone_platinum_ore"
+            }
+        ],
+        "name": "the_end",
+        "recipeList": [
+            "betterchaosguardian:awakened_plating",
+            "betterchaosguardian:awakened_plating_slab",
+            "betterchaosguardian:awakened_plating_stairs",
+            "betterchaosguardian:chaos_liquid",
+            "betterchaosguardian:chaos_rock",
+            "betterchaosguardian:chaos_shard",
+            "betterchaosguardian:chiseled_draconium",
+            "betterchaosguardian:corrupted_end_stone",
+            "betterchaosguardian:corrupted_end_stone_bricks",
+            "betterchaosguardian:draconium_bloom",
+            "betterchaosguardian:draconium_brick_slab",
+            "betterchaosguardian:draconium_brick_stairs",
+            "betterchaosguardian:draconium_brick_wall",
+            "betterchaosguardian:draconium_bricks",
+            "betterchaosguardian:draconium_button",
+            "betterchaosguardian:draconium_door",
+            "betterchaosguardian:draconium_fence",
+            "betterchaosguardian:draconium_fence_gate",
+            "betterchaosguardian:draconium_hanging_sign",
+            "betterchaosguardian:draconium_lamp",
+            "betterchaosguardian:draconium_moss",
+            "betterchaosguardian:draconium_planks",
+            "betterchaosguardian:draconium_plating",
+            "betterchaosguardian:draconium_plating_slab",
+            "betterchaosguardian:draconium_plating_stairs",
+            "betterchaosguardian:draconium_plating_wall",
+            "betterchaosguardian:draconium_pressure_plate",
+            "betterchaosguardian:draconium_rock",
+            "betterchaosguardian:draconium_sign",
+            "betterchaosguardian:draconium_slab",
+            "betterchaosguardian:draconium_sprouts",
+            "betterchaosguardian:draconium_stairs",
+            "betterchaosguardian:draconium_trapdoor",
+            "betterchaosguardian:draconium_vein",
+            "betterchaosguardian:draconium_vines",
+            "betterchaosguardian:draconium_wood",
+            "betterchaosguardian:dragon_eye",
+            "betterchaosguardian:energy_panel",
+            "betterchaosguardian:infected_end_stone",
+            "betterchaosguardian:infected_end_stone_bricks",
+            "betterchaosguardian:molten_chaos",
+            "betterchaosguardian:orange_crystal",
+            "betterchaosguardian:pink_crystal",
+            "betterchaosguardian:plasma_spikes",
+            "betterchaosguardian:reactor_plasma",
+            "betterchaosguardian:red_crystal",
+            "betterchaosguardian:stripped_draconium_wood",
+            "betterchaosguardian:violet_crystal",
+            "betterchaosguardian:yellow_crystal",
+            "bhc:green_heart_canister",
+            "bosses_of_mass_destruction:brimstone_nectar",
+            "cataclysm:chiseled_end_stone_bricks",
+            "cataclysm:chiseled_purpur_block",
+            "cataclysm:chorus_fence",
+            "cataclysm:chorus_planks",
+            "cataclysm:chorus_slab",
+            "cataclysm:chorus_stairs",
+            "cataclysm:chorus_stem",
+            "cataclysm:chorus_trapdoor",
+            "cataclysm:end_stone_pillar",
+            "cataclysm:end_stone_teleport_trap_bricks",
+            "cataclysm:purpur_bricks",
+            "cataclysm:purpur_tile_pillar",
+            "cataclysm:purpur_tile_slab",
+            "cataclysm:purpur_tile_stairs",
+            "cataclysm:purpur_tile_wall",
+            "cataclysm:purpur_void_rune_trap_block",
+            "cataclysm:void_eye",
+            "cataclysm:void_purpur_tiles",
+            "cataclysm:void_scatter_arrow",
+            "complicated_bees:endenic_upgrade",
+            "complicated_bees:gyrofuge_advanced_efficiency_unit",
+            "complicated_bees:gyrofuge_advanced_extraction_unit",
+            "decursio_companion:shaped/chaos_seal",
+            "decursio_companion:slabs_to_blocks/cataclysm/chorus_slab",
+            "decursio_companion:slabs_to_blocks/cataclysm/polished_end_stone_slab",
+            "decursio_companion:slabs_to_blocks/cataclysm/purpur_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_grass_block_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_grass_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_wood_slab",
+            "decursio_companion:slabs_to_blocks/goety/cobbled_end_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/corrupt_chorus_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_stone_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/smooth_end_stone_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_chorus_block_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_chorus_brick_slab",
+            "decursio_companion:slabs_to_blocks/legendary_monsters/cobbled_enderstone_slab",
+            "decursio_companion:slabs_to_blocks/legendary_monsters/enderstone_brick_slab",
+            "decursio_companion:slabs_to_blocks/legendary_monsters/enderstone_slab",
+            "decursio_companion:slabs_to_blocks/legendary_monsters/smooth_enderstone_slab",
+            "decursio_companion:slabs_to_blocks/minecraft/end_stone_brick_slab",
+            "decursio_companion:slabs_to_blocks/minecraft/purpur_slab",
+            "enderdragonplus:ending_crystal",
+            "enderio:big_advanced_item_filter",
+            "firstworks:mortar_bound_end_stone_bricks",
+            "framedblocks:phantom_paste_from_chorus_fruit",
+            "framedblocks:phantom_paste_from_phantom_membrane",
+            "goety:chorus/blooming_chorus_wood",
+            "goety:chorus/blossoming_chorus_wood",
+            "goety:chorus/chorus_boat",
+            "goety:chorus/chorus_bookshelf",
+            "goety:chorus/chorus_bookshelf2",
+            "goety:chorus/chorus_button",
+            "goety:chorus/chorus_chest",
+            "goety:chorus/chorus_chest_boat",
+            "goety:chorus/chorus_chest2",
+            "goety:chorus/chorus_door",
+            "goety:chorus/chorus_fence",
+            "goety:chorus/chorus_fence_gate",
+            "goety:chorus/chorus_grass_block",
+            "goety:chorus/chorus_grass_block_slab",
+            "goety:chorus/chorus_grass_block2",
+            "goety:chorus/chorus_grass_dirt",
+            "goety:chorus/chorus_grass_slab",
+            "goety:chorus/chorus_growth",
+            "goety:chorus/chorus_hanging_sign",
+            "goety:chorus/chorus_planks",
+            "goety:chorus/chorus_pressure_plate",
+            "goety:chorus/chorus_sapling",
+            "goety:chorus/chorus_sign",
+            "goety:chorus/chorus_slab",
+            "goety:chorus/chorus_stairs",
+            "goety:chorus/chorus_trapdoor",
+            "goety:chorus/chorus_wood",
+            "goety:chorus/chorus_wood_slab",
+            "goety:chorus/chorus_wood_stairs",
+            "goety:chorus/cobbled_chorus_grass_block",
+            "goety:chorus/soiled_chorus_planks",
+            "goety:chorus/soiled_chorus_planks_heavy",
+            "goety:chorus/studded_chorus_wood",
+            "goety:chorus/thatched_chorus_planks",
+            "goety:chorus/trapped_chorus_chest",
+            "goety:corrupt_chorus/corrupt_chorus_boat",
+            "goety:corrupt_chorus/corrupt_chorus_bookshelf",
+            "goety:corrupt_chorus/corrupt_chorus_bookshelf2",
+            "goety:corrupt_chorus/corrupt_chorus_button",
+            "goety:corrupt_chorus/corrupt_chorus_chest",
+            "goety:corrupt_chorus/corrupt_chorus_chest_boat",
+            "goety:corrupt_chorus/corrupt_chorus_chest2",
+            "goety:corrupt_chorus/corrupt_chorus_door",
+            "goety:corrupt_chorus/corrupt_chorus_fence",
+            "goety:corrupt_chorus/corrupt_chorus_fence_gate",
+            "goety:corrupt_chorus/corrupt_chorus_hanging_sign",
+            "goety:corrupt_chorus/corrupt_chorus_planks",
+            "goety:corrupt_chorus/corrupt_chorus_pressure_plate",
+            "goety:corrupt_chorus/corrupt_chorus_sign",
+            "goety:corrupt_chorus/corrupt_chorus_slab",
+            "goety:corrupt_chorus/corrupt_chorus_stairs",
+            "goety:corrupt_chorus/corrupt_chorus_trapdoor",
+            "goety:corrupt_chorus/corrupt_chorus_wood",
+            "goety:corrupt_chorus/soiled_corrupt_chorus_planks",
+            "goety:corrupt_chorus/trapped_corrupt_chorus_chest",
+            "goety:dark_altar_end_stone",
+            "goety:end/big_end_stone_bricks",
+            "goety:end/chiseled_end_stone",
+            "goety:end/chiseled_end_stone_bricks",
+            "goety:end/chorus_end_stone_pillar",
+            "goety:end/cobbled_end_stone_slab",
+            "goety:end/cobbled_end_stone_stairs",
+            "goety:end/cobbled_end_stone_wall",
+            "goety:end/dirty_cobbled_end_stone",
+            "goety:end/dirty_cobbled_end_stone_heavy",
+            "goety:end/end_rod_block",
+            "goety:end/end_stone_pillar",
+            "goety:end/end_stone_slab",
+            "goety:end/end_stone_slate",
+            "goety:end/end_stone_slate_rock",
+            "goety:end/end_stone_tile_slab",
+            "goety:end/end_stone_tile_stairs",
+            "goety:end/end_stone_tiles",
+            "goety:end/grassy_cobbled_end_stone",
+            "goety:end/grassy_end_stone_bricks",
+            "goety:end/grassy_end_stone_bricks_heavy",
+            "goety:end/grassy_end_stone_tiles",
+            "goety:end/grassy_purpur_block",
+            "goety:end/grassy_smooth_end_stone",
+            "goety:end/grassy_smooth_end_stone_heavy",
+            "goety:end/grown_cobbled_end_stone",
+            "goety:end/infused_end_stone_pillar",
+            "goety:end/messy_end_stone_bricks",
+            "goety:end/mixed_end_stone",
+            "goety:end/muddy_smooth_end_stone",
+            "goety:end/smooth_end_basalt_bricks",
+            "goety:end/smooth_end_stone_fence",
+            "goety:end/smooth_end_stone_slab",
+            "goety:end/smooth_end_stone_stairs",
+            "goety:end/smooth_end_stone_wall",
+            "goety:end/soiled_cobbled_end_stone",
+            "goety:end/soiled_cobbled_end_stone_heavy",
+            "goety:end/soiled_cobbled_end_stone_slight",
+            "goety:end/soiled_end_stone_bricks",
+            "goety:end/soiled_end_stone_bricks_heavy",
+            "goety:end/soiled_end_stone_bricks_slight",
+            "goety:end/soiled_end_stone_tiles",
+            "goety:end/soiled_purpur_block",
+            "goety:pedestal_end_stone",
+            "goety:purpur_end_rod_block",
+            "goety:purpur_lamp",
+            "goety:purpur_wall",
+            "goety:resilience_lotion_revelation",
+            "integrateddynamics:crafting/crystalized_chorus_block",
+            "integrateddynamics:crafting/crystalized_chorus_block_slab",
+            "integrateddynamics:crafting/crystalized_chorus_block_stairs",
+            "integrateddynamics:crafting/crystalized_chorus_brick",
+            "integrateddynamics:crafting/crystalized_chorus_brick_slab",
+            "integrateddynamics:crafting/crystalized_chorus_brick_stairs",
+            "integrateddynamics:crafting/crystalized_chorus_chunk",
+            "integrateddynamics:crafting/proto_chorus",
+            "legendary_monsters:annihilator_upgrade",
+            "legendary_monsters:atom_splitter",
+            "legendary_monsters:buckler_of_annihilation",
+            "legendary_monsters:chiseled_enderstone_bricks",
+            "legendary_monsters:chiseled_enderstone_pillar",
+            "legendary_monsters:chorus_blade",
+            "legendary_monsters:chorus_cannon",
+            "legendary_monsters:chorus_mask",
+            "legendary_monsters:cobbled_enderstone_slab",
+            "legendary_monsters:cobbled_enderstone_stairs",
+            "legendary_monsters:cobbled_enderstone_wall",
+            "legendary_monsters:ender_anchor",
+            "legendary_monsters:enderstone_brick_pillar",
+            "legendary_monsters:enderstone_brick_slab",
+            "legendary_monsters:enderstone_brick_stairs",
+            "legendary_monsters:enderstone_brick_wall",
+            "legendary_monsters:enderstone_bricks",
+            "legendary_monsters:enderstone_slab",
+            "legendary_monsters:enderstone_stairs",
+            "legendary_monsters:enderstone_wall",
+            "legendary_monsters:eye_of_chorus",
+            "legendary_monsters:eye_of_shulker",
+            "legendary_monsters:shulker_helmet",
+            "legendary_monsters:shulker_shield",
+            "legendary_monsters:smooth_enderstone_slab",
+            "legendary_monsters:smooth_enderstone_stairs",
+            "legendary_monsters:smooth_enderstone_wall",
+            "mekanism:hdpe_elytra",
+            "mekanism:module_elytra_unit",
+            "minecraft:end_rod",
+            "minecraft:end_stone_brick_slab",
+            "minecraft:end_stone_brick_stairs",
+            "minecraft:end_stone_brick_wall",
+            "minecraft:end_stone_bricks",
+            "minecraft:purpur_block",
+            "minecraft:purpur_pillar",
+            "minecraft:purpur_slab",
+            "minecraft:purpur_stairs",
+            "minecraft:shulker_box",
+            "minecraft:spire_armor_trim_smithing_template",
+            "modularrouters:sender_module_3",
+            "omnicomp:end_stone_1x",
+            "omnicomp:end_stone_1x/decompressed",
+            "omnicomp:end_stone_2x",
+            "omnicomp:end_stone_2x/decompressed",
+            "omnicomp:end_stone_3x",
+            "omnicomp:end_stone_3x/decompressed",
+            "oritech:crafting/boostedelytra",
+            "oritech:crafting/exoboostedelytra",
+            "oritech:crafting/exoboostedelytraalt",
+            "techreborn:crafting_table/dust/endstone_dust_from_small",
+            "techreborn:crafting_table/machine/dragon_egg_syphon",
+            "techreborn:crafting_table/parts/shulker_shell",
+            "techreborn:crafting_table/small_dust/endstone_small_dust_from_dust"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

@@ -1,403 +1,1290 @@
 {
-  "Restriction Data": {
-    "stage": "goety",
-    "fluidList": [],
-    "itemList": [
-      {
-        "item": "immersiveengineering:cokebrick"
-      },
-      {
-        "item": "immersiveengineering:slab_cokebrick"
-      },
-      {
-        "item": "immersiveengineering:blastbrick"
-      },
-      {
-        "item": "immersiveengineering:slab_blastbrick"
-      },
-      {
-        "item": "immersiveengineering:blast_furnace"
-      },
-      {
-        "item": "immersiveengineering:coke_oven"
-      },
-      {
-        "item": "immersiveengineering:alloybrick"
-      },
-      {
-        "item": "immersiveengineering:slab_alloybrick"
-      },
-      {
-        "item": "immersiveengineering:alloy_smelter"
-      },
-      {
-        "item": "thaumaturge:thaumonomicon"
-      },
-      {
-        "item": "thaumaturge:essentia_crystal"
-      },
-      {
-        "item": "immersiveengineering:stick_treated"
-      },
-      {
-        "item": "immersiveengineering:treated_fence"
-      },
-      {
-        "item": "immersiveengineering:treated_fence_gate"
-      },
-      {
-        "item": "immersiveengineering:treated_wood_horizontal"
-      },
-      {
-        "item": "immersiveengineering:slab_treated_wood_horizontal"
-      },
-      {
-        "item": "immersiveengineering:stairs_treated_wood_horizontal"
-      },
-      {
-        "item": "immersiveengineering:treated_wood_vertical"
-      },
-      {
-        "item": "immersiveengineering:slab_treated_wood_vertical"
-      },
-      {
-        "item": "immersiveengineering:treated_door"
-      },
-      {
-        "item": "immersiveengineering:treated_trapdoor"
-      },
-      {
-        "item": "immersiveengineering:treated_door_framed"
-      },
-      {
-        "item": "immersiveengineering:treated_trapdoor_framed"
-      },
-      {
-        "item": "immersiveengineering:treated_window"
-      },
-      {
-        "item": "immersiveengineering:stairs_treated_wood_vertical"
-      },
-      {
-        "item": "immersiveengineering:treated_wood_packaged"
-      },
-      {
-        "item": "immersiveengineering:slab_treated_wood_packaged"
-      },
-      {
-        "item": "immersiveengineering:stairs_treated_wood_packaged"
-      },
-      {
-        "item": "immersiveengineering:treated_wood_sign"
-      },
-      {
-        "item": "immersiveengineering:treated_wood_hanging_sign"
-      },
-      {
-        "item": "minecraft:enchanting_table"
-      },
-      {
-        "item": "minecraft:diamond_shovel"
-      },
-      {
-        "item": "minecraft:diamond_sword"
-      },
-      {
-        "item": "minecraft:diamond_pickaxe"
-      },
-      {
-        "item": "minecraft:diamond_axe"
-      },
-      {
-        "item": "minecraft:diamond_hoe"
-      },
-      {
-        "item": "minecraft:diamond_helmet"
-      },
-      {
-        "item": "minecraft:diamond_chestplate"
-      },
-      {
-        "item": "minecraft:diamond_leggings"
-      },
-      {
-        "item": "minecraft:diamond_boots"
-      },
-      {
-        "item": "overgeared:diamond_upgrade_smithing_template"
-      },
-      {
-        "item": "overgeared:steel_arrow_head"
-      },
-      {
-        "item": "overgeared:steel_arrow"
-      },
-      {
-        "item": "metalbundles:diamond_bundle"
-      },
-      {
-        "item": "metalbarrels:silver_to_crystal"
-      },
-      {
-        "item": "metalbarrels:diamond_barrel"
-      },
-      {
-        "item": "metalbarrels:obsidian_barrel"
-      },
-      {
-        "item": "metalbarrels:silver_barrel"
-      },
-      {
-        "item": "metalbarrels:crystal_barrel"
-      },
-      {
-        "item": "metalbarrels:silver_to_diamond"
-      },
-      {
-        "item": "metalbarrels:wood_to_diamond"
-      },
-      {
-        "item": "metalbarrels:iron_to_diamond"
-      },
-      {
-        "item": "metalbarrels:copper_to_diamond"
-      },
-      {
-        "item": "metalbarrels:iron_to_obsidian"
-      },
-      {
-        "item": "metalbarrels:gold_to_diamond"
-      },
-      {
-        "item": "metalbarrels:gold_to_obsidian"
-      },
-      {
-        "item": "metalbarrels:copper_to_obsidian"
-      },
-      {
-        "item": "metalbarrels:diamond_to_obsidian"
-      }
-    ],
-    "tagList": [
-      "c:ores/jade",
-      "c:gems/jade",
-      "c:coal_coke",
-      "c:storage_blocks/jade",
-      "c:storage_blocks/steel",
-      "c:ingots/steel",
-      "c:rods/steel",
-      "c:gears/steel",
-      "c:plates/steel",
-      "c:nuggets/steel",
-      "c:dusts/steel"
-    ],
-    "modList": [
-      "goety",
-      "transmutation"
-    ],
-    "exceptionList": [
-      {
-        "item": "goety:totem_of_roots"
-      },
-      {
-        "item": "goety:ectoplasm"
-      },
-      {
-        "item": "goety:highrock"
-      },
-      {
-        "item": "goety:polished_highrock"
-      },
-      {
-        "item": "goety:highrock_bricks"
-      },
-      {
-        "item": "goety:highrock_indented_bricks"
-      },
-      {
-        "item": "goety:snowy_highrock_bricks_slight"
-      },
-      {
-        "item": "goety:snowy_highrock_bricks"
-      },
-      {
-        "item": "goety:gold_indented_highrock_bricks"
-      },
-      {
-        "item": "goety:gold_chiseled_highrock_bricks"
-      },
-      {
-        "item": "goety:silt_highrock"
-      },
-      {
-        "item": "goety:red_moss_highrock"
-      },
-      {
-        "item": "goety:highrock_slab"
-      },
-      {
-        "item": "goety:polished_highrock_slab"
-      },
-      {
-        "item": "goety:highrock_brick_slab"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_slight_slab"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_slab"
-      },
-      {
-        "item": "goety:silt_highrock_slab"
-      },
-      {
-        "item": "goety:highrock_stairs"
-      },
-      {
-        "item": "goety:polished_highrock_stairs"
-      },
-      {
-        "item": "goety:highrock_brick_stairs"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_slight_stairs"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_stairs"
-      },
-      {
-        "item": "goety:highrock_wall"
-      },
-      {
-        "item": "goety:polished_highrock_wall"
-      },
-      {
-        "item": "goety:highrock_brick_wall"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_slight_wall"
-      },
-      {
-        "item": "goety:snowy_highrock_brick_wall"
-      },
-      {
-        "item": "goety:marble"
-      },
-      {
-        "item": "goety:cracked_marble"
-      },
-      {
-        "item": "goety:gold_arch_marble"
-      },
-      {
-        "item": "goety:gold_banded_marble"
-      },
-      {
-        "item": "goety:gold_holder_marble"
-      },
-      {
-        "item": "goety:gold_covered_marble"
-      },
-      {
-        "item": "goety:gold_plated_marble"
-      },
-      {
-        "item": "goety:slate_marble"
-      },
-      {
-        "item": "goety:worn_slate_marble"
-      },
-      {
-        "item": "goety:weathered_slate_marble"
-      },
-      {
-        "item": "goety:washed_slate_marble"
-      },
-      {
-        "item": "goety:slate_connected_marble"
-      },
-      {
-        "item": "goety:slate_patterned_marble"
-      },
-      {
-        "item": "goety:slate_cornered_marble"
-      },
-      {
-        "item": "goety:slate_glazed_marble"
-      },
-      {
-        "item": "goety:silt_marble_slight"
-      },
-      {
-        "item": "goety:silt_marble"
-      },
-      {
-        "item": "goety:silt_marble_heavy"
-      },
-      {
-        "item": "goety:silt_slate_marble"
-      },
-      {
-        "item": "goety:marble_slab"
-      },
-      {
-        "item": "goety:cracked_marble_slab"
-      },
-      {
-        "item": "goety:smooth_marble_slab"
-      },
-      {
-        "item": "goety:slate_marble_slab"
-      },
-      {
-        "item": "goety:marble_stairs"
-      },
-      {
-        "item": "goety:slate_marble_stairs"
-      },
-      {
-        "item": "goety:philosophers_stone"
-      },
-      {
-        "item": "goety:philosophers_mace"
-      }
-    ],
-    "recipeList": [
-      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_cokebrick",
-      "immersiveengineering:crafting/cokebrick",
-      "immersiveengineering:crafting/cokebrick_to_slab",
-      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_blastbrick",
-      "immersiveengineering:crafting/blastbrick",
-      "immersiveengineering:crafting/blastbrick_to_slab",
-      "decursio_companion:slabs_to_blocks/immersiveengineering/slab_alloybrick",
-      "immersiveengineering:crafting/alloybrick",
-      "immersiveengineering:crafting/alloybrick_to_slab"
-    ],
-    "recipeExceptionList": [],
-    "structureList": [],
-    "dimensionList": [],
-    "mobList": [],
-    "containerList": [],
-    "blockReplacementList": [
-      {
-        "replacement": "minecraft:stone",
-        "tag": "c:ores/jade"
-      }
-    ],
-    "name": "goety"
-  },
-  "Settings": {
-    "advancedTooltips": "ADVANCED",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "goety",
+        "fluidList": [],
+        "itemList": [
+            {
+                "item": "immersiveengineering:cokebrick"
+            },
+            {
+                "item": "immersiveengineering:slab_cokebrick"
+            },
+            {
+                "item": "immersiveengineering:blastbrick"
+            },
+            {
+                "item": "immersiveengineering:slab_blastbrick"
+            },
+            {
+                "item": "immersiveengineering:blast_furnace"
+            },
+            {
+                "item": "immersiveengineering:coke_oven"
+            },
+            {
+                "item": "immersiveengineering:alloybrick"
+            },
+            {
+                "item": "immersiveengineering:slab_alloybrick"
+            },
+            {
+                "item": "immersiveengineering:alloy_smelter"
+            },
+            {
+                "item": "thaumaturge:thaumonomicon"
+            },
+            {
+                "item": "thaumaturge:essentia_crystal"
+            },
+            {
+                "item": "immersiveengineering:stick_treated"
+            },
+            {
+                "item": "immersiveengineering:treated_fence"
+            },
+            {
+                "item": "immersiveengineering:treated_fence_gate"
+            },
+            {
+                "item": "immersiveengineering:treated_wood_horizontal"
+            },
+            {
+                "item": "immersiveengineering:slab_treated_wood_horizontal"
+            },
+            {
+                "item": "immersiveengineering:stairs_treated_wood_horizontal"
+            },
+            {
+                "item": "immersiveengineering:treated_wood_vertical"
+            },
+            {
+                "item": "immersiveengineering:slab_treated_wood_vertical"
+            },
+            {
+                "item": "immersiveengineering:treated_door"
+            },
+            {
+                "item": "immersiveengineering:treated_trapdoor"
+            },
+            {
+                "item": "immersiveengineering:treated_door_framed"
+            },
+            {
+                "item": "immersiveengineering:treated_trapdoor_framed"
+            },
+            {
+                "item": "immersiveengineering:treated_window"
+            },
+            {
+                "item": "immersiveengineering:stairs_treated_wood_vertical"
+            },
+            {
+                "item": "immersiveengineering:treated_wood_packaged"
+            },
+            {
+                "item": "immersiveengineering:slab_treated_wood_packaged"
+            },
+            {
+                "item": "immersiveengineering:stairs_treated_wood_packaged"
+            },
+            {
+                "item": "immersiveengineering:treated_wood_sign"
+            },
+            {
+                "item": "immersiveengineering:treated_wood_hanging_sign"
+            },
+            {
+                "item": "minecraft:enchanting_table"
+            },
+            {
+                "item": "minecraft:diamond_shovel"
+            },
+            {
+                "item": "minecraft:diamond_sword"
+            },
+            {
+                "item": "minecraft:diamond_pickaxe"
+            },
+            {
+                "item": "minecraft:diamond_axe"
+            },
+            {
+                "item": "minecraft:diamond_hoe"
+            },
+            {
+                "item": "minecraft:diamond_helmet"
+            },
+            {
+                "item": "minecraft:diamond_chestplate"
+            },
+            {
+                "item": "minecraft:diamond_leggings"
+            },
+            {
+                "item": "minecraft:diamond_boots"
+            },
+            {
+                "item": "overgeared:diamond_upgrade_smithing_template"
+            },
+            {
+                "item": "overgeared:steel_arrow_head"
+            },
+            {
+                "item": "overgeared:steel_arrow"
+            },
+            {
+                "item": "metalbundles:diamond_bundle"
+            },
+            {
+                "item": "metalbarrels:silver_to_crystal"
+            },
+            {
+                "item": "metalbarrels:diamond_barrel"
+            },
+            {
+                "item": "metalbarrels:obsidian_barrel"
+            },
+            {
+                "item": "metalbarrels:silver_barrel"
+            },
+            {
+                "item": "metalbarrels:crystal_barrel"
+            },
+            {
+                "item": "metalbarrels:silver_to_diamond"
+            },
+            {
+                "item": "metalbarrels:wood_to_diamond"
+            },
+            {
+                "item": "metalbarrels:iron_to_diamond"
+            },
+            {
+                "item": "metalbarrels:copper_to_diamond"
+            },
+            {
+                "item": "metalbarrels:iron_to_obsidian"
+            },
+            {
+                "item": "metalbarrels:gold_to_diamond"
+            },
+            {
+                "item": "metalbarrels:gold_to_obsidian"
+            },
+            {
+                "item": "metalbarrels:copper_to_obsidian"
+            },
+            {
+                "item": "metalbarrels:diamond_to_obsidian"
+            }
+        ],
+        "tagList": [
+            "c:ores/jade",
+            "c:gems/jade",
+            "c:coal_coke",
+            "c:storage_blocks/jade",
+            "c:storage_blocks/steel",
+            "c:ingots/steel",
+            "c:rods/steel",
+            "c:gears/steel",
+            "c:plates/steel",
+            "c:nuggets/steel",
+            "c:dusts/steel"
+        ],
+        "modList": [
+            "goety",
+            "transmutation"
+        ],
+        "exceptionList": [
+            {
+                "item": "goety:totem_of_roots"
+            },
+            {
+                "item": "goety:ectoplasm"
+            },
+            {
+                "item": "goety:highrock"
+            },
+            {
+                "item": "goety:polished_highrock"
+            },
+            {
+                "item": "goety:highrock_bricks"
+            },
+            {
+                "item": "goety:highrock_indented_bricks"
+            },
+            {
+                "item": "goety:snowy_highrock_bricks_slight"
+            },
+            {
+                "item": "goety:snowy_highrock_bricks"
+            },
+            {
+                "item": "goety:gold_indented_highrock_bricks"
+            },
+            {
+                "item": "goety:gold_chiseled_highrock_bricks"
+            },
+            {
+                "item": "goety:silt_highrock"
+            },
+            {
+                "item": "goety:red_moss_highrock"
+            },
+            {
+                "item": "goety:highrock_slab"
+            },
+            {
+                "item": "goety:polished_highrock_slab"
+            },
+            {
+                "item": "goety:highrock_brick_slab"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_slight_slab"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_slab"
+            },
+            {
+                "item": "goety:silt_highrock_slab"
+            },
+            {
+                "item": "goety:highrock_stairs"
+            },
+            {
+                "item": "goety:polished_highrock_stairs"
+            },
+            {
+                "item": "goety:highrock_brick_stairs"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_slight_stairs"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_stairs"
+            },
+            {
+                "item": "goety:highrock_wall"
+            },
+            {
+                "item": "goety:polished_highrock_wall"
+            },
+            {
+                "item": "goety:highrock_brick_wall"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_slight_wall"
+            },
+            {
+                "item": "goety:snowy_highrock_brick_wall"
+            },
+            {
+                "item": "goety:marble"
+            },
+            {
+                "item": "goety:cracked_marble"
+            },
+            {
+                "item": "goety:gold_arch_marble"
+            },
+            {
+                "item": "goety:gold_banded_marble"
+            },
+            {
+                "item": "goety:gold_holder_marble"
+            },
+            {
+                "item": "goety:gold_covered_marble"
+            },
+            {
+                "item": "goety:gold_plated_marble"
+            },
+            {
+                "item": "goety:slate_marble"
+            },
+            {
+                "item": "goety:worn_slate_marble"
+            },
+            {
+                "item": "goety:weathered_slate_marble"
+            },
+            {
+                "item": "goety:washed_slate_marble"
+            },
+            {
+                "item": "goety:slate_connected_marble"
+            },
+            {
+                "item": "goety:slate_patterned_marble"
+            },
+            {
+                "item": "goety:slate_cornered_marble"
+            },
+            {
+                "item": "goety:slate_glazed_marble"
+            },
+            {
+                "item": "goety:silt_marble_slight"
+            },
+            {
+                "item": "goety:silt_marble"
+            },
+            {
+                "item": "goety:silt_marble_heavy"
+            },
+            {
+                "item": "goety:silt_slate_marble"
+            },
+            {
+                "item": "goety:marble_slab"
+            },
+            {
+                "item": "goety:cracked_marble_slab"
+            },
+            {
+                "item": "goety:smooth_marble_slab"
+            },
+            {
+                "item": "goety:slate_marble_slab"
+            },
+            {
+                "item": "goety:marble_stairs"
+            },
+            {
+                "item": "goety:slate_marble_stairs"
+            },
+            {
+                "item": "goety:philosophers_stone"
+            },
+            {
+                "item": "goety:philosophers_mace"
+            }
+        ],
+        "recipeExceptionList": [],
+        "structureList": [],
+        "dimensionList": [],
+        "mobList": [],
+        "containerList": [],
+        "blockReplacementList": [
+            {
+                "replacement": "minecraft:stone",
+                "tag": "c:ores/jade"
+            }
+        ],
+        "name": "goety",
+        "recipeList": [
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_cokebrick",
+            "immersiveengineering:crafting/cokebrick",
+            "immersiveengineering:crafting/cokebrick_to_slab",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_blastbrick",
+            "immersiveengineering:crafting/blastbrick",
+            "immersiveengineering:crafting/blastbrick_to_slab",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_alloybrick",
+            "immersiveengineering:crafting/alloybrick",
+            "immersiveengineering:crafting/alloybrick_to_slab",
+            "ad_astra:steel_ingot_from_steel_block",
+            "ad_astra:steel_nugget",
+            "decursio_companion:shaped/cursed_infuser",
+            "decursio_companion:shaped/diamond_upgrade_smithing_template",
+            "decursio_companion:shaped/empty_soul_jar",
+            "decursio_companion:shaped/flame_capture",
+            "decursio_companion:shaped/forbidden_scroll",
+            "decursio_companion:shaped/transmutation_table",
+            "decursio_companion:shaped/witch_cauldron",
+            "decursio_companion:shapeless/eldritch_covalence_dust",
+            "decursio_companion:shapeless/mundane_covalence_dust",
+            "decursio_companion:shapeless/mystical_covalence_dust",
+            "decursio_companion:shapeless/thaumonomicon",
+            "decursio_companion:slabs_to_blocks/goety/chorus_grass_block_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_grass_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_slab",
+            "decursio_companion:slabs_to_blocks/goety/chorus_wood_slab",
+            "decursio_companion:slabs_to_blocks/goety/cobbled_end_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/cobbled_ominous_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/cobbled_siltstone_slab",
+            "decursio_companion:slabs_to_blocks/goety/compacted_pine_slab",
+            "decursio_companion:slabs_to_blocks/goety/compacted_windswept_slab",
+            "decursio_companion:slabs_to_blocks/goety/corrupt_chorus_slab",
+            "decursio_companion:slabs_to_blocks/goety/cracked_crag_pavement_slab",
+            "decursio_companion:slabs_to_blocks/goety/crag_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/crag_pavement_slab",
+            "decursio_companion:slabs_to_blocks/goety/crag_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/cragrocks_slab",
+            "decursio_companion:slabs_to_blocks/goety/crypt_bricks_slab",
+            "decursio_companion:slabs_to_blocks/goety/crypt_stone_polished_slab",
+            "decursio_companion:slabs_to_blocks/goety/crypt_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/crypt_tiles_slab",
+            "decursio_companion:slabs_to_blocks/goety/dark_dirt_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_basalt_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_basalt_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_dirt_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_mud_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_rock_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_rock_slab",
+            "decursio_companion:slabs_to_blocks/goety/end_stone_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/haunted_slab",
+            "decursio_companion:slabs_to_blocks/goety/indented_gold_slab",
+            "decursio_companion:slabs_to_blocks/goety/jade_slab",
+            "decursio_companion:slabs_to_blocks/goety/mossy_cragrocks_heavy_slab",
+            "decursio_companion:slabs_to_blocks/goety/mossy_cragrocks_slab",
+            "decursio_companion:slabs_to_blocks/goety/mossy_cragrocks_slight_slab",
+            "decursio_companion:slabs_to_blocks/goety/ominous_stone_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/ominous_stone_pavement_slab",
+            "decursio_companion:slabs_to_blocks/goety/ominous_stone_pillar_slab",
+            "decursio_companion:slabs_to_blocks/goety/ominous_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/ominous_stone_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/pine_slab",
+            "decursio_companion:slabs_to_blocks/goety/polished_dark_ominous_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/polished_ominous_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/red_moss_slab",
+            "decursio_companion:slabs_to_blocks/goety/rotten_slab",
+            "decursio_companion:slabs_to_blocks/goety/shade_bricks_slab",
+            "decursio_companion:slabs_to_blocks/goety/shade_stone_bricks_slab",
+            "decursio_companion:slabs_to_blocks/goety/shade_stone_polished_slab",
+            "decursio_companion:slabs_to_blocks/goety/shade_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/shade_tiles_slab",
+            "decursio_companion:slabs_to_blocks/goety/silt_jade_slab",
+            "decursio_companion:slabs_to_blocks/goety/siltstone_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/siltstone_pavement_slab",
+            "decursio_companion:slabs_to_blocks/goety/siltstone_slab",
+            "decursio_companion:slabs_to_blocks/goety/siltstone_tile_slab",
+            "decursio_companion:slabs_to_blocks/goety/sky_wood_slab",
+            "decursio_companion:slabs_to_blocks/goety/smooth_end_stone_slab",
+            "decursio_companion:slabs_to_blocks/goety/smooth_siltstone_slab",
+            "decursio_companion:slabs_to_blocks/goety/snow_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_cobbled_siltstone_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_crag_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_jade_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_red_moss_heavy_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_red_moss_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_red_moss_slight_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_siltstone_brick_slab",
+            "decursio_companion:slabs_to_blocks/goety/snowy_siltstone_brick_slight_slab",
+            "decursio_companion:slabs_to_blocks/goety/steep_slab",
+            "decursio_companion:slabs_to_blocks/goety/steep_wood_slab",
+            "decursio_companion:slabs_to_blocks/goety/windswept_slab",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_storage_steel",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_treated_wood_horizontal",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_treated_wood_packaged",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_treated_wood_vertical",
+            "goety:amethyst_necklace",
+            "goety:apparition_door",
+            "goety:arca_compass",
+            "goety:awakened_emerald_block",
+            "goety:blackstone_brazier",
+            "goety:blackstone_soul_brazier",
+            "goety:blackstone_throne",
+            "goety:blast_fungus",
+            "goety:blazing_horn",
+            "goety:brew_bag",
+            "goety:brick_brazier",
+            "goety:brick_soul_brazier",
+            "goety:cauldron_ladle",
+            "goety:chorus/blooming_chorus_wood",
+            "goety:chorus/blossoming_chorus_wood",
+            "goety:chorus/chorus_boat",
+            "goety:chorus/chorus_bookshelf",
+            "goety:chorus/chorus_bookshelf2",
+            "goety:chorus/chorus_button",
+            "goety:chorus/chorus_chest",
+            "goety:chorus/chorus_chest_boat",
+            "goety:chorus/chorus_chest2",
+            "goety:chorus/chorus_door",
+            "goety:chorus/chorus_fence",
+            "goety:chorus/chorus_fence_gate",
+            "goety:chorus/chorus_grass_block",
+            "goety:chorus/chorus_grass_block_slab",
+            "goety:chorus/chorus_grass_block2",
+            "goety:chorus/chorus_grass_dirt",
+            "goety:chorus/chorus_grass_slab",
+            "goety:chorus/chorus_growth",
+            "goety:chorus/chorus_hanging_sign",
+            "goety:chorus/chorus_planks",
+            "goety:chorus/chorus_pressure_plate",
+            "goety:chorus/chorus_sapling",
+            "goety:chorus/chorus_sign",
+            "goety:chorus/chorus_slab",
+            "goety:chorus/chorus_stairs",
+            "goety:chorus/chorus_trapdoor",
+            "goety:chorus/chorus_wood",
+            "goety:chorus/chorus_wood_slab",
+            "goety:chorus/chorus_wood_stairs",
+            "goety:chorus/cobbled_chorus_grass_block",
+            "goety:chorus/soiled_chorus_planks",
+            "goety:chorus/soiled_chorus_planks_heavy",
+            "goety:chorus/studded_chorus_wood",
+            "goety:chorus/thatched_chorus_planks",
+            "goety:chorus/trapped_chorus_chest",
+            "goety:cobbled_dark_dirt",
+            "goety:cobbled_dirt",
+            "goety:command_horn",
+            "goety:corrupt_chorus/corrupt_chorus_boat",
+            "goety:corrupt_chorus/corrupt_chorus_bookshelf",
+            "goety:corrupt_chorus/corrupt_chorus_bookshelf2",
+            "goety:corrupt_chorus/corrupt_chorus_button",
+            "goety:corrupt_chorus/corrupt_chorus_chest",
+            "goety:corrupt_chorus/corrupt_chorus_chest_boat",
+            "goety:corrupt_chorus/corrupt_chorus_chest2",
+            "goety:corrupt_chorus/corrupt_chorus_door",
+            "goety:corrupt_chorus/corrupt_chorus_fence",
+            "goety:corrupt_chorus/corrupt_chorus_fence_gate",
+            "goety:corrupt_chorus/corrupt_chorus_hanging_sign",
+            "goety:corrupt_chorus/corrupt_chorus_planks",
+            "goety:corrupt_chorus/corrupt_chorus_pressure_plate",
+            "goety:corrupt_chorus/corrupt_chorus_sign",
+            "goety:corrupt_chorus/corrupt_chorus_slab",
+            "goety:corrupt_chorus/corrupt_chorus_stairs",
+            "goety:corrupt_chorus/corrupt_chorus_trapdoor",
+            "goety:corrupt_chorus/corrupt_chorus_wood",
+            "goety:corrupt_chorus/soiled_corrupt_chorus_planks",
+            "goety:corrupt_chorus/trapped_corrupt_chorus_chest",
+            "goety:crag/braced_crag_tile_pillar",
+            "goety:crag/cracked_crag_pavement_slab",
+            "goety:crag/crag_brick_slab",
+            "goety:crag/crag_brick_stairs",
+            "goety:crag/crag_brick_wall",
+            "goety:crag/crag_bricks",
+            "goety:crag/crag_pavement_slab",
+            "goety:crag/crag_tile_slab",
+            "goety:crag/crag_tile_stairs",
+            "goety:crag/crag_tile_wall",
+            "goety:crag/crag_tiles",
+            "goety:crag/cragrocks",
+            "goety:crag/cragrocks_fence",
+            "goety:crag/cragrocks_slab",
+            "goety:crag/cragrocks_stairs",
+            "goety:crag/cragrocks_wall",
+            "goety:crag/mossy_crag_pavement",
+            "goety:crag/mossy_crag_pavement_heavy",
+            "goety:crag/mossy_crag_tiles",
+            "goety:crag/mossy_crag_tiles_slight",
+            "goety:crag/mossy_cragrocks",
+            "goety:crag/mossy_cragrocks_heavy",
+            "goety:crag/mossy_cragrocks_heavy_slab",
+            "goety:crag/mossy_cragrocks_slab",
+            "goety:crag/mossy_cragrocks_slight",
+            "goety:crag/mossy_cragrocks_slight_slab",
+            "goety:crag/silt_studded_crag_tiles",
+            "goety:crag/snowy_crag_brick_slab",
+            "goety:crag/snowy_crag_brick_stairs",
+            "goety:crag/snowy_crag_brick_wall",
+            "goety:crag/snowy_crag_bricks",
+            "goety:crag/snowy_crag_pavement",
+            "goety:creeper_totem",
+            "goety:cross_banner_pattern",
+            "goety:crypt/crypt_bricks",
+            "goety:crypt/crypt_bricks_slab",
+            "goety:crypt/crypt_bricks_stairs",
+            "goety:crypt/crypt_bricks_wall",
+            "goety:crypt/crypt_pillar",
+            "goety:crypt/crypt_plinth",
+            "goety:crypt/crypt_stone_chiseled",
+            "goety:crypt/crypt_stone_polished_slab",
+            "goety:crypt/crypt_stone_polished_stairs",
+            "goety:crypt/crypt_stone_polished_wall",
+            "goety:crypt/crypt_stone_slab",
+            "goety:crypt/crypt_stone_stairs",
+            "goety:crypt/crypt_tiles",
+            "goety:crypt/crypt_tiles_slab",
+            "goety:crypt/crypt_tiles_stairs",
+            "goety:crypt/crypt_tiles_wall",
+            "goety:crypt_sarcophagus",
+            "goety:crypt_stone_craft",
+            "goety:cryptic_eye",
+            "goety:cursed_bars",
+            "goety:cursed_cage",
+            "goety:cursed_ingot_craft",
+            "goety:cursed_ingot_craft_dd",
+            "goety:cursed_ingot_craft_dnl",
+            "goety:cursed_ingot_from_block",
+            "goety:cursed_metal_block",
+            "goety:cursed_metal_grate",
+            "goety:dark/dark_anvil",
+            "goety:dark/dark_axe",
+            "goety:dark/dark_hoe",
+            "goety:dark/dark_ingot_from_block",
+            "goety:dark/dark_metal_block",
+            "goety:dark/dark_pickaxe",
+            "goety:dark/dark_shovel",
+            "goety:dark/dark_sword",
+            "goety:dark_altar",
+            "goety:dark_altar_blackstone",
+            "goety:dark_altar_crypt_stone",
+            "goety:dark_altar_deepslate",
+            "goety:dark_altar_end_stone",
+            "goety:dark_altar_highrock",
+            "goety:dark_altar_marble",
+            "goety:dark_altar_nether_brick",
+            "goety:dark_altar_ominous_stone",
+            "goety:dark_altar_prismarine",
+            "goety:dark_altar_stone",
+            "goety:dark_crown",
+            "goety:dark_dirt",
+            "goety:dark_dirt_slab",
+            "goety:dark_hat",
+            "goety:dark_mold_block",
+            "goety:dark_robe",
+            "goety:dark_scroll",
+            "goety:dark_wand",
+            "goety:deepslate_brazier",
+            "goety:deepslate_sarcophagus",
+            "goety:deepslate_soul_brazier",
+            "goety:deepslate_throne",
+            "goety:detritus",
+            "goety:detritus_dust",
+            "goety:diamond_ice_axe",
+            "goety:diamond_mold_block",
+            "goety:end/big_end_stone_bricks",
+            "goety:end/bottom_dirty_end_basalt",
+            "goety:end/bottom_soiled_end_basalt",
+            "goety:end/chiseled_end_stone",
+            "goety:end/chiseled_end_stone_bricks",
+            "goety:end/chorus_end_stone_pillar",
+            "goety:end/cobbled_end_stone_slab",
+            "goety:end/cobbled_end_stone_stairs",
+            "goety:end/cobbled_end_stone_wall",
+            "goety:end/dirty_cobbled_end_stone",
+            "goety:end/dirty_cobbled_end_stone_heavy",
+            "goety:end/dirty_end_basalt",
+            "goety:end/dirty_end_limestone",
+            "goety:end/dirty_end_limestone_slight",
+            "goety:end/dirty_end_rock",
+            "goety:end/end_basalt_brick_slab",
+            "goety:end/end_basalt_brick_stairs",
+            "goety:end/end_basalt_bricks",
+            "goety:end/end_basalt_slab",
+            "goety:end/end_basalt_stairs",
+            "goety:end/end_dirt",
+            "goety:end/end_dirt_slab",
+            "goety:end/end_growth_block",
+            "goety:end/end_limestone",
+            "goety:end/end_limestone_growth",
+            "goety:end/end_limestone_slab",
+            "goety:end/end_limestone_stairs",
+            "goety:end/end_mud_slab",
+            "goety:end/end_rock_brick_fence",
+            "goety:end/end_rock_brick_slab",
+            "goety:end/end_rock_brick_stairs",
+            "goety:end/end_rock_brick_wall",
+            "goety:end/end_rock_bricks",
+            "goety:end/end_rock_chiseled",
+            "goety:end/end_rock_slab",
+            "goety:end/end_rock_slate",
+            "goety:end/end_rock_stairs",
+            "goety:end/end_rod_block",
+            "goety:end/end_soil_debris",
+            "goety:end/end_stone_pillar",
+            "goety:end/end_stone_slab",
+            "goety:end/end_stone_slate",
+            "goety:end/end_stone_slate_rock",
+            "goety:end/end_stone_tile_slab",
+            "goety:end/end_stone_tile_stairs",
+            "goety:end/end_stone_tiles",
+            "goety:end/grassy_cobbled_end_stone",
+            "goety:end/grassy_end_basalt",
+            "goety:end/grassy_end_limestone",
+            "goety:end/grassy_end_rock",
+            "goety:end/grassy_end_rock_bricks",
+            "goety:end/grassy_end_stone_bricks",
+            "goety:end/grassy_end_stone_bricks_heavy",
+            "goety:end/grassy_end_stone_tiles",
+            "goety:end/grassy_purpur_block",
+            "goety:end/grassy_smooth_end_stone",
+            "goety:end/grassy_smooth_end_stone_heavy",
+            "goety:end/grown_cobbled_end_stone",
+            "goety:end/grown_end_rock",
+            "goety:end/infused_end_stone_pillar",
+            "goety:end/messy_end_stone_bricks",
+            "goety:end/mixed_end_limestone",
+            "goety:end/mixed_end_stone",
+            "goety:end/muddy_smooth_end_stone",
+            "goety:end/smooth_end_basalt_bricks",
+            "goety:end/smooth_end_stone_fence",
+            "goety:end/smooth_end_stone_slab",
+            "goety:end/smooth_end_stone_stairs",
+            "goety:end/smooth_end_stone_wall",
+            "goety:end/soiled_cobbled_end_stone",
+            "goety:end/soiled_cobbled_end_stone_heavy",
+            "goety:end/soiled_cobbled_end_stone_slight",
+            "goety:end/soiled_end_basalt",
+            "goety:end/soiled_end_basalt_bricks",
+            "goety:end/soiled_end_basalt_slight",
+            "goety:end/soiled_end_dirt",
+            "goety:end/soiled_end_limestone",
+            "goety:end/soiled_end_rock",
+            "goety:end/soiled_end_rock_bricks",
+            "goety:end/soiled_end_rock_chiseled",
+            "goety:end/soiled_end_stone_bricks",
+            "goety:end/soiled_end_stone_bricks_heavy",
+            "goety:end/soiled_end_stone_bricks_slight",
+            "goety:end/soiled_end_stone_tiles",
+            "goety:end/soiled_purpur_block",
+            "goety:end/top_dirty_end_basalt",
+            "goety:end/top_soiled_end_basalt",
+            "goety:end_floating_lantern",
+            "goety:end_lamp",
+            "goety:end_standing_lantern",
+            "goety:end_wall_lantern",
+            "goety:fanged_dagger",
+            "goety:flying_ointment_revelation",
+            "goety:focus/biting_focus",
+            "goety:focus/bombardment_focus",
+            "goety:focus/burrowing_focus",
+            "goety:focus/charge_focus",
+            "goety:focus/chilling_focus",
+            "goety:focus/command_focus",
+            "goety:focus/crafting_focus",
+            "goety:focus/cushion_focus",
+            "goety:focus/electrocute_focus",
+            "goety:focus/fireball_focus",
+            "goety:focus/hunting_focus",
+            "goety:focus/ignite_focus",
+            "goety:focus/illuminate_focus",
+            "goety:focus/mauling_focus",
+            "goety:focus/ministrous_focus",
+            "goety:focus/pulverize_focus",
+            "goety:focus/quaking_focus",
+            "goety:focus/rotation_focus",
+            "goety:focus/scatter_focus",
+            "goety:focus/sensing_focus",
+            "goety:focus/shocking_focus",
+            "goety:focus/shredding_focus",
+            "goety:focus/sprightly_focus",
+            "goety:focus/steaming_focus",
+            "goety:focus/surging_focus",
+            "goety:focus/swarm_focus",
+            "goety:focus/teeth_focus",
+            "goety:focus/thunderbolt_focus",
+            "goety:focus/updraft_focus",
+            "goety:focus_bag",
+            "goety:focus_pack",
+            "goety:forbidden_fragment",
+            "goety:forbidden_grass",
+            "goety:forbidden_piece_2",
+            "goety:freezing_lamp",
+            "goety:frosted_throne",
+            "goety:frosty_carpet",
+            "goety:frosty_carpet_corner",
+            "goety:frosty_carpet_edge",
+            "goety:frosty_carpet_inner_corner",
+            "goety:gale_banner_pattern",
+            "goety:geo_robe",
+            "goety:gold_candelabra",
+            "goety:gold_candlestick",
+            "goety:gold_chandelier",
+            "goety:gold_dungeon_chain",
+            "goety:gold_dungeon_torch",
+            "goety:grave_soil",
+            "goety:grimoire_of_goodwill",
+            "goety:grimoire_of_grounding",
+            "goety:grimoire_of_grudges",
+            "goety:half_jade_crystal_lamp",
+            "goety:haunted/dark_pressure_plate",
+            "goety:haunted/haunted_boat",
+            "goety:haunted/haunted_bookshelf",
+            "goety:haunted/haunted_bookshelf2",
+            "goety:haunted/haunted_button",
+            "goety:haunted/haunted_chest",
+            "goety:haunted/haunted_chest_boat",
+            "goety:haunted/haunted_chest2",
+            "goety:haunted/haunted_door",
+            "goety:haunted/haunted_fence",
+            "goety:haunted/haunted_fence_gate",
+            "goety:haunted/haunted_hanging_sign",
+            "goety:haunted/haunted_lamp",
+            "goety:haunted/haunted_planks",
+            "goety:haunted/haunted_pressure_plate",
+            "goety:haunted/haunted_sign",
+            "goety:haunted/haunted_slab",
+            "goety:haunted/haunted_stairs",
+            "goety:haunted/haunted_trapdoor",
+            "goety:haunted/haunted_wood",
+            "goety:haunted/trapped_haunted_chest",
+            "goety:haunted_glass",
+            "goety:haunted_glass_mob",
+            "goety:haunted_glass_mob_tinted",
+            "goety:haunted_glass_mob_tinted2",
+            "goety:haunted_glass_tinted",
+            "goety:haunted_glass_tinted2",
+            "goety:haunted_glass2",
+            "goety:haunted_painting",
+            "goety:highrock_throne",
+            "goety:ice_bouquet_trap",
+            "goety:ill_bomb",
+            "goety:ill_bomb_shard",
+            "goety:illusion_robe",
+            "goety:indented_gold/carved_indented_gold",
+            "goety:indented_gold/chiseled_indented_gold",
+            "goety:indented_gold/indented_gold_slab",
+            "goety:indented_gold/indented_gold_stairs",
+            "goety:indented_gold/indented_gold_wall",
+            "goety:iron_dungeon_chain",
+            "goety:iron_dungeon_torch",
+            "goety:iron_ice_axe",
+            "goety:jade_block",
+            "goety:jade_crystal_lamp",
+            "goety:jade_from_block",
+            "goety:jade_light",
+            "goety:jade_pillar",
+            "goety:jade_slab",
+            "goety:jade_stairs",
+            "goety:jade_tiles",
+            "goety:magic_emerald_from_block",
+            "goety:mandala",
+            "goety:marble/marble_brazier",
+            "goety:marble/marble_soul_brazier",
+            "goety:marble_throne",
+            "goety:marble_wind_blower",
+            "goety:marsh/marsh_boat",
+            "goety:marsh/marsh_bookshelf",
+            "goety:marsh/marsh_bookshelf2",
+            "goety:marsh/marsh_button",
+            "goety:marsh/marsh_chest",
+            "goety:marsh/marsh_chest_boat",
+            "goety:marsh/marsh_chest2",
+            "goety:marsh/marsh_door",
+            "goety:marsh/marsh_fence",
+            "goety:marsh/marsh_fence_gate",
+            "goety:marsh/marsh_hanging_sign",
+            "goety:marsh/marsh_planks",
+            "goety:marsh/marsh_pressure_plate",
+            "goety:marsh/marsh_sign",
+            "goety:marsh/marsh_slab",
+            "goety:marsh/marsh_stairs",
+            "goety:marsh/marsh_trapdoor",
+            "goety:marsh/marsh_wood",
+            "goety:marsh/trapped_marsh_chest",
+            "goety:moon_banner_pattern",
+            "goety:nether_brick_brazier",
+            "goety:nether_brick_soul_brazier",
+            "goety:ominous/chiseled_ominous_stone",
+            "goety:ominous/chiseled_ominous_stone_bricks",
+            "goety:ominous/chiseled_polished_ominous_stone",
+            "goety:ominous/cobbled_ominous_stone",
+            "goety:ominous/cobbled_ominous_stone_slab",
+            "goety:ominous/cobbled_ominous_stone_stairs",
+            "goety:ominous/cobbled_ominous_stone_wall",
+            "goety:ominous/dirty_ominous_stone",
+            "goety:ominous/dirty_ominous_stone_bricks",
+            "goety:ominous/dirty_ominous_stone_bricks_heavy",
+            "goety:ominous/dirty_ominous_stone_bricks_slight",
+            "goety:ominous/dirty_ominous_stone_pavement",
+            "goety:ominous/dirty_ominous_stone_pavement_heavy",
+            "goety:ominous/dirty_ominous_stone_slight",
+            "goety:ominous/dirty_ominous_stone_tiles",
+            "goety:ominous/dirty_ominous_stone_tiles_heavy",
+            "goety:ominous/dirty_ominous_stone_tiles_slight",
+            "goety:ominous/ominous_brazier_statue",
+            "goety:ominous/ominous_sarcophagus",
+            "goety:ominous/ominous_statue",
+            "goety:ominous/ominous_stone",
+            "goety:ominous/ominous_stone_brazier",
+            "goety:ominous/ominous_stone_bricks",
+            "goety:ominous/ominous_stone_bricks_slab",
+            "goety:ominous/ominous_stone_bricks_stairs",
+            "goety:ominous/ominous_stone_bricks_wall",
+            "goety:ominous/ominous_stone_pavement",
+            "goety:ominous/ominous_stone_pavement_slab",
+            "goety:ominous/ominous_stone_pavement_stairs",
+            "goety:ominous/ominous_stone_pillar",
+            "goety:ominous/ominous_stone_pillar_slab",
+            "goety:ominous/ominous_stone_slab",
+            "goety:ominous/ominous_stone_soul_brazier",
+            "goety:ominous/ominous_stone_stairs",
+            "goety:ominous/ominous_stone_tiles",
+            "goety:ominous/ominous_stone_tiles_slab",
+            "goety:ominous/ominous_stone_tiles_stairs",
+            "goety:ominous/ominous_stone_tiles_wall",
+            "goety:ominous/polished_dark_ominous_stone",
+            "goety:ominous/polished_dark_ominous_stone_slab",
+            "goety:ominous/polished_dark_ominous_stone_stairs",
+            "goety:ominous/polished_dark_ominous_stone_wall",
+            "goety:ominous/polished_ominous_stone",
+            "goety:ominous/polished_ominous_stone_slab",
+            "goety:ominous/polished_ominous_stone_stairs",
+            "goety:ominous/polished_ominous_stone_wall",
+            "goety:ominous/soiled_polished_ominous_stone",
+            "goety:ominous/soiled_polished_ominous_stone_heavy",
+            "goety:ominous_orb",
+            "goety:ominous_saddle",
+            "goety:ominous_saddle_silver",
+            "goety:ominous_shackles",
+            "goety:ominous_shackles_silver",
+            "goety:ominous_throne",
+            "goety:overgrown_roots",
+            "goety:pale_steel_block",
+            "goety:pale_steel_ingot_from_block",
+            "goety:patrol_plan",
+            "goety:pedestal",
+            "goety:pedestal_blackstone",
+            "goety:pedestal_crypt_stone",
+            "goety:pedestal_deepslate",
+            "goety:pedestal_end_stone",
+            "goety:pedestal_highrock",
+            "goety:pedestal_marble",
+            "goety:pedestal_nether_brick",
+            "goety:pedestal_ominous_stone",
+            "goety:pedestal_prismarine",
+            "goety:pedestal_stone",
+            "goety:pine/compacted_pine_planks",
+            "goety:pine/compacted_pine_slab",
+            "goety:pine/pine_boat",
+            "goety:pine/pine_bookshelf",
+            "goety:pine/pine_bookshelf2",
+            "goety:pine/pine_button",
+            "goety:pine/pine_chest",
+            "goety:pine/pine_chest_boat",
+            "goety:pine/pine_chest2",
+            "goety:pine/pine_door",
+            "goety:pine/pine_fence",
+            "goety:pine/pine_fence_gate",
+            "goety:pine/pine_firewood",
+            "goety:pine/pine_hanging_sign",
+            "goety:pine/pine_lantern",
+            "goety:pine/pine_planks",
+            "goety:pine/pine_pressure_plate",
+            "goety:pine/pine_sign",
+            "goety:pine/pine_slab",
+            "goety:pine/pine_stairs",
+            "goety:pine/pine_trapdoor",
+            "goety:pine/pine_wood",
+            "goety:pine/snowy_pine_pillar",
+            "goety:pine/thatched_pine_planks",
+            "goety:pine/trapped_pine_chest",
+            "goety:poison_quill_seed",
+            "goety:polar_crystal",
+            "goety:purpur_end_rod_block",
+            "goety:purpur_lamp",
+            "goety:purpur_wall",
+            "goety:quick_growing_seed",
+            "goety:raiding_chest",
+            "goety:raiding_horn",
+            "goety:red_moss_block",
+            "goety:red_moss_dirt",
+            "goety:red_moss_growth",
+            "goety:red_moss_slab",
+            "goety:reinforced_ice_axe",
+            "goety:repair_putty",
+            "goety:resilience_lotion_revelation",
+            "goety:rotten/rotten_boat",
+            "goety:rotten/rotten_bookshelf",
+            "goety:rotten/rotten_bookshelf2",
+            "goety:rotten/rotten_button",
+            "goety:rotten/rotten_chest",
+            "goety:rotten/rotten_chest_boat",
+            "goety:rotten/rotten_chest2",
+            "goety:rotten/rotten_door",
+            "goety:rotten/rotten_fence",
+            "goety:rotten/rotten_fence_gate",
+            "goety:rotten/rotten_hanging_sign",
+            "goety:rotten/rotten_planks",
+            "goety:rotten/rotten_pressure_plate",
+            "goety:rotten/rotten_sign",
+            "goety:rotten/rotten_slab",
+            "goety:rotten/rotten_stairs",
+            "goety:rotten/rotten_trapdoor",
+            "goety:rotten/rotten_wood",
+            "goety:rotten/trapped_rotten_chest",
+            "goety:royal_carpet",
+            "goety:royal_carpet_corner",
+            "goety:royal_carpet_edge",
+            "goety:royal_carpet_inner_corner",
+            "goety:royal_throne",
+            "goety:rusty_iron_bars",
+            "goety:rusty_iron_grate",
+            "goety:sandstone_sarcophagus",
+            "goety:sculk_converter",
+            "goety:sculk_devourer",
+            "goety:sculk_relay",
+            "goety:shade/shade_brazier",
+            "goety:shade/shade_bricks",
+            "goety:shade/shade_bricks_slab",
+            "goety:shade/shade_bricks_stairs",
+            "goety:shade/shade_bricks_wall",
+            "goety:shade/shade_glass",
+            "goety:shade/shade_glass_pane",
+            "goety:shade/shade_pillar",
+            "goety:shade/shade_sarcophagus",
+            "goety:shade/shade_soul_brazier",
+            "goety:shade/shade_stone_bricks",
+            "goety:shade/shade_stone_bricks_slab",
+            "goety:shade/shade_stone_bricks_stairs",
+            "goety:shade/shade_stone_bricks_wall",
+            "goety:shade/shade_stone_chiseled",
+            "goety:shade/shade_stone_craft",
+            "goety:shade/shade_stone_polished",
+            "goety:shade/shade_stone_polished_slab",
+            "goety:shade/shade_stone_polished_stairs",
+            "goety:shade/shade_stone_slab",
+            "goety:shade/shade_stone_stairs",
+            "goety:shade/shade_tiles",
+            "goety:shade/shade_tiles_slab",
+            "goety:shade/shade_tiles_stairs",
+            "goety:shade_throne",
+            "goety:shadow_essence",
+            "goety:sienna_vine",
+            "goety:silt/blue_siltstone_pillar",
+            "goety:silt/chiseled_siltstone",
+            "goety:silt/chiseled_siltstone_bricks",
+            "goety:silt/cobbled_siltstone_slab",
+            "goety:silt/cobbled_siltstone_stairs",
+            "goety:silt/cobbled_siltstone_wall",
+            "goety:silt/dirty_chiseled_siltstone",
+            "goety:silt/dirty_cobbled_siltstone",
+            "goety:silt/dirty_siltstone",
+            "goety:silt/dirty_siltstone_heavy",
+            "goety:silt/green_siltstone_pillar",
+            "goety:silt/mossy_cobbled_siltstone",
+            "goety:silt/red_moss_siltstone",
+            "goety:silt/red_siltstone_pillar",
+            "goety:silt/silt_jade_slab",
+            "goety:silt/silt_jade_stairs",
+            "goety:silt/silt_jade_tiles",
+            "goety:silt/siltstone_bricks",
+            "goety:silt/siltstone_bricks_slab",
+            "goety:silt/siltstone_bricks_stairs",
+            "goety:silt/siltstone_bricks_wall",
+            "goety:silt/siltstone_craft",
+            "goety:silt/siltstone_pavement",
+            "goety:silt/siltstone_pavement_slab",
+            "goety:silt/siltstone_pavement_stairs",
+            "goety:silt/siltstone_pavement_wall",
+            "goety:silt/siltstone_pillar",
+            "goety:silt/siltstone_slab",
+            "goety:silt/siltstone_stairs",
+            "goety:silt/siltstone_tiles",
+            "goety:silt/siltstone_tiles_slab",
+            "goety:silt/siltstone_tiles_stairs",
+            "goety:silt/siltstone_tiles_wall",
+            "goety:silt/siltstone_wall",
+            "goety:silt/smooth_siltstone",
+            "goety:silt/smooth_siltstone_slab",
+            "goety:silt/smooth_siltstone_stairs",
+            "goety:silt/smooth_siltstone_wall",
+            "goety:silt/snowy_chiseled_siltstone",
+            "goety:silt/snowy_cobbled_siltstone",
+            "goety:silt/snowy_cobbled_siltstone_slab",
+            "goety:silt/snowy_cobbled_siltstone_stairs",
+            "goety:silt/snowy_cobbled_siltstone_wall",
+            "goety:silt/snowy_siltstone",
+            "goety:silt/snowy_siltstone_bricks",
+            "goety:silt/snowy_siltstone_bricks_slab",
+            "goety:silt/snowy_siltstone_bricks_slight",
+            "goety:silt/snowy_siltstone_bricks_slight_slab",
+            "goety:silt/snowy_siltstone_bricks_slight_stairs",
+            "goety:silt/snowy_siltstone_bricks_slight_wall",
+            "goety:silt/snowy_siltstone_bricks_stairs",
+            "goety:silt/snowy_siltstone_bricks_wall",
+            "goety:silt/snowy_siltstone_pillar",
+            "goety:silt/snowy_siltstone_slight",
+            "goety:skull_pile",
+            "goety:sky_wood_planks",
+            "goety:sky_wood_slab",
+            "goety:sky_wood_stairs",
+            "goety:snap_warts",
+            "goety:snap_warts_fungus",
+            "goety:snow_bricks/snow_brick_slab",
+            "goety:snow_bricks/snow_brick_stairs",
+            "goety:snow_bricks/snow_brick_wall",
+            "goety:snow_bricks/snow_bricks",
+            "goety:snowy_dark_dirt",
+            "goety:snowy_dirt",
+            "goety:snowy_jade_slab",
+            "goety:snowy_jade_stairs",
+            "goety:snowy_jade_tiles",
+            "goety:snowy_red_moss_block",
+            "goety:snowy_red_moss_block_heavy",
+            "goety:snowy_red_moss_block_slight",
+            "goety:snowy_red_moss_heavy_slab",
+            "goety:snowy_red_moss_slab",
+            "goety:snowy_red_moss_slight_slab",
+            "goety:soiled_spruce_planks",
+            "goety:soiled_spruce_planks_heavy",
+            "goety:soul_candlestick",
+            "goety:soul_emerald",
+            "goety:soul_healer",
+            "goety:soul_transfer",
+            "goety:spider_nest",
+            "goety:stash_urn",
+            "goety:stash_urn2",
+            "goety:steep/dense_banded_steep_planks",
+            "goety:steep/dense_steep_planks",
+            "goety:steep/lined_steep_wall",
+            "goety:steep/lined_steep_wood",
+            "goety:steep/rimmed_steep_wall",
+            "goety:steep/rimmed_steep_wood",
+            "goety:steep/steep_button",
+            "goety:steep/steep_fence",
+            "goety:steep/steep_fence_gate",
+            "goety:steep/steep_firewood",
+            "goety:steep/steep_lamp",
+            "goety:steep/steep_planks",
+            "goety:steep/steep_pressure_plate",
+            "goety:steep/steep_sconce",
+            "goety:steep/steep_slab",
+            "goety:steep/steep_stairs",
+            "goety:steep/steep_wall",
+            "goety:steep/steep_wood_craft",
+            "goety:steep/steep_wood_slab",
+            "goety:steep/studded_steep_wall",
+            "goety:steep/studded_steep_wood",
+            "goety:stone_brazier",
+            "goety:stone_sarcophagus",
+            "goety:stone_soul_brazier",
+            "goety:stone_throne",
+            "goety:taglock_kit",
+            "goety:totem_of_souls",
+            "goety:totem_replenish",
+            "goety:transfer_scroll",
+            "goety:trapped_raiding_chest",
+            "goety:void_barrel",
+            "goety:void_block",
+            "goety:void_eye",
+            "goety:void_major_spread",
+            "goety:void_minor_spread",
+            "goety:warlock_sash",
+            "goety:warped_wartful_egg",
+            "goety:wartful_egg",
+            "goety:waystone",
+            "goety:weathered_dark_oak_planks",
+            "goety:weathered_dark_oak_slab",
+            "goety:weathered_dark_oak_stairs",
+            "goety:weathered_oak_planks",
+            "goety:weathered_oak_slab",
+            "goety:weathered_oak_stairs",
+            "goety:weathering_dark_oak_planks",
+            "goety:weathering_oak_planks",
+            "goety:wicked_boline",
+            "goety:wind_blower",
+            "goety:windswept/compacted_windswept_planks",
+            "goety:windswept/compacted_windswept_slab",
+            "goety:windswept/snowy_windswept_plank_wall",
+            "goety:windswept/trapped_windswept_chest",
+            "goety:windswept/windswept_boat",
+            "goety:windswept/windswept_bookshelf",
+            "goety:windswept/windswept_bookshelf2",
+            "goety:windswept/windswept_button",
+            "goety:windswept/windswept_chest",
+            "goety:windswept/windswept_chest_boat",
+            "goety:windswept/windswept_chest2",
+            "goety:windswept/windswept_door",
+            "goety:windswept/windswept_fence",
+            "goety:windswept/windswept_fence_gate",
+            "goety:windswept/windswept_hanging_sign",
+            "goety:windswept/windswept_lamp",
+            "goety:windswept/windswept_plank_wall",
+            "goety:windswept/windswept_planks",
+            "goety:windswept/windswept_pressure_plate",
+            "goety:windswept/windswept_sign",
+            "goety:windswept/windswept_slab",
+            "goety:windswept/windswept_stairs",
+            "goety:windswept/windswept_trapdoor",
+            "goety:windswept/windswept_wood",
+            "goety:witch_pole",
+            "immersiveengineering:crafting/alloybrick_from_slab",
+            "immersiveengineering:crafting/blastbrick_from_slab",
+            "immersiveengineering:crafting/coke_to_coal_coke",
+            "immersiveengineering:crafting/cokebrick_from_slab",
+            "immersiveengineering:crafting/ingot_steel_to_nugget_steel",
+            "immersiveengineering:crafting/ingot_steel_to_storage_steel",
+            "immersiveengineering:crafting/nugget_steel_to_ingot_steel",
+            "immersiveengineering:crafting/plate_steel_hammering",
+            "immersiveengineering:crafting/stairs_treated_wood_horizontal",
+            "immersiveengineering:crafting/stairs_treated_wood_packaged",
+            "immersiveengineering:crafting/stairs_treated_wood_vertical",
+            "immersiveengineering:crafting/stick_steel",
+            "immersiveengineering:crafting/stick_treated",
+            "immersiveengineering:crafting/storage_steel_from_slab",
+            "immersiveengineering:crafting/storage_steel_to_ingot_steel",
+            "immersiveengineering:crafting/treated_door",
+            "immersiveengineering:crafting/treated_door_framed_from_treated_door",
+            "immersiveengineering:crafting/treated_door_from_treated_door_framed",
+            "immersiveengineering:crafting/treated_fence",
+            "immersiveengineering:crafting/treated_fence_gate",
+            "immersiveengineering:crafting/treated_trapdoor",
+            "immersiveengineering:crafting/treated_trapdoor_framed_from_treated_trapdoor",
+            "immersiveengineering:crafting/treated_trapdoor_from_treated_trapdoor_framed",
+            "immersiveengineering:crafting/treated_window",
+            "immersiveengineering:crafting/treated_wood_hanging_sign",
+            "immersiveengineering:crafting/treated_wood_horizontal",
+            "immersiveengineering:crafting/treated_wood_horizontal_from_packaged",
+            "immersiveengineering:crafting/treated_wood_horizontal_from_slab",
+            "immersiveengineering:crafting/treated_wood_horizontal_to_slab",
+            "immersiveengineering:crafting/treated_wood_packaged_from_slab",
+            "immersiveengineering:crafting/treated_wood_packaged_from_vertical",
+            "immersiveengineering:crafting/treated_wood_packaged_to_slab",
+            "immersiveengineering:crafting/treated_wood_sign",
+            "immersiveengineering:crafting/treated_wood_vertical_from_horizontal",
+            "immersiveengineering:crafting/treated_wood_vertical_from_slab",
+            "immersiveengineering:crafting/treated_wood_vertical_to_slab",
+            "mekanism:nuggets/steel",
+            "mekanism:processing/steel/ingot/from_block",
+            "mekanism:processing/steel/ingot/from_nuggets",
+            "mekanism:storage_blocks/steel",
+            "metalbarrels:barrels/diamond_to_crystal_barrel",
+            "metalbarrels:barrels/diamond_to_obsidian_barrel",
+            "metalbarrels:barrels/gold_to_diamond_barrel",
+            "metalbarrels:barrels/iron_to_silver_barrel",
+            "metalbarrels:barrels/silver_to_diamond_barrel",
+            "metalbarrels:upgrades/combine/copper_to_diamond",
+            "metalbarrels:upgrades/combine/copper_to_obsidian",
+            "metalbarrels:upgrades/combine/copper_to_silver",
+            "metalbarrels:upgrades/combine/diamond_to_obsidian",
+            "metalbarrels:upgrades/combine/gold_to_diamond",
+            "metalbarrels:upgrades/combine/gold_to_obsidian",
+            "metalbarrels:upgrades/combine/iron_to_diamond",
+            "metalbarrels:upgrades/combine/iron_to_obsidian",
+            "metalbarrels:upgrades/combine/iron_to_silver",
+            "metalbarrels:upgrades/combine/silver_to_diamond",
+            "metalbarrels:upgrades/combine/silver_to_obsidian",
+            "metalbarrels:upgrades/combine/wood_to_diamond",
+            "metalbarrels:upgrades/combine/wood_to_obsidian",
+            "metalbarrels:upgrades/combine/wood_to_silver",
+            "metalbarrels:upgrades/combine_upgrades/wood_to_diamond/wood_to_diamond",
+            "metalbarrels:upgrades/combine_upgrades/wood_to_diamond/wood_to_diamond2",
+            "metalbarrels:upgrades/combine_upgrades/wood_to_diamond/wood_to_diamond3",
+            "metalbarrels:upgrades/combine_upgrades/wood_to_diamond/wood_to_diamond4",
+            "metalbarrels:upgrades/combine_upgrades/wood_to_diamond/wood_to_diamond5",
+            "metalbarrels:upgrades/diamond_to_obsidian_upgrade",
+            "metalbarrels:upgrades/gold_to_diamond_upgrade",
+            "metalbarrels:upgrades/silver_to_diamond_upgrade",
+            "metalbundles:diamond_bundle",
+            "minecraft:enchanting_table",
+            "oritech:steel_blockblock",
+            "oritech:steel_blockblockinv",
+            "overgeared:steel_arrow_2",
+            "overgeared:steel_block",
+            "overgeared:steel_ingot_from_block",
+            "overgeared:steel_ingot_from_nuggets",
+            "overgeared:steel_nugget_from_ingot",
+            "overgeared:steel_nugget_from_plate",
+            "railcraft:coal_coke",
+            "railcraft:steel_block_from_steel_ingot",
+            "railcraft:steel_gear",
+            "railcraft:steel_ingot",
+            "railcraft:steel_ingot_from_steel_nugget",
+            "railcraft:steel_nugget",
+            "techreborn:crafting_table/dust/steel_dust_from_small",
+            "techreborn:crafting_table/ingot/steel_ingot_from_block",
+            "techreborn:crafting_table/ingot/steel_ingot_from_nugget",
+            "techreborn:crafting_table/nugget/steel_nugget",
+            "techreborn:crafting_table/storage_block/steel_storage_block"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ADVANCED",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

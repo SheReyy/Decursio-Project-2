@@ -1,421 +1,1439 @@
 {
-  "Restriction Data": {
-    "stage": "techreborn",
-    "fluidList": [],
-    "itemList": [
-      {
-        "item": "complicated_bees:meter"
-      },
-      {
-        "item": "complicated_bees:analyzer"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_panel"
-      },
-      {
-        "item": "complicated_bees:centrifuge"
-      },
-      {
-        "item": "complicated_bees:honey_generator"
-      },
-      {
-        "item": "complicated_bees:bee_sorter"
-      },
-      {
-        "item": "complicated_bees:autolyzer"
-      },
-      {
-        "item": "complicated_bees:mellarium_temp_unit"
-      },
-      {
-        "item": "complicated_bees:mellarium_rain_shield"
-      },
-      {
-        "item": "complicated_bees:mellarium_frame_housing_1"
-      },
-      {
-        "item": "complicated_bees:mellarium_frame_housing_2"
-      },
-      {
-        "item": "complicated_bees:mellarium_frame_housing_3"
-      },
-      {
-        "item": "complicated_bees:mellarium_mutator"
-      },
-      {
-        "item": "complicated_bees:mellarium_hydroregulator"
-      },
-      {
-        "item": "complicated_bees:mellarium_energy_cell"
-      },
-      {
-        "item": "complicated_bees:mellarium_skybox"
-      },
-      {
-        "item": "complicated_bees:mellarium_temporal_simulator"
-      },
-      {
-        "item": "complicated_bees:mellarium_output_hatch"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_base"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_energy_cell"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_basic_processing_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_processing_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_processing_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_output_hatch"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_input_hatch"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_basic_speed_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_speed_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_speed_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_basic_efficiency_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_efficiency_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_basic_extraction_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_extraction_unit"
-      },
-      {
-        "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
-      },
-      {
-        "item": "complicated_bees:apid_library"
-      },
-      {
-        "item": "botanypots:terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:white_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:orange_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:magenta_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_blue_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:yellow_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:lime_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:pink_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:gray_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_gray_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:cyan_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:purple_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:blue_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:brown_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:green_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:red_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:black_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:white_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:orange_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:magenta_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_blue_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:yellow_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:lime_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:pink_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:gray_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_gray_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:cyan_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:purple_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:blue_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:brown_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:green_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:red_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:black_glazed_terracotta_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:white_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:orange_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:magenta_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_blue_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:yellow_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:lime_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:pink_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:gray_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:light_gray_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:cyan_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:purple_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:blue_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:brown_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:green_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:red_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:black_concrete_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:stone_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:mossy_stone_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:deepslate_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:tuff_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:mud_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:prismarine_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:nether_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:red_nether_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:polished_blackstone_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "botanypots:quartz_bricks_hopper_botany_pot"
-      },
-      {
-        "item": "oritech:still_oil_bucket"
-      },
-      {
-        "item": "oritech:still_heavy_oil_bucket"
-      },
-      {
-        "item": "oritech:still_diesel_bucket"
-      },
-      {
-        "item": "oritech:still_sulfuric_acid_bucket"
-      },
-      {
-        "item": "shrink:shrinking_device"
-      },
-      {
-        "item": "shrink:shrink_bottle"
-      }
-    ],
-    "tagList": [
-      "c:ores/tungsten",
-      "c:raw_materials/tungsten",
-      "c:nuggets/tungsten",
-      "c:ingots/tungsten",
-      "c:storage_blocks/tungsten",
-      "c:storage_blocks/raw_tungsten",
-      "c:dusts/tungsten",
-      "c:plates/tungsten",
-      "c:ores/platinum",
-      "c:raw_materials/platinum",
-      "c:nuggets/platinum",
-      "c:ingots/platinum",
-      "c:storage_blocks/platinum",
-      "c:storage_blocks/raw_platinum",
-      "c:dusts/platinum",
-      "c:plates/platinum",
-      "c:storage_blocks/refined_iron",
-      "c:storage_blocks/hot_tungstensteel",
-      "c:storage_blocks/tungstensteel",
-      "c:storage_blocks/iridium",
-      "c:storage_blocks/titanium",
-      "c:storage_blocks/advanced_alloy",
-      "c:storage_blocks/chromium",
-      "c:storage_blocks/raw_iridium",
-      "c:raw_materials/iridium",
-      "c:ingots/titanium",
-      "c:ingots/iridium",
-      "c:ingots/advanced_alloy",
-      "c:ingots/nickel",
-      "c:ingots/refined_iron",
-      "c:ingots/hot_tungstensteel",
-      "c:ingots/tungstensteel",
-      "c:ingots/chromium",
-      "c:ingots/black_steel",
-      "c:nuggets/black_steel",
-      "c:nuggets/chromium",
-      "c:dusts/chromium",
-      "c:plates/chromium",
-      "c:nuggets/hot_tungstensteel",
-      "c:nuggets/iridium",
-      "c:dusts/iridium",
-      "c:plates/iridium",
-      "c:nuggets/refined_iron",
-      "c:nuggets/titanium",
-      "c:dusts/titanium",
-      "c:plates/titanium",
-      "c:nuggets/tungstensteel",
-      "c:plates/tungstensteel",
-      "c:dusts/menril"
-    ],
-    "modList": [
-      "integrateddynamics",
-      "integratedmekanism",
-      "integratedtunnels",
-      "integratedterminals",
-      "techreborn",
-      "integratednbt",
-      "buildinggadgets2",
-      "cookingforblockheads",
-      "trashcans",
-      "elevatorid",
-      "modularrouters",
-      "scannable",
-      "comforts"
-    ],
-    "exceptionList": [],
-    "recipeList": [],
-    "recipeExceptionList": [],
-    "structureList": [],
-    "dimensionList": [],
-    "mobList": [],
-    "containerList": [],
-    "blockReplacementList": [
-      {
-        "replacement": "minecraft:dark_oak_log",
-        "block": "integrateddynamics:menril_log"
-      },
-      {
-        "replacement": "minecraft:dark_oak_log",
-        "block": "integrateddynamics:menril_log_filled"
-      },
-      {
-        "replacement": "minecraft:deepslate",
-        "tag": "c:ores/tungsten"
-      },
-      {
-        "replacement": "minecraft:deepslate",
-        "tag": "c:ores/platinum"
-      },
-      {
-        "replacement": "goety:pine_log",
-        "tag": "techreborn:rubber_logs"
-      }
-    ],
-    "name": "techreborn"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "techreborn",
+        "fluidList": [],
+        "itemList": [
+            {
+                "item": "complicated_bees:meter"
+            },
+            {
+                "item": "complicated_bees:analyzer"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_panel"
+            },
+            {
+                "item": "complicated_bees:centrifuge"
+            },
+            {
+                "item": "complicated_bees:honey_generator"
+            },
+            {
+                "item": "complicated_bees:bee_sorter"
+            },
+            {
+                "item": "complicated_bees:autolyzer"
+            },
+            {
+                "item": "complicated_bees:mellarium_temp_unit"
+            },
+            {
+                "item": "complicated_bees:mellarium_rain_shield"
+            },
+            {
+                "item": "complicated_bees:mellarium_frame_housing_1"
+            },
+            {
+                "item": "complicated_bees:mellarium_frame_housing_2"
+            },
+            {
+                "item": "complicated_bees:mellarium_frame_housing_3"
+            },
+            {
+                "item": "complicated_bees:mellarium_mutator"
+            },
+            {
+                "item": "complicated_bees:mellarium_hydroregulator"
+            },
+            {
+                "item": "complicated_bees:mellarium_energy_cell"
+            },
+            {
+                "item": "complicated_bees:mellarium_skybox"
+            },
+            {
+                "item": "complicated_bees:mellarium_temporal_simulator"
+            },
+            {
+                "item": "complicated_bees:mellarium_output_hatch"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_base"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_energy_cell"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_basic_processing_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_processing_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_processing_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_output_hatch"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_input_hatch"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_basic_speed_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_speed_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_speed_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_basic_efficiency_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_efficiency_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_efficiency_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_basic_extraction_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_extraction_unit"
+            },
+            {
+                "item": "complicated_bees:gyrofuge_advanced_extraction_unit"
+            },
+            {
+                "item": "complicated_bees:apid_library"
+            },
+            {
+                "item": "botanypots:terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:white_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:orange_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:magenta_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_blue_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:yellow_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:lime_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:pink_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:gray_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_gray_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:cyan_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:purple_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:blue_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:brown_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:green_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:red_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:black_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:white_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:orange_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:magenta_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_blue_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:yellow_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:lime_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:pink_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:gray_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_gray_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:cyan_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:purple_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:blue_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:brown_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:green_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:red_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:black_glazed_terracotta_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:white_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:orange_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:magenta_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_blue_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:yellow_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:lime_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:pink_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:gray_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:light_gray_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:cyan_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:purple_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:blue_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:brown_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:green_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:red_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:black_concrete_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:stone_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:mossy_stone_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:deepslate_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:tuff_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:mud_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:prismarine_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:nether_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:red_nether_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:polished_blackstone_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "botanypots:quartz_bricks_hopper_botany_pot"
+            },
+            {
+                "item": "oritech:still_oil_bucket"
+            },
+            {
+                "item": "oritech:still_heavy_oil_bucket"
+            },
+            {
+                "item": "oritech:still_diesel_bucket"
+            },
+            {
+                "item": "oritech:still_sulfuric_acid_bucket"
+            },
+            {
+                "item": "shrink:shrinking_device"
+            },
+            {
+                "item": "shrink:shrink_bottle"
+            }
+        ],
+        "tagList": [
+            "c:ores/tungsten",
+            "c:raw_materials/tungsten",
+            "c:nuggets/tungsten",
+            "c:ingots/tungsten",
+            "c:storage_blocks/tungsten",
+            "c:storage_blocks/raw_tungsten",
+            "c:dusts/tungsten",
+            "c:plates/tungsten",
+            "c:ores/platinum",
+            "c:raw_materials/platinum",
+            "c:nuggets/platinum",
+            "c:ingots/platinum",
+            "c:storage_blocks/platinum",
+            "c:storage_blocks/raw_platinum",
+            "c:dusts/platinum",
+            "c:plates/platinum",
+            "c:storage_blocks/refined_iron",
+            "c:storage_blocks/hot_tungstensteel",
+            "c:storage_blocks/tungstensteel",
+            "c:storage_blocks/iridium",
+            "c:storage_blocks/titanium",
+            "c:storage_blocks/advanced_alloy",
+            "c:storage_blocks/chromium",
+            "c:storage_blocks/raw_iridium",
+            "c:raw_materials/iridium",
+            "c:ingots/titanium",
+            "c:ingots/iridium",
+            "c:ingots/advanced_alloy",
+            "c:ingots/nickel",
+            "c:ingots/refined_iron",
+            "c:ingots/hot_tungstensteel",
+            "c:ingots/tungstensteel",
+            "c:ingots/chromium",
+            "c:ingots/black_steel",
+            "c:nuggets/black_steel",
+            "c:nuggets/chromium",
+            "c:dusts/chromium",
+            "c:plates/chromium",
+            "c:nuggets/hot_tungstensteel",
+            "c:nuggets/iridium",
+            "c:dusts/iridium",
+            "c:plates/iridium",
+            "c:nuggets/refined_iron",
+            "c:nuggets/titanium",
+            "c:dusts/titanium",
+            "c:plates/titanium",
+            "c:nuggets/tungstensteel",
+            "c:plates/tungstensteel",
+            "c:dusts/menril"
+        ],
+        "modList": [
+            "integrateddynamics",
+            "integratedmekanism",
+            "integratedtunnels",
+            "integratedterminals",
+            "techreborn",
+            "integratednbt",
+            "buildinggadgets2",
+            "cookingforblockheads",
+            "trashcans",
+            "elevatorid",
+            "modularrouters",
+            "scannable",
+            "comforts"
+        ],
+        "exceptionList": [],
+        "recipeExceptionList": [],
+        "structureList": [],
+        "dimensionList": [],
+        "mobList": [],
+        "containerList": [],
+        "blockReplacementList": [
+            {
+                "replacement": "minecraft:dark_oak_log",
+                "block": "integrateddynamics:menril_log"
+            },
+            {
+                "replacement": "minecraft:dark_oak_log",
+                "block": "integrateddynamics:menril_log_filled"
+            },
+            {
+                "replacement": "minecraft:deepslate",
+                "tag": "c:ores/tungsten"
+            },
+            {
+                "replacement": "minecraft:deepslate",
+                "tag": "c:ores/platinum"
+            },
+            {
+                "replacement": "goety:pine_log",
+                "tag": "techreborn:rubber_logs"
+            }
+        ],
+        "name": "techreborn",
+        "recipeList": [
+            "buildinggadgets2:gadget_building",
+            "buildinggadgets2:gadget_copy_paste",
+            "buildinggadgets2:gadget_cut_paste",
+            "buildinggadgets2:gadget_destruction",
+            "buildinggadgets2:gadget_exchanging",
+            "buildinggadgets2:template_manager",
+            "cataclysm:black_steel_ingot_from_block",
+            "cataclysm:black_steel_ingot_from_nuggets",
+            "cataclysm:black_steel_nugget",
+            "complicated_bees:analyzer",
+            "complicated_bees:apid_library",
+            "complicated_bees:autolyzer",
+            "complicated_bees:bee_sorter",
+            "complicated_bees:gyrofuge_advanced_efficiency_unit",
+            "complicated_bees:gyrofuge_advanced_extraction_unit",
+            "complicated_bees:gyrofuge_advanced_processing_unit",
+            "complicated_bees:gyrofuge_advanced_speed_unit",
+            "complicated_bees:gyrofuge_base",
+            "complicated_bees:gyrofuge_basic_efficiency_unit",
+            "complicated_bees:gyrofuge_basic_extraction_unit",
+            "complicated_bees:gyrofuge_basic_processing_unit",
+            "complicated_bees:gyrofuge_basic_speed_unit",
+            "complicated_bees:gyrofuge_efficiency_unit",
+            "complicated_bees:gyrofuge_energy_cell",
+            "complicated_bees:gyrofuge_extraction_unit",
+            "complicated_bees:gyrofuge_input_hatch",
+            "complicated_bees:gyrofuge_output_hatch",
+            "complicated_bees:gyrofuge_processing_unit",
+            "complicated_bees:gyrofuge_speed_unit",
+            "complicated_bees:mellarium_energy_cell",
+            "complicated_bees:mellarium_frame_housing_1",
+            "complicated_bees:mellarium_frame_housing_2",
+            "complicated_bees:mellarium_frame_housing_3",
+            "complicated_bees:mellarium_hydroregulator",
+            "complicated_bees:mellarium_mutator",
+            "complicated_bees:mellarium_output_hatch",
+            "complicated_bees:mellarium_rain_shield",
+            "complicated_bees:mellarium_skybox",
+            "complicated_bees:mellarium_temp_unit",
+            "complicated_bees:mellarium_temporal_simulator",
+            "complicated_bees:meter",
+            "cookingforblockheads:black_kitchen_floor",
+            "cookingforblockheads:blue_kitchen_floor",
+            "cookingforblockheads:brown_kitchen_floor",
+            "cookingforblockheads:cabinet",
+            "cookingforblockheads:connector",
+            "cookingforblockheads:cooking_table",
+            "cookingforblockheads:counter",
+            "cookingforblockheads:crafting_book",
+            "cookingforblockheads:cutting_board",
+            "cookingforblockheads:cyan_kitchen_floor",
+            "cookingforblockheads:dye_black_cabinet",
+            "cookingforblockheads:dye_black_connector",
+            "cookingforblockheads:dye_black_cooking_table",
+            "cookingforblockheads:dye_black_counter",
+            "cookingforblockheads:dye_black_fridge",
+            "cookingforblockheads:dye_black_oven",
+            "cookingforblockheads:dye_black_sink",
+            "cookingforblockheads:dye_blue_cabinet",
+            "cookingforblockheads:dye_blue_connector",
+            "cookingforblockheads:dye_blue_cooking_table",
+            "cookingforblockheads:dye_blue_counter",
+            "cookingforblockheads:dye_blue_fridge",
+            "cookingforblockheads:dye_blue_oven",
+            "cookingforblockheads:dye_blue_sink",
+            "cookingforblockheads:dye_brown_cabinet",
+            "cookingforblockheads:dye_brown_connector",
+            "cookingforblockheads:dye_brown_cooking_table",
+            "cookingforblockheads:dye_brown_counter",
+            "cookingforblockheads:dye_brown_fridge",
+            "cookingforblockheads:dye_brown_oven",
+            "cookingforblockheads:dye_brown_sink",
+            "cookingforblockheads:dye_cyan_cabinet",
+            "cookingforblockheads:dye_cyan_connector",
+            "cookingforblockheads:dye_cyan_cooking_table",
+            "cookingforblockheads:dye_cyan_counter",
+            "cookingforblockheads:dye_cyan_fridge",
+            "cookingforblockheads:dye_cyan_oven",
+            "cookingforblockheads:dye_cyan_sink",
+            "cookingforblockheads:dye_gray_cabinet",
+            "cookingforblockheads:dye_gray_connector",
+            "cookingforblockheads:dye_gray_cooking_table",
+            "cookingforblockheads:dye_gray_counter",
+            "cookingforblockheads:dye_gray_fridge",
+            "cookingforblockheads:dye_gray_oven",
+            "cookingforblockheads:dye_gray_sink",
+            "cookingforblockheads:dye_green_cabinet",
+            "cookingforblockheads:dye_green_connector",
+            "cookingforblockheads:dye_green_cooking_table",
+            "cookingforblockheads:dye_green_counter",
+            "cookingforblockheads:dye_green_fridge",
+            "cookingforblockheads:dye_green_oven",
+            "cookingforblockheads:dye_green_sink",
+            "cookingforblockheads:dye_light_blue_cabinet",
+            "cookingforblockheads:dye_light_blue_connector",
+            "cookingforblockheads:dye_light_blue_cooking_table",
+            "cookingforblockheads:dye_light_blue_counter",
+            "cookingforblockheads:dye_light_blue_fridge",
+            "cookingforblockheads:dye_light_blue_oven",
+            "cookingforblockheads:dye_light_blue_sink",
+            "cookingforblockheads:dye_light_gray_cabinet",
+            "cookingforblockheads:dye_light_gray_connector",
+            "cookingforblockheads:dye_light_gray_cooking_table",
+            "cookingforblockheads:dye_light_gray_counter",
+            "cookingforblockheads:dye_light_gray_fridge",
+            "cookingforblockheads:dye_light_gray_oven",
+            "cookingforblockheads:dye_light_gray_sink",
+            "cookingforblockheads:dye_lime_cabinet",
+            "cookingforblockheads:dye_lime_connector",
+            "cookingforblockheads:dye_lime_cooking_table",
+            "cookingforblockheads:dye_lime_counter",
+            "cookingforblockheads:dye_lime_fridge",
+            "cookingforblockheads:dye_lime_oven",
+            "cookingforblockheads:dye_lime_sink",
+            "cookingforblockheads:dye_magenta_cabinet",
+            "cookingforblockheads:dye_magenta_connector",
+            "cookingforblockheads:dye_magenta_cooking_table",
+            "cookingforblockheads:dye_magenta_counter",
+            "cookingforblockheads:dye_magenta_fridge",
+            "cookingforblockheads:dye_magenta_oven",
+            "cookingforblockheads:dye_magenta_sink",
+            "cookingforblockheads:dye_orange_cabinet",
+            "cookingforblockheads:dye_orange_connector",
+            "cookingforblockheads:dye_orange_cooking_table",
+            "cookingforblockheads:dye_orange_counter",
+            "cookingforblockheads:dye_orange_fridge",
+            "cookingforblockheads:dye_orange_oven",
+            "cookingforblockheads:dye_orange_sink",
+            "cookingforblockheads:dye_pink_cabinet",
+            "cookingforblockheads:dye_pink_connector",
+            "cookingforblockheads:dye_pink_cooking_table",
+            "cookingforblockheads:dye_pink_counter",
+            "cookingforblockheads:dye_pink_fridge",
+            "cookingforblockheads:dye_pink_oven",
+            "cookingforblockheads:dye_pink_sink",
+            "cookingforblockheads:dye_purple_cabinet",
+            "cookingforblockheads:dye_purple_connector",
+            "cookingforblockheads:dye_purple_cooking_table",
+            "cookingforblockheads:dye_purple_counter",
+            "cookingforblockheads:dye_purple_fridge",
+            "cookingforblockheads:dye_purple_oven",
+            "cookingforblockheads:dye_purple_sink",
+            "cookingforblockheads:dye_red_cabinet",
+            "cookingforblockheads:dye_red_connector",
+            "cookingforblockheads:dye_red_cooking_table",
+            "cookingforblockheads:dye_red_counter",
+            "cookingforblockheads:dye_red_fridge",
+            "cookingforblockheads:dye_red_oven",
+            "cookingforblockheads:dye_red_sink",
+            "cookingforblockheads:dye_white_cabinet",
+            "cookingforblockheads:dye_white_connector",
+            "cookingforblockheads:dye_white_cooking_table",
+            "cookingforblockheads:dye_white_counter",
+            "cookingforblockheads:dye_white_fridge",
+            "cookingforblockheads:dye_white_oven",
+            "cookingforblockheads:dye_white_sink",
+            "cookingforblockheads:dye_yellow_cabinet",
+            "cookingforblockheads:dye_yellow_connector",
+            "cookingforblockheads:dye_yellow_cooking_table",
+            "cookingforblockheads:dye_yellow_counter",
+            "cookingforblockheads:dye_yellow_fridge",
+            "cookingforblockheads:dye_yellow_oven",
+            "cookingforblockheads:dye_yellow_sink",
+            "cookingforblockheads:fruit_basket",
+            "cookingforblockheads:gray_kitchen_floor",
+            "cookingforblockheads:green_kitchen_floor",
+            "cookingforblockheads:heating_unit",
+            "cookingforblockheads:ice_unit",
+            "cookingforblockheads:kitchen_floor_from_concrete",
+            "cookingforblockheads:light_blue_kitchen_floor",
+            "cookingforblockheads:light_gray_kitchen_floor",
+            "cookingforblockheads:lime_kitchen_floor",
+            "cookingforblockheads:magenta_kitchen_floor",
+            "cookingforblockheads:milk_jar",
+            "cookingforblockheads:no_filter_edition",
+            "cookingforblockheads:orange_kitchen_floor",
+            "cookingforblockheads:pink_kitchen_floor",
+            "cookingforblockheads:preservation_chamber",
+            "cookingforblockheads:purple_kitchen_floor",
+            "cookingforblockheads:red_kitchen_floor",
+            "cookingforblockheads:remove_dye_from_cabinet",
+            "cookingforblockheads:remove_dye_from_connector",
+            "cookingforblockheads:remove_dye_from_cooking_table",
+            "cookingforblockheads:remove_dye_from_counter",
+            "cookingforblockheads:remove_dye_from_sink",
+            "cookingforblockheads:sink",
+            "cookingforblockheads:spice_rack",
+            "cookingforblockheads:toaster",
+            "cookingforblockheads:tool_rack",
+            "cookingforblockheads:white_fridge",
+            "cookingforblockheads:white_kitchen_floor",
+            "cookingforblockheads:white_oven",
+            "cookingforblockheads:yellow_kitchen_floor",
+            "decursio_companion:shaped/advanced_solar_panel",
+            "decursio_companion:shaped/alloy_smelter_2",
+            "decursio_companion:shaped/basic_solar_panel",
+            "decursio_companion:shaped/chunk_loader",
+            "decursio_companion:shaped/complicated_bees_centrifuge",
+            "decursio_companion:shaped/creative_solar_panel",
+            "decursio_companion:shaped/ev_transformer",
+            "decursio_companion:shaped/gas_turbine",
+            "decursio_companion:shaped/gas_turbine_2",
+            "decursio_companion:shaped/honey_generator",
+            "decursio_companion:shaped/industrial_solar_panel",
+            "decursio_companion:shaped/iridium_neutron_reflector",
+            "decursio_companion:shaped/mechanical_squeezer",
+            "decursio_companion:shaped/quantum_chestplate",
+            "decursio_companion:shaped/quantum_solar_panel",
+            "decursio_companion:shaped/resin_basin",
+            "decursio_companion:shaped/ultimate_solar_panel",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_chorus_block_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_chorus_brick_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_menril_block_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/crystalized_menril_brick_slab",
+            "decursio_companion:slabs_to_blocks/integrateddynamics/menril_slab",
+            "elevatorid:elevator_black",
+            "elevatorid:elevator_blue",
+            "elevatorid:elevator_brown",
+            "elevatorid:elevator_cyan",
+            "elevatorid:elevator_gray",
+            "elevatorid:elevator_green",
+            "elevatorid:elevator_light_blue",
+            "elevatorid:elevator_light_gray",
+            "elevatorid:elevator_lime",
+            "elevatorid:elevator_magenta",
+            "elevatorid:elevator_orange",
+            "elevatorid:elevator_pink",
+            "elevatorid:elevator_purple",
+            "elevatorid:elevator_red",
+            "elevatorid:elevator_white",
+            "elevatorid:elevator_yellow",
+            "elevatorid:redye_black",
+            "elevatorid:redye_blue",
+            "elevatorid:redye_brown",
+            "elevatorid:redye_cyan",
+            "elevatorid:redye_gray",
+            "elevatorid:redye_green",
+            "elevatorid:redye_light_blue",
+            "elevatorid:redye_light_gray",
+            "elevatorid:redye_lime",
+            "elevatorid:redye_magenta",
+            "elevatorid:redye_orange",
+            "elevatorid:redye_pink",
+            "elevatorid:redye_purple",
+            "elevatorid:redye_red",
+            "elevatorid:redye_white",
+            "elevatorid:redye_yellow",
+            "immersiveengineering:crafting/nugget_nickel_to_ingot_nickel",
+            "immersiveengineering:crafting/storage_nickel_to_ingot_nickel",
+            "integrateddynamics:crafting/cable",
+            "integrateddynamics:crafting/cable_rotated",
+            "integrateddynamics:crafting/crystalized_chorus_block",
+            "integrateddynamics:crafting/crystalized_chorus_block_slab",
+            "integrateddynamics:crafting/crystalized_chorus_block_stairs",
+            "integrateddynamics:crafting/crystalized_chorus_brick",
+            "integrateddynamics:crafting/crystalized_chorus_brick_slab",
+            "integrateddynamics:crafting/crystalized_chorus_brick_stairs",
+            "integrateddynamics:crafting/crystalized_chorus_chunk",
+            "integrateddynamics:crafting/crystalized_menril_block",
+            "integrateddynamics:crafting/crystalized_menril_block_slab",
+            "integrateddynamics:crafting/crystalized_menril_block_stairs",
+            "integrateddynamics:crafting/crystalized_menril_brick",
+            "integrateddynamics:crafting/crystalized_menril_brick_slab",
+            "integrateddynamics:crafting/crystalized_menril_brick_stairs",
+            "integrateddynamics:crafting/crystalized_menril_chunk",
+            "integrateddynamics:crafting/delay",
+            "integrateddynamics:crafting/enhancement_offset",
+            "integrateddynamics:crafting/facade",
+            "integrateddynamics:crafting/labeller",
+            "integrateddynamics:crafting/logic_director",
+            "integrateddynamics:crafting/logic_programmer",
+            "integrateddynamics:crafting/logic_programmer_from_portable",
+            "integrateddynamics:crafting/logic_programmer_to_portable",
+            "integrateddynamics:crafting/materializer",
+            "integrateddynamics:crafting/menril_door",
+            "integrateddynamics:crafting/menril_fence",
+            "integrateddynamics:crafting/menril_fence_gate",
+            "integrateddynamics:crafting/menril_planks",
+            "integrateddynamics:crafting/menril_planks_stairs",
+            "integrateddynamics:crafting/menril_slab",
+            "integrateddynamics:crafting/menril_torch",
+            "integrateddynamics:crafting/menril_torch_stone",
+            "integrateddynamics:crafting/menril_torch_stone_cobble",
+            "integrateddynamics:crafting/menril_wood",
+            "integrateddynamics:crafting/menril_wood_stripped",
+            "integrateddynamics:crafting/on_the_dynamics_of_integration",
+            "integrateddynamics:crafting/part_audio_reader",
+            "integrateddynamics:crafting/part_audio_writer",
+            "integrateddynamics:crafting/part_block_reader",
+            "integrateddynamics:crafting/part_connector_mono_directional",
+            "integrateddynamics:crafting/part_display_panel",
+            "integrateddynamics:crafting/part_dynamic_light_panel",
+            "integrateddynamics:crafting/part_effect_writer",
+            "integrateddynamics:crafting/part_entity_reader",
+            "integrateddynamics:crafting/part_entity_writer",
+            "integrateddynamics:crafting/part_extradimensional_reader",
+            "integrateddynamics:crafting/part_fluid_reader",
+            "integrateddynamics:crafting/part_inventory_reader",
+            "integrateddynamics:crafting/part_inventory_writer",
+            "integrateddynamics:crafting/part_machine_reader",
+            "integrateddynamics:crafting/part_machine_writer",
+            "integrateddynamics:crafting/part_network_reader",
+            "integrateddynamics:crafting/part_redstone_reader",
+            "integrateddynamics:crafting/part_redstone_writer",
+            "integrateddynamics:crafting/part_static_light_panel",
+            "integrateddynamics:crafting/part_world_reader",
+            "integrateddynamics:crafting/proto_chorus",
+            "integrateddynamics:crafting/proxy",
+            "integrateddynamics:crafting/variable",
+            "integrateddynamics:crafting/variable_transformer_input",
+            "integrateddynamics:crafting/variable_transformer_output",
+            "integrateddynamics:crafting/variablestore",
+            "integrateddynamics:crafting/wrench",
+            "integratedmekanism:crafting/part_chemical_reader",
+            "integratedmekanism:crafting/part_exporter_chemical",
+            "integratedmekanism:crafting/part_exporter_world_chemical",
+            "integratedmekanism:crafting/part_importer_chemical",
+            "integratedmekanism:crafting/part_importer_world_chemical",
+            "integratedmekanism:crafting/part_interface_chemical",
+            "integratedmekanism:crafting/part_interface_filter_chemical",
+            "integratedmekanism:crafting/part_interface_qio",
+            "integratednbt:nbt_extractor",
+            "integratednbt:nbt_extractor_remote",
+            "integratedterminals:crafting/part_terminal_crafting_job",
+            "integratedterminals:crafting/part_terminal_storage",
+            "integratedterminals:crafting/terminal_storage_portable",
+            "integratedtunnels:crafting/part_exporter_energy",
+            "integratedtunnels:crafting/part_exporter_fluid",
+            "integratedtunnels:crafting/part_exporter_item",
+            "integratedtunnels:crafting/part_exporter_world_block",
+            "integratedtunnels:crafting/part_exporter_world_energy",
+            "integratedtunnels:crafting/part_exporter_world_fluid",
+            "integratedtunnels:crafting/part_exporter_world_item",
+            "integratedtunnels:crafting/part_importer_energy",
+            "integratedtunnels:crafting/part_importer_fluid",
+            "integratedtunnels:crafting/part_importer_item",
+            "integratedtunnels:crafting/part_importer_world_block",
+            "integratedtunnels:crafting/part_importer_world_energy",
+            "integratedtunnels:crafting/part_importer_world_fluid",
+            "integratedtunnels:crafting/part_importer_world_item",
+            "integratedtunnels:crafting/part_interface_energy",
+            "integratedtunnels:crafting/part_interface_filter_energy",
+            "integratedtunnels:crafting/part_interface_filter_fluid",
+            "integratedtunnels:crafting/part_interface_filter_item",
+            "integratedtunnels:crafting/part_interface_fluid",
+            "integratedtunnels:crafting/part_interface_item",
+            "integratedtunnels:crafting/part_player_simulator",
+            "modularrouters:activator_module",
+            "modularrouters:augment_core",
+            "modularrouters:blank_module",
+            "modularrouters:blank_upgrade",
+            "modularrouters:blast_upgrade",
+            "modularrouters:bulk_item_filter",
+            "modularrouters:camouflage_upgrade",
+            "modularrouters:detector_module",
+            "modularrouters:distributor_module",
+            "modularrouters:dropper_module",
+            "modularrouters:energy_distributor_module",
+            "modularrouters:energy_output_module",
+            "modularrouters:energy_upgrade",
+            "modularrouters:extruder_module_2",
+            "modularrouters:fast_pickup_augment",
+            "modularrouters:filter_round_robin_augment",
+            "modularrouters:flinger_module",
+            "modularrouters:fluid_module",
+            "modularrouters:fluid_module_2",
+            "modularrouters:fluid_module_2_x4",
+            "modularrouters:fluid_upgrade",
+            "modularrouters:inspection_filter",
+            "modularrouters:mimic_augment",
+            "modularrouters:mod_filter",
+            "modularrouters:modular_router",
+            "modularrouters:muffler_upgrade",
+            "modularrouters:pickup_delay_augment",
+            "modularrouters:placer_module",
+            "modularrouters:player_module",
+            "modularrouters:puller_module_1",
+            "modularrouters:puller_module_2",
+            "modularrouters:puller_module_2_x4",
+            "modularrouters:pushing_augment",
+            "modularrouters:range_down_augment",
+            "modularrouters:range_down_from_up",
+            "modularrouters:range_up_augment",
+            "modularrouters:range_up_from_down",
+            "modularrouters:redstone_augment",
+            "modularrouters:regex_filter",
+            "modularrouters:regulator_augment",
+            "modularrouters:security_upgrade",
+            "modularrouters:sender_module_1",
+            "modularrouters:sender_module_1_alt",
+            "modularrouters:sender_module_2",
+            "modularrouters:sender_module_2_x4",
+            "modularrouters:sender_module_3",
+            "modularrouters:speed_upgrade",
+            "modularrouters:stack_augment",
+            "modularrouters:stack_upgrade",
+            "modularrouters:sync_upgrade",
+            "modularrouters:tag_filter",
+            "modularrouters:vacuum_module",
+            "modularrouters:void_module",
+            "modularrouters:xp_vacuum_augment",
+            "oritech:nickel_blockblockinv",
+            "oritech:platinum_blockblockinv",
+            "oritech:platinum_dust",
+            "oritech:platinum_nugget",
+            "oritech:raw_platinum_blockblock",
+            "oritech:raw_platinum_blockblockinv",
+            "railcraft:nickel_ingot",
+            "railcraft:nickel_ingot_from_nickel_nugget",
+            "scannable:blank_module",
+            "scannable:block_module",
+            "scannable:chest_module",
+            "scannable:common_ores_module",
+            "scannable:entity_module",
+            "scannable:fluid_module",
+            "scannable:friendly_entity_module",
+            "scannable:hostile_entity_module",
+            "scannable:range_module",
+            "scannable:rare_ores_module",
+            "scannable:scanner",
+            "shrink:shrinking_device",
+            "techreborn:crafting_table/armor/bronze_boots",
+            "techreborn:crafting_table/armor/bronze_chestplate",
+            "techreborn:crafting_table/armor/bronze_helmet",
+            "techreborn:crafting_table/armor/bronze_leggings",
+            "techreborn:crafting_table/armor/cloaking_device",
+            "techreborn:crafting_table/armor/lapotronic_orbpack",
+            "techreborn:crafting_table/armor/lithium_ion_batpack",
+            "techreborn:crafting_table/armor/nano_boots",
+            "techreborn:crafting_table/armor/nano_chestplate",
+            "techreborn:crafting_table/armor/nano_helmet",
+            "techreborn:crafting_table/armor/nano_leggings",
+            "techreborn:crafting_table/armor/peridot_boots",
+            "techreborn:crafting_table/armor/peridot_chestplate",
+            "techreborn:crafting_table/armor/peridot_helmet",
+            "techreborn:crafting_table/armor/peridot_leggings",
+            "techreborn:crafting_table/armor/quantum_boots",
+            "techreborn:crafting_table/armor/quantum_chestplate",
+            "techreborn:crafting_table/armor/quantum_helmet",
+            "techreborn:crafting_table/armor/quantum_leggings",
+            "techreborn:crafting_table/armor/ruby_boots",
+            "techreborn:crafting_table/armor/ruby_chestplate",
+            "techreborn:crafting_table/armor/ruby_helmet",
+            "techreborn:crafting_table/armor/ruby_leggings",
+            "techreborn:crafting_table/armor/sapphire_boots",
+            "techreborn:crafting_table/armor/sapphire_chestplate",
+            "techreborn:crafting_table/armor/sapphire_helmet",
+            "techreborn:crafting_table/armor/sapphire_leggings",
+            "techreborn:crafting_table/armor/silver_boots",
+            "techreborn:crafting_table/armor/silver_chestplate",
+            "techreborn:crafting_table/armor/silver_helmet",
+            "techreborn:crafting_table/armor/silver_leggings",
+            "techreborn:crafting_table/armor/steel_boots",
+            "techreborn:crafting_table/armor/steel_chestplate",
+            "techreborn:crafting_table/armor/steel_helmet",
+            "techreborn:crafting_table/armor/steel_leggings",
+            "techreborn:crafting_table/battery/lapotron_crystal",
+            "techreborn:crafting_table/battery/lapotronic_orb",
+            "techreborn:crafting_table/battery/red_cell_battery",
+            "techreborn:crafting_table/cable/copper_cable",
+            "techreborn:crafting_table/cable/glassfiber_cable_3",
+            "techreborn:crafting_table/cable/glassfiber_cable_4",
+            "techreborn:crafting_table/cable/glassfiber_cable_6",
+            "techreborn:crafting_table/cable/glassfiber_cable_8",
+            "techreborn:crafting_table/cable/gold_cable",
+            "techreborn:crafting_table/cable/hv_cable",
+            "techreborn:crafting_table/cable/insulated_copper_cable",
+            "techreborn:crafting_table/cable/insulated_copper_cable_alt",
+            "techreborn:crafting_table/cable/insulated_copper_cable_shapeless",
+            "techreborn:crafting_table/cable/insulated_gold_cable",
+            "techreborn:crafting_table/cable/insulated_gold_cable_shapeless",
+            "techreborn:crafting_table/cable/insulated_hv_cable",
+            "techreborn:crafting_table/cable/insulated_hv_cable_shapeless",
+            "techreborn:crafting_table/cable/superconductor_cable",
+            "techreborn:crafting_table/cable/tin_cable",
+            "techreborn:crafting_table/cell",
+            "techreborn:crafting_table/dust/almandine_dust_from_small",
+            "techreborn:crafting_table/dust/andesite_dust_from_small",
+            "techreborn:crafting_table/dust/andradite_dust_from_small",
+            "techreborn:crafting_table/dust/ashes_dust_from_small",
+            "techreborn:crafting_table/dust/basalt_dust",
+            "techreborn:crafting_table/dust/basalt_dust_from_small",
+            "techreborn:crafting_table/dust/bauxite_dust_from_small",
+            "techreborn:crafting_table/dust/calcite_dust_from_small",
+            "techreborn:crafting_table/dust/charcoal_dust_from_small",
+            "techreborn:crafting_table/dust/chrome_dust_from_small",
+            "techreborn:crafting_table/dust/cinnabar_dust_from_small",
+            "techreborn:crafting_table/dust/clay_dust_from_small",
+            "techreborn:crafting_table/dust/coal_dust_from_small",
+            "techreborn:crafting_table/dust/dark_ashes_dust_from_small",
+            "techreborn:crafting_table/dust/diamond_dust_from_small",
+            "techreborn:crafting_table/dust/diorite_dust_from_small",
+            "techreborn:crafting_table/dust/electrum_dust_from_small",
+            "techreborn:crafting_table/dust/emerald_dust_from_small",
+            "techreborn:crafting_table/dust/ender_eye_dust_from_small",
+            "techreborn:crafting_table/dust/ender_pearl_dust_from_small",
+            "techreborn:crafting_table/dust/endstone_dust_from_small",
+            "techreborn:crafting_table/dust/flint_dust_from_small",
+            "techreborn:crafting_table/dust/galena_dust_from_small",
+            "techreborn:crafting_table/dust/granite_dust_from_small",
+            "techreborn:crafting_table/dust/grossular_dust_from_small",
+            "techreborn:crafting_table/dust/invar_dust_from_small",
+            "techreborn:crafting_table/dust/lazurite_dust_from_small",
+            "techreborn:crafting_table/dust/magnesium_dust_from_small",
+            "techreborn:crafting_table/dust/manganese_dust_from_small",
+            "techreborn:crafting_table/dust/marble_dust",
+            "techreborn:crafting_table/dust/marble_dust_from_small",
+            "techreborn:crafting_table/dust/netherrack_dust_from_small",
+            "techreborn:crafting_table/dust/nickel_dust_from_small",
+            "techreborn:crafting_table/dust/obsidian_dust_from_small",
+            "techreborn:crafting_table/dust/olivine_dust_from_small",
+            "techreborn:crafting_table/dust/peridot_dust_from_small",
+            "techreborn:crafting_table/dust/phosphorous_dust_from_small",
+            "techreborn:crafting_table/dust/platinum_dust_from_small",
+            "techreborn:crafting_table/dust/pyrite_dust_from_small",
+            "techreborn:crafting_table/dust/pyrope_dust_from_small",
+            "techreborn:crafting_table/dust/quartz_dust_from_small",
+            "techreborn:crafting_table/dust/raw_tungsten_from_small",
+            "techreborn:crafting_table/dust/red_garnet_dust_from_small",
+            "techreborn:crafting_table/dust/ruby_dust_from_small",
+            "techreborn:crafting_table/dust/saltpeter_dust_from_small",
+            "techreborn:crafting_table/dust/sapphire_dust_from_small",
+            "techreborn:crafting_table/dust/saw_dust_from_small",
+            "techreborn:crafting_table/dust/sodalite_dust_from_small",
+            "techreborn:crafting_table/dust/spessartine_dust_from_small",
+            "techreborn:crafting_table/dust/sphalerite_dust_from_small",
+            "techreborn:crafting_table/dust/steel_dust_from_small",
+            "techreborn:crafting_table/dust/sulfur_dust_from_small",
+            "techreborn:crafting_table/dust/titanium_dust_from_small",
+            "techreborn:crafting_table/dust/uvarovite_dust_from_small",
+            "techreborn:crafting_table/dust/yellow_garnet_dust_from_small",
+            "techreborn:crafting_table/dust/zinc_dust_from_small",
+            "techreborn:crafting_table/frequency_transmitter",
+            "techreborn:crafting_table/gem/peridot_gem_from_block",
+            "techreborn:crafting_table/gem/red_garnet_gem_from_block",
+            "techreborn:crafting_table/gem/ruby_gem_from_block",
+            "techreborn:crafting_table/gem/sapphire_gem_from_block",
+            "techreborn:crafting_table/gem/yellow_garnet_gem_from_block",
+            "techreborn:crafting_table/ingot/advanced_alloy_ingot_from_block",
+            "techreborn:crafting_table/ingot/aluminum_ingot_from_block",
+            "techreborn:crafting_table/ingot/aluminum_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/brass_ingot_from_block",
+            "techreborn:crafting_table/ingot/brass_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/bronze_ingot_from_block",
+            "techreborn:crafting_table/ingot/bronze_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/chrome_ingot_from_block",
+            "techreborn:crafting_table/ingot/chrome_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/electrum_ingot_from_block",
+            "techreborn:crafting_table/ingot/electrum_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/hot_tungstensteel_ingot_from_block",
+            "techreborn:crafting_table/ingot/hot_tungstensteel_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/invar_ingot_from_block",
+            "techreborn:crafting_table/ingot/invar_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/iridium_alloy_ingot",
+            "techreborn:crafting_table/ingot/iridium_ingot_from_block",
+            "techreborn:crafting_table/ingot/iridium_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/lead_ingot_from_block",
+            "techreborn:crafting_table/ingot/lead_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_alt",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_invar_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_nickel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_nickel_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_titanium_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_titanium_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_tungsten_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_tungsten_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_tungstensteel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_aluminum_tungstensteel_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_mixed_metal_ingot_aluminum_invar_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_mixed_metal_ingot_tin_titanium_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_mixed_metal_ingot_zinc_invar_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_invar_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_invar_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_nickel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_nickel_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_titanium_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_tungsten_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_tungsten_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_tungstensteel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_tin_tungstensteel_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_invar_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_iron_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_iron_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_nickel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_nickel_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_titanium_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_titanium_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_tungsten_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_tungsten_bronze",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_tungstensteel_brass",
+            "techreborn:crafting_table/ingot/mixed_metal_ingot_zinc_tungstensteel_bronze",
+            "techreborn:crafting_table/ingot/nickel_ingot_from_block",
+            "techreborn:crafting_table/ingot/nickel_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/platinum_ingot_from_block",
+            "techreborn:crafting_table/ingot/platinum_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/refined_iron_ingot_from_block",
+            "techreborn:crafting_table/ingot/silver_ingot_from_block",
+            "techreborn:crafting_table/ingot/silver_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/steel_ingot_from_block",
+            "techreborn:crafting_table/ingot/steel_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/tin_ingot_from_block",
+            "techreborn:crafting_table/ingot/tin_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/titanium_ingot_from_block",
+            "techreborn:crafting_table/ingot/titanium_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/tungsten_ingot_from_block",
+            "techreborn:crafting_table/ingot/tungsten_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/tungstensteel_ingot_from_block",
+            "techreborn:crafting_table/ingot/tungstensteel_ingot_from_nugget",
+            "techreborn:crafting_table/ingot/zinc_ingot_from_block",
+            "techreborn:crafting_table/ingot/zinc_ingot_from_nugget",
+            "techreborn:crafting_table/machine/adjustable_su",
+            "techreborn:crafting_table/machine/alarm",
+            "techreborn:crafting_table/machine/assembling_machine",
+            "techreborn:crafting_table/machine/auto_crafting_table",
+            "techreborn:crafting_table/machine/block_breaker",
+            "techreborn:crafting_table/machine/block_placer",
+            "techreborn:crafting_table/machine/canning_machine",
+            "techreborn:crafting_table/machine/charge_o_mat",
+            "techreborn:crafting_table/machine/chemical_reactor",
+            "techreborn:crafting_table/machine/compressor",
+            "techreborn:crafting_table/machine/diesel_generator",
+            "techreborn:crafting_table/machine/diesel_generator_alt",
+            "techreborn:crafting_table/machine/distillation_tower",
+            "techreborn:crafting_table/machine/dragon_egg_syphon",
+            "techreborn:crafting_table/machine/drain",
+            "techreborn:crafting_table/machine/electric_furnace",
+            "techreborn:crafting_table/machine/elevator",
+            "techreborn:crafting_table/machine/extractor",
+            "techreborn:crafting_table/machine/fishing_station",
+            "techreborn:crafting_table/machine/fluid_replicator",
+            "techreborn:crafting_table/machine/fusion_coil",
+            "techreborn:crafting_table/machine/fusion_control_computer",
+            "techreborn:crafting_table/machine/greenhouse_controller",
+            "techreborn:crafting_table/machine/grinder",
+            "techreborn:crafting_table/machine/high_voltage_su",
+            "techreborn:crafting_table/machine/hv_transformer",
+            "techreborn:crafting_table/machine/implosion_compressor",
+            "techreborn:crafting_table/machine/industrial_blast_furnace",
+            "techreborn:crafting_table/machine/industrial_centrifuge",
+            "techreborn:crafting_table/machine/industrial_centrifuge_alt",
+            "techreborn:crafting_table/machine/industrial_electrolyzer",
+            "techreborn:crafting_table/machine/industrial_grinder",
+            "techreborn:crafting_table/machine/industrial_sawmill",
+            "techreborn:crafting_table/machine/interdimensional_su",
+            "techreborn:crafting_table/machine/iron_furnace",
+            "techreborn:crafting_table/machine/iron_furnace_alt",
+            "techreborn:crafting_table/machine/lamp_incandescent",
+            "techreborn:crafting_table/machine/lamp_led",
+            "techreborn:crafting_table/machine/lapotronic_su",
+            "techreborn:crafting_table/machine/launchpad",
+            "techreborn:crafting_table/machine/lightning_rod",
+            "techreborn:crafting_table/machine/low_voltage_su",
+            "techreborn:crafting_table/machine/lsu_storage",
+            "techreborn:crafting_table/machine/lv_transformer",
+            "techreborn:crafting_table/machine/matter_fabricator",
+            "techreborn:crafting_table/machine/medium_voltage_su",
+            "techreborn:crafting_table/machine/mv_transformer",
+            "techreborn:crafting_table/machine/plasma_generator",
+            "techreborn:crafting_table/machine/player_detector",
+            "techreborn:crafting_table/machine/pump",
+            "techreborn:crafting_table/machine/recycler",
+            "techreborn:crafting_table/machine/rolling_machine",
+            "techreborn:crafting_table/machine/scrapboxinator",
+            "techreborn:crafting_table/machine/solid_fuel_generator",
+            "techreborn:crafting_table/machine/vacuum_freezer",
+            "techreborn:crafting_table/machine/wire_mill",
+            "techreborn:crafting_table/machine_block/advanced_machine_casing",
+            "techreborn:crafting_table/machine_block/advanced_machine_casing_alt",
+            "techreborn:crafting_table/machine_block/advanced_machine_frame",
+            "techreborn:crafting_table/machine_block/basic_machine_casing",
+            "techreborn:crafting_table/machine_block/basic_machine_casing_alt",
+            "techreborn:crafting_table/machine_block/basic_machine_casing_alt_alt",
+            "techreborn:crafting_table/machine_block/basic_machine_frame",
+            "techreborn:crafting_table/machine_block/basic_machine_frame_alt",
+            "techreborn:crafting_table/machine_block/industrial_machine_casing",
+            "techreborn:crafting_table/machine_block/industrial_machine_casing_alt",
+            "techreborn:crafting_table/machine_block/industrial_machine_frame",
+            "techreborn:crafting_table/manual",
+            "techreborn:crafting_table/misc_block/computer_cube",
+            "techreborn:crafting_table/misc_block/refined_iron_fence",
+            "techreborn:crafting_table/misc_block/reinforced_glass",
+            "techreborn:crafting_table/misc_block/reinforced_glass_alt",
+            "techreborn:crafting_table/misc_block/rubber_button",
+            "techreborn:crafting_table/misc_block/rubber_door",
+            "techreborn:crafting_table/misc_block/rubber_fence",
+            "techreborn:crafting_table/misc_block/rubber_fence_gate",
+            "techreborn:crafting_table/misc_block/rubber_planks",
+            "techreborn:crafting_table/misc_block/rubber_pressure_plate",
+            "techreborn:crafting_table/misc_block/rubber_slab",
+            "techreborn:crafting_table/misc_block/rubber_stair",
+            "techreborn:crafting_table/misc_block/rubber_trapdoor",
+            "techreborn:crafting_table/misc_block/rubber_wood",
+            "techreborn:crafting_table/misc_block/stripped_rubber_wood",
+            "techreborn:crafting_table/nugget/aluminum_nugget",
+            "techreborn:crafting_table/nugget/brass_nugget",
+            "techreborn:crafting_table/nugget/bronze_nugget",
+            "techreborn:crafting_table/nugget/chrome_nugget",
+            "techreborn:crafting_table/nugget/copper_nugget",
+            "techreborn:crafting_table/nugget/diamond_nugget",
+            "techreborn:crafting_table/nugget/electrum_nugget",
+            "techreborn:crafting_table/nugget/emerald_nugget",
+            "techreborn:crafting_table/nugget/hot_tungstensteel_nugget",
+            "techreborn:crafting_table/nugget/invar_nugget",
+            "techreborn:crafting_table/nugget/iridium_nugget",
+            "techreborn:crafting_table/nugget/lead_nugget",
+            "techreborn:crafting_table/nugget/nickel_nugget",
+            "techreborn:crafting_table/nugget/platinum_nugget",
+            "techreborn:crafting_table/nugget/refined_iron_nugget",
+            "techreborn:crafting_table/nugget/silver_nugget",
+            "techreborn:crafting_table/nugget/steel_nugget",
+            "techreborn:crafting_table/nugget/tin_nugget",
+            "techreborn:crafting_table/nugget/titanium_nugget",
+            "techreborn:crafting_table/nugget/tungsten_nugget",
+            "techreborn:crafting_table/nugget/tungstensteel_nugget",
+            "techreborn:crafting_table/nugget/zinc_nugget",
+            "techreborn:crafting_table/parts/advanced_circuit",
+            "techreborn:crafting_table/parts/basic_display",
+            "techreborn:crafting_table/parts/carbon_fiber",
+            "techreborn:crafting_table/parts/carbon_fiber_from_cells",
+            "techreborn:crafting_table/parts/carbon_mesh",
+            "techreborn:crafting_table/parts/data_storage_chip",
+            "techreborn:crafting_table/parts/data_storage_core",
+            "techreborn:crafting_table/parts/diamond_grinding_head",
+            "techreborn:crafting_table/parts/diamond_saw_blade",
+            "techreborn:crafting_table/parts/digital_display",
+            "techreborn:crafting_table/parts/electronic_circuit",
+            "techreborn:crafting_table/parts/energy_flow_chip",
+            "techreborn:crafting_table/parts/helium_coolant_cell_180k",
+            "techreborn:crafting_table/parts/helium_coolant_cell_360k",
+            "techreborn:crafting_table/parts/nak_coolant_cell_180k",
+            "techreborn:crafting_table/parts/nak_coolant_cell_360k",
+            "techreborn:crafting_table/parts/nak_coolant_cell_60k",
+            "techreborn:crafting_table/parts/nak_coolant_cell_60k_alt",
+            "techreborn:crafting_table/parts/neutron_reflector",
+            "techreborn:crafting_table/parts/plantball_from_grass_variants",
+            "techreborn:crafting_table/parts/plantball_from_kelp",
+            "techreborn:crafting_table/parts/plantball_from_leaves",
+            "techreborn:crafting_table/parts/plantball_from_saplings",
+            "techreborn:crafting_table/parts/plantball_from_sugar_cane",
+            "techreborn:crafting_table/parts/superconductor",
+            "techreborn:crafting_table/parts/template_template",
+            "techreborn:crafting_table/parts/thick_neutron_reflector",
+            "techreborn:crafting_table/parts/tungsten_grinding_head",
+            "techreborn:crafting_table/parts/water_coolant_cell_10k",
+            "techreborn:crafting_table/parts/water_coolant_cell_30k",
+            "techreborn:crafting_table/parts/water_coolant_cell_60k",
+            "techreborn:crafting_table/parts/wood_plate",
+            "techreborn:crafting_table/raw/raw_iridium_from_block",
+            "techreborn:crafting_table/raw/raw_lead_from_block",
+            "techreborn:crafting_table/raw/raw_silver_from_block",
+            "techreborn:crafting_table/raw/raw_tin_from_block",
+            "techreborn:crafting_table/raw/raw_tungsten_from_block",
+            "techreborn:crafting_table/scrap_box",
+            "techreborn:crafting_table/small_dust/almandine_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/andesite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/andradite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/ashes_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/basalt_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/bauxite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/calcite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/charcoal_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/chrome_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/cinnabar_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/clay_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/coal_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/dark_ashes_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/diamond_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/diorite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/electrum_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/emerald_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/ender_eye_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/ender_pearl_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/endstone_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/flint_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/galena_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/glowstone_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/granite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/grossular_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/invar_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/lazurite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/magnesium_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/manganese_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/marble_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/netherrack_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/nickel_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/obsidian_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/olivine_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/peridot_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/phosphorous_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/platinum_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/pyrite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/pyrope_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/quartz_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/red_garnet_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/redstone_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/ruby_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/saltpeter_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/sapphire_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/saw_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/sodalite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/spessartine_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/sphalerite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/steel_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/sulfur_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/titanium_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/tungsten_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/uvarovite_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/yellow_garnet_small_dust_from_dust",
+            "techreborn:crafting_table/small_dust/zinc_small_dust_from_dust",
+            "techreborn:crafting_table/solar_panel/advanced_solar_panel",
+            "techreborn:crafting_table/solar_panel/advanced_solar_panel_alt",
+            "techreborn:crafting_table/solar_panel/basic_solar_panel",
+            "techreborn:crafting_table/solar_panel/industrial_solar_panel",
+            "techreborn:crafting_table/solar_panel/industrial_solar_panel_alt",
+            "techreborn:crafting_table/solar_panel/quantum_solar_panel",
+            "techreborn:crafting_table/solar_panel/ultimate_solar_panel",
+            "techreborn:crafting_table/solar_panel/ultimate_solar_panel_alt",
+            "techreborn:crafting_table/storage_block/advanced_alloy_storage_block",
+            "techreborn:crafting_table/storage_block/aluminum_storage_block",
+            "techreborn:crafting_table/storage_block/brass_storage_block",
+            "techreborn:crafting_table/storage_block/bronze_storage_block",
+            "techreborn:crafting_table/storage_block/chrome_storage_block",
+            "techreborn:crafting_table/storage_block/copper_wall",
+            "techreborn:crafting_table/storage_block/electrum_storage_block",
+            "techreborn:crafting_table/storage_block/hot_tungstensteel_storage_block",
+            "techreborn:crafting_table/storage_block/invar_storage_block",
+            "techreborn:crafting_table/storage_block/iridium_reinforced_stone_storage_block",
+            "techreborn:crafting_table/storage_block/iridium_reinforced_tungstensteel_storage_block",
+            "techreborn:crafting_table/storage_block/iridium_reinforced_tungstensteel_storage_block_alt",
+            "techreborn:crafting_table/storage_block/iridium_storage_block",
+            "techreborn:crafting_table/storage_block/lead_storage_block",
+            "techreborn:crafting_table/storage_block/nickel_storage_block",
+            "techreborn:crafting_table/storage_block/peridot_storage_block",
+            "techreborn:crafting_table/storage_block/platinum_storage_block",
+            "techreborn:crafting_table/storage_block/raw_raw_iridium_storage_block",
+            "techreborn:crafting_table/storage_block/raw_raw_tungsten_storage_block",
+            "techreborn:crafting_table/storage_block/red_garnet_storage_block",
+            "techreborn:crafting_table/storage_block/refined_iron_storage_block",
+            "techreborn:crafting_table/storage_block/ruby_storage_block",
+            "techreborn:crafting_table/storage_block/sapphire_storage_block",
+            "techreborn:crafting_table/storage_block/silver_storage_block",
+            "techreborn:crafting_table/storage_block/steel_storage_block",
+            "techreborn:crafting_table/storage_block/storage_blocks/advanced_alloy_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/advanced_alloy_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/advanced_alloy_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/aluminum_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/aluminum_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/aluminum_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/brass_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/brass_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/brass_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/bronze_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/bronze_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/bronze_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/chromium_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/chromium_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/chromium_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/electrum_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/electrum_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/electrum_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/hot_tungstensteel_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/hot_tungstensteel_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/hot_tungstensteel_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/invar_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/invar_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/invar_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_stone_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_stone_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_stone_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_tungstensteel_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_tungstensteel_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_reinforced_tungstensteel_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/iridium_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/lead_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/lead_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/lead_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/nickel_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/nickel_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/nickel_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/peridot_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/peridot_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/peridot_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/platinum_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/platinum_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/platinum_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_iridium_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_iridium_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_iridium_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_lead_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_lead_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_lead_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_silver_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_silver_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_silver_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tin_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tin_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tin_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tungsten_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tungsten_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/raw_tungsten_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/red_garnet_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/red_garnet_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/red_garnet_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/refined_iron_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/refined_iron_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/refined_iron_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/ruby_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/ruby_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/ruby_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/sapphire_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/sapphire_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/sapphire_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/silver_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/silver_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/silver_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/steel_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/steel_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/steel_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/tin_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/tin_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/tin_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/titanium_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/titanium_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/titanium_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungsten_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungsten_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungsten_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungstensteel_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungstensteel_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/tungstensteel_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/yellow_garnet_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/yellow_garnet_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/yellow_garnet_wall",
+            "techreborn:crafting_table/storage_block/storage_blocks/zinc_slab",
+            "techreborn:crafting_table/storage_block/storage_blocks/zinc_stairs",
+            "techreborn:crafting_table/storage_block/storage_blocks/zinc_wall",
+            "techreborn:crafting_table/storage_block/tin_storage_block",
+            "techreborn:crafting_table/storage_block/titanium_storage_block",
+            "techreborn:crafting_table/storage_block/tungsten_storage_block",
+            "techreborn:crafting_table/storage_block/tungstensteel_storage_block",
+            "techreborn:crafting_table/storage_block/yellow_garnet_storage_block",
+            "techreborn:crafting_table/storage_block/zinc_storage_block",
+            "techreborn:crafting_table/tool/advanced_chainsaw",
+            "techreborn:crafting_table/tool/advanced_drill",
+            "techreborn:crafting_table/tool/advanced_jackhammer",
+            "techreborn:crafting_table/tool/basic_chainsaw",
+            "techreborn:crafting_table/tool/basic_drill",
+            "techreborn:crafting_table/tool/basic_jackhammer",
+            "techreborn:crafting_table/tool/bronze_axe",
+            "techreborn:crafting_table/tool/bronze_hoe",
+            "techreborn:crafting_table/tool/bronze_pickaxe",
+            "techreborn:crafting_table/tool/bronze_spade",
+            "techreborn:crafting_table/tool/bronze_sword",
+            "techreborn:crafting_table/tool/electric_treetap",
+            "techreborn:crafting_table/tool/gps",
+            "techreborn:crafting_table/tool/industrial_chainsaw",
+            "techreborn:crafting_table/tool/industrial_drill",
+            "techreborn:crafting_table/tool/industrial_jackhammer",
+            "techreborn:crafting_table/tool/nanosaber",
+            "techreborn:crafting_table/tool/painting_tool",
+            "techreborn:crafting_table/tool/peridot_axe",
+            "techreborn:crafting_table/tool/peridot_hoe",
+            "techreborn:crafting_table/tool/peridot_pickaxe",
+            "techreborn:crafting_table/tool/peridot_spade",
+            "techreborn:crafting_table/tool/peridot_sword",
+            "techreborn:crafting_table/tool/rock_cutter",
+            "techreborn:crafting_table/tool/ruby_axe",
+            "techreborn:crafting_table/tool/ruby_hoe",
+            "techreborn:crafting_table/tool/ruby_pickaxe",
+            "techreborn:crafting_table/tool/ruby_spade",
+            "techreborn:crafting_table/tool/ruby_sword",
+            "techreborn:crafting_table/tool/sapphire_axe",
+            "techreborn:crafting_table/tool/sapphire_hoe",
+            "techreborn:crafting_table/tool/sapphire_pickaxe",
+            "techreborn:crafting_table/tool/sapphire_spade",
+            "techreborn:crafting_table/tool/sapphire_sword",
+            "techreborn:crafting_table/tool/treetap",
+            "techreborn:crafting_table/tool/wrench",
+            "techreborn:crafting_table/unit/storage/advanced_storage_unit",
+            "techreborn:crafting_table/unit/storage/basic_storage_unit",
+            "techreborn:crafting_table/unit/storage/crude_storage_unit",
+            "techreborn:crafting_table/unit/storage/industrial_storage_unit",
+            "techreborn:crafting_table/unit/storage/quantum_storage_unit",
+            "techreborn:crafting_table/unit/storage/storage_buffer",
+            "techreborn:crafting_table/unit/tank/advanced_tank_unit",
+            "techreborn:crafting_table/unit/tank/advanced_tank_unit_from_basic",
+            "techreborn:crafting_table/unit/tank/basic_tank_unit",
+            "techreborn:crafting_table/unit/tank/industrial_tank_unit",
+            "techreborn:crafting_table/unit/tank/industrial_tank_unit_from_advanced",
+            "techreborn:crafting_table/unit/tank/quantum_tank_unit",
+            "techreborn:crafting_table/unit/tank/quantum_tank_unit_from_industrial",
+            "techreborn:crafting_table/unit/upgrader/advanced_unit_upgrader",
+            "techreborn:crafting_table/unit/upgrader/basic_unit_upgrader",
+            "techreborn:crafting_table/unit/upgrader/crude_unit_upgrader",
+            "techreborn:crafting_table/unit/upgrader/industrial_unit_upgrader",
+            "techreborn:crafting_table/upgrade/energy_storage_upgrade",
+            "techreborn:crafting_table/upgrade/muffler_upgrade",
+            "techreborn:crafting_table/upgrade/overclocker_upgrade",
+            "techreborn:crafting_table/upgrade/overclocker_upgrade_alt",
+            "techreborn:crafting_table/upgrade/overclocker_upgrade_alt_alt",
+            "techreborn:crafting_table/upgrade/superconductor_upgrade",
+            "techreborn:crafting_table/upgrade/transformer_upgrade",
+            "techreborn:crafting_table/uu_matter/dust/aluminum_dust",
+            "techreborn:crafting_table/uu_matter/dust/chrome_dust",
+            "techreborn:crafting_table/uu_matter/dust/platinum_dust",
+            "techreborn:crafting_table/uu_matter/dust/titanium_dust",
+            "techreborn:crafting_table/uu_matter/nugget/netherite_nugget",
+            "techreborn:crafting_table/uu_matter/raw/raw_lead",
+            "techreborn:crafting_table/uu_matter/raw/raw_tin",
+            "techreborn:crafting_table/uu_matter/raw/raw_tungsten",
+            "trashcans:energy_trash_can",
+            "trashcans:item_trash_can",
+            "trashcans:liquid_trash_can",
+            "trashcans:ultimate_trash_can"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

@@ -1,184 +1,393 @@
 {
-  "Restriction Data": {
-    "stage": "mekanism",
-    "fluidList": [],
-    "itemList": [
-      {
-        "item": "emendatusenigmatica:calorite_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:calorite_clump"
-      },
-      {
-        "item": "emendatusenigmatica:calorite_shard"
-      },
-      {
-        "item": "emendatusenigmatica:calorite_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:copper_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:copper_clump"
-      },
-      {
-        "item": "emendatusenigmatica:copper_shard"
-      },
-      {
-        "item": "emendatusenigmatica:copper_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:desh_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:desh_clump"
-      },
-      {
-        "item": "emendatusenigmatica:desh_shard"
-      },
-      {
-        "item": "emendatusenigmatica:desh_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:gold_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:gold_clump"
-      },
-      {
-        "item": "emendatusenigmatica:gold_shard"
-      },
-      {
-        "item": "emendatusenigmatica:gold_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:iron_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:iron_clump"
-      },
-      {
-        "item": "emendatusenigmatica:iron_shard"
-      },
-      {
-        "item": "emendatusenigmatica:iron_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:lead_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:lead_clump"
-      },
-      {
-        "item": "emendatusenigmatica:lead_shard"
-      },
-      {
-        "item": "emendatusenigmatica:lead_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:osmium_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:osmium_clump"
-      },
-      {
-        "item": "emendatusenigmatica:osmium_shard"
-      },
-      {
-        "item": "emendatusenigmatica:osmium_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:ostrum_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:ostrum_clump"
-      },
-      {
-        "item": "emendatusenigmatica:ostrum_shard"
-      },
-      {
-        "item": "emendatusenigmatica:ostrum_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:tin_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:tin_clump"
-      },
-      {
-        "item": "emendatusenigmatica:tin_shard"
-      },
-      {
-        "item": "emendatusenigmatica:tin_crystal"
-      },
-      {
-        "item": "emendatusenigmatica:uranium_dirty_dust"
-      },
-      {
-        "item": "emendatusenigmatica:uranium_clump"
-      },
-      {
-        "item": "emendatusenigmatica:uranium_shard"
-      },
-      {
-        "item": "emendatusenigmatica:uranium_crystal"
-      }
-    ],
-    "tagList": [
-      "c:ores/uranium",
-      "c:raw_materials/uranium",
-      "c:nuggets/uranium",
-      "c:ingots/uranium",
-      "c:storage_blocks/uranium",
-      "c:storage_blocks/raw_uranium",
-      "c:dusts/uranium",
-      "c:plates/uranium",
-      "c:ores/fluorite",
-      "c:gems/fluorite",
-      "c:dusts/fluorite",
-      "c:storage_blocks/fluorite",
-      "c:storage_blocks/osmiridium",
-      "c:storage_blocks/refined_glowstone",
-      "c:storage_blocks/refined_obsidian",
-      "c:ingots/refined_glowstone",
-      "c:ingots/refined_obsidian",
-      "c:nuggets/refined_glowstone",
-      "c:nuggets/refined_obsidian",
-      "c:dusts/refined_obsidian",
-      "c:dusts/plutonium"
-    ],
-    "modList": [
-      "mekanism",
-      "mekanismgenerators",
-      "mekaweaponry",
-      "appmek",
-      "mekanisticrouters"
-    ],
-    "exceptionList": [],
-    "blockReplacementList": [
-      {
-        "replacement": "minecraft:deepslate",
-        "tag": "c:ores/uranium"
-      },
-      {
-        "replacement": "minecraft:netherrack",
-        "tag": "c:ores/fluorite"
-      }
-    ],
-    "name": "mekanism"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "mekanism",
+        "fluidList": [],
+        "itemList": [],
+        "tagList": [
+            "c:ores/uranium",
+            "c:raw_materials/uranium",
+            "c:nuggets/uranium",
+            "c:ingots/uranium",
+            "c:storage_blocks/uranium",
+            "c:storage_blocks/raw_uranium",
+            "c:dusts/uranium",
+            "c:plates/uranium",
+            "c:ores/fluorite",
+            "c:gems/fluorite",
+            "c:dusts/fluorite",
+            "c:storage_blocks/fluorite",
+            "c:storage_blocks/osmiridium",
+            "c:storage_blocks/refined_glowstone",
+            "c:storage_blocks/refined_obsidian",
+            "c:ingots/refined_glowstone",
+            "c:ingots/refined_obsidian",
+            "c:nuggets/refined_glowstone",
+            "c:nuggets/refined_obsidian",
+            "c:dusts/refined_obsidian",
+            "c:dusts/plutonium"
+        ],
+        "modList": [
+            "mekanism",
+            "mekanismgenerators",
+            "mekaweaponry",
+            "appmek",
+            "mekanisticrouters"
+        ],
+        "exceptionList": [],
+        "blockReplacementList": [
+            {
+                "replacement": "minecraft:deepslate",
+                "tag": "c:ores/uranium"
+            },
+            {
+                "replacement": "minecraft:netherrack",
+                "tag": "c:ores/fluorite"
+            }
+        ],
+        "name": "mekanism",
+        "recipeList": [
+            "mekanism:charcoal",
+            "appmek:chemical_cell_housing",
+            "appmek:chemical_storage_cell_16k",
+            "appmek:chemical_storage_cell_1k",
+            "appmek:chemical_storage_cell_256k",
+            "appmek:chemical_storage_cell_4k",
+            "appmek:chemical_storage_cell_64k",
+            "appmek:portable_chemical_cell_16k",
+            "appmek:portable_chemical_cell_1k",
+            "appmek:portable_chemical_cell_256k",
+            "appmek:portable_chemical_cell_4k",
+            "appmek:portable_chemical_cell_64k",
+            "decursio_companion:shaped/advanced_solar_generator",
+            "decursio_companion:shaped/antiprotonic_nucleosynthesizer",
+            "decursio_companion:shaped/basic_bin",
+            "decursio_companion:shaped/basic_chemical_tank",
+            "decursio_companion:shaped/bio_generator",
+            "decursio_companion:shaped/canteen",
+            "decursio_companion:shaped/cardboard_box",
+            "decursio_companion:shaped/chemical_crystallizer",
+            "decursio_companion:shaped/combiner",
+            "decursio_companion:shaped/configurator",
+            "decursio_companion:shaped/crusher",
+            "decursio_companion:shaped/dosimeter",
+            "decursio_companion:shaped/electric_pump",
+            "decursio_companion:shaped/electrolytic_separator",
+            "decursio_companion:shaped/energized_smelter",
+            "decursio_companion:shaped/enrichment_chamber",
+            "decursio_companion:shaped/formulaic_assemblicator",
+            "decursio_companion:shaped/fuelwood_heater",
+            "decursio_companion:shaped/gas_burning_generator",
+            "decursio_companion:shaped/gauge_dropper",
+            "decursio_companion:shaped/geiger_counter",
+            "decursio_companion:shaped/heat_generator",
+            "decursio_companion:shaped/industrial_alarm",
+            "decursio_companion:shaped/logistical_sorter",
+            "decursio_companion:shaped/mekasuit_bodyarmor",
+            "decursio_companion:shaped/mekasuit_boots",
+            "decursio_companion:shaped/mekasuit_helmet",
+            "decursio_companion:shaped/mekasuit_pants",
+            "decursio_companion:shaped/metallurgic_infuser",
+            "decursio_companion:shaped/modification_station",
+            "decursio_companion:shaped/nutritional_liquifier",
+            "decursio_companion:shaped/oredictionificator",
+            "decursio_companion:shaped/osmium_compressor",
+            "decursio_companion:shaped/painting_machine_2",
+            "decursio_companion:shaped/pigment_extractor",
+            "decursio_companion:shaped/pigment_mixer",
+            "decursio_companion:shaped/precision_sawmill",
+            "decursio_companion:shaped/qio_dashboard",
+            "decursio_companion:shaped/qio_drive_base",
+            "decursio_companion:shaped/qio_exporter",
+            "decursio_companion:shaped/qio_importer",
+            "decursio_companion:shaped/scuba_mask",
+            "decursio_companion:shaped/security_desk",
+            "decursio_companion:shaped/seismic_vibrator",
+            "decursio_companion:shaped/solar_generator",
+            "decursio_companion:shaped/solar_neutron_activator",
+            "decursio_companion:shaped/solar_panel",
+            "decursio_companion:shaped/steel_casing",
+            "decursio_companion:shaped/storage_uranium",
+            "decursio_companion:shaped/turbine_blade",
+            "decursio_companion:slabs_to_blocks/immersiveengineering/slab_storage_uranium",
+            "immersiveengineering:crafting/ingot_uranium_to_nugget_uranium",
+            "immersiveengineering:crafting/nugget_uranium_to_ingot_uranium",
+            "immersiveengineering:crafting/plate_uranium_hammering",
+            "immersiveengineering:crafting/raw_block_uranium_to_raw_uranium",
+            "immersiveengineering:crafting/raw_uranium_to_raw_block_uranium",
+            "immersiveengineering:crafting/storage_uranium_from_slab",
+            "mekanism:bio_fuel",
+            "mekanism:boiler_casing",
+            "mekanism:boiler_valve",
+            "mekanism:chargepad",
+            "mekanism:configuration_card",
+            "mekanism:control_circuit/advanced",
+            "mekanism:control_circuit/elite",
+            "mekanism:control_circuit/ultimate",
+            "mekanism:crafting_formula",
+            "mekanism:dictionary",
+            "mekanism:dye_base",
+            "mekanism:dynamic_tank",
+            "mekanism:dynamic_valve",
+            "mekanism:electrolytic_core",
+            "mekanism:energy_cube/basic",
+            "mekanism:energy_tablet",
+            "mekanism:factory/advanced/combining",
+            "mekanism:factory/advanced/compressing",
+            "mekanism:factory/advanced/crushing",
+            "mekanism:factory/advanced/enriching",
+            "mekanism:factory/advanced/infusing",
+            "mekanism:factory/advanced/injecting",
+            "mekanism:factory/advanced/purifying",
+            "mekanism:factory/advanced/sawing",
+            "mekanism:factory/advanced/smelting",
+            "mekanism:factory/basic/combining",
+            "mekanism:factory/basic/compressing",
+            "mekanism:factory/basic/crushing",
+            "mekanism:factory/basic/enriching",
+            "mekanism:factory/basic/infusing",
+            "mekanism:factory/basic/injecting",
+            "mekanism:factory/basic/purifying",
+            "mekanism:factory/basic/sawing",
+            "mekanism:factory/basic/smelting",
+            "mekanism:factory/elite/combining",
+            "mekanism:factory/elite/compressing",
+            "mekanism:factory/elite/crushing",
+            "mekanism:factory/elite/enriching",
+            "mekanism:factory/elite/infusing",
+            "mekanism:factory/elite/injecting",
+            "mekanism:factory/elite/purifying",
+            "mekanism:factory/elite/sawing",
+            "mekanism:factory/elite/smelting",
+            "mekanism:factory/ultimate/combining",
+            "mekanism:factory/ultimate/compressing",
+            "mekanism:factory/ultimate/crushing",
+            "mekanism:factory/ultimate/enriching",
+            "mekanism:factory/ultimate/infusing",
+            "mekanism:factory/ultimate/injecting",
+            "mekanism:factory/ultimate/purifying",
+            "mekanism:factory/ultimate/sawing",
+            "mekanism:factory/ultimate/smelting",
+            "mekanism:fluid_tank/advanced",
+            "mekanism:fluid_tank/basic",
+            "mekanism:fluid_tank/elite",
+            "mekanism:fluid_tank/ultimate",
+            "mekanism:free_runners",
+            "mekanism:free_runners_armored",
+            "mekanism:hazmat_boots",
+            "mekanism:hazmat_gown",
+            "mekanism:hazmat_mask",
+            "mekanism:hazmat_pants",
+            "mekanism:hdpe_elytra",
+            "mekanism:hdpe_rod",
+            "mekanism:hdpe_stick",
+            "mekanism:induction/cell/advanced",
+            "mekanism:induction/cell/basic",
+            "mekanism:induction/cell/elite",
+            "mekanism:induction/cell/ultimate",
+            "mekanism:induction/port",
+            "mekanism:induction/provider/advanced",
+            "mekanism:induction/provider/basic",
+            "mekanism:induction/provider/elite",
+            "mekanism:induction/provider/ultimate",
+            "mekanism:jetpack_armored",
+            "mekanism:laser",
+            "mekanism:laser_amplifier",
+            "mekanism:laser_tractor_beam",
+            "mekanism:meka_tool",
+            "mekanism:module_attack_amplification_unit",
+            "mekanism:module_base",
+            "mekanism:module_blasting_unit",
+            "mekanism:module_charge_distribution_unit",
+            "mekanism:module_color_modulation_unit",
+            "mekanism:module_dosimeter_unit",
+            "mekanism:module_electrolytic_breathing_unit",
+            "mekanism:module_elytra_unit",
+            "mekanism:module_energy_unit",
+            "mekanism:module_excavation_escalation_unit",
+            "mekanism:module_farming_unit",
+            "mekanism:module_fortune_unit",
+            "mekanism:module_frost_walker_unit",
+            "mekanism:module_geiger_unit",
+            "mekanism:module_gravitational_modulating_unit",
+            "mekanism:module_gyroscopic_stabilization_unit",
+            "mekanism:module_hydraulic_propulsion_unit",
+            "mekanism:module_hydrostatic_repulsor_unit",
+            "mekanism:module_inhalation_purification_unit",
+            "mekanism:module_jetpack_unit",
+            "mekanism:module_laser_dissipation_unit",
+            "mekanism:module_locomotive_boosting_unit",
+            "mekanism:module_magnetic_attraction_unit",
+            "mekanism:module_motorized_servo_unit",
+            "mekanism:module_nutritional_injection_unit",
+            "mekanism:module_radiation_shielding_unit",
+            "mekanism:module_shearing_unit",
+            "mekanism:module_silk_touch_unit",
+            "mekanism:module_soul_surfer_unit",
+            "mekanism:module_teleportation_unit",
+            "mekanism:module_vein_mining_unit",
+            "mekanism:module_vision_enhancement_unit",
+            "mekanism:network_reader",
+            "mekanism:nuggets/bronze",
+            "mekanism:nuggets/refined_glowstone",
+            "mekanism:nuggets/refined_obsidian",
+            "mekanism:nuggets/steel",
+            "mekanism:personal_barrel",
+            "mekanism:personal_chest",
+            "mekanism:portable_qio_dashboard",
+            "mekanism:portable_teleporter",
+            "mekanism:pressure_disperser",
+            "mekanism:pressurized_reaction_chamber",
+            "mekanism:processing/bronze/ingot/from_block",
+            "mekanism:processing/bronze/ingot/from_nuggets",
+            "mekanism:processing/fluorite/from_block",
+            "mekanism:processing/lead/ingot/from_block",
+            "mekanism:processing/lead/ingot/from_nuggets",
+            "mekanism:processing/lead/nugget/from_ingot",
+            "mekanism:processing/lead/raw/from_raw_block",
+            "mekanism:processing/lead/raw_storage_blocks/from_raw",
+            "mekanism:processing/lead/storage_blocks/from_ingots",
+            "mekanism:processing/osmium/ingot/from_block",
+            "mekanism:processing/osmium/ingot/from_nuggets",
+            "mekanism:processing/osmium/nugget/from_ingot",
+            "mekanism:processing/osmium/raw/from_raw_block",
+            "mekanism:processing/osmium/raw_storage_blocks/from_raw",
+            "mekanism:processing/osmium/storage_blocks/from_ingots",
+            "mekanism:processing/refined_glowstone/ingot/from_block",
+            "mekanism:processing/refined_glowstone/ingot/from_nuggets",
+            "mekanism:processing/refined_obsidian/ingot/from_block",
+            "mekanism:processing/refined_obsidian/ingot/from_nuggets",
+            "mekanism:processing/steel/ingot/from_block",
+            "mekanism:processing/steel/ingot/from_nuggets",
+            "mekanism:processing/tin/ingot/from_block",
+            "mekanism:processing/tin/nugget/from_ingot",
+            "mekanism:processing/tin/raw/from_raw_block",
+            "mekanism:processing/tin/raw_storage_blocks/from_raw",
+            "mekanism:processing/tin/storage_blocks/from_ingots",
+            "mekanism:processing/uranium/ingot/from_block",
+            "mekanism:processing/uranium/ingot/from_nuggets",
+            "mekanism:processing/uranium/nugget/from_ingot",
+            "mekanism:processing/uranium/raw/from_raw_block",
+            "mekanism:processing/uranium/raw_storage_blocks/from_raw",
+            "mekanism:processing/uranium/storage_blocks/from_ingots",
+            "mekanism:qio_drive_hyper_dense",
+            "mekanism:qio_drive_supermassive",
+            "mekanism:qio_drive_time_dilating",
+            "mekanism:qio_redstone_adapter",
+            "mekanism:quantum_entangloporter",
+            "mekanism:radioactive_waste_barrel",
+            "mekanism:seismic_reader",
+            "mekanism:sps_casing",
+            "mekanism:sps_port",
+            "mekanism:storage_blocks/bio_fuel",
+            "mekanism:storage_blocks/bronze",
+            "mekanism:storage_blocks/charcoal",
+            "mekanism:storage_blocks/fluorite",
+            "mekanism:storage_blocks/refined_glowstone",
+            "mekanism:storage_blocks/refined_obsidian",
+            "mekanism:storage_blocks/salt",
+            "mekanism:storage_blocks/steel",
+            "mekanism:structural_glass",
+            "mekanism:superheating_element",
+            "mekanism:teleportation_core",
+            "mekanism:teleporter",
+            "mekanism:teleporter_frame",
+            "mekanism:thermal_evaporation/block",
+            "mekanism:thermal_evaporation/controller",
+            "mekanism:thermal_evaporation/valve",
+            "mekanism:tier_installer/advanced",
+            "mekanism:tier_installer/basic",
+            "mekanism:tier_installer/elite",
+            "mekanism:tier_installer/ultimate",
+            "mekanism:transmitter/diversion_transporter",
+            "mekanism:transmitter/logistical_transporter/advanced",
+            "mekanism:transmitter/logistical_transporter/basic",
+            "mekanism:transmitter/logistical_transporter/elite",
+            "mekanism:transmitter/logistical_transporter/ultimate",
+            "mekanism:transmitter/mechanical_pipe/advanced",
+            "mekanism:transmitter/mechanical_pipe/elite",
+            "mekanism:transmitter/mechanical_pipe/ultimate",
+            "mekanism:transmitter/pressurized_tube/advanced",
+            "mekanism:transmitter/pressurized_tube/basic",
+            "mekanism:transmitter/pressurized_tube/elite",
+            "mekanism:transmitter/pressurized_tube/ultimate",
+            "mekanism:transmitter/restrictive_transporter",
+            "mekanism:transmitter/thermodynamic_conductor/advanced",
+            "mekanism:transmitter/thermodynamic_conductor/basic",
+            "mekanism:transmitter/thermodynamic_conductor/elite",
+            "mekanism:transmitter/thermodynamic_conductor/ultimate",
+            "mekanism:transmitter/universal_cable/advanced",
+            "mekanism:transmitter/universal_cable/basic",
+            "mekanism:transmitter/universal_cable/elite",
+            "mekanism:transmitter/universal_cable/ultimate",
+            "mekanism:upgrade/anchor",
+            "mekanism:upgrade/chemical",
+            "mekanism:upgrade/energy",
+            "mekanism:upgrade/filter",
+            "mekanism:upgrade/muffling",
+            "mekanism:upgrade/speed",
+            "mekanism:upgrade/stone_generator",
+            "mekanismgenerators:electromagnetic_coil",
+            "mekanismgenerators:fission_reactor/casing",
+            "mekanismgenerators:fission_reactor/control_rod_assembly",
+            "mekanismgenerators:fission_reactor/fuel_assembly",
+            "mekanismgenerators:fission_reactor/logic_adapter",
+            "mekanismgenerators:fission_reactor/port",
+            "mekanismgenerators:laser_focus_matrix",
+            "mekanismgenerators:module_geothermal_generator_unit",
+            "mekanismgenerators:module_solar_recharging_unit",
+            "mekanismgenerators:reactor/controller",
+            "mekanismgenerators:reactor/frame",
+            "mekanismgenerators:reactor/glass",
+            "mekanismgenerators:reactor/logic_adapter",
+            "mekanismgenerators:reactor/port",
+            "mekanismgenerators:rotational_complex",
+            "mekanismgenerators:saturating_condenser",
+            "mekanismgenerators:turbine/casing",
+            "mekanismgenerators:turbine/rotor",
+            "mekanismgenerators:turbine/valve",
+            "mekanismgenerators:turbine/vent",
+            "mekanisticrouters:chemical_module_mk1",
+            "mekanisticrouters:chemical_module_mk2",
+            "mekanisticrouters:chemical_module_mk2_x4",
+            "mekanisticrouters:chemical_refill_module",
+            "mekanisticrouters:chemical_upgrade",
+            "mekaweaponry:cluster_micro_missile",
+            "mekaweaponry:flak_micro_missile",
+            "mekaweaponry:incendiary_micro_missile",
+            "mekaweaponry:micro_missile",
+            "mekaweaponry:module_active_camouflage_unit",
+            "mekaweaponry:module_arm_blaster_unit",
+            "mekaweaponry:module_arm_flamethrower_unit",
+            "mekaweaponry:module_arm_gravity_unit",
+            "mekaweaponry:module_arm_tesla_unit",
+            "mekaweaponry:module_energy_shield_unit",
+            "mekaweaponry:module_orbital_strike_unit",
+            "mekaweaponry:module_retractable_blades_unit",
+            "mekaweaponry:module_shoulder_missile_unit",
+            "mekaweaponry:module_shoulder_railgun_unit",
+            "mekaweaponry:module_smoke_launcher_unit",
+            "mekaweaponry:module_tactical_scanner_unit",
+            "mekaweaponry:orbital_launch_pad",
+            "mekaweaponry:orbital_satellite",
+            "mekaweaponry:smoke_grenade",
+            "oritech:plutonium_dustblock",
+            "oritech:raw_uranium_blockblock",
+            "oritech:raw_uranium_blockblockinv",
+            "oritech:uranium_dustblock"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

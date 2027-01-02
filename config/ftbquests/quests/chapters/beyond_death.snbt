@@ -717,6 +717,7 @@
 			id: "03F0BB0234EAB22A"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages remove {p} mobs_lock_hard_mode true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -726,10 +727,10 @@
 				}
 				id: "624D201302E38335"
 				ignore_reward_blocking: true
-				remove: true
-				stage: "mobs_lock_hard_mode"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			size: 2.4375d

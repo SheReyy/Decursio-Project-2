@@ -1,6 +1,6 @@
 {
   "ridingStyle": "HORSING_AROUND",
-  "thirdPersonOnMount": true,
+  "thirdPersonOnMount": false,
   "shoulder": "RIGHT",
   "cameraDistance": 0.69,
   "cameraHeight": 0.0,

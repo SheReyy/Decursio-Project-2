@@ -101,6 +101,12 @@ ServerEvents.recipes(e => {
       key: { A: 'minecraft:stick', B: '#c:charcoal', C: '#minecraft:logs' }
     },
     {
+      id: 'shaped/campfire_straw',
+      output: 'minecraft:campfire',
+      pattern: [' A ', 'ABA', 'CCC'],
+      key: { A: 'minecraft:stick', B: '#c:straws', C: '#minecraft:logs' }
+    },
+    {
       id: 'shaped/torch',
       output: Item.of('minecraft:torch', 2),
       pattern: ['A', 'B'],
@@ -164,6 +170,30 @@ ServerEvents.recipes(e => {
       id: 'shaped/stone_hoe',
       output: 'minecraft:stone_hoe',
       pattern: ['AA', ' B', ' B'],
+      key: { A: '#c:cobblestones', B: '#c:rods/wooden' }
+    },
+    {
+      id: 'shaped/stone_axe',
+      output: 'minecraft:stone_axe',
+      pattern: ['AA', 'AB', ' B'],
+      key: { A: '#c:cobblestones', B: '#c:rods/wooden' }
+    },
+    {
+      id: 'shaped/stone_shovel',
+      output: 'minecraft:stone_shovel',
+      pattern: ['A', 'B', 'B'],
+      key: { A: '#c:cobblestones', B: '#c:rods/wooden' }
+    },
+    {
+      id: 'shaped/stone_sword',
+      output: 'minecraft:stone_sword',
+      pattern: ['A', 'A', 'B'],
+      key: { A: '#c:cobblestones', B: '#c:rods/wooden' }
+    },
+    {
+      id: 'shaped/stone_pickaxe',
+      output: 'minecraft:stone_pickaxe',
+      pattern: ['AAA', ' B ', ' B '],
       key: { A: '#c:cobblestones', B: '#c:rods/wooden' }
     },
     {
@@ -412,24 +442,6 @@ ServerEvents.recipes(e => {
         ingredient: { tag: 'c:ingots/gold' },
         inputCount: 9,
         result: { count: 1, id: 'minecraft:gold_block' }
-      }
-    },
-    {
-      id: 'firstworks_quern_grinding/bone_meal',
-      json: {
-        type: 'firstworks:quern_grinding',
-        result: { id: 'minecraft:bone_meal', count: 3 },
-        ingredient: [
-          { item: 'cataclysm:koboleton_bone' },
-          { item: 'born_in_chaos_v1:fused_bone' },
-          { item: 'bhc:wither_bone' },
-          { item: 'undergarden:brute_tusk' },
-          { item: 'minecraft:bone' },
-          { item: 'born_in_chaos_v1:shattered_skull' },
-          { item: 'born_in_chaos_v1:nightmare_stalker_skull' }
-        ],
-        input_count: 1,
-        work: 60
       }
     },
     {
@@ -3136,21 +3148,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'fw_barrel/clay_from_red_sand',
-      json: {
-        type: 'firstworks:barrel_processing',
-        ingredient: { item: 'minecraft:red_sand' },
-        input_count: 4,
-        fluid: 'minecraft:water',
-        fluid_amount: 500,
-        result: { id: 'minecraft:clay', count: 1 },
-        duration: 1200,
-        sealed: true,
-        byproduct: { id: 'minecraft:clay_ball', count: 1 },
-        byproduct_chance: 0.25
-      }
-    },
-    {
       id: 'fw_barrel/clay_from_packed_mud',
       json: {
         type: 'firstworks:barrel_processing',
@@ -3350,7 +3347,7 @@ ServerEvents.recipes(e => {
 
   // === Continuity & Industrial Continuity ===
   {
-    id: "continuity/hp_chopping/minecraft_allium_to_minecraft_magenta_dye",
+    id: "hp_chopping/minecraft_allium_to_minecraft_magenta_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3365,7 +3362,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_azure_bluet_to_minecraft_light_gray_dye",
+    id: "hp_chopping/minecraft_azure_bluet_to_minecraft_light_gray_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3380,7 +3377,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_blue_orchid_to_minecraft_light_blue_dye",
+    id: "hp_chopping/minecraft_blue_orchid_to_minecraft_light_blue_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3395,7 +3392,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_brown_mushroom_colony_to_minecraft_brown_mushroom",
+    id: "hp_chopping/farmersdelight_brown_mushroom_colony_to_minecraft_brown_mushroom",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3410,7 +3407,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_clay_to_minecraft_clay_ball",
+    id: "hp_chopping/minecraft_clay_to_minecraft_clay_ball",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3425,7 +3422,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_cornflower_to_minecraft_blue_dye",
+    id: "hp_chopping/minecraft_cornflower_to_minecraft_blue_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3440,7 +3437,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_dandelion_to_minecraft_yellow_dye",
+    id: "hp_chopping/minecraft_dandelion_to_minecraft_yellow_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3455,7 +3452,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_gravel_to_minecraft_gravel",
+    id: "hp_chopping/minecraft_gravel_to_minecraft_gravel",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3470,7 +3467,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_ham_to_minecraft_porkchop",
+    id: "hp_chopping/farmersdelight_ham_to_minecraft_porkchop",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3485,7 +3482,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_ink_sac_to_minecraft_black_dye",
+    id: "hp_chopping/minecraft_ink_sac_to_minecraft_black_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3500,7 +3497,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_lily_of_the_valley_to_minecraft_white_dye",
+    id: "hp_chopping/minecraft_lily_of_the_valley_to_minecraft_white_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3515,7 +3512,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_melon_to_minecraft_melon_slice",
+    id: "hp_chopping/minecraft_melon_to_minecraft_melon_slice",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3530,7 +3527,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_orange_tulip_to_minecraft_orange_dye",
+    id: "hp_chopping/minecraft_orange_tulip_to_minecraft_orange_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3545,7 +3542,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_oxeye_daisy_to_minecraft_light_gray_dye",
+    id: "hp_chopping/minecraft_oxeye_daisy_to_minecraft_light_gray_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3560,7 +3557,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_pink_tulip_to_minecraft_pink_dye",
+    id: "hp_chopping/minecraft_pink_tulip_to_minecraft_pink_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3575,7 +3572,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_poppy_to_minecraft_red_dye",
+    id: "hp_chopping/minecraft_poppy_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3590,7 +3587,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_red_mushroom_colony_to_minecraft_red_mushroom",
+    id: "hp_chopping/farmersdelight_red_mushroom_colony_to_minecraft_red_mushroom",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3605,7 +3602,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_red_tulip_to_minecraft_red_dye",
+    id: "hp_chopping/minecraft_red_tulip_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3620,7 +3617,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_smoked_ham_to_minecraft_cooked_porkchop",
+    id: "hp_chopping/farmersdelight_smoked_ham_to_minecraft_cooked_porkchop",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3635,7 +3632,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_torchflower_to_minecraft_orange_dye",
+    id: "hp_chopping/minecraft_torchflower_to_minecraft_orange_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3650,7 +3647,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_white_tulip_to_minecraft_light_gray_dye",
+    id: "hp_chopping/minecraft_white_tulip_to_minecraft_light_gray_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3665,7 +3662,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_wild_beetroots_to_minecraft_beetroot_seeds",
+    id: "hp_chopping/farmersdelight_wild_beetroots_to_minecraft_beetroot_seeds",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3680,7 +3677,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_wild_carrots_to_minecraft_carrot",
+    id: "hp_chopping/farmersdelight_wild_carrots_to_minecraft_carrot",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3695,7 +3692,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/farmersdelight_wild_potatoes_to_minecraft_potato",
+    id: "hp_chopping/farmersdelight_wild_potatoes_to_minecraft_potato",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3710,7 +3707,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_wither_rose_to_minecraft_black_dye",
+    id: "hp_chopping/minecraft_wither_rose_to_minecraft_black_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3725,7 +3722,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_imperial_succulent_to_minecraft_purple_dye",
+    id: "hp_chopping/natures_spirit_imperial_succulent_to_minecraft_purple_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3740,7 +3737,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_aureate_succulent_to_minecraft_yellow_dye",
+    id: "hp_chopping/natures_spirit_aureate_succulent_to_minecraft_yellow_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3755,7 +3752,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_foamy_succulent_to_minecraft_light_blue_dye",
+    id: "hp_chopping/natures_spirit_foamy_succulent_to_minecraft_light_blue_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3770,7 +3767,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_purple_heather_to_minecraft_purple_dye",
+    id: "hp_chopping/natures_spirit_purple_heather_to_minecraft_purple_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3785,7 +3782,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_black_iris_to_minecraft_black_dye",
+    id: "hp_chopping/natures_spirit_black_iris_to_minecraft_black_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3800,7 +3797,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_protea_to_minecraft_pink_dye",
+    id: "hp_chopping/natures_spirit_protea_to_minecraft_pink_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3815,7 +3812,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_yellow_wildflower_to_minecraft_yellow_dye",
+    id: "hp_chopping/natures_spirit_yellow_wildflower_to_minecraft_yellow_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3830,7 +3827,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_anemone_to_minecraft_magenta_dye",
+    id: "hp_chopping/natures_spirit_anemone_to_minecraft_magenta_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3845,7 +3842,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_white_heather_to_minecraft_white_dye",
+    id: "hp_chopping/natures_spirit_white_heather_to_minecraft_white_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3860,7 +3857,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_ruby_blossoms_to_minecraft_red_dye",
+    id: "hp_chopping/natures_spirit_ruby_blossoms_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3875,7 +3872,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_regal_succulent_to_minecraft_pink_dye",
+    id: "hp_chopping/natures_spirit_regal_succulent_to_minecraft_pink_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3890,7 +3887,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_tiger_lily_to_minecraft_orange_dye",
+    id: "hp_chopping/natures_spirit_tiger_lily_to_minecraft_orange_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3905,7 +3902,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_dwarf_blossoms_to_minecraft_pink_dye",
+    id: "hp_chopping/natures_spirit_dwarf_blossoms_to_minecraft_pink_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3920,7 +3917,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_bluebell_to_minecraft_blue_dye",
+    id: "hp_chopping/natures_spirit_bluebell_to_minecraft_blue_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3935,7 +3932,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_blue_iris_to_minecraft_blue_dye",
+    id: "hp_chopping/natures_spirit_blue_iris_to_minecraft_blue_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3950,7 +3947,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_red_heather_to_minecraft_red_dye",
+    id: "hp_chopping/natures_spirit_red_heather_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3965,7 +3962,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_lotus_flower_to_minecraft_pink_dye",
+    id: "hp_chopping/natures_spirit_lotus_flower_to_minecraft_pink_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3980,7 +3977,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_sage_succulent_to_minecraft_green_dye",
+    id: "hp_chopping/natures_spirit_sage_succulent_to_minecraft_green_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -3995,7 +3992,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_ornate_succulent_to_minecraft_red_dye",
+    id: "hp_chopping/natures_spirit_ornate_succulent_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -4010,7 +4007,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_purple_wildflower_to_minecraft_purple_dye",
+    id: "hp_chopping/natures_spirit_purple_wildflower_to_minecraft_purple_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -4025,7 +4022,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_helvola_pad_to_minecraft_white_dye",
+    id: "hp_chopping/natures_spirit_helvola_pad_to_minecraft_white_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -4040,7 +4037,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_drowsy_succulent_to_minecraft_green_dye",
+    id: "hp_chopping/natures_spirit_drowsy_succulent_to_minecraft_green_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -4055,7 +4052,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_hibiscus_to_minecraft_red_dye",
+    id: "hp_chopping/natures_spirit_hibiscus_to_minecraft_red_dye",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -4070,7 +4067,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_cactus",
+    id: "tr_extractor/dye_minecraft_cactus",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4089,7 +4086,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_cactus",
+    id: "mek_crushing/dye_minecraft_cactus",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4103,7 +4100,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_cactus",
+    id: "eio_sag_milling/dye_minecraft_cactus",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4129,7 +4126,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_minecraft_cactus",
+    id: "oritech_grinder/dye_minecraft_cactus",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -4147,7 +4144,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_wither_rose",
+    id: "tr_extractor/dye_minecraft_wither_rose",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4166,7 +4163,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_wither_rose",
+    id: "mek_crushing/dye_minecraft_wither_rose",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4180,7 +4177,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_wither_rose",
+    id: "eio_sag_milling/dye_minecraft_wither_rose",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4206,7 +4203,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_cornflower",
+    id: "tr_extractor/dye_minecraft_cornflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4225,7 +4222,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_cornflower",
+    id: "mek_crushing/dye_minecraft_cornflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4239,7 +4236,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_cornflower",
+    id: "eio_sag_milling/dye_minecraft_cornflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4265,7 +4262,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_pitcher_plant",
+    id: "tr_extractor/dye_minecraft_pitcher_plant",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4284,7 +4281,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_pitcher_plant",
+    id: "mek_crushing/dye_minecraft_pitcher_plant",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4298,7 +4295,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_pitcher_plant",
+    id: "eio_sag_milling/dye_minecraft_pitcher_plant",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4324,7 +4321,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_blue_orchid",
+    id: "tr_extractor/dye_minecraft_blue_orchid",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4343,7 +4340,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_blue_orchid",
+    id: "mek_crushing/dye_minecraft_blue_orchid",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4357,7 +4354,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_blue_orchid",
+    id: "eio_sag_milling/dye_minecraft_blue_orchid",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4383,7 +4380,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_minecraft_blue_orchid",
+    id: "oritech_grinder/dye_minecraft_blue_orchid",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -4401,7 +4398,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_azure_bluet",
+    id: "tr_extractor/dye_minecraft_azure_bluet",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4420,7 +4417,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_azure_bluet",
+    id: "mek_crushing/dye_minecraft_azure_bluet",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4434,7 +4431,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_azure_bluet",
+    id: "eio_sag_milling/dye_minecraft_azure_bluet",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4460,7 +4457,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_oxeye_daisy",
+    id: "tr_extractor/dye_minecraft_oxeye_daisy",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4479,7 +4476,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_oxeye_daisy",
+    id: "mek_crushing/dye_minecraft_oxeye_daisy",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4493,7 +4490,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_oxeye_daisy",
+    id: "eio_sag_milling/dye_minecraft_oxeye_daisy",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4519,7 +4516,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_white_tulip",
+    id: "tr_extractor/dye_minecraft_white_tulip",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4538,7 +4535,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_white_tulip",
+    id: "mek_crushing/dye_minecraft_white_tulip",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4552,7 +4549,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_white_tulip",
+    id: "eio_sag_milling/dye_minecraft_white_tulip",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4578,7 +4575,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_allium",
+    id: "tr_extractor/dye_minecraft_allium",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4597,7 +4594,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_allium",
+    id: "mek_crushing/dye_minecraft_allium",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4611,7 +4608,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_allium",
+    id: "eio_sag_milling/dye_minecraft_allium",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4637,7 +4634,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_lilac",
+    id: "tr_extractor/dye_minecraft_lilac",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4656,7 +4653,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_lilac",
+    id: "mek_crushing/dye_minecraft_lilac",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4670,7 +4667,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_lilac",
+    id: "eio_sag_milling/dye_minecraft_lilac",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4696,7 +4693,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_orange_tulip",
+    id: "tr_extractor/dye_minecraft_orange_tulip",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4715,7 +4712,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_orange_tulip",
+    id: "mek_crushing/dye_minecraft_orange_tulip",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4729,7 +4726,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_orange_tulip",
+    id: "eio_sag_milling/dye_minecraft_orange_tulip",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4755,7 +4752,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_torchflower",
+    id: "tr_extractor/dye_minecraft_torchflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4774,7 +4771,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_torchflower",
+    id: "mek_crushing/dye_minecraft_torchflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4788,7 +4785,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_torchflower",
+    id: "eio_sag_milling/dye_minecraft_torchflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4814,7 +4811,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_peony",
+    id: "tr_extractor/dye_minecraft_peony",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4833,7 +4830,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_peony",
+    id: "mek_crushing/dye_minecraft_peony",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4847,7 +4844,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_peony",
+    id: "eio_sag_milling/dye_minecraft_peony",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4873,7 +4870,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_pink_petals",
+    id: "tr_extractor/dye_minecraft_pink_petals",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4892,7 +4889,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_pink_petals",
+    id: "mek_crushing/dye_minecraft_pink_petals",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4906,7 +4903,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_pink_petals",
+    id: "eio_sag_milling/dye_minecraft_pink_petals",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4932,7 +4929,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_pink_tulip",
+    id: "tr_extractor/dye_minecraft_pink_tulip",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -4951,7 +4948,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_pink_tulip",
+    id: "mek_crushing/dye_minecraft_pink_tulip",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -4965,7 +4962,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_pink_tulip",
+    id: "eio_sag_milling/dye_minecraft_pink_tulip",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -4991,7 +4988,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_poppy",
+    id: "tr_extractor/dye_minecraft_poppy",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5010,7 +5007,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_poppy",
+    id: "mek_crushing/dye_minecraft_poppy",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5024,7 +5021,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_poppy",
+    id: "eio_sag_milling/dye_minecraft_poppy",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5050,7 +5047,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_rose_bush",
+    id: "tr_extractor/dye_minecraft_rose_bush",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5069,7 +5066,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_rose_bush",
+    id: "mek_crushing/dye_minecraft_rose_bush",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5083,7 +5080,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_rose_bush",
+    id: "eio_sag_milling/dye_minecraft_rose_bush",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5109,7 +5106,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_red_tulip",
+    id: "tr_extractor/dye_minecraft_red_tulip",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5128,7 +5125,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_red_tulip",
+    id: "mek_crushing/dye_minecraft_red_tulip",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5142,7 +5139,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_red_tulip",
+    id: "eio_sag_milling/dye_minecraft_red_tulip",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5168,7 +5165,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_lily_of_the_valley",
+    id: "tr_extractor/dye_minecraft_lily_of_the_valley",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5187,7 +5184,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_lily_of_the_valley",
+    id: "mek_crushing/dye_minecraft_lily_of_the_valley",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5201,7 +5198,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_lily_of_the_valley",
+    id: "eio_sag_milling/dye_minecraft_lily_of_the_valley",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5227,7 +5224,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_minecraft_lily_of_the_valley",
+    id: "oritech_grinder/dye_minecraft_lily_of_the_valley",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5245,7 +5242,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_dandelion",
+    id: "tr_extractor/dye_minecraft_dandelion",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5264,7 +5261,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_dandelion",
+    id: "mek_crushing/dye_minecraft_dandelion",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5278,7 +5275,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_dandelion",
+    id: "eio_sag_milling/dye_minecraft_dandelion",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5304,7 +5301,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_minecraft_sunflower",
+    id: "tr_extractor/dye_minecraft_sunflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5323,7 +5320,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_minecraft_sunflower",
+    id: "mek_crushing/dye_minecraft_sunflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5337,7 +5334,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_minecraft_sunflower",
+    id: "eio_sag_milling/dye_minecraft_sunflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5363,7 +5360,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_blue_crystalfleur",
+    id: "tr_extractor/dye_eternal_starlight_blue_crystalfleur",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5382,7 +5379,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_blue_crystalfleur",
+    id: "mek_crushing/dye_eternal_starlight_blue_crystalfleur",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5396,7 +5393,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_blue_crystalfleur",
+    id: "eio_sag_milling/dye_eternal_starlight_blue_crystalfleur",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5422,7 +5419,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_blue_crystalfleur",
+    id: "oritech_grinder/dye_eternal_starlight_blue_crystalfleur",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5440,7 +5437,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_starlight_flower",
+    id: "tr_extractor/dye_eternal_starlight_starlight_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5459,7 +5456,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_starlight_flower",
+    id: "mek_crushing/dye_eternal_starlight_starlight_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5473,7 +5470,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_starlight_flower",
+    id: "eio_sag_milling/dye_eternal_starlight_starlight_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5499,7 +5496,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_starlight_flower",
+    id: "oritech_grinder/dye_eternal_starlight_starlight_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5517,7 +5514,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_conebloom",
+    id: "tr_extractor/dye_eternal_starlight_conebloom",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5536,7 +5533,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_conebloom",
+    id: "mek_crushing/dye_eternal_starlight_conebloom",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5550,7 +5547,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_conebloom",
+    id: "eio_sag_milling/dye_eternal_starlight_conebloom",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5576,7 +5573,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_conebloom",
+    id: "oritech_grinder/dye_eternal_starlight_conebloom",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5594,7 +5591,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_swamp_rose",
+    id: "tr_extractor/dye_eternal_starlight_swamp_rose",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5613,7 +5610,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_swamp_rose",
+    id: "mek_crushing/dye_eternal_starlight_swamp_rose",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5627,7 +5624,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_swamp_rose",
+    id: "eio_sag_milling/dye_eternal_starlight_swamp_rose",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5653,7 +5650,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_swamp_rose",
+    id: "oritech_grinder/dye_eternal_starlight_swamp_rose",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5671,7 +5668,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_orange_scarlet_bud",
+    id: "tr_extractor/dye_eternal_starlight_orange_scarlet_bud",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5690,7 +5687,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_orange_scarlet_bud",
+    id: "mek_crushing/dye_eternal_starlight_orange_scarlet_bud",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5704,7 +5701,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_orange_scarlet_bud",
+    id: "eio_sag_milling/dye_eternal_starlight_orange_scarlet_bud",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5730,7 +5727,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_orange_scarlet_bud",
+    id: "oritech_grinder/dye_eternal_starlight_orange_scarlet_bud",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5748,7 +5745,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_sunset_thornbloom",
+    id: "tr_extractor/dye_eternal_starlight_sunset_thornbloom",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5767,7 +5764,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_sunset_thornbloom",
+    id: "mek_crushing/dye_eternal_starlight_sunset_thornbloom",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5781,7 +5778,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_sunset_thornbloom",
+    id: "eio_sag_milling/dye_eternal_starlight_sunset_thornbloom",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5807,7 +5804,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_sunset_thornbloom",
+    id: "oritech_grinder/dye_eternal_starlight_sunset_thornbloom",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5825,7 +5822,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_withered_starlight_flower",
+    id: "tr_extractor/dye_eternal_starlight_withered_starlight_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5844,7 +5841,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_withered_starlight_flower",
+    id: "mek_crushing/dye_eternal_starlight_withered_starlight_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5858,7 +5855,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_withered_starlight_flower",
+    id: "eio_sag_milling/dye_eternal_starlight_withered_starlight_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5884,7 +5881,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_withered_starlight_flower",
+    id: "oritech_grinder/dye_eternal_starlight_withered_starlight_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5902,7 +5899,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_pink_rose",
+    id: "tr_extractor/dye_eternal_starlight_pink_rose",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5921,7 +5918,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_pink_rose",
+    id: "mek_crushing/dye_eternal_starlight_pink_rose",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -5935,7 +5932,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_pink_rose",
+    id: "eio_sag_milling/dye_eternal_starlight_pink_rose",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -5961,7 +5958,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_pink_rose",
+    id: "oritech_grinder/dye_eternal_starlight_pink_rose",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -5979,7 +5976,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_pink_rose_bush",
+    id: "tr_extractor/dye_eternal_starlight_pink_rose_bush",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -5998,7 +5995,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_pink_rose_bush",
+    id: "mek_crushing/dye_eternal_starlight_pink_rose_bush",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6012,7 +6009,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_pink_rose_bush",
+    id: "eio_sag_milling/dye_eternal_starlight_pink_rose_bush",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6038,7 +6035,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_pink_rose_bush",
+    id: "oritech_grinder/dye_eternal_starlight_pink_rose_bush",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6056,7 +6053,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_whisperbloom",
+    id: "tr_extractor/dye_eternal_starlight_whisperbloom",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6075,7 +6072,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_whisperbloom",
+    id: "mek_crushing/dye_eternal_starlight_whisperbloom",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6089,7 +6086,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_whisperbloom",
+    id: "eio_sag_milling/dye_eternal_starlight_whisperbloom",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6115,7 +6112,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_whisperbloom",
+    id: "oritech_grinder/dye_eternal_starlight_whisperbloom",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6133,7 +6130,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_desert_amethysia",
+    id: "tr_extractor/dye_eternal_starlight_desert_amethysia",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6152,7 +6149,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_desert_amethysia",
+    id: "mek_crushing/dye_eternal_starlight_desert_amethysia",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6166,7 +6163,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_desert_amethysia",
+    id: "eio_sag_milling/dye_eternal_starlight_desert_amethysia",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6192,7 +6189,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_desert_amethysia",
+    id: "oritech_grinder/dye_eternal_starlight_desert_amethysia",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6210,7 +6207,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_purple_scarlet_bud",
+    id: "tr_extractor/dye_eternal_starlight_purple_scarlet_bud",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6229,7 +6226,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_purple_scarlet_bud",
+    id: "mek_crushing/dye_eternal_starlight_purple_scarlet_bud",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6243,7 +6240,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_purple_scarlet_bud",
+    id: "eio_sag_milling/dye_eternal_starlight_purple_scarlet_bud",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6269,7 +6266,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_purple_scarlet_bud",
+    id: "oritech_grinder/dye_eternal_starlight_purple_scarlet_bud",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6287,7 +6284,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_withered_desert_amethysia",
+    id: "tr_extractor/dye_eternal_starlight_withered_desert_amethysia",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6306,7 +6303,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_withered_desert_amethysia",
+    id: "mek_crushing/dye_eternal_starlight_withered_desert_amethysia",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6320,7 +6317,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_withered_desert_amethysia",
+    id: "eio_sag_milling/dye_eternal_starlight_withered_desert_amethysia",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6346,7 +6343,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_withered_desert_amethysia",
+    id: "oritech_grinder/dye_eternal_starlight_withered_desert_amethysia",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6364,7 +6361,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_fire_orchid",
+    id: "tr_extractor/dye_eternal_starlight_fire_orchid",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6383,7 +6380,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_fire_orchid",
+    id: "mek_crushing/dye_eternal_starlight_fire_orchid",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6397,7 +6394,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_fire_orchid",
+    id: "eio_sag_milling/dye_eternal_starlight_fire_orchid",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6423,7 +6420,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_fire_orchid",
+    id: "oritech_grinder/dye_eternal_starlight_fire_orchid",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6441,7 +6438,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_red_crystalfleur",
+    id: "tr_extractor/dye_eternal_starlight_red_crystalfleur",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6460,7 +6457,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_red_crystalfleur",
+    id: "mek_crushing/dye_eternal_starlight_red_crystalfleur",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6474,7 +6471,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_red_crystalfleur",
+    id: "eio_sag_milling/dye_eternal_starlight_red_crystalfleur",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6500,7 +6497,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_red_crystalfleur",
+    id: "oritech_grinder/dye_eternal_starlight_red_crystalfleur",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6518,7 +6515,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_red_scarlet_bud",
+    id: "tr_extractor/dye_eternal_starlight_red_scarlet_bud",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6537,7 +6534,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_red_scarlet_bud",
+    id: "mek_crushing/dye_eternal_starlight_red_scarlet_bud",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6551,7 +6548,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_red_scarlet_bud",
+    id: "eio_sag_milling/dye_eternal_starlight_red_scarlet_bud",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6577,7 +6574,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_red_scarlet_bud",
+    id: "oritech_grinder/dye_eternal_starlight_red_scarlet_bud",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6595,7 +6592,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_red_velvetumoss_flower",
+    id: "tr_extractor/dye_eternal_starlight_red_velvetumoss_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6614,7 +6611,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_red_velvetumoss_flower",
+    id: "mek_crushing/dye_eternal_starlight_red_velvetumoss_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6628,7 +6625,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_red_velvetumoss_flower",
+    id: "eio_sag_milling/dye_eternal_starlight_red_velvetumoss_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6654,7 +6651,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_red_velvetumoss_flower",
+    id: "oritech_grinder/dye_eternal_starlight_red_velvetumoss_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6672,7 +6669,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_aureate_flower",
+    id: "tr_extractor/dye_eternal_starlight_aureate_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6691,7 +6688,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_aureate_flower",
+    id: "mek_crushing/dye_eternal_starlight_aureate_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6705,7 +6702,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_aureate_flower",
+    id: "eio_sag_milling/dye_eternal_starlight_aureate_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6731,7 +6728,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_aureate_flower",
+    id: "oritech_grinder/dye_eternal_starlight_aureate_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6749,7 +6746,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_sacred_starlight_flower",
+    id: "tr_extractor/dye_eternal_starlight_sacred_starlight_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6768,7 +6765,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_sacred_starlight_flower",
+    id: "mek_crushing/dye_eternal_starlight_sacred_starlight_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6782,7 +6779,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_sacred_starlight_flower",
+    id: "eio_sag_milling/dye_eternal_starlight_sacred_starlight_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6808,7 +6805,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_sacred_starlight_flower",
+    id: "oritech_grinder/dye_eternal_starlight_sacred_starlight_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6826,7 +6823,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_eternal_starlight_starlight_torchflower",
+    id: "tr_extractor/dye_eternal_starlight_starlight_torchflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6845,7 +6842,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_eternal_starlight_starlight_torchflower",
+    id: "mek_crushing/dye_eternal_starlight_starlight_torchflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6859,7 +6856,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_eternal_starlight_starlight_torchflower",
+    id: "eio_sag_milling/dye_eternal_starlight_starlight_torchflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6885,7 +6882,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_eternal_starlight_starlight_torchflower",
+    id: "oritech_grinder/dye_eternal_starlight_starlight_torchflower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6903,7 +6900,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_goety_corpse_blossom",
+    id: "tr_extractor/dye_goety_corpse_blossom",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6922,7 +6919,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_goety_corpse_blossom",
+    id: "mek_crushing/dye_goety_corpse_blossom",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -6936,7 +6933,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_goety_corpse_blossom",
+    id: "eio_sag_milling/dye_goety_corpse_blossom",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -6962,7 +6959,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_goety_corpse_blossom",
+    id: "oritech_grinder/dye_goety_corpse_blossom",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -6980,7 +6977,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_dwarf_blossoms",
+    id: "tr_extractor/dye_natures_spirit_dwarf_blossoms",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -6999,7 +6996,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_dwarf_blossoms",
+    id: "mek_crushing/dye_natures_spirit_dwarf_blossoms",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7013,7 +7010,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_dwarf_blossoms",
+    id: "eio_sag_milling/dye_natures_spirit_dwarf_blossoms",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7039,7 +7036,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_dwarf_blossoms",
+    id: "oritech_grinder/dye_natures_spirit_dwarf_blossoms",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7057,7 +7054,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_yellow_wildflower",
+    id: "tr_extractor/dye_natures_spirit_yellow_wildflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7076,7 +7073,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_yellow_wildflower",
+    id: "mek_crushing/dye_natures_spirit_yellow_wildflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7090,7 +7087,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_yellow_wildflower",
+    id: "eio_sag_milling/dye_natures_spirit_yellow_wildflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7116,7 +7113,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_yellow_wildflower",
+    id: "oritech_grinder/dye_natures_spirit_yellow_wildflower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7134,7 +7131,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_red_heather",
+    id: "tr_extractor/dye_natures_spirit_red_heather",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7153,7 +7150,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_red_heather",
+    id: "mek_crushing/dye_natures_spirit_red_heather",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7167,7 +7164,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_red_heather",
+    id: "eio_sag_milling/dye_natures_spirit_red_heather",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7193,7 +7190,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_red_heather",
+    id: "oritech_grinder/dye_natures_spirit_red_heather",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7211,7 +7208,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_snapdragon",
+    id: "tr_extractor/dye_natures_spirit_snapdragon",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7230,7 +7227,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_snapdragon",
+    id: "mek_crushing/dye_natures_spirit_snapdragon",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7244,7 +7241,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_snapdragon",
+    id: "eio_sag_milling/dye_natures_spirit_snapdragon",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7270,7 +7267,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_snapdragon",
+    id: "oritech_grinder/dye_natures_spirit_snapdragon",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7288,7 +7285,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_lavender",
+    id: "tr_extractor/dye_natures_spirit_lavender",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7307,7 +7304,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_lavender",
+    id: "mek_crushing/dye_natures_spirit_lavender",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7321,7 +7318,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_lavender",
+    id: "eio_sag_milling/dye_natures_spirit_lavender",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7347,7 +7344,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_lavender",
+    id: "oritech_grinder/dye_natures_spirit_lavender",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7365,7 +7362,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_anemone",
+    id: "tr_extractor/dye_natures_spirit_anemone",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7384,7 +7381,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_anemone",
+    id: "mek_crushing/dye_natures_spirit_anemone",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7398,7 +7395,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_anemone",
+    id: "eio_sag_milling/dye_natures_spirit_anemone",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7424,7 +7421,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_anemone",
+    id: "oritech_grinder/dye_natures_spirit_anemone",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7442,7 +7439,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_gardenia",
+    id: "tr_extractor/dye_natures_spirit_gardenia",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7461,7 +7458,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_gardenia",
+    id: "mek_crushing/dye_natures_spirit_gardenia",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7475,7 +7472,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_gardenia",
+    id: "eio_sag_milling/dye_natures_spirit_gardenia",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7501,7 +7498,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_gardenia",
+    id: "oritech_grinder/dye_natures_spirit_gardenia",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7519,7 +7516,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_bluebell",
+    id: "tr_extractor/dye_natures_spirit_bluebell",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7538,7 +7535,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_bluebell",
+    id: "mek_crushing/dye_natures_spirit_bluebell",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7552,7 +7549,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_bluebell",
+    id: "eio_sag_milling/dye_natures_spirit_bluebell",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7578,7 +7575,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_bluebell",
+    id: "oritech_grinder/dye_natures_spirit_bluebell",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7596,7 +7593,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_foxglove",
+    id: "tr_extractor/dye_natures_spirit_foxglove",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7615,7 +7612,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_foxglove",
+    id: "mek_crushing/dye_natures_spirit_foxglove",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7629,7 +7626,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_foxglove",
+    id: "eio_sag_milling/dye_natures_spirit_foxglove",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7655,7 +7652,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_foxglove",
+    id: "oritech_grinder/dye_natures_spirit_foxglove",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7673,7 +7670,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_tiger_lily",
+    id: "tr_extractor/dye_natures_spirit_tiger_lily",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7692,7 +7689,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_tiger_lily",
+    id: "mek_crushing/dye_natures_spirit_tiger_lily",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7706,7 +7703,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_tiger_lily",
+    id: "eio_sag_milling/dye_natures_spirit_tiger_lily",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7732,7 +7729,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_tiger_lily",
+    id: "oritech_grinder/dye_natures_spirit_tiger_lily",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7750,7 +7747,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_blue_iris",
+    id: "tr_extractor/dye_natures_spirit_blue_iris",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7769,7 +7766,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_blue_iris",
+    id: "mek_crushing/dye_natures_spirit_blue_iris",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7783,7 +7780,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_blue_iris",
+    id: "eio_sag_milling/dye_natures_spirit_blue_iris",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7809,7 +7806,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_blue_iris",
+    id: "oritech_grinder/dye_natures_spirit_blue_iris",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7827,7 +7824,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_marigold",
+    id: "tr_extractor/dye_natures_spirit_marigold",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7846,7 +7843,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_marigold",
+    id: "mek_crushing/dye_natures_spirit_marigold",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7860,7 +7857,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_marigold",
+    id: "eio_sag_milling/dye_natures_spirit_marigold",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7886,7 +7883,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_marigold",
+    id: "oritech_grinder/dye_natures_spirit_marigold",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7904,7 +7901,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_purple_heather",
+    id: "tr_extractor/dye_natures_spirit_purple_heather",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -7923,7 +7920,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_purple_heather",
+    id: "mek_crushing/dye_natures_spirit_purple_heather",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -7937,7 +7934,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_purple_heather",
+    id: "eio_sag_milling/dye_natures_spirit_purple_heather",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -7963,7 +7960,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_purple_heather",
+    id: "oritech_grinder/dye_natures_spirit_purple_heather",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -7981,7 +7978,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_bleeding_heart",
+    id: "tr_extractor/dye_natures_spirit_bleeding_heart",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8000,7 +7997,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_bleeding_heart",
+    id: "mek_crushing/dye_natures_spirit_bleeding_heart",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8014,7 +8011,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_bleeding_heart",
+    id: "eio_sag_milling/dye_natures_spirit_bleeding_heart",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8040,7 +8037,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_bleeding_heart",
+    id: "oritech_grinder/dye_natures_spirit_bleeding_heart",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8058,7 +8055,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_hibiscus",
+    id: "tr_extractor/dye_natures_spirit_hibiscus",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8077,7 +8074,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_hibiscus",
+    id: "mek_crushing/dye_natures_spirit_hibiscus",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8091,7 +8088,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_hibiscus",
+    id: "eio_sag_milling/dye_natures_spirit_hibiscus",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8117,7 +8114,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_hibiscus",
+    id: "oritech_grinder/dye_natures_spirit_hibiscus",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8135,7 +8132,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_helvola_flower",
+    id: "tr_extractor/dye_natures_spirit_helvola_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8154,7 +8151,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_helvola_flower",
+    id: "mek_crushing/dye_natures_spirit_helvola_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8168,7 +8165,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_helvola_flower",
+    id: "eio_sag_milling/dye_natures_spirit_helvola_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8194,7 +8191,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_helvola_flower",
+    id: "oritech_grinder/dye_natures_spirit_helvola_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8212,7 +8209,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_blue_bulbs",
+    id: "tr_extractor/dye_natures_spirit_blue_bulbs",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8231,7 +8228,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_blue_bulbs",
+    id: "mek_crushing/dye_natures_spirit_blue_bulbs",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8245,7 +8242,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_blue_bulbs",
+    id: "eio_sag_milling/dye_natures_spirit_blue_bulbs",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8271,7 +8268,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_blue_bulbs",
+    id: "oritech_grinder/dye_natures_spirit_blue_bulbs",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8289,7 +8286,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_ruby_blossoms",
+    id: "tr_extractor/dye_natures_spirit_ruby_blossoms",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8308,7 +8305,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_ruby_blossoms",
+    id: "mek_crushing/dye_natures_spirit_ruby_blossoms",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8322,7 +8319,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_ruby_blossoms",
+    id: "eio_sag_milling/dye_natures_spirit_ruby_blossoms",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8348,7 +8345,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_ruby_blossoms",
+    id: "oritech_grinder/dye_natures_spirit_ruby_blossoms",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8366,7 +8363,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_purple_wildflower",
+    id: "tr_extractor/dye_natures_spirit_purple_wildflower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8385,7 +8382,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_purple_wildflower",
+    id: "mek_crushing/dye_natures_spirit_purple_wildflower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8399,7 +8396,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_purple_wildflower",
+    id: "eio_sag_milling/dye_natures_spirit_purple_wildflower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8425,7 +8422,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_purple_wildflower",
+    id: "oritech_grinder/dye_natures_spirit_purple_wildflower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8443,7 +8440,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_carnation",
+    id: "tr_extractor/dye_natures_spirit_carnation",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8462,7 +8459,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_carnation",
+    id: "mek_crushing/dye_natures_spirit_carnation",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8476,7 +8473,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_carnation",
+    id: "eio_sag_milling/dye_natures_spirit_carnation",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8502,7 +8499,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_carnation",
+    id: "oritech_grinder/dye_natures_spirit_carnation",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8520,7 +8517,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_black_iris",
+    id: "tr_extractor/dye_natures_spirit_black_iris",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8539,7 +8536,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_black_iris",
+    id: "mek_crushing/dye_natures_spirit_black_iris",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8553,7 +8550,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_black_iris",
+    id: "eio_sag_milling/dye_natures_spirit_black_iris",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8579,7 +8576,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_black_iris",
+    id: "oritech_grinder/dye_natures_spirit_black_iris",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8597,7 +8594,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_protea",
+    id: "tr_extractor/dye_natures_spirit_protea",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8616,7 +8613,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_protea",
+    id: "mek_crushing/dye_natures_spirit_protea",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8630,7 +8627,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_protea",
+    id: "eio_sag_milling/dye_natures_spirit_protea",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8656,7 +8653,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_protea",
+    id: "oritech_grinder/dye_natures_spirit_protea",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8674,7 +8671,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_begonia",
+    id: "tr_extractor/dye_natures_spirit_begonia",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8693,7 +8690,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_begonia",
+    id: "mek_crushing/dye_natures_spirit_begonia",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8707,7 +8704,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_begonia",
+    id: "eio_sag_milling/dye_natures_spirit_begonia",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8733,7 +8730,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_begonia",
+    id: "oritech_grinder/dye_natures_spirit_begonia",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8751,7 +8748,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_white_heather",
+    id: "tr_extractor/dye_natures_spirit_white_heather",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8770,7 +8767,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_white_heather",
+    id: "mek_crushing/dye_natures_spirit_white_heather",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8784,7 +8781,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_white_heather",
+    id: "eio_sag_milling/dye_natures_spirit_white_heather",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8810,7 +8807,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_white_heather",
+    id: "oritech_grinder/dye_natures_spirit_white_heather",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8828,7 +8825,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_natures_spirit_lotus_flower",
+    id: "tr_extractor/dye_natures_spirit_lotus_flower",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8847,7 +8844,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_natures_spirit_lotus_flower",
+    id: "mek_crushing/dye_natures_spirit_lotus_flower",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8861,7 +8858,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_natures_spirit_lotus_flower",
+    id: "eio_sag_milling/dye_natures_spirit_lotus_flower",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8887,7 +8884,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_natures_spirit_lotus_flower",
+    id: "oritech_grinder/dye_natures_spirit_lotus_flower",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8905,7 +8902,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_undergarden_amorous_bristle",
+    id: "tr_extractor/dye_undergarden_amorous_bristle",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -8924,7 +8921,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_undergarden_amorous_bristle",
+    id: "mek_crushing/dye_undergarden_amorous_bristle",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -8938,7 +8935,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_undergarden_amorous_bristle",
+    id: "eio_sag_milling/dye_undergarden_amorous_bristle",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -8964,7 +8961,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_undergarden_amorous_bristle",
+    id: "oritech_grinder/dye_undergarden_amorous_bristle",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -8982,7 +8979,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_undergarden_miserabell",
+    id: "tr_extractor/dye_undergarden_miserabell",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -9001,7 +8998,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_undergarden_miserabell",
+    id: "mek_crushing/dye_undergarden_miserabell",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -9015,7 +9012,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_undergarden_miserabell",
+    id: "eio_sag_milling/dye_undergarden_miserabell",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -9041,7 +9038,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_undergarden_miserabell",
+    id: "oritech_grinder/dye_undergarden_miserabell",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -9059,7 +9056,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_undergarden_butterbunch",
+    id: "tr_extractor/dye_undergarden_butterbunch",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -9078,7 +9075,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_undergarden_butterbunch",
+    id: "mek_crushing/dye_undergarden_butterbunch",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -9092,7 +9089,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_undergarden_butterbunch",
+    id: "eio_sag_milling/dye_undergarden_butterbunch",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -9118,7 +9115,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_undergarden_butterbunch",
+    id: "oritech_grinder/dye_undergarden_butterbunch",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -9136,7 +9133,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/dye_twilightforest_thorn_rose",
+    id: "tr_extractor/dye_twilightforest_thorn_rose",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -9155,7 +9152,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/dye_twilightforest_thorn_rose",
+    id: "mek_crushing/dye_twilightforest_thorn_rose",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -9169,7 +9166,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/dye_twilightforest_thorn_rose",
+    id: "eio_sag_milling/dye_twilightforest_thorn_rose",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -9195,7 +9192,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/dye_twilightforest_thorn_rose",
+    id: "oritech_grinder/dye_twilightforest_thorn_rose",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -9213,7 +9210,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/minecraft_cocoa_beans_to_minecraft_brown_dye",
+    id: "quern_grinding/minecraft_cocoa_beans_to_minecraft_brown_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9228,7 +9225,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/minecraft_lapis_lazuli_to_minecraft_blue_dye",
+    id: "quern_grinding/minecraft_lapis_lazuli_to_minecraft_blue_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9243,22 +9240,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/minecraft_bone_meal_to_minecraft_white_dye",
-    json: {
-      "type": "firstworks:quern_grinding",
-      "ingredient": {
-        "item": "minecraft:bone_meal"
-      },
-      "input_count": 1,
-      "result": {
-        "id": "minecraft:white_dye",
-        "count": 2
-      },
-      "work": 40
-    }
-  },
-  {
-    id: "continuity/quern_grinding/minecraft_beetroot_to_minecraft_red_dye",
+    id: "quern_grinding/minecraft_beetroot_to_minecraft_red_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9273,7 +9255,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/minecraft_sweet_berries_to_minecraft_red_dye",
+    id: "quern_grinding/minecraft_sweet_berries_to_minecraft_red_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9288,7 +9270,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/minecraft_glow_berries_to_minecraft_orange_dye",
+    id: "quern_grinding/minecraft_glow_berries_to_minecraft_orange_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9303,7 +9285,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/sugar_from_sugar_cane",
+    id: "quern_grinding/sugar_from_sugar_cane",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -9318,7 +9300,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/sugar_from_sugar_cane",
+    id: "horsepowered_grinding/sugar_from_sugar_cane",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9333,7 +9315,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/ie_crusher/sugar_from_sugar_cane",
+    id: "ie_crusher/sugar_from_sugar_cane",
     json: {
       "type": "immersiveengineering:crusher",
       "energy": 1600,
@@ -9347,7 +9329,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/sugar_from_sugar_cane",
+    id: "mek_crushing/sugar_from_sugar_cane",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -9361,7 +9343,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/sugar_from_sugar_cane",
+    id: "oritech_grinder/sugar_from_sugar_cane",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -9379,7 +9361,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/blaze_powder",
+    id: "horsepowered_grinding/blaze_powder",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9394,7 +9376,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/wind_charge",
+    id: "horsepowered_grinding/wind_charge",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9409,7 +9391,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/bone_meal_from_block",
+    id: "horsepowered_grinding/bone_meal_from_block",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9424,7 +9406,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/pointed_dripstone",
+    id: "horsepowered_grinding/pointed_dripstone",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9439,7 +9421,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/glowstone_dust",
+    id: "horsepowered_grinding/glowstone_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9454,7 +9436,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/sand_from_sandstone",
+    id: "horsepowered_grinding/sand_from_sandstone",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9469,7 +9451,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/red_sand_from_red_sandstone",
+    id: "horsepowered_grinding/red_sand_from_red_sandstone",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9484,7 +9466,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/string_from_wool",
+    id: "horsepowered_grinding/string_from_wool",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9499,7 +9481,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/cocoa_brown_dye",
+    id: "horsepowered_grinding/cocoa_brown_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9514,7 +9496,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/lapis_blue_dye",
+    id: "horsepowered_grinding/lapis_blue_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -9529,7 +9511,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/gravel_from_cobble",
+    id: "horsepowered_crushing/gravel_from_cobble",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9543,7 +9525,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/gravel_from_cobbled_deepslate",
+    id: "horsepowered_crushing/gravel_from_cobbled_deepslate",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9557,7 +9539,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/gravel_from_blackstone",
+    id: "horsepowered_crushing/gravel_from_blackstone",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9571,7 +9553,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/cobbled_deepslate",
+    id: "horsepowered_crushing/cobbled_deepslate",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9585,7 +9567,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/sand_from_gravel",
+    id: "horsepowered_crushing/sand_from_gravel",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9599,7 +9581,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/sand_from_sandstone",
+    id: "horsepowered_crushing/sand_from_sandstone",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9613,7 +9595,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_crushing/red_sand_from_red_sandstone",
+    id: "horsepowered_crushing/red_sand_from_red_sandstone",
     json: {
       "type": "horsepowered:crushing",
       "ingredient": {
@@ -9627,7 +9609,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/paper_from_sugar_cane",
+    id: "horsepowered_pressing/paper_from_sugar_cane",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -9641,7 +9623,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/sponge_from_wet",
+    id: "horsepowered_pressing/sponge_from_wet",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -9654,7 +9636,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_drying/dead_bush_from_sapling",
+    id: "horsepowered_drying/dead_bush_from_sapling",
     json: {
       "type": "horsepowered:drying",
       "ingredient": {
@@ -9668,7 +9650,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_drying/terracotta_from_clay",
+    id: "horsepowered_drying/terracotta_from_clay",
     json: {
       "type": "horsepowered:drying",
       "ingredient": {
@@ -9682,7 +9664,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_spinning/string_from_cobweb",
+    id: "fw_spinning/string_from_cobweb",
     json: {
       "type": "firstworks:spinning",
       "ingredient": {
@@ -9697,7 +9679,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/mud_from_dirt",
+    id: "fw_barrel/mud_from_dirt",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9714,7 +9696,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/wet_sponge",
+    id: "fw_barrel/wet_sponge",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9731,7 +9713,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/mossy_cobblestone",
+    id: "fw_barrel/mossy_cobblestone",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9748,7 +9730,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/mossy_stone_bricks",
+    id: "fw_barrel/mossy_stone_bricks",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9765,7 +9747,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/white_concrete",
+    id: "fw_barrel/white_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9782,7 +9764,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/orange_concrete",
+    id: "fw_barrel/orange_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9799,7 +9781,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/magenta_concrete",
+    id: "fw_barrel/magenta_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9816,7 +9798,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/light_blue_concrete",
+    id: "fw_barrel/light_blue_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9833,7 +9815,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/yellow_concrete",
+    id: "fw_barrel/yellow_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9850,7 +9832,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/lime_concrete",
+    id: "fw_barrel/lime_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9867,7 +9849,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/pink_concrete",
+    id: "fw_barrel/pink_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9884,7 +9866,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/gray_concrete",
+    id: "fw_barrel/gray_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9901,7 +9883,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/light_gray_concrete",
+    id: "fw_barrel/light_gray_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9918,7 +9900,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/cyan_concrete",
+    id: "fw_barrel/cyan_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9935,7 +9917,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/purple_concrete",
+    id: "fw_barrel/purple_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9952,7 +9934,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/blue_concrete",
+    id: "fw_barrel/blue_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9969,7 +9951,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/brown_concrete",
+    id: "fw_barrel/brown_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -9986,7 +9968,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/green_concrete",
+    id: "fw_barrel/green_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -10003,7 +9985,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/red_concrete",
+    id: "fw_barrel/red_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -10020,7 +10002,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/fw_barrel/black_concrete",
+    id: "fw_barrel/black_concrete",
     json: {
       "type": "firstworks:barrel_processing",
       "ingredient": {
@@ -10037,7 +10019,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/sand_from_sandstone",
+    id: "quern_grinding/sand_from_sandstone",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10052,7 +10034,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/red_sand_from_red_sandstone",
+    id: "quern_grinding/red_sand_from_red_sandstone",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10067,7 +10049,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/witchery_belladonna_flower_dye",
+    id: "quern_grinding/witchery_belladonna_flower_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10082,7 +10064,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/witchery_belladonna_flower_dye",
+    id: "horsepowered_grinding/witchery_belladonna_flower_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -10097,7 +10079,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/witchery_belladonna_flower_dye",
+    id: "tr_extractor/witchery_belladonna_flower_dye",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -10116,7 +10098,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/witchery_belladonna_flower_dye",
+    id: "eio_sag_milling/witchery_belladonna_flower_dye",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -10142,7 +10124,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/witchery_belladonna_flower_dye",
+    id: "oritech_grinder/witchery_belladonna_flower_dye",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -10160,7 +10142,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/witchery_wolfsbane_dye",
+    id: "quern_grinding/witchery_wolfsbane_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10175,7 +10157,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/witchery_wolfsbane_dye",
+    id: "horsepowered_grinding/witchery_wolfsbane_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -10190,7 +10172,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/witchery_wolfsbane_dye",
+    id: "tr_extractor/witchery_wolfsbane_dye",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -10209,7 +10191,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/witchery_wolfsbane_dye",
+    id: "eio_sag_milling/witchery_wolfsbane_dye",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -10235,7 +10217,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/witchery_wolfsbane_dye",
+    id: "oritech_grinder/witchery_wolfsbane_dye",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -10253,7 +10235,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/witchery_water_artichoke_globe_dye",
+    id: "quern_grinding/witchery_water_artichoke_globe_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10268,7 +10250,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/witchery_water_artichoke_globe_dye",
+    id: "horsepowered_grinding/witchery_water_artichoke_globe_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -10283,7 +10265,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/tr_extractor/witchery_water_artichoke_globe_dye",
+    id: "tr_extractor/witchery_water_artichoke_globe_dye",
     json: {
       "type": "techreborn:extractor",
       "ingredients": [
@@ -10302,7 +10284,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/mek_crushing/witchery_water_artichoke_globe_dye",
+    id: "mek_crushing/witchery_water_artichoke_globe_dye",
     json: {
       "type": "mekanism:crushing",
       "input": {
@@ -10316,7 +10298,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/eio_sag_milling/witchery_water_artichoke_globe_dye",
+    id: "eio_sag_milling/witchery_water_artichoke_globe_dye",
     json: {
       "type": "enderio:sag_milling",
       "bonus": "chance_only",
@@ -10342,7 +10324,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/oritech_grinder/witchery_water_artichoke_globe_dye",
+    id: "oritech_grinder/witchery_water_artichoke_globe_dye",
     json: {
       "type": "oritech:grinder",
       "ingredients": [
@@ -10360,7 +10342,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/quern_grinding/gypsum_to_white_dye",
+    id: "quern_grinding/gypsum_to_white_dye",
     json: {
       "type": "firstworks:quern_grinding",
       "ingredient": {
@@ -10375,7 +10357,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/gypsum_to_white_dye",
+    id: "horsepowered_grinding/gypsum_to_white_dye",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {

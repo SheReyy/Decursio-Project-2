@@ -224,6 +224,7 @@
 	quest.17F10F2ED39745F8.quest_subtitle: "Play around with matter and discover equivalent item conversions"
 	quest.17F10F2ED39745F8.title: "Replication"
 	quest.1825D39D9D6FD382.title: "Ashen Armor"
+	quest.1845318FB536DF37.quest_subtitle: "Not a Watering Can, but it might be useful"
 	quest.1868BD28757F2C3E.quest_subtitle: "Craft the Vanguard and Blackguard Focuses"
 	quest.1868BD28757F2C3E.title: "Necromancy - Elite Undead"
 	quest.196366194A236276.title: "Steel Armor"
@@ -367,7 +368,8 @@
 	quest.2EDBC2051CC36A6E.title: "Stone Age"
 	quest.2EDC419FAC3E2BF2.quest_subtitle: "Craft a Cursed Cage"
 	quest.2EDC419FAC3E2BF2.title: "Soul Containment"
-	quest.2F31F6009A529E5F.quest_subtitle: "A Pitkiln?"
+	quest.2F31F6009A529E5F.quest_subtitle: "Isn't it Terrafirma?"
+	quest.2F31F6009A529E5F.title: "The Pitkiln!"
 	quest.2FF69D77D57143E6.quest_subtitle: "Makeshift Totem of Undying"
 	quest.3019C8475BE2E17C.quest_desc: [
 		"And that's pretty much it. There are many more mechanics to discover and features to talk about, but I'll let you discover everything on you own :3"

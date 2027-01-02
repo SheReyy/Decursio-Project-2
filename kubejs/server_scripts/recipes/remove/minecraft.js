@@ -54,7 +54,6 @@ ServerEvents.recipes(e => {
         'minecraft:pumpkin_pie',
         'minecraft:saddle',
         'minecraft:shears',
-        'minecraft:stone_hoe',
         'modern_industrialization:vanilla_recipes/chains',
         'overgeared:steel_axe_to_diamond_axe',
         'overgeared:steel_boots_to_diamond_boots',

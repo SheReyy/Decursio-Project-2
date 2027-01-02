@@ -589,12 +589,12 @@
 			id: "496086BE04B3FD57"
 			shape: "square"
 			tasks: [{
-				id: "036E1F96CA1AC8C7"
-				item: { count: 1, id: "minecraft:brick" }
+				id: "01EFEE1261EE0E9F"
+				item: { count: 1, id: "firstworks:grog" }
 				type: "item"
 			}]
 			x: 13.0d
-			y: -0.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["5074F174040E6829"]
@@ -705,7 +705,7 @@
 				type: "item"
 			}]
 			x: 11.0d
-			y: -1.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0DA35960CA4A0F8C"]
@@ -747,7 +747,12 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["2EDBC2051CC36A6E"]
+			dependencies: [
+				"59592019FDDF0CC0"
+				"2F1A1081A81A4AEC"
+				"07F98E3332801B94"
+			]
+			hide_dependency_lines: true
 			id: "05FEE3B72058927A"
 			shape: "square"
 			tasks: [{
@@ -775,12 +780,20 @@
 		}
 		{
 			dependencies: ["07F98E3332801B94"]
+			icon: {
+				id: "minecraft:stone_axe"
+			}
 			id: "146AF99E31028552"
 			shape: "square"
 			tasks: [
 				{
 					id: "0D8E760406C733A5"
 					item: { count: 1, id: "minecraft:stone_sword" }
+					type: "item"
+				}
+				{
+					id: "5015A643F902CC76"
+					item: { count: 1, id: "decursio_companion:sharp_stone" }
 					type: "item"
 				}
 				{
@@ -833,7 +846,7 @@
 				type: "item"
 			}]
 			x: 11.0d
-			y: -2.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["697FD22439620B76"]
@@ -877,7 +890,7 @@
 				to_interact: "minecraft:villager"
 				type: "interaction"
 			}]
-			x: 11.0d
+			x: 12.0d
 			y: -3.5d
 		}
 		{
@@ -1713,6 +1726,21 @@
 			}]
 			x: 4.0d
 			y: -3.5d
+		}
+		{
+			dependencies: [
+				"00DA3FC83D05EDFF"
+				"064EFD9FF352C46F"
+				"6F9232F5A9CDE536"
+			]
+			id: "1845318FB536DF37"
+			tasks: [{
+				id: "78ABE56BD3BEA6EA"
+				item: { count: 1, id: "undergarden:cloggrum_bucket" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
 		}
 	]
 }

@@ -1591,7 +1591,7 @@ ServerEvents.recipes(e => {
 
   // === Continuity & Industrial Continuity ===
   {
-    id: "continuity/horsepowered_grinding/tin_dust",
+    id: "horsepowered_grinding/tin_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1606,7 +1606,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/nickel_dust",
+    id: "horsepowered_grinding/nickel_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1621,7 +1621,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/zinc_dust",
+    id: "horsepowered_grinding/zinc_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1636,7 +1636,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/iron_dust",
+    id: "horsepowered_grinding/iron_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1651,7 +1651,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/coal_dust",
+    id: "horsepowered_grinding/coal_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1666,7 +1666,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/charcoal_dust",
+    id: "horsepowered_grinding/charcoal_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1681,7 +1681,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_grinding/quartz_dust",
+    id: "horsepowered_grinding/quartz_dust",
     json: {
       "type": "horsepowered:grinding",
       "ingredient": {
@@ -1696,7 +1696,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/tin_plate",
+    id: "horsepowered_pressing/tin_plate",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1710,7 +1710,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/zinc_plate",
+    id: "horsepowered_pressing/zinc_plate",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1724,7 +1724,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/bronze_plate",
+    id: "horsepowered_pressing/bronze_plate",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1738,7 +1738,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/brass_plate",
+    id: "horsepowered_pressing/brass_plate",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1752,7 +1752,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/tin_block",
+    id: "horsepowered_pressing/tin_block",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1766,7 +1766,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/zinc_block",
+    id: "horsepowered_pressing/zinc_block",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1780,7 +1780,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/nickel_block",
+    id: "horsepowered_pressing/nickel_block",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1794,7 +1794,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/bronze_block",
+    id: "horsepowered_pressing/bronze_block",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {
@@ -1808,7 +1808,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/horsepowered_pressing/brass_block",
+    id: "horsepowered_pressing/brass_block",
     json: {
       "type": "horsepowered:pressing",
       "ingredient": {

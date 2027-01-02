@@ -669,6 +669,7 @@
 			id: "5AABD2A0F244CAF4"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages remove {p} mobs_lock_witchery true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -678,10 +679,10 @@
 				}
 				id: "02E623BBF5367748"
 				ignore_reward_blocking: true
-				remove: true
-				stage: "mobs_lock_witchery"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			size: 2.5d

@@ -1,10 +1,12 @@
 {
-  "screen_mode": "WINDOWED",
+  "screen_mode": "BORDERLESS",
   "f11_mode": "BORDERLESS",
   "fps_overlay_mode": "OFF",
   "fps_overlay_position": "TOP_LEFT",
   "fps_overlay_memory": false,
   "fps_overlay_gpu": false,
+  "fps_overlay_margin": 4,
+  "fps_overlay_background": false,
   "unfocused_fps_limit": 0,
   "unfocused_volume": 100,
   "minimized_skip_render": false,
@@ -45,6 +47,7 @@
   "sky_weather": true,
   "beacon_beam": "NORMAL",
   "hud_held_item_name": true,
+  "hud_transparent_chat": false,
   "toast_advancements": false,
   "toast_recipes": false,
   "toast_tutorial": false,
@@ -57,6 +60,12 @@
   "night_vision": "FADE",
   "effect_particles_own": true,
   "nametags": "ALL",
+  "brightness_extra": 0,
+  "darkness_overworld": true,
+  "darkness_nether": false,
+  "darkness_end": false,
+  "darkness_other": false,
+  "darkness_moon_phases": true,
   "distance_entities": 0,
   "distance_hostile_mobs": 0,
   "distance_land_animals": 0,
@@ -88,5 +97,6 @@
   "distance_particles_combat": 0,
   "distance_particles_water": 0,
   "distance_particles_mobs": 0,
-  "distance_particles_portals": 0
+  "distance_particles_portals": 0,
+  "distance_always_drawn": []
 }

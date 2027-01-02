@@ -101,7 +101,7 @@
         "entityID": "minecraft:skeleton",
         "loadout": [
           {
-            "item": "minecraft:air",
+            "item": "born_in_chaos_v1:nut_hammer",
             "slot": "MAINHAND",
             "chance": 100
           }

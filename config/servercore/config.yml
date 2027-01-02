@@ -24,7 +24,7 @@ features:
 # Automatically modifies dynamic settings based on the server performance.
 dynamic:
   # Enables dynamic performance checks.
-  enabled: false
+  enabled: true
   # The average MSPT to target.
   target-mspt: 35
   # The default values for dynamic settings.
@@ -122,7 +122,7 @@ mob-spawning:
   categories:
     - category: 'MONSTER'
       mobcap: 70
-      spawn-interval: 1
+      spawn-interval: 3
       despawn-distance: 128
 
     - category: 'CREATURE'
@@ -183,7 +183,7 @@ commands:
 # Note: while this is a very powerful feature, it can still slow down mobfarms and break very specific technical contraptions.
 activation-range:
   # Enables activation range.
-  enabled: false
+  enabled: true
   # Briefly ticks entities newly added to the world for 10 seconds (includes both spawning and loading).
   # This gives them a chance to properly immunize when they are spawned if they should be. Can be helpful for mobfarms.
   tick-new-entities: true
@@ -206,26 +206,14 @@ activation-range:
     - 'minecraft:hopper_minecart'
     - 'minecraft:blaze'
     - 'minecraft:enderman'
-    - 'minecraft:spider'
-    - 'minecraft:cave_spider'
-    - 'minecraft:creeper'
     - 'minecraft:pillager'
     - 'minecraft:vindicator'
     - 'minecraft:evoker'
     - 'minecraft:illusioner'
-    - 'minecraft:zombie'
-    - 'minecraft:husk'
-    - 'minecraft:drowned'
-    - 'minecraft:zombified_piglin'
-    - 'minecraft:cow'
-    - 'minecraft:sheep'
-    - 'minecraft:pig'
-    - 'minecraft:chicken'
     - 'minecraft:guardian'
     - 'minecraft:elder_guardian'
     - 'minecraft:wither'
     - 'minecraft:iron_golem'
-    - 'minecraft:skeleton'
     - 'minecraft:wither_skeleton'
     - 'minecraft:slime'
     - 'minecraft:shulker'

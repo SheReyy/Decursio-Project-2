@@ -40,9 +40,9 @@ explosionGriefExternalClaims = false
 #Sticky fluids slow entities; crude oils fire Library events (mods may award advancements).
 [sticky_fluids]
 	#Fluids that apply sticky slowdown while an entity stands in them.
-	sticky_fluids = ["#c:oil", "#c:crude_oil", "#c:honey"]
+	sticky_fluids = []
 	#Fluids treated as crude oil (fires StickyFluidEvents.InCrudeOil for integrations).
-	crude_oils = ["#c:oil", "#c:crude_oil"]
+	crude_oils = []
 
 #Unknown Flux API usage flags.
 [flux]

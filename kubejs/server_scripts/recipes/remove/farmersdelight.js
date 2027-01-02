@@ -17,6 +17,7 @@ ServerEvents.recipes(e => {
         'farmersdelight:straw_slabs',
         'farmersdelight:straw_stairs',
         'farmersdelight:wooden_basket',
+        'farmersdelight:fried_egg_from_campfire_cooking',
     ]
 
     REMOVE_IDS.forEach(id => e.remove({ id: id }))

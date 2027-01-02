@@ -91,4 +91,10 @@ ServerEvents.tags('block', e => {
   )
   e.add('minecraft:mineable/pickaxe', 'oritech:machine_core_hidden')
   e.add('decursio_companion:ceiling_blocks', 'undergarden:dreadrock')
+  e.add(
+    'decursio_companion:incorrect_for_sharp_stone_tool',
+    '#minecraft:incorrect_for_wooden_tool',
+    '#c:ores',
+    '#minecraft:coal_ores'
+  )
 })

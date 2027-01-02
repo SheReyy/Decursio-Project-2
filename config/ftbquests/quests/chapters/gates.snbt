@@ -323,6 +323,7 @@
 			id: "2EDBC2051CC36A6E"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} stone_age true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -332,9 +333,10 @@
 				}
 				id: "78057855F7F9E91B"
 				ignore_reward_blocking: true
-				stage: "stone_age"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			size: 1.0d
@@ -357,15 +359,17 @@
 			id: "394D37E5E85017D8"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} embers true"
 				disable_reward_screen_blur: true
 				icon: {
 					id: "embers:winding_gears"
 				}
 				id: "49494E36F702B521"
 				ignore_reward_blocking: true
-				stage: "embers"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -387,6 +391,7 @@
 			id: "4858C88A111C28A9"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} thaumaturge true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -396,9 +401,10 @@
 				}
 				id: "705992C1274EA9A8"
 				ignore_reward_blocking: true
-				stage: "thaumaturge"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -420,6 +426,7 @@
 			id: "0DACB83CC0CC7742"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} astralsorcery true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -429,9 +436,10 @@
 				}
 				id: "2413E7FBEA198843"
 				ignore_reward_blocking: true
-				stage: "astralsorcery"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -454,38 +462,23 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "068DE4358EB24B11"
-			rewards: [
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "techreborn:item/tool/wrench"
-						}
-						id: "ftbquests:custom_icon"
+			rewards: [{
+				auto: "invisible"
+				command: "/decstages add {p} techreborn true"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "techreborn:item/tool/wrench"
 					}
-					id: "688FAB7ECE2EBF12"
-					ignore_reward_blocking: true
-					stage: ""
-					team_reward: true
-					type: "decursiostage"
+					id: "ftbquests:custom_icon"
 				}
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "cataclysm:abyssal_curse"
-						}
-						id: "ftbquests:custom_icon"
-					}
-					id: "34C2E45EC8494137"
-					ignore_reward_blocking: true
-					stage: "mobs_lock_techreborn"
-					team_reward: true
-					type: "decursiostage"
-				}
-			]
+				id: "688FAB7ECE2EBF12"
+				ignore_reward_blocking: true
+				permission_level: 2
+				silent: true
+				team_reward: true
+				type: "command"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "21C6B6C177DB975A"
@@ -503,6 +496,7 @@
 			id: "64BC4CFE669F38AA"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} immersiveengineering true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -512,9 +506,10 @@
 				}
 				id: "31A86A47B5498F83"
 				ignore_reward_blocking: true
-				stage: "immersiveengineering"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -534,38 +529,23 @@
 				id: "mekanism:elite_control_circuit"
 			}
 			id: "6D7CF225620A203B"
-			rewards: [
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "mekanism:item/configurator_wrench"
-						}
-						id: "ftbquests:custom_icon"
+			rewards: [{
+				auto: "invisible"
+				command: "/decstages add {p} mekanism true"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "mekanism:item/configurator_wrench"
 					}
-					id: "730DFF70CD2C00CA"
-					ignore_reward_blocking: true
-					stage: "mekanism"
-					team_reward: true
-					type: "decursiostage"
+					id: "ftbquests:custom_icon"
 				}
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "cataclysm:abyssal_curse"
-						}
-						id: "ftbquests:custom_icon"
-					}
-					id: "66449DF30DC838BD"
-					ignore_reward_blocking: true
-					stage: "mobs_lock_mekanism"
-					team_reward: true
-					type: "decursiostage"
-				}
-			]
+				id: "730DFF70CD2C00CA"
+				ignore_reward_blocking: true
+				permission_level: 2
+				silent: true
+				team_reward: true
+				type: "command"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "47E08F1432C3469F"
@@ -590,6 +570,7 @@
 			id: "0B19F081C1D7D570"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} ad_astra true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -599,9 +580,10 @@
 				}
 				id: "3DF59A9D4796C31E"
 				ignore_reward_blocking: true
-				stage: "ad_astra"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -620,6 +602,7 @@
 			id: "35E70DAAE0EDF913"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} ae2 true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -629,9 +612,10 @@
 				}
 				id: "33F0B9E65F9FA3CB"
 				ignore_reward_blocking: true
-				stage: "ae2"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			size: 1.0d
@@ -657,38 +641,23 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "7D67EC5BB3103F85"
-			rewards: [
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "oritech:item/dubios_container"
-						}
-						id: "ftbquests:custom_icon"
+			rewards: [{
+				auto: "invisible"
+				command: "/decstages add {p} oritech true"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "oritech:item/dubios_container"
 					}
-					id: "42B9A18F18F677A9"
-					ignore_reward_blocking: true
-					stage: "oritech"
-					team_reward: true
-					type: "decursiostage"
+					id: "ftbquests:custom_icon"
 				}
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "cataclysm:abyssal_curse"
-						}
-						id: "ftbquests:custom_icon"
-					}
-					id: "0CDD3DCC3C0A5B62"
-					ignore_reward_blocking: true
-					stage: "mobs_lock_oritech"
-					team_reward: true
-					type: "decursiostage"
-				}
-			]
+				id: "42B9A18F18F677A9"
+				ignore_reward_blocking: true
+				permission_level: 2
+				silent: true
+				team_reward: true
+				type: "command"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "7BFB4D717A4C31F7"
@@ -707,38 +676,23 @@
 			]
 			hide_lock_icon: true
 			id: "296676F9FC254CBA"
-			rewards: [
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "draconicevolution:item/components/draconic_energy_core"
-						}
-						id: "ftbquests:custom_icon"
+			rewards: [{
+				auto: "invisible"
+				command: "/decstages add {p} draconicevolution true"
+				disable_reward_screen_blur: true
+				icon: {
+					components: {
+						"ftbquests:icon": "draconicevolution:item/components/draconic_energy_core"
 					}
-					id: "179994E6EAD2C17D"
-					ignore_reward_blocking: true
-					stage: "draconicevolution"
-					team_reward: true
-					type: "decursiostage"
+					id: "ftbquests:custom_icon"
 				}
-				{
-					auto: "invisible"
-					disable_reward_screen_blur: true
-					icon: {
-						components: {
-							"ftbquests:icon": "cataclysm:abyssal_curse"
-						}
-						id: "ftbquests:custom_icon"
-					}
-					id: "3EB18F042274E12A"
-					ignore_reward_blocking: true
-					stage: "mobs_lock_draconicevolution"
-					team_reward: true
-					type: "decursiostage"
-				}
-			]
+				id: "179994E6EAD2C17D"
+				ignore_reward_blocking: true
+				permission_level: 2
+				silent: true
+				team_reward: true
+				type: "command"
+			}]
 			shape: "none"
 			tasks: [{
 				id: "0799FD53B97B0777"
@@ -761,6 +715,7 @@
 			id: "611328B8B086288C"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} avaritia true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -770,9 +725,10 @@
 				}
 				id: "15D967ABF38BCCD4"
 				ignore_reward_blocking: true
-				stage: "avaritia"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			size: 7.0d
@@ -811,6 +767,7 @@
 			id: "66FDCFDA9F0A5D6E"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} totemic true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -820,9 +777,10 @@
 				}
 				id: "1749FB583DB348D1"
 				ignore_reward_blocking: true
-				stage: "totemic"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -844,15 +802,17 @@
 			id: "54684723B0BE4B4C"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} goety true"
 				disable_reward_screen_blur: true
 				icon: {
 					id: "goety:void_echo"
 				}
 				id: "1BA31C619973C5EF"
 				ignore_reward_blocking: true
-				stage: "goety"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -874,15 +834,17 @@
 			id: "5E8D2D96F34F8E93"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} witchery true"
 				disable_reward_screen_blur: true
 				icon: {
 					id: "witchery:taglock"
 				}
 				id: "68255503E68D08D3"
 				ignore_reward_blocking: true
-				stage: "witchery"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -904,6 +866,7 @@
 			id: "7C0008C2E25EAF12"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} enderio true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -913,9 +876,10 @@
 				}
 				id: "4ACF9136C429D467"
 				ignore_reward_blocking: true
-				stage: "enderio"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{
@@ -934,6 +898,7 @@
 			id: "17F10F2ED39745F8"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages add {p} replication true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -943,9 +908,10 @@
 				}
 				id: "0D16B19BB87B6397"
 				ignore_reward_blocking: true
-				stage: "replication"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "none"
 			tasks: [{

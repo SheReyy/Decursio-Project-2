@@ -239,7 +239,7 @@ globalExecutorParallelism = "default"
 	# 
 	# Defaults to 200, which is 200%
 	# 
-	chunkSendingSpeedMultiplierPercentage = 200
+	chunkSendingSpeedMultiplierPercentage = 100
 
 	[clientSideConfig.modifyMaxVDConfig]
 		# ================================================================

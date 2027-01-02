@@ -146,6 +146,7 @@
 			id: "00C2C7B14AC99514"
 			rewards: [{
 				auto: "invisible"
+				command: "/decstages remove {p} mobs_lock_embers true"
 				disable_reward_screen_blur: true
 				icon: {
 					components: {
@@ -155,10 +156,10 @@
 				}
 				id: "375E449844015017"
 				ignore_reward_blocking: true
-				remove: true
-				stage: "mobs_lock_embers"
+				permission_level: 2
+				silent: true
 				team_reward: true
-				type: "decursiostage"
+				type: "command"
 			}]
 			shape: "hexagon"
 			size: 1.0d

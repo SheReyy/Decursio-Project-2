@@ -156,7 +156,7 @@ ServerEvents.recipes(e => {
 
   // === Continuity & Industrial Continuity ===
   {
-    id: "continuity/hp_chopping/natures_spirit_travertine_to_natures_spirit_cobbled_travertine",
+    id: "hp_chopping/natures_spirit_travertine_to_natures_spirit_cobbled_travertine",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -171,7 +171,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_coconut_to_natures_spirit_coconut_half",
+    id: "hp_chopping/natures_spirit_coconut_to_natures_spirit_coconut_half",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -186,7 +186,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_desert_turnip_block_to_natures_spirit_desert_turnip",
+    id: "hp_chopping/natures_spirit_desert_turnip_block_to_natures_spirit_desert_turnip",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -201,7 +201,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/natures_spirit_white_chalk_to_natures_spirit_chalk_powder",
+    id: "hp_chopping/natures_spirit_white_chalk_to_natures_spirit_chalk_powder",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -216,7 +216,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/minecraft_calcite_to_natures_spirit_calcite_shard",
+    id: "hp_chopping/minecraft_calcite_to_natures_spirit_calcite_shard",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {

@@ -33,7 +33,7 @@ ServerEvents.recipes(e => {
 
   // === Continuity & Industrial Continuity ===
   {
-    id: "continuity/hp_chopping/culturaldelights_bean_pod_to_culturaldelights_beans",
+    id: "hp_chopping/culturaldelights_bean_pod_to_culturaldelights_beans",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -48,7 +48,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_beanstalk_chest_raft_to_culturaldelights_beanstalk_raft",
+    id: "hp_chopping/culturaldelights_beanstalk_chest_raft_to_culturaldelights_beanstalk_raft",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -63,7 +63,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_butterscotch_cinnamon_pie_to_culturaldelights_butterscotch_cinnamon_pie_slice",
+    id: "hp_chopping/culturaldelights_butterscotch_cinnamon_pie_to_culturaldelights_butterscotch_cinnamon_pie_slice",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -78,7 +78,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_cheese_wheel_to_culturaldelights_cheese_wedge",
+    id: "hp_chopping/culturaldelights_cheese_wheel_to_culturaldelights_cheese_wedge",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -93,7 +93,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_cheese_block_to_culturaldelights_cheese_wedge",
+    id: "hp_chopping/culturaldelights_cheese_block_to_culturaldelights_cheese_wedge",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -108,7 +108,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_chicken_roll_to_culturaldelights_chicken_roll_slice",
+    id: "hp_chopping/culturaldelights_chicken_roll_to_culturaldelights_chicken_roll_slice",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -123,7 +123,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/c_crops_corn_to_culturaldelights_corn_kernels",
+    id: "hp_chopping/c_crops_corn_to_culturaldelights_corn_kernels",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -138,7 +138,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_avocado_to_culturaldelights_cut_avocado",
+    id: "hp_chopping/culturaldelights_avocado_to_culturaldelights_cut_avocado",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -153,7 +153,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_cucumber_to_culturaldelights_cut_cucumber",
+    id: "hp_chopping/culturaldelights_cucumber_to_culturaldelights_cut_cucumber",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -168,7 +168,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_eggplant_to_culturaldelights_cut_eggplant",
+    id: "hp_chopping/culturaldelights_eggplant_to_culturaldelights_cut_eggplant",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -183,7 +183,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_pickle_to_culturaldelights_cut_pickle",
+    id: "hp_chopping/culturaldelights_pickle_to_culturaldelights_cut_pickle",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -198,7 +198,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_midori_roll_to_culturaldelights_midori_roll_slice",
+    id: "hp_chopping/culturaldelights_midori_roll_to_culturaldelights_midori_roll_slice",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -213,7 +213,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_squid_to_culturaldelights_raw_calamari",
+    id: "hp_chopping/culturaldelights_squid_to_culturaldelights_raw_calamari",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -228,7 +228,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_glow_squid_to_culturaldelights_raw_calamari",
+    id: "hp_chopping/culturaldelights_glow_squid_to_culturaldelights_raw_calamari",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -243,7 +243,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_rustic_loaf_to_culturaldelights_rustic_loaf_slice",
+    id: "hp_chopping/culturaldelights_rustic_loaf_to_culturaldelights_rustic_loaf_slice",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -258,7 +258,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_tortilla_to_culturaldelights_tortilla_chips",
+    id: "hp_chopping/culturaldelights_tortilla_to_culturaldelights_tortilla_chips",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -273,7 +273,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_wild_beans_to_culturaldelights_beans",
+    id: "hp_chopping/culturaldelights_wild_beans_to_culturaldelights_beans",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -288,7 +288,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_wild_corn_to_culturaldelights_corn_kernels",
+    id: "hp_chopping/culturaldelights_wild_corn_to_culturaldelights_corn_kernels",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -303,7 +303,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_wild_cucumbers_to_culturaldelights_cucumber",
+    id: "hp_chopping/culturaldelights_wild_cucumbers_to_culturaldelights_cucumber",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {
@@ -318,7 +318,7 @@ ServerEvents.recipes(e => {
     }
   },
   {
-    id: "continuity/hp_chopping/culturaldelights_wild_eggplants_to_culturaldelights_white_eggplant",
+    id: "hp_chopping/culturaldelights_wild_eggplants_to_culturaldelights_white_eggplant",
     json: {
       "type": "horsepowered:chopping",
       "ingredient": {

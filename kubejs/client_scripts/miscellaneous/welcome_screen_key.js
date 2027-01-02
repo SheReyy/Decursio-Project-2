@@ -24,7 +24,7 @@ ClientEvents.loggedOut(e => {
 ClientEvents.tick(e => {
   if (!welcomeActive || !e.player) return
   let qk = getQuestKey()
-  if (Client.isKeyDown(259) || (qk && Client.isKeyMappingDown(qk))) {
+  if (Client.isKeyDown(259) || (qk && !qk.isUnbound() && Client.isKeyMappingDown(qk))) {
     welcomeActive = false
     e.player.sendData('welcome_screen_dismiss', {})
   }

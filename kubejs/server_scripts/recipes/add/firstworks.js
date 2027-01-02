@@ -251,7 +251,7 @@ ServerEvents.recipes(e => {
 
     // === Continuity & Industrial Continuity ===
     {
-      id: "continuity/quern_grinding/flour_from_corn",
+      id: "quern_grinding/flour_from_corn",
       json: {
         "type": "firstworks:quern_grinding",
         "ingredient": {
@@ -266,7 +266,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/horsepowered_grinding/flour_from_corn",
+      id: "horsepowered_grinding/flour_from_corn",
       json: {
         "type": "horsepowered:grinding",
         "ingredient": {
@@ -281,7 +281,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/flour_from_wheat",
+      id: "ie_crusher/flour_from_wheat",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 1600,
@@ -295,7 +295,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/flour_from_hay",
+      id: "ie_crusher/flour_from_hay",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 4800,
@@ -309,7 +309,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/flour_from_corn",
+      id: "ie_crusher/flour_from_corn",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 1600,
@@ -323,7 +323,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/flour_from_wheat",
+      id: "tr_grinder/flour_from_wheat",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -342,7 +342,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/flour_from_corn",
+      id: "tr_grinder/flour_from_corn",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -361,7 +361,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/flour_from_wheat",
+      id: "mek_crushing/flour_from_wheat",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -375,7 +375,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/flour_from_corn",
+      id: "mek_crushing/flour_from_corn",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -389,7 +389,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/flour_from_wheat",
+      id: "eio_sag_milling/flour_from_wheat",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -415,7 +415,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/flour_from_corn",
+      id: "eio_sag_milling/flour_from_corn",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -441,7 +441,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/flour_from_wheat",
+      id: "oritech_grinder/flour_from_wheat",
       json: {
         "type": "oritech:grinder",
         "ingredients": [
@@ -459,7 +459,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/flour_from_corn",
+      id: "oritech_grinder/flour_from_corn",
       json: {
         "type": "oritech:grinder",
         "ingredients": [
@@ -477,7 +477,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/quern_grinding/grog_from_decorated_pot",
+      id: "quern_grinding/grog_from_decorated_pot",
       json: {
         "type": "firstworks:quern_grinding",
         "ingredient": {
@@ -492,7 +492,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/grog_from_brick",
+      id: "ie_crusher/grog_from_brick",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 2400,
@@ -514,7 +514,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/grog_from_brick",
+      id: "tr_grinder/grog_from_brick",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -533,7 +533,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/grog_from_brick",
+      id: "mek_crushing/grog_from_brick",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -547,7 +547,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/grog_from_brick",
+      id: "eio_sag_milling/grog_from_brick",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -573,7 +573,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/grog_from_brick",
+      id: "oritech_grinder/grog_from_brick",
       json: {
         "type": "oritech:grinder",
         "ingredients": [
@@ -591,7 +591,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/quern_grinding/flour_from_rice",
+      id: "quern_grinding/flour_from_rice",
       json: {
         "type": "firstworks:quern_grinding",
         "ingredient": {
@@ -606,7 +606,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/horsepowered_grinding/flour_from_rice",
+      id: "horsepowered_grinding/flour_from_rice",
       json: {
         "type": "horsepowered:grinding",
         "ingredient": {
@@ -621,7 +621,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/flour_from_rice",
+      id: "ie_crusher/flour_from_rice",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 1600,
@@ -635,7 +635,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/flour_from_rice",
+      id: "tr_grinder/flour_from_rice",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -654,7 +654,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/flour_from_rice",
+      id: "mek_crushing/flour_from_rice",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -668,7 +668,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/flour_from_rice",
+      id: "eio_sag_milling/flour_from_rice",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -694,7 +694,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/flour_from_rice",
+      id: "oritech_grinder/flour_from_rice",
       json: {
         "type": "oritech:grinder",
         "ingredients": [
@@ -712,7 +712,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/horsepowered_grinding/flour_from_rice_bag",
+      id: "horsepowered_grinding/flour_from_rice_bag",
       json: {
         "type": "horsepowered:grinding",
         "ingredient": {
@@ -727,7 +727,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/ie_crusher/flour_from_rice_bag",
+      id: "ie_crusher/flour_from_rice_bag",
       json: {
         "type": "immersiveengineering:crusher",
         "energy": 4800,
@@ -741,7 +741,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/flour_from_rice_bag",
+      id: "tr_grinder/flour_from_rice_bag",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -760,7 +760,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/flour_from_rice_bag",
+      id: "mek_crushing/flour_from_rice_bag",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -774,7 +774,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/flour_from_rice_bag",
+      id: "eio_sag_milling/flour_from_rice_bag",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -800,7 +800,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/flour_from_rice_bag",
+      id: "oritech_grinder/flour_from_rice_bag",
       json: {
         "type": "oritech:grinder",
         "ingredients": [
@@ -818,7 +818,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/tr_grinder/flour_from_hay",
+      id: "tr_grinder/flour_from_hay",
       json: {
         "type": "techreborn:grinder",
         "ingredients": [
@@ -837,7 +837,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/mek_crushing/flour_from_hay",
+      id: "mek_crushing/flour_from_hay",
       json: {
         "type": "mekanism:crushing",
         "input": {
@@ -851,7 +851,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/eio_sag_milling/flour_from_hay",
+      id: "eio_sag_milling/flour_from_hay",
       json: {
         "type": "enderio:sag_milling",
         "bonus": "chance_only",
@@ -877,7 +877,7 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: "continuity/oritech_grinder/flour_from_hay",
+      id: "oritech_grinder/flour_from_hay",
       json: {
         "type": "oritech:grinder",
         "ingredients": [

@@ -513,7 +513,7 @@ ServerEvents.recipes(e => {
           C: { tag: 'c:rods/wooden' }
         },
         tool: { tag: 'c:knives' },
-        result: { id: 'totemic:totem_torch', count: 4 }
+        result: { id: 'totemic:totem_torch', count: 8 }
       }
     },
     {
@@ -570,6 +570,20 @@ ServerEvents.recipes(e => {
       }
     },
     {
+      id: 'minecraft_campfire_straw',
+      json: {
+        type: 'primitive_crafting:primitive_crafting',
+        pattern: [' A ', 'ABA', 'CCC'],
+        key: {
+          A: { item: 'minecraft:stick' },
+          B: { tag: 'c:straws' },
+          C: { tag: 'minecraft:logs' }
+        },
+        tool: { tag: 'minecraft:axes' },
+        result: { id: 'minecraft:campfire', count: 1 }
+      }
+    },
+    {
       id: 'minecraft_crafting_table',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -592,6 +606,48 @@ ServerEvents.recipes(e => {
         key: { A: { item: 'immersiveengineering:hemp_fiber' } },
         tool: { tag: 'c:knives' },
         result: { id: 'minecraft:string', count: 1 }
+      }
+    },
+    {
+      id: 'firstworks_crimson_barrel',
+      json: {
+        type: 'primitive_crafting:primitive_crafting',
+        pattern: ['ABA', 'BCB', 'ABA'],
+        key: {
+          A: { item: 'minecraft:crimson_slab' },
+          B: { item: 'minecraft:crimson_planks' },
+          C: { tag: 'firstworks:primitive_bindings' }
+        },
+        tool: { tag: 'minecraft:axes' },
+        result: { id: 'firstworks:crimson_barrel', count: 1 }
+      }
+    },
+    {
+      id: 'firstworks_warped_barrel',
+      json: {
+        type: 'primitive_crafting:primitive_crafting',
+        pattern: ['ABA', 'BCB', 'ABA'],
+        key: {
+          A: { item: 'minecraft:warped_slab' },
+          B: { item: 'minecraft:warped_planks' },
+          C: { tag: 'firstworks:primitive_bindings' }
+        },
+        tool: { tag: 'minecraft:axes' },
+        result: { id: 'firstworks:warped_barrel', count: 1 }
+      }
+    },
+    {
+      id: 'firstworks_oak_barrel',
+      json: {
+        type: 'primitive_crafting:primitive_crafting',
+        pattern: ['ABA', 'BCB', 'ABA'],
+        key: {
+          A: { item: 'minecraft:oak_slab' },
+          B: { item: 'minecraft:oak_planks' },
+          C: { tag: 'firstworks:primitive_bindings' }
+        },
+        tool: { tag: 'minecraft:axes' },
+        result: { id: 'firstworks:barrel', count: 1 }
       }
     },
     {
@@ -3712,16 +3768,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_coconut_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:coconut_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:coconut_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_mahogany_sign',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -3732,16 +3778,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:mahogany_sign', count: 3 }
-      }
-    },
-    {
-      id: 'natures_spirit_redwood_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:redwood_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:redwood_slab', count: 6 }
       }
     },
     {
@@ -3903,16 +3939,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_sugi_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:sugi_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:sugi_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_palo_verde_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -3920,26 +3946,6 @@ ServerEvents.recipes(e => {
         key: { A: { item: 'natures_spirit:palo_verde_planks' } },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:palo_verde_stairs', count: 4 }
-      }
-    },
-    {
-      id: 'natures_spirit_maple_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:maple_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:maple_slab', count: 6 }
-      }
-    },
-    {
-      id: 'natures_spirit_saxaul_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:saxaul_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:saxaul_slab', count: 6 }
       }
     },
     {
@@ -4107,26 +4113,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_willow_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:willow_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:willow_slab', count: 6 }
-      }
-    },
-    {
-      id: 'natures_spirit_palo_verde_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:palo_verde_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:palo_verde_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_evergreen_thatch_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -4187,16 +4173,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_larch_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:larch_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:larch_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_joshua_sign',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -4250,26 +4226,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'c:knives' },
         result: { id: 'natures_spirit:paper_sign', count: 3 }
-      }
-    },
-    {
-      id: 'natures_spirit_olive_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:olive_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:olive_slab', count: 6 }
-      }
-    },
-    {
-      id: 'natures_spirit_aspen_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:aspen_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:aspen_slab', count: 6 }
       }
     },
     {
@@ -4461,16 +4417,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_joshua_mosaic_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:joshua_mosaic' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:joshua_mosaic_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_fir_fence_gate',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -4563,16 +4509,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:ghaf_fence_gate', count: 1 }
-      }
-    },
-    {
-      id: 'natures_spirit_joshua_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:joshua_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:joshua_slab', count: 6 }
       }
     },
     {
@@ -4718,16 +4654,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_wisteria_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:wisteria_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:wisteria_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_mahogany_fence_gate',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -4827,26 +4753,6 @@ ServerEvents.recipes(e => {
         key: { A: { item: 'natures_spirit:saxaul_planks' } },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:saxaul_stairs', count: 4 }
-      }
-    },
-    {
-      id: 'natures_spirit_wisteria_mosaic_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:wisteria_mosaic' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:wisteria_mosaic_slab', count: 6 }
-      }
-    },
-    {
-      id: 'natures_spirit_fir_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:fir_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:fir_slab', count: 6 }
       }
     },
     {
@@ -4966,16 +4872,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_coconut_mosaic_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:coconut_mosaic' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:coconut_mosaic_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_sugi_boat',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5042,16 +4938,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_mahogany_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:mahogany_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:mahogany_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_aspen_boat',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5111,16 +4997,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_mahogany_mosaic_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:mahogany_mosaic' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:mahogany_mosaic_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_larch_door',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5128,16 +5004,6 @@ ServerEvents.recipes(e => {
         key: { A: { item: 'natures_spirit:larch_planks' } },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:larch_door', count: 3 }
-      }
-    },
-    {
-      id: 'natures_spirit_sugi_mosaic_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:sugi_mosaic' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:sugi_mosaic_slab', count: 6 }
       }
     },
     {
@@ -5158,16 +5024,6 @@ ServerEvents.recipes(e => {
         key: { A: { item: 'natures_spirit:xeric_thatch' } },
         tool: { tag: 'c:knives' },
         result: { id: 'natures_spirit:xeric_thatch_stairs', count: 4 }
-      }
-    },
-    {
-      id: 'natures_spirit_cypress_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:cypress_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:cypress_slab', count: 6 }
       }
     },
     {
@@ -5277,16 +5133,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'natures_spirit_cedar_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:cedar_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:cedar_slab', count: 6 }
-      }
-    },
-    {
       id: 'natures_spirit_xeric_thatch_slab',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5369,16 +5215,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'natures_spirit:maple_sign', count: 3 }
-      }
-    },
-    {
-      id: 'natures_spirit_ghaf_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'natures_spirit:ghaf_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'natures_spirit:ghaf_slab', count: 6 }
       }
     },
     {
@@ -5471,16 +5307,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'minecraft_acacia_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:acacia_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:acacia_slab', count: 6 }
-      }
-    },
-    {
       id: 'minecraft_acacia_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5547,16 +5373,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'minecraft:bamboo_sign', count: 3 }
-      }
-    },
-    {
-      id: 'minecraft_bamboo_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:bamboo_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:bamboo_slab', count: 6 }
       }
     },
     {
@@ -5629,16 +5445,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'minecraft_birch_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:birch_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:birch_slab', count: 6 }
-      }
-    },
-    {
       id: 'minecraft_birch_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5705,16 +5511,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'minecraft:cherry_sign', count: 3 }
-      }
-    },
-    {
-      id: 'minecraft_cherry_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:cherry_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:cherry_slab', count: 6 }
       }
     },
     {
@@ -5787,16 +5583,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'minecraft_dark_oak_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:dark_oak_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:dark_oak_slab', count: 6 }
-      }
-    },
-    {
       id: 'minecraft_dark_oak_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -5863,16 +5649,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'minecraft:jungle_sign', count: 3 }
-      }
-    },
-    {
-      id: 'minecraft_jungle_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:jungle_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:jungle_slab', count: 6 }
       }
     },
     {
@@ -5945,16 +5721,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'minecraft_mangrove_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:mangrove_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:mangrove_slab', count: 6 }
-      }
-    },
-    {
       id: 'minecraft_mangrove_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -6024,16 +5790,6 @@ ServerEvents.recipes(e => {
       }
     },
     {
-      id: 'minecraft_oak_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:oak_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:oak_slab', count: 6 }
-      }
-    },
-    {
       id: 'minecraft_oak_stairs',
       json: {
         type: 'primitive_crafting:primitive_crafting',
@@ -6100,16 +5856,6 @@ ServerEvents.recipes(e => {
         },
         tool: { tag: 'minecraft:axes' },
         result: { id: 'minecraft:spruce_sign', count: 3 }
-      }
-    },
-    {
-      id: 'minecraft_spruce_slab',
-      json: {
-        type: 'primitive_crafting:primitive_crafting',
-        pattern: ['AAA'],
-        key: { A: { item: 'minecraft:spruce_planks' } },
-        tool: { tag: 'minecraft:axes' },
-        result: { id: 'minecraft:spruce_slab', count: 6 }
       }
     },
     {

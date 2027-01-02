@@ -29,7 +29,7 @@ ServerEvents.recipes(e => {
       },
       {
         id: 'shaped/totem_torch',
-        output: Item.of('totemic:totem_torch', 4),
+        output: Item.of('totemic:totem_torch', 8),
         pattern: ['A', 'B', 'C'],
         key: { A: '#c:straws', B: '#c:ropes', C: '#c:rods/wooden' }
       },

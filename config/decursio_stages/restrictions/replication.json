@@ -1,38 +1,77 @@
 {
-  "Restriction Data": {
-    "stage": "replication",
-    "fluidList": [],
-    "itemList": [],
-    "tagList": [
-      "c:ores/replica"
-    ],
-    "modList": [
-      "replication",
-      "rep_ae2_bridge",
-      "replicatemekanism",
-      "replication_addition"
-    ],
-    "exceptionList": [],
-    "blockReplacementList": [
-      {
-        "replacement": "eternal_starlight:grimstone",
-        "tag": "c:ores/replica"
-      }
-    ],
-    "name": "replication"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "replication",
+        "fluidList": [],
+        "itemList": [],
+        "tagList": [
+            "c:ores/replica"
+        ],
+        "modList": [
+            "replication",
+            "rep_ae2_bridge",
+            "replicatemekanism",
+            "replication_addition"
+        ],
+        "exceptionList": [],
+        "blockReplacementList": [
+            {
+                "replacement": "eternal_starlight:grimstone",
+                "tag": "c:ores/replica"
+            }
+        ],
+        "name": "replication",
+        "recipeList": [
+            "decursio_companion:shaped/chip_storage",
+            "decursio_companion:shaped/collapser",
+            "decursio_companion:shaped/forensic_chamber",
+            "decursio_companion:shaped/imaginator",
+            "decursio_companion:shaped/replication_terminal",
+            "rep_ae2_bridge:cable_rep_ae2_bridge",
+            "rep_ae2_bridge:chamber_frame",
+            "rep_ae2_bridge:chamber_frame_alt",
+            "rep_ae2_bridge:fluixing_replica_alloy_block",
+            "rep_ae2_bridge:fluixing_replica_alloy_from_block",
+            "rep_ae2_bridge:matter_assembler",
+            "rep_ae2_bridge:matter_assembler_alt",
+            "rep_ae2_bridge:matter_cell_housing",
+            "rep_ae2_bridge:matter_foundry",
+            "rep_ae2_bridge:matter_storage_cell_16k",
+            "rep_ae2_bridge:matter_storage_cell_1k",
+            "rep_ae2_bridge:matter_storage_cell_256k",
+            "rep_ae2_bridge:matter_storage_cell_4k",
+            "rep_ae2_bridge:matter_storage_cell_64k",
+            "rep_ae2_bridge:rep_ae2_bridge",
+            "rep_ae2_bridge:rep_ae2_bridge_alt",
+            "rep_ae2_bridge:rep_ae2_bridge_from_cable",
+            "rep_ae2_bridge:replication_unit",
+            "replicatemekanism:crafting/collapser/advanced_collapser_recipe",
+            "replicatemekanism:crafting/collapser/basic_collapser_recipe",
+            "replicatemekanism:crafting/collapser/elite_collapser_recipe",
+            "replicatemekanism:crafting/collapser/ultimate_collapser_recipe",
+            "replicatemekanism:crafting/imaginator/advanced_imaginator_recipe",
+            "replicatemekanism:crafting/imaginator/basic_imaginator_recipe",
+            "replicatemekanism:crafting/imaginator/elite_imaginator_recipe",
+            "replicatemekanism:crafting/imaginator/ultimate_imaginator_recipe",
+            "replicatemekanism:crafting/replica_upgrade_recipe",
+            "replication:matter_blueprint",
+            "replication:raw_replica",
+            "replication:raw_replica_block",
+            "replication:replica_block",
+            "replication:replica_ingot"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

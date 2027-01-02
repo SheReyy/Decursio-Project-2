@@ -1,30 +1,64 @@
 {
-  "Restriction Data": {
-    "stage": "hard_mode",
-    "fluidList": [],
-    "itemList": [],
-    "tagList": [],
-    "modList": [
-      "born_in_chaos_v1",
-      "royalvariations",
-      "spider_overhaul",
-      "creeperoverhaul"
-    ],
-    "exceptionList": [],
-    "name": "hard_mode"
-  },
-  "Settings": {
-    "advancedTooltips": "ALWAYS",
-    "itemsTitle": "Unfamiliar Item",
-    "itemsPickupDelay": 60,
-    "hideInJEI_REI": true,
-    "canPickupItems": true,
-    "dropItemsFromInventory": false,
-    "dropArmorFromInventory": false,
-    "canUseItems": false,
-    "canRightClickBlocks": false,
-    "canBreakBlocks": true,
-    "containerListWhitelist": false,
-    "applyToFakePlayers": true
-  }
+    "Restriction Data": {
+        "stage": "hard_mode",
+        "fluidList": [],
+        "itemList": [],
+        "tagList": [],
+        "modList": [
+            "born_in_chaos_v1",
+            "royalvariations",
+            "spider_overhaul",
+            "creeperoverhaul"
+        ],
+        "exceptionList": [
+            {
+                "item": "born_in_chaos_v1:creepy_gift"
+            },
+            {
+                "item": "born_in_chaos_v1:nut_hammer"
+            },
+            {
+                "item": "born_in_chaos_v1:creepy_nutcracker"
+            },
+            {
+                "item": "born_in_chaos_v1:creepy_cookies_with_milk"
+            }
+        ],
+        "name": "hard_mode",
+        "recipeList": [
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_brick_slab",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_brick_slab_n",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_column_slab",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_column_slab_n",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_slab",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/black_argillite_slab_n",
+            "decursio_companion:slabs_to_blocks/born_in_chaos_v1/scorched_planks_slab",
+            "royalvariations:royal_arrow",
+            "royalvariations:royal_arrow2",
+            "royalvariations:royal_bomb",
+            "royalvariations:royal_bone_meal",
+            "royalvariations:royal_bow",
+            "royalvariations:royal_telelocator",
+            "royalvariations:royal_telelocator_refill",
+            "royalvariations:royal_upgrade",
+            "royalvariations:royal_upgrade_duplicate",
+            "royalvariations:spectral_gauntlet",
+            "royalvariations:spiritual_crown",
+            "spider_overhaul:ice_snowball"
+        ]
+    },
+    "Settings": {
+        "advancedTooltips": "ALWAYS",
+        "itemsTitle": "Unfamiliar Item",
+        "itemsPickupDelay": 60,
+        "hideInJEI_REI": true,
+        "canPickupItems": true,
+        "dropItemsFromInventory": false,
+        "dropArmorFromInventory": true,
+        "canUseItems": false,
+        "canRightClickBlocks": false,
+        "canBreakBlocks": true,
+        "containerListWhitelist": false,
+        "applyToFakePlayers": true
+    }
 }

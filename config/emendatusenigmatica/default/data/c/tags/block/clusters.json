@@ -1,7 +1,7 @@
 {
   "values": [
-    "emendatusenigmatica:garnet_cluster",
     "emendatusenigmatica:onyx_cluster",
+    "emendatusenigmatica:garnet_cluster",
     "emendatusenigmatica:topaz_cluster",
     "emendatusenigmatica:moonstone_cluster",
     "emendatusenigmatica:yellow_garnet_cluster"

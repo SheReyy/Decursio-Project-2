@@ -331,7 +331,7 @@
 
 ["Item Break Chance"]
 	#Enable quality-based break chance system
-	enableQualityBreakSystem = true
+	enableQualityBreakSystem = false
 	#Items or tags that will NOT receive quality-based break chance system
 	qualityBreakBlacklist = ["minecraft:flint_and_steel", "overgeared:clay_tool_cast"]
 	#Break chance at 0 durability for POOR quality
